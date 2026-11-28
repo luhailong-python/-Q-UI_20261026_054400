@@ -1,0 +1,25 @@
+{
+  "id": "particles",
+  "group": 6,
+  "refs": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\particles.png",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+  ],
+  "args": {
+    "prompt": "Use case: style-transfer. Clean individual VFX sprite atlas candidate for Chinese Daoist chibi game 一符镇万妖. Image 1 is existing six-particle atlas, preserve its exact six-object order and layout: 3 columns by 2 rows. Image 2 is the approved character, only style/material/palette reference; no character in result. Redraw all six in the same warm hand-painted jade/ivory/gold style with rounded cloud forms. Top-left ONE ivory cloud curl with a small jade underside. Top-middle ONE warm golden four-point spark. Top-right ONE diagonal translucent jade-green leaf. Bottom-left ONE single cinnabar-orange flame. Bottom-middle ONE small soft jade-green circular glow with an ivory core. Bottom-right ONE slim horizontal ivory/jade warning brush-stroke, like a short flat oval band. Every item isolated in its own equal square cell on a horizontal 3:2 canvas, centered, roomy 15% transparent margin. Retain distinctive shape and semantic colors so particle sprites read at small gameplay size. Genuine transparent background with soft alpha glow only near sprites and completely clear gutters; no black or opaque background. No labels, grid lines, text, duplicate particles, extra sparks around unrelated cells, realistic photography, border, floor or watermark. Newly drawn candidate guided by attached images; preserve compatibility with six original atlas slots.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\particles.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "startedAtUtc": "2026-11-28T13:43:44.757Z",
+  "viewedAtUtc": "2026-11-28T13:43:44.757Z",
+  "generatedOriginal": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-c330-7743-9ae1-6b6e3c9a2501\\exec-dabc1824-43d0-4312-b75e-a2f26bbc24c1.png",
+  "completedAtUtc": "2026-11-28T13:46:24.108Z",
+  "visualReview": {
+    "reviewed": true,
+    "method": "actual generated image display; six individual semantics checked",
+    "finding": "All six semantic particle shapes and ordering retained; jade/ivory/gold/cinnabar coherent. Broad glow gutter alpha must be measured before any slicing/adoption."
+  }
+}

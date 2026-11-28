@@ -1,0 +1,115 @@
+{
+  "key": "orig_mob01",
+  "historicalGroup": 13,
+  "args": {
+    "prompt": "Use case: identity-preserve. Asset: one full-body creature master candidate for 一符镇万妖, a Daoist chibi hand-painted 2D game. Repaint the approved folded-paper spirit from attached image 1. Preserve its very large round ivory paper head, green eyes and tiny stern mouth, layered folded-paper fringe and body, oversized swept jade cloud hood with gold edge, two long jade side ribbons, vermilion abstract cloud/talisman marks on forehead and front robe panel, short angular paper feet and cuff hands. Attached image 2 is the accepted same-character four-frame walk target: keep identity, exact equipment-free design, proportions and three-quarter facing right compatible. Attached image 3 supplies only game's jade/ivory/warm gold color harmony and crisp hand-painted rendering. Do not make a fleshy human, fox, zombie or robot. Preserve folded warm paper material, clean fold planes and huge head/short limbs. Neutral ready pose as image 1; keep both feet and every ribbon end visible. Polished clean contour and clear silhouette at small scale, soft upper-left shading, no photoreal or plastic 3D. Square canvas, one creature centered, 8% transparent padding around all extremities, genuine transparent alpha. No ground, shadow puddle, scenery, grids, frame, lettering, readable glyphs, props, duplicates or watermark. This is a new reference-backed candidate to compare with the existing character animation.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob01\\orig_mob01_master_E.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob01\\walk\\orig_mob01_walk_00.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "viewedBeforeCallUtc": "2026-11-28 13:48:06 UTC",
+  "referencePurposes": [
+    "符纸小妖旧母图：纸折大头、云帽、双飘带和朱砂纹身份",
+    "已采用同角色行走首帧：对照原动画比例及朝向连续性",
+    "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材"
+  ],
+  "schemaVersion": 1,
+  "phase": "generated-candidate-pending-review",
+  "route": "builtin-image_gen",
+  "historicalSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob01\\orig_mob01_master_E.png",
+  "historicalSourceSha256": "c8ab25c8440bb50277a48aa188d580a858ce83de65f2ceaba77ca46443642945",
+  "oldHistoricalInputRecordUnmodified": true,
+  "existingFormalDerivatives": [
+    {
+      "id": "original-base__orig_mob01_runtime_E",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\runtime\\orig_mob01_runtime_E.png",
+      "sha256": "1a2e274eb5bb938437310c582d5f4cb27e4b2aaefd7218117f6ce3de033d3e06",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\runtime\\orig_mob01_runtime_E.png.derived.json"
+      ]
+    },
+    {
+      "id": "original-base__orig_mob01_portrait",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\portraits\\orig_mob01_portrait.png",
+      "sha256": "630edb22e633a4a833da9159476b8c6dad71edd5ad034056a47ec768fd52d6db",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\portraits\\orig_mob01_portrait.png.derived.json"
+      ]
+    },
+    {
+      "id": "original-base__orig_mob01_target",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\targets\\orig_mob01_target.png",
+      "sha256": "b2be33e512ef745ca4c9e03aa79b9f7cf8d649887446135d220642a17cf75d55",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\targets\\orig_mob01_target.png.derived.json"
+      ]
+    }
+  ],
+  "modelAndQualitySelectorsExposed": false,
+  "actualSubmittedModel": null,
+  "actualSubmittedQuality": null,
+  "actualReturnedModel": null,
+  "actualReturnedQuality": null,
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob01\\orig_mob01_master_E.png",
+      "sha256": "c8ab25c8440bb50277a48aa188d580a858ce83de65f2ceaba77ca46443642945",
+      "purpose": "符纸小妖旧母图：纸折大头、云帽、双飘带和朱砂纹身份",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 13:48:06 UTC"
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob01\\walk\\orig_mob01_walk_00.png",
+      "sha256": "88cc655926bda41f3ea3b3ab4dc3ba357b3f1345543c6794f41f075c20b658b4",
+      "purpose": "已采用同角色行走首帧：对照原动画比例及朝向连续性",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 13:48:06 UTC"
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 13:48:06 UTC"
+    }
+  ],
+  "formalReplacement": false,
+  "userVisualApproval": false,
+  "animationCompatibilityVerified": false,
+  "generatedAtUtc": "2026-11-28T13:51:43.936489+00:00",
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-9512-7901-8ee3-6d16c658dd07\\exec-9a5ab433-9c54-4a35-baa2-f03e22eed73f.png",
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob01-candidate.png",
+  "sha256": "445d662690bfc785e74ae52613c1bd7113bdf7960779835f55ef9e1b2551eea9",
+  "rawCopyByteIdentical": true,
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alphaRange": [
+    0,
+    255
+  ],
+  "visibleBBoxAlpha16": [
+    95,
+    23,
+    1160,
+    1211
+  ],
+  "visibleMarginsLTRB": [
+    95,
+    23,
+    94,
+    43
+  ],
+  "trueTransparency": true,
+  "technicalNormalizationDone": false,
+  "engineImported": false,
+  "currentReview": "已实际查看成图：大头纸折形体、绿眼、玉云帽、双飘带和朱砂纹身份均保持，同系手绘Q版成立；新图帽与身比例稍有变化，需同既有四帧轮播放对比，尚未采用或修改动画。"
+}

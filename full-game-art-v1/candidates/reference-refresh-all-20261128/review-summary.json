@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "builtAtUtc": "2026-11-28T14:41:00.497552+00:00",
+  "expectedGroupCount": 26,
+  "originalHistoricalGroups": 22,
+  "additionalHistoricalGroups": 4,
+  "generatedGroupCount": 26,
+  "actualReferenceCallConfirmedCount": 26,
+  "newCandidatesAdopted": 0,
+  "all242Regenerated": false,
+  "wholeGameFinalAccepted": false,
+  "realCombatGameplayVerified": false,
+  "physicalDevicesVerified": false,
+  "integrityErrors": [],
+  "warnings": [],
+  "approvedDaggerIsSeparate": "../../runtime-overrides-v2/manifest.json"
+}

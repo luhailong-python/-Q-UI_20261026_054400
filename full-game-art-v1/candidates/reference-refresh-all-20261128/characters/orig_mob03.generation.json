@@ -1,0 +1,115 @@
+{
+  "key": "orig_mob03",
+  "historicalGroup": 15,
+  "args": {
+    "prompt": "Use case: identity-preserve. Create one fresh full-body master candidate of the flying lantern sprite from reference image 1, for the hand-painted Daoist chibi 2D game 一符镇万妖. Preserve the spherical warm ivory glowing paper lantern body, large jade green eyes and playful tiny smiling mouth, shallow jade pagoda roof with warm gold cloud finial and curled eaves, two jade side ribbons with gold flower clasps, exactly three hanging gold tassels with jade beads, faint decorative cloud patterns on lantern paper. Reference image 2 is the accepted same-character floating walk/hover frame: retain identity, three-quarter facing right, ribbon attachment points and exact count of three tassels. Reference image 3 supplies only game's clean painted contour and jade/ivory/warm gold material harmony. Do not add human torso, arms, legs, weapons or extra ornaments. Repaint a readable cute complete floating neutral pose as image 1, full roof tip, eaves, ribbons and tassel tips entirely visible. Large round chibi forms, soft warm internal light, hand-painted texture and crisp edge, no photographic or 3D plastic appearance. Square canvas, exactly one creature, centered with minimum 8% clear transparent padding around all extremities. Genuine transparent background. No environment, ground, separate shadow puddle, label, text, frame, duplicate or watermark. A new reference-backed candidate, preserving the character for comparison with the existing four-frame hover animation.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob03\\orig_mob03_master_E.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob03\\walk\\orig_mob03_walk_00.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "viewedBeforeCallUtc": "2026-11-28 13:55:18 UTC",
+  "referencePurposes": [
+    "灯芯小魅旧母图：圆灯体、玉檐、双飘带、三金穗及表情身份",
+    "已采用同角色漂浮首帧：对照三穗数量、系点及朝向连续性",
+    "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材"
+  ],
+  "schemaVersion": 1,
+  "phase": "generated-candidate-pending-review",
+  "route": "builtin-image_gen",
+  "historicalSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob03\\orig_mob03_master_E.png",
+  "historicalSourceSha256": "286cfd3fcc4e8e8f235521b00e6a95856f73320ab5734151de11ab1a52993926",
+  "oldHistoricalInputRecordUnmodified": true,
+  "existingFormalDerivatives": [
+    {
+      "id": "original-base__orig_mob03_runtime_E",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\runtime\\orig_mob03_runtime_E.png",
+      "sha256": "44d301453f2ce88371aa4c112e9ba5beafe95af4c7b695591f923eb59be9b3ef",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\runtime\\orig_mob03_runtime_E.png.derived.json"
+      ]
+    },
+    {
+      "id": "original-base__orig_mob03_portrait",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\portraits\\orig_mob03_portrait.png",
+      "sha256": "e6ce6172397a5480e6fcae7f7bb1887ac5d5eab64af4d58142b73edea9c712b8",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\portraits\\orig_mob03_portrait.png.derived.json"
+      ]
+    },
+    {
+      "id": "original-base__orig_mob03_target",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\targets\\orig_mob03_target.png",
+      "sha256": "fd37b6979b44848455341e385bf478bb10d7b0c99afa99cab9c861991b315939",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\targets\\orig_mob03_target.png.derived.json"
+      ]
+    }
+  ],
+  "modelAndQualitySelectorsExposed": false,
+  "actualSubmittedModel": null,
+  "actualSubmittedQuality": null,
+  "actualReturnedModel": null,
+  "actualReturnedQuality": null,
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob03\\orig_mob03_master_E.png",
+      "sha256": "286cfd3fcc4e8e8f235521b00e6a95856f73320ab5734151de11ab1a52993926",
+      "purpose": "灯芯小魅旧母图：圆灯体、玉檐、双飘带、三金穗及表情身份",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 13:55:18 UTC"
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob03\\walk\\orig_mob03_walk_00.png",
+      "sha256": "860b1f49cacd8563129f65894c291006b063f2b3d674b5a3c6c62891d539a331",
+      "purpose": "已采用同角色漂浮首帧：对照三穗数量、系点及朝向连续性",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 13:55:18 UTC"
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 13:55:18 UTC"
+    }
+  ],
+  "formalReplacement": false,
+  "userVisualApproval": false,
+  "animationCompatibilityVerified": false,
+  "generatedAtUtc": "2026-11-28T14:01:43.096289+00:00",
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-9512-7901-8ee3-6d16c658dd07\\exec-049d267c-2346-4b2e-8915-f4c8f9110040.png",
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03-candidate.png",
+  "sha256": "1027d679a736717ed13a15d894ae894e74a4c004d00151c513eb4a7b805025ab",
+  "rawCopyByteIdentical": true,
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alphaRange": [
+    0,
+    255
+  ],
+  "visibleBBoxAlpha16": [
+    45,
+    56,
+    1209,
+    1185
+  ],
+  "visibleMarginsLTRB": [
+    45,
+    56,
+    45,
+    69
+  ],
+  "trueTransparency": true,
+  "technicalNormalizationDone": false,
+  "engineImported": false,
+  "currentReview": "已实际查看成图：圆灯、玉檐云饰、双带、三穗数量、玉珠和表情身份保留，Q版色材一致；光感稍更暖亮，带穗曲率与旧漂浮帧有差异，需用户目验和换帧连续性检查后采用。"
+}

@@ -1,0 +1,15 @@
+{
+    "passed": true,
+    "functionalChecksPassed": true,
+    "editorSessionClean": true,
+    "timestampUtc": "2026-11-28T13:47:00.1546452Z",
+    "editorVersion": "6000.6.0f1",
+    "failure": "",
+    "runtimeSha256": "827d2692a18187dbe324d637b9e04dcc2d40f2ed2ce51bd385c440b5d9bdb11a",
+    "runtimeErrors": [],
+    "editorDiagnostics": [],
+    "method": "Actual Unity Editor PlayMode Resources.Load Sprite/TextureImporter/SHA/pivot check and camera RenderTexture capture at1920x1080; art review only.",
+    "captureFile": "IntegrationReports/captures/dagger-approved-runtime.png",
+    "realCombatGameplayVerified": false,
+    "physicalInputDevicesVerified": false
+}

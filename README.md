@@ -1,6 +1,6 @@
 # 一符镇万妖 · 道家Q版游戏美术
 
-当前为[全量审片与接入验证阶段](full-game-art-v1/docs/REVIEW_STAGE_20261128.md)：已补齐242张正式图、131张UI的浏览入口，修复暂停/逐帧，逐组核查22张历史母图的105个正式文件采用链；一张真正附入参考的新匕首候选待目验。整款真实战斗游戏画面、设备与发布验收仍待完成。
+当前为[实际附参考重制与接入第二阶段](full-game-art-v1/docs/REFERENCE_REFRESH_STAGE_V2_20261128.md)：26组历史源重新实际附图制作新候选，逐图列实际输入和检查，待目验及正式规格导出；获批匕首已接入512×256运行覆盖层。Unity完整13项审片与匕首专项均通过且当前错误为空。真实战斗、实体设备与整款终版仍待验。
 
 Unity下一阶段已启动：[接入工程与实际验证状态](unity-project-v1/README.md)。本地旧Git已清理，仅从当前交付快照继续；缓存/Library等不纳入版本。
 
@@ -13,7 +13,7 @@ Unity下一阶段已启动：[接入工程与实际验证状态](unity-project-v
 
 [统一交付说明](full-game-art-v1/docs/COMPLETE_DELIVERY.md) · [逐图统一清单](full-game-art-v1/records/complete-art-manifest.json) · [Unity导入建议](full-game-art-v1/docs/UNITY_IMPORT.md)
 
-最新全量复核：[图片、原UI、动作证据、字体、ZIP与已提交LFS指针校验](full-game-art-v1/records/complete-art-verification.json)。本项目确认的整套美术已交付；真实Unity导入与运行验收仍待完成。
+最新全量复核：[图片、原UI、动作证据、字体、ZIP与已提交LFS指针校验](full-game-art-v1/records/complete-art-verification.json)。冻结成品已复核；当前Unity导入和审片通过，真实战斗及设备表现仍待验。
 
 [下载完整美术ZIP](full-game-art-v1/delivery/yifu_zhen_wanyao_complete_art_20261029.zip) · [ZIP SHA-256](full-game-art-v1/delivery/yifu_zhen_wanyao_complete_art_20261029.zip.sha256) · [包内逐文件校验记录](full-game-art-v1/records/complete-delivery-package.json)
 
@@ -23,7 +23,7 @@ Unity下一阶段已启动：[接入工程与实际验证状态](unity-project-v
 
 ## 交付边界
 
-身体动作为每身份4张独立绘制关键姿势组成的分格循环，已做正常/半速与浅深底美术审片。Unity下一阶段已建立工程、导入器与Prefab/动画/场景生成代码；真实编辑器导入、编译、播放以及业务与设备验证尚未完成。具体保留的原画差异与地面诊断见[验收说明](full-game-art-v1/docs/ACCEPTANCE.md)。
+身体动作为每身份4张独立绘制关键姿势组成的分格循环，已做正常/半速与浅深底美术审片。Unity已真实导入、编译并生成Prefab/动画/场景，审片13项和匕首专项通过；完整业务、战斗流程与设备验证尚未完成。具体保留的原画差异与地面诊断见[验收说明](full-game-art-v1/docs/ACCEPTANCE.md)。
 
 美术交付快照只收最终采用资源、原画来源、提示词、规格与验收证据，后续Unity工作在 `codex/unity-art-integration-v1` 分支继续。未上传早期废弃怪物408帧或参考代码子仓库。早期批次ZIP只保留为本地文件；交付以统一完整ZIP为准。旧本地main历史已按要求删除，已推送的美术快照保留。
 

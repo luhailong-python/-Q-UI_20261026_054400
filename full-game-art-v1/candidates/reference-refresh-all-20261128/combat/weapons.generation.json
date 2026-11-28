@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "group": 10,
+  "id": "weapons",
+  "status": "candidate-awaiting-user-visual-review",
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons-candidate.png",
+  "sha256": "734fc8eaeea7588c1fa2adf2739272827d51f735cfc2ea77823b28b4bbb621fa",
+  "sourceGroup": "combat",
+  "oldSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png",
+  "oldSourceSha256": "bdc018345a918c0af8375ae2d23badf7a7c879cf5082684c2f89f37c0773f5b8",
+  "historicalSourceInputKind": "text-only-no-attached-image",
+  "historicalRecordsModified": false,
+  "formalDerivedAssets": [
+    {
+      "id": "combat__weapon_sword",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\weapons\\weapon_sword.png",
+      "sha256": "077a687b95e6c9d7fd759741852a76f2305429818728ab0d2840db6d89e1ee78",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\weapons\\weapon_sword.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__weapon_mace",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\weapons\\weapon_mace.png",
+      "sha256": "1040446925a3c73236c3c42fabd48ce2e71deb28543e6703cc98dece06a5b4a0",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\weapons\\weapon_mace.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__weapon_dagger",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\weapons\\weapon_dagger.png",
+      "sha256": "d640cbad3bda0acc871c36275c43d9545a92a0f0ffdb8f9b7be0d55557634711",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\weapons\\weapon_dagger.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__emitter_talisman_case",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\weapons\\emitter_talisman_case.png",
+      "sha256": "504c8b5c21a037f8f1c87cde8358abbd2e3f41961c20ad113573465222172e0d",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\weapons\\emitter_talisman_case.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__emitter_thunder_launcher",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\weapons\\emitter_thunder_launcher.png",
+      "sha256": "45ad79659394f9e8d68e2e30e36174a85f3cc5c63a641ee66fd46860a59b144a",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\weapons\\emitter_thunder_launcher.png.derived.json"
+      ]
+    }
+  ],
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "route": "builtin",
+    "operation": "image-reference-guided-edit",
+    "requestedConfig": {
+      "model": "gpt-image-2.5-sunburst",
+      "quality": "max"
+    },
+    "actualModel": null,
+    "actualQuality": null,
+    "unverifiedReason": "Builtin exposes no model/quality selector or metadata.",
+    "actualSubmittedToolArguments": {
+      "prompt": "Use case: style-transfer. Redraw a game-ready candidate atlas of FIVE Daoist chibi weapon props. Image 1 controls atlas layout and five object identities. Image 2 is the newly APPROVED dagger design and MUST override the old third object's handle and guard. Image 3 controls hand-painted jade/ivory/warm-gold style only; do not draw a character. Layout exactly 3 columns by 2 rows on landscape3:2 canvas, equal square cells. Top row left: horizontal straight ivory/jade longsword, jade-wrapped handle LEFT, blade RIGHT with jade central inset, tiny ivory tassel. Top middle: compact round-ended wooden ritual mace, dark carved cloud wood head RIGHT, jade-wrapped hilt LEFT, warm-gold collars and ivory tassel. Top right: the Image2 APPROVED short dagger, exact ivory cross-wrapped handle LEFT, distinctive large JADE-GREEN CLOUD GUARD with small gold curls, ivory blade pointing RIGHT with slim cinnabar red central groove, jade bead and ivory tassel at hilt. Bottom left: squat ivory/jade triple-tube talisman case emitter, three stacked little tubes opening RIGHT, curved jade handle LEFT, cloud relief and gold trim. Bottom middle: ivory/jade short flared thunder launcher, jade pistol-shaped ritual handle LEFT, ivory barrel flaring RIGHT, decorative cloud carving and warm-gold rims. Bottom RIGHT CELL MUST REMAIN COMPLETELY EMPTY AND TRANSPARENT, no sixth item. All five fully contained and centered in their cells with 10% clear margins, horizontal pointing right preserved. Chubby softly rounded proportions, warm storybook gouache detail, clean silhouettes at small size, no modern firearm aesthetic. Genuinely transparent alpha background and transparent gutters, extremely restrained glow only, no black backdrop, ground, frame, grid, labels, texts, extra objects or watermark. New reference-guided repaint, not a presentation mockup.",
+      "referenced_image_paths": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\dagger-horizontal-v2-candidate.png",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+      ],
+      "transparent_background": true
+    },
+    "startedAtUtc": "2026-11-28T13:59:54.434Z",
+    "completedAtUtc": "2026-11-28T14:01:42.879Z",
+    "generatedOriginal": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-c330-7743-9ae1-6b6e3c9a2501\\exec-eb0bfc68-2687-434a-a686-88e120e0ad4c.png",
+    "originalOutputByteIdentical": true
+  },
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png",
+      "sha256": "bdc018345a918c0af8375ae2d23badf7a7c879cf5082684c2f89f37c0773f5b8",
+      "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "view_image tool image actually opened before corresponding builtin call",
+      "viewRecordedAfterAtUtc": "2026-11-28T13:59:54.434Z",
+      "actuallyAttached": true
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\dagger-horizontal-v2-candidate.png",
+      "sha256": "ac0451ec535852bcf79634668d4ba393761ec0f4d3bd55fc0345f563b50295ea",
+      "purpose": "用户已确认的象牙缠柄、玉绿云护手、朱砂刃槽匕首设计；覆盖旧母图匕首身份。",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "view_image tool image actually opened before corresponding builtin call",
+      "viewRecordedAfterAtUtc": "2026-11-28T13:59:54.434Z",
+      "actuallyAttached": true
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "view_image tool image actually opened before corresponding builtin call",
+      "viewRecordedAfterAtUtc": "2026-11-28T13:59:54.434Z",
+      "actuallyAttached": true
+    }
+  ],
+  "technicalReview": {
+    "nativeSize": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "fullyTransparentPixelPercent": 81.8043,
+    "outerEdgeAlphaMax": 1,
+    "outerEdgePixelsAlphaAbove16": 0,
+    "nativeGrid": [
+      3,
+      2
+    ],
+    "cells": [
+      {
+        "index": 0,
+        "expectedOccupied": true,
+        "rect": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "alpha16BoundsWithinCell": [
+          30,
+          180,
+          512,
+          367
+        ],
+        "edgeAlphaMax": 226,
+        "edgePixelsAlphaAbove16": 5,
+        "solidPixelsAlphaAtLeast128": 28034
+      },
+      {
+        "index": 1,
+        "expectedOccupied": true,
+        "rect": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "alpha16BoundsWithinCell": [
+          0,
+          171,
+          468,
+          364
+        ],
+        "edgeAlphaMax": 152,
+        "edgePixelsAlphaAbove16": 3,
+        "solidPixelsAlphaAtLeast128": 45023
+      },
+      {
+        "index": 2,
+        "expectedOccupied": true,
+        "rect": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "alpha16BoundsWithinCell": [
+          9,
+          170,
+          487,
+          376
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 33237
+      },
+      {
+        "index": 3,
+        "expectedOccupied": true,
+        "rect": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "alpha16BoundsWithinCell": [
+          41,
+          136,
+          472,
+          325
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 66125
+      },
+      {
+        "index": 4,
+        "expectedOccupied": true,
+        "rect": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "alpha16BoundsWithinCell": [
+          70,
+          138,
+          472,
+          330
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 58765
+      },
+      {
+        "index": 5,
+        "expectedOccupied": false,
+        "rect": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "alpha16BoundsWithinCell": null,
+        "edgeAlphaMax": 0,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 0
+      }
+    ],
+    "trueAlpha": true,
+    "cellBoundaryAlphaAbove16": 8,
+    "interpretation": "Numerical evidence only; does not prove pivots, playback or game approval."
+  },
+  "visualReview": {
+    "reviewed": true,
+    "method": "actual generated image display, five objects, blank sixth cell and approved dagger reference checked",
+    "finding": "Five weapons retain expected layout/direction; third weapon follows approved ivory-wrapped hilt and jade cloud guard instead of old green grip/gold guard. Fifth launcher and three-tube case retain identity. Bottom-right no sixth solid object; glow alpha must be measured. This atlas dagger is a new candidate, not the already-approved standalone dagger itself."
+  },
+  "userVisualApproval": false,
+  "formalReplacement": false,
+  "unityImported": false,
+  "pivotRegistered": false,
+  "animationPlaybackVerified": false,
+  "candidateSameBytesAsOld": false,
+  "sameNativeSizeAsOld": true,
+  "changedPixelPercentFromOld": 96.2183
+}

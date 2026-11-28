@@ -1,0 +1,146 @@
+{
+  "id": "orig_mob05_runtime",
+  "name": "桃木小傀",
+  "purpose": "runtime",
+  "file": "assets/actors/orig_mob05.png",
+  "sha256": "7dcbd5709f7c73ffbdbab1bd47ad7520166d88963aa81dc239685c80dcc30e71",
+  "size": [
+    1024,
+    1024
+  ],
+  "mode": "RGBA",
+  "alphaRange": [
+    0,
+    255
+  ],
+  "pivot": [
+    0.5,
+    0.125
+  ],
+  "borderLeftBottomRightTop": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "sourceAtlas": "assets/native/orig_mob05.png",
+  "sourceSha256": "4a22ea7f76e17bccc3b21ab841ad33179b7c967cec4b48753337986e5a085ed0",
+  "sourceGenerationRecord": "assets/native/orig_mob05.png.generation.json",
+  "sourceRectTopLeftXYWH": [
+    0,
+    0,
+    1254,
+    1254
+  ],
+  "sourceMeasurements": {
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "visibleBBoxAlpha16": [
+      171,
+      41,
+      984,
+      1206
+    ],
+    "visibleMarginsLTRB": [
+      171,
+      41,
+      270,
+      48
+    ],
+    "edgeMaxAlphaLTRB": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "alphaExactly1Pixels": 10383
+  },
+  "transform": {
+    "requestedUniformScale": 0.6592274678111588,
+    "actualRasterScaleXY": [
+      0.6594896331738437,
+      0.6594896331738437
+    ],
+    "resizedWholeOwnershipCanvas": [
+      827,
+      827
+    ],
+    "offsetTopLeft": [
+      131,
+      101
+    ],
+    "sourceAnchorXY": [
+      577.5,
+      1206
+    ],
+    "outputAnchorTopLeftXY": [
+      512,
+      896
+    ],
+    "sourceSubjectBBoxAlpha16": [
+      171,
+      41,
+      984,
+      1206
+    ],
+    "anchorDefinition": "Static complete-body Alpha>=16 bbox bottom, horizontally centered; this does not register an animation",
+    "pivotBottomLeft": [
+      0.5,
+      0.125
+    ],
+    "resampling": "Premultiplied-alpha Pillow RGBa Lanczos, then unpremultiply; never upscale",
+    "wholeSourceOrOwnershipCanvasPlaced": true,
+    "perFrameBBoxScaling": false,
+    "sourcePixelsDeletedToCleanEdges": false,
+    "outsideOutput": {
+      "nonzeroAlphaPixels": 0,
+      "visibleAlpha16Pixels": 0,
+      "maxAlpha": 0
+    }
+  },
+  "measurements": {
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "visibleBBoxAlpha16": [
+      244,
+      128,
+      780,
+      896
+    ],
+    "visibleMarginsLTRB": [
+      244,
+      128,
+      244,
+      128
+    ],
+    "edgeMaxAlphaLTRB": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "alphaExactly1Pixels": 3951
+  },
+  "operation": "Technical ownership crop/one uniform downscale/transparent placement of existing same-project original art; no AI edit or newly drawn details",
+  "newAIGeneration": false,
+  "nativeDetailIncreased": false,
+  "staticOnly": true,
+  "animationClaimed": false,
+  "sourceArtFromFDrive": false,
+  "unityVerified": false,
+  "exportedAtUtc": "2026-10-28T08:16:27.898322+00:00"
+}

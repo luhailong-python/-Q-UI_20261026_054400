@@ -1,0 +1,58 @@
+{
+  "file": "assets/native/env_battle_ground_01.png",
+  "sha256": "1ed2d2eae867411ecf1a6688554392e4794c416ad8e002b689f382d4c8b88c5b",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "alphaRange": null,
+  "operation": "AI text generation; byte-identical output copy, not enlarged",
+  "art_source": "host_image",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-26",
+    "modelAndQualitySelectorsExposed": false,
+    "actualModel": null,
+    "actualQuality": null,
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/"
+    }
+  },
+  "actualSubmittedToolArguments": {
+    "promptFile": "records/prompts/env_battle_ground_01.txt",
+    "transparent_background": false,
+    "referenced_image_paths": "omitted",
+    "num_last_images_to_include": "omitted"
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Builtin tool exposed no model/quality selector and returned no identifying metadata",
+  "prompt": "records/prompts/env_battle_ground_01.txt",
+  "references": [],
+  "sourceArtFromFDrive": false,
+  "returnedInformation": {
+    "keys": [
+      "image_url",
+      "output_hint"
+    ],
+    "outputFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a18166-2111-7b43-8d7d-7505fceb447b\\exec-892b1521-6b1a-4c2a-ae18-4b5223405a9d.png",
+    "imageDataOmittedFromText": true
+  },
+  "generatedAtUtc": "2026-10-28T08:02:50.215323+00:00",
+  "generationTimeEvidence": "Output LastWriteTimeUtc; no timestamp in tool return",
+  "recordedAtUtc": "2026-10-28T08:04:21.906459+00:00",
+  "requestedNativeSizeInPrompt": [
+    2048,
+    2048
+  ],
+  "actualDiffersFromRequestedSize": true,
+  "nativeDetailIncreased": false
+}

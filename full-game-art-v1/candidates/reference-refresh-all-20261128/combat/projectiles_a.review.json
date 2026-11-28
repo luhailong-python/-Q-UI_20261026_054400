@@ -1,0 +1,25 @@
+{
+  "id": "projectiles_a",
+  "group": 8,
+  "refs": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_a.png",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+  ],
+  "args": {
+    "prompt": "Use case: style-transfer. Redraw the attached projectile sprite atlas as a new candidate for Daoist chibi game 一符镇万妖. Image 1 controls six objects, exact order and orientation. Image 2 controls jade/ivory/warm-gold hand-painted style only, do not include hero. Horizontal 3:2 atlas, exactly 3 columns by 2 rows with six equal cells and wide transparent gutters, each sprite fully centered within its cell. Row1: (1) four-curved-blade jade/ivory wind shuriken with small gold central hub, front-on; (2) one horizontal jade arrow bolt, ivory shaft, jade arrowhead pointing RIGHT; (3) one compact ivory folded talisman thunder dart with jade cloud collar, small gold point pointing RIGHT. Row2: (4) one round jade-and-gold grenade, short cinnabar fuse and tiny ignition; (5) one compact horizontal jade/ivory angular shard arrowhead pointing RIGHT, warm-gold tip; (6) one round ivory ceramic fire flask decorated with jade cloud pattern, jade neck, little gold stopper and cinnabar tassel/fuse. Same identities as original, chubby compact proportions, soft brushed highlights, slim clean contour, small-scale readable silhouettes. True alpha transparency; light local magic glows only, no matte, no black background or floor. Keep 12% clear padding around each object. No extra projectiles, text, grid, labels, watermark, frame, background scene, realistic gun ammunition or characters.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_a.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "startedAtUtc": "2026-11-28T13:49:36.206Z",
+  "viewedAtUtc": "2026-11-28T13:49:36.206Z",
+  "generatedOriginal": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-c330-7743-9ae1-6b6e3c9a2501\\exec-914d592d-5f3b-45ca-9eab-6ef337e0ec25.png",
+  "completedAtUtc": "2026-11-28T13:57:23.157Z",
+  "visualReview": {
+    "reviewed": true,
+    "method": "actual generated image display, all six identities and directional shapes reviewed",
+    "finding": "Six expected objects and row-major order retained; arrows point right; no characters/labels. Magic glow larger than solid shapes; gutter/edge alpha measurement and pivot validation still pending."
+  }
+}

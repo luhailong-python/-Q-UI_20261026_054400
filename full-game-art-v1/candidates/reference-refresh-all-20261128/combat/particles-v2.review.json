@@ -1,0 +1,27 @@
+{
+  "id": "particles-v2",
+  "group": 6,
+  "refs": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-candidate.png",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+  ],
+  "args": {
+    "prompt": "Use case: precise-object-edit. Correct ONLY transparency/glow containment of the six-particle atlas in Image1, preserving six particle identities, size, shape, jade/ivory/gold/cinnabar colors, row-major order and 3x2 equal-cell layout. Image2 is approved Daoist chibi character for painted material consistency, do not draw character. The prior image has excessive white/gray/jade haze over the whole sheet: REMOVE ALL of that broad haze. Canvas background and ALL gutters must be fully transparent alpha0, not painted white, gray, black, gradient or checkerboard. Keep tight clean alpha along cloud curl, four-point gold star, jade leaf, cinnabar flame, and slim warning stroke; no diffuse glow at all around those five solid painted symbols. For the bottom-middle jade glow only, make one tightly localized small soft circle entirely inside central 30% of its cell, feather its alpha completely to0 before the cell boundary. Do not put the six symbols on separate rectangular translucent plates. Keep at least 20% completely clear transparent margins in every equal square cell, and entire outside boundary alpha0. Horizontal3:2 PNG. Hand-painted matte storybook cutout symbols with friendly round shapes as existing game. No grid, text, labels, floor, scene, hero, extra stars, frame or watermark. The purpose is a clean 6-sprite atlas that can be sliced without any fog rectangle.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-candidate.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "startedAtUtc": "2026-11-28T14:02:55.473Z",
+  "viewedAtUtc": "2026-11-28T14:02:55.473Z",
+  "supersedesCandidate": "particles-candidate.png",
+  "reason": "broad alpha haze; original candidate edge alpha50 and only7.63% fully transparent pixels",
+  "generatedOriginal": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-c330-7743-9ae1-6b6e3c9a2501\\exec-1fba8c68-25fd-43c0-9f37-6e31af50a361.png",
+  "completedAtUtc": "2026-11-28T14:04:47.925Z",
+  "visualReview": {
+    "reviewed": true,
+    "method": "actual generated image display, six slots checked against v1",
+    "finding": "Global gray haze removed, transparent gutters visibly improved. Local glows remain around sprites despite no-halo request; quantitative alpha and cell containment required before production. All six semantics/order retained."
+  }
+}

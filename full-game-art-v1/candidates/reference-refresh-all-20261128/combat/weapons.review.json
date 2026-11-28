@@ -1,0 +1,27 @@
+{
+  "id": "weapons",
+  "group": 10,
+  "refs": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\dagger-horizontal-v2-candidate.png",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+  ],
+  "args": {
+    "prompt": "Use case: style-transfer. Redraw a game-ready candidate atlas of FIVE Daoist chibi weapon props. Image 1 controls atlas layout and five object identities. Image 2 is the newly APPROVED dagger design and MUST override the old third object's handle and guard. Image 3 controls hand-painted jade/ivory/warm-gold style only; do not draw a character. Layout exactly 3 columns by 2 rows on landscape3:2 canvas, equal square cells. Top row left: horizontal straight ivory/jade longsword, jade-wrapped handle LEFT, blade RIGHT with jade central inset, tiny ivory tassel. Top middle: compact round-ended wooden ritual mace, dark carved cloud wood head RIGHT, jade-wrapped hilt LEFT, warm-gold collars and ivory tassel. Top right: the Image2 APPROVED short dagger, exact ivory cross-wrapped handle LEFT, distinctive large JADE-GREEN CLOUD GUARD with small gold curls, ivory blade pointing RIGHT with slim cinnabar red central groove, jade bead and ivory tassel at hilt. Bottom left: squat ivory/jade triple-tube talisman case emitter, three stacked little tubes opening RIGHT, curved jade handle LEFT, cloud relief and gold trim. Bottom middle: ivory/jade short flared thunder launcher, jade pistol-shaped ritual handle LEFT, ivory barrel flaring RIGHT, decorative cloud carving and warm-gold rims. Bottom RIGHT CELL MUST REMAIN COMPLETELY EMPTY AND TRANSPARENT, no sixth item. All five fully contained and centered in their cells with 10% clear margins, horizontal pointing right preserved. Chubby softly rounded proportions, warm storybook gouache detail, clean silhouettes at small size, no modern firearm aesthetic. Genuinely transparent alpha background and transparent gutters, extremely restrained glow only, no black backdrop, ground, frame, grid, labels, texts, extra objects or watermark. New reference-guided repaint, not a presentation mockup.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\dagger-horizontal-v2-candidate.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "startedAtUtc": "2026-11-28T13:59:54.434Z",
+  "viewedAtUtc": "2026-11-28T13:59:54.434Z",
+  "generatedOriginal": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-c330-7743-9ae1-6b6e3c9a2501\\exec-eb0bfc68-2687-434a-a686-88e120e0ad4c.png",
+  "completedAtUtc": "2026-11-28T14:01:42.879Z",
+  "visualReview": {
+    "reviewed": true,
+    "method": "actual generated image display, five objects, blank sixth cell and approved dagger reference checked",
+    "finding": "Five weapons retain expected layout/direction; third weapon follows approved ivory-wrapped hilt and jade cloud guard instead of old green grip/gold guard. Fifth launcher and three-tube case retain identity. Bottom-right no sixth solid object; glow alpha must be measured. This atlas dagger is a new candidate, not the already-approved standalone dagger itself."
+  }
+}

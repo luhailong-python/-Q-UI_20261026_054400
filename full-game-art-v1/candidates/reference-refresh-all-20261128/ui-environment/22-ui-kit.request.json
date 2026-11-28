@@ -1,0 +1,18 @@
+{
+  "prompt": "Use case: precise-object-edit. Fresh reference-guided repaint of the EXACT SIX EMPTY UI components in image 1 for 一符镇万妖 Daoist chibi game. Image 1 locks the six components, shapes and equal-cell order. Image 2 supplies the user's approved jade green and warm ivory hand-painted Q game UI panel/control materials and restrained mellow gold finish ONLY; never copy its text, people, portraits or row layout. Landscape 3:2 atlas, equal 3-column x 2-row layout, EXACT SIX isolated pieces: top left broad landscape main ivory paper panel with thin mellow gold/jade rim and four small cloud corners; top middle portrait normal ivory card panel with rounded cloud top and bottom, jade medallions; top right same portrait card selected state with clear jade/darker gold top trim and brighter gold outline, same size as normal; bottom left long slim dark teal jade title plaque with tiny ivory cloud end caps and gold rim; bottom middle compact pill shaped jade green primary button with gold rim and two tiny corner cloud details; bottom right SAME-size warm ivory secondary pill button with jade/ivory cloud ends and gold rim. All interior paper and button fills OPAQUE, outside silhouettes genuinely TRANSPARENT; top card panels blank with at least80% usable text area. Each full silhouette inside central78%cell, wide transparent gutters, no glow fog. Fine softly brushed Daoist Q hand-painted painted paper/jade/gold, restrained ornament and soft rounded edges. NO TEXT, letters, Chinese writing, labels, numbers, portraits, icons, dashboard, checkerboard or surrounding scene.",
+  "referenced_image_paths": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ui_kit_atlas.png",
+    "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+  ],
+  "transparent_background": true,
+  "sourceGroup": 22,
+  "referencePurposes": [
+    "六控件身份、顺序、空白区与选中状态",
+    "用户指定面板和控件的色材与细边处理，不复制其文字"
+  ],
+  "referenceInspectionPreviews": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-reference-old.jpg",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-reference-team.jpg"
+  ],
+  "referenceViewedAtUtc": "2026-11-28T14:03:53.997Z"
+}

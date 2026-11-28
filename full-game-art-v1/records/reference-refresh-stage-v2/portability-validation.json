@@ -1,0 +1,18 @@
+{
+  "checkedAtUtc": "2026-11-28T14:46:20.481736+00:00",
+  "passed": true,
+  "method": "Actual base and stage ZIP extracted to an owned temporary directory; real installed Chrome rendered extracted pages.",
+  "stageZipSha256": "a0518cbb6c687fbffdc28e9a325014b2114e15d7fc13fd7e758168332e0754b7",
+  "temporaryDirectoryStayedUnderOwnRecords": true,
+  "baseAndStageOnly": true,
+  "firstStageZipRequired": false,
+  "baselineImageDecodeHashChecks": 373,
+  "galleryAndPlayerCheckCount": 20,
+  "candidateOldAndNewImagesDecoded": 52,
+  "all26ActualInputRecordsComplete": true,
+  "candidateBrowserCheckCount": 17,
+  "gameplayVerified": false,
+  "physicalDevicesVerified": false,
+  "externalSharedReferenceFilesRequiredForRendering": false,
+  "externalReferenceAbsolutePathsAreTraceabilityLinks": true
+}

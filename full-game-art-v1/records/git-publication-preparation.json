@@ -1,0 +1,28 @@
+{
+  "preparedAtUtc": "2026-10-30T02:50:29.133693+00:00",
+  "branch": "codex/deliver-yifu-zhen-wanyao-art",
+  "commit": "d3c6558028e339aaa71c86e6979675dbe55d4ba4",
+  "tree": "fa0ddb409f94684f6496b308beccb4d94932a7fd",
+  "parentCommits": [],
+  "originalMainCommit": "9ba1067740e49ba9e7d39b1f50304bffb2bf50ef",
+  "originalMainUnchanged": true,
+  "realIndexUnchanged": true,
+  "sourceImagesVerifiedPreviously": 242,
+  "uiDesignsVerifiedPreviously": 131,
+  "normalStagedFiles": 1047,
+  "lfsPackages": [
+    {
+      "file": "full-game-art-v1/delivery/yifu_zhen_wanyao_complete_art_20261029.zip",
+      "sha256": "0d3508919e88fa2eb56a8dab9be6f02b006df41f5955e3988e5f90d5e0d7d9a4",
+      "bytes": 540792953
+    },
+    {
+      "file": "full-game-art-v1/branding-v1/delivery/yifu_zhen_wanyao_branding_v1.zip",
+      "sha256": "5c1a0ebbfce6863362b6cb9cd55ac1bdbcad86dcc88c7cf5f63b9810cd7a95d9",
+      "bytes": 14970990
+    }
+  ],
+  "remote": "origin",
+  "remoteUrl": "git@github-luhailong:luhailong-python/-Q-UI_20261026_054400.git",
+  "pushStatus": "prepared-not-yet-pushed"
+}

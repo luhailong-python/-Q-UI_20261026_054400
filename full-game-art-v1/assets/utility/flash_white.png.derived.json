@@ -1,0 +1,42 @@
+{
+  "id": "flash_white",
+  "name": "全屏白闪基础色块",
+  "file": "assets/utility/flash_white.png",
+  "sha256": "508e92238640e05034d4f6ac7d906a3288e82dbe047b7e8f55ff4d993a7523ef",
+  "size": [
+    4,
+    4
+  ],
+  "mode": "RGBA",
+  "alphaRange": [
+    255,
+    255
+  ],
+  "category": "basic_geometry_not_handpainted_art",
+  "source": "Explicitly authorized opaque-white primitive",
+  "newAIGeneration": false,
+  "nativePaintingClaimed": false,
+  "algorithm": "Pillow Image.new RGBA4x4 with every pixel(255,255,255,255)",
+  "sourceScript": "source/export_new_statics.py",
+  "sourceScriptSha256": "82c68b680a8a764271cb9491f7d4b9fd3c52d4377578f7d126cbaa12d2608d5b",
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "borderLeftBottomRightTop": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "purpose": "Source full-screen white flash sprite; opacity/fade controlled by future Unity integration",
+  "unityImportSuggestions": {
+    "textureType": "Sprite(2D and UI)",
+    "spriteMode": "Single",
+    "meshType": "Full Rect",
+    "imageType": "Simple",
+    "compression": "None",
+    "mipmap": false
+  },
+  "unityVerified": false
+}

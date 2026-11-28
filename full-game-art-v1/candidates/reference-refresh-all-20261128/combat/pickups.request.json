@@ -1,0 +1,18 @@
+{
+  "id": "pickups",
+  "group": 7,
+  "refs": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+  ],
+  "args": {
+    "prompt": "Use case: style-transfer. Repaint an exactly nine-object loot pickup sprite atlas for Daoist chibi action game 一符镇万妖. Image 1 is existing atlas and identity/layout authority. Image 2 is approved hero; use its soft illustrated jade/ivory/warm-gold material style only; no character in output. Square canvas, exactly 3 columns x 3 rows, nine equal cells, isolated items centered with 15% completely transparent padding. Row-major order MUST BE: row1 (1) one ivory-white faceted XP shard, (2) one sky-blue faceted XP shard, (3) three small jade-green faceted XP crystal cluster; row2 (4) larger cinnabar-red XP crystal cluster, (5) round copper coin with square transparent center hole, (6) round silver coin with square transparent center hole; row3 (7) round warm-gold coin with square transparent center hole, (8) small CLOSED ivory cloth coin pouch tied with jade-green cord and two jade beads, (9) larger OPEN ivory cloth coin bag tied with jade-green cord with gold coins visible inside. Keep coin types/materials distinctly bronze/silver/gold; XP colors distinguish value. Chubby rounded compact friendly shapes, storybook gouache, coherent upper-left soft lighting, clean edges. All items completely inside their cells without touching neighboring cells, useful at small game scale. Genuine transparent alpha background, no oval cast shadow, no scenery, labels, texts, grid lines, frame, duplicate coin piles, extra objects, watermark or background fill. Nine new reference-guided objects, not a pasted preview.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "startedAtUtc": "2026-11-28T13:46:55.049Z",
+  "viewedAtUtc": "2026-11-28T13:46:55.049Z"
+}

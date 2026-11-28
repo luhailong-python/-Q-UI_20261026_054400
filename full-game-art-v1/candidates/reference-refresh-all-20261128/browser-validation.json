@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "checkedAtUtc": "2026-11-28T14:41:02.776Z",
+  "method": "Actual headless installed Google Chrome via Playwright, file:// with no local JSON fetch.",
+  "snapshot": {
+    "total": 26,
+    "generated": 26,
+    "recorded": 26,
+    "visible": 26,
+    "background": "checker"
+  },
+  "all26Generated": true,
+  "all26ActualInputRecordsComplete": true,
+  "checks": [
+    "All26 source groups are visible with explicit pending slots",
+    "DOM has exactly26 comparison cards",
+    "Every old source and every available candidate image actually decodes from file://",
+    "Category characters filters to 8 groups",
+    "Category combat filters to 7 groups",
+    "Category ui-environment filters to 11 groups",
+    "Generated filter matches actual PNG count",
+    "Pending filter matches remaining source groups",
+    "Request-only evidence remains pending rather than claiming completed image inputs",
+    "Empty search is explicit",
+    "Per-output absolute reference paths and purposes are exposed in details",
+    "Dark alpha review background works",
+    "Light alpha review background works",
+    "Approved dagger is explicitly separate from pending26 candidates",
+    "No new candidate is presented as formally adopted",
+    "390px mobile view has no horizontal overflow",
+    "No browser page exceptions"
+  ],
+  "decodedImageCount": 52,
+  "pageErrors": [],
+  "limits": "Current generated snapshot only; does not accept candidate art or prove gameplay/device behavior."
+}

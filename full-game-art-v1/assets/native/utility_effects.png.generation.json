@@ -1,0 +1,87 @@
+{
+  "file": "assets/native/utility_effects.png",
+  "sha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alphaRange": [
+    0,
+    255
+  ],
+  "generatedAtUtc": "2026-10-28T07:54:25.564318+00:00",
+  "generationTimeEvidence": "Source output-file LastWriteTimeUtc; tool did not return a generation timestamp",
+  "recordedAtUtc": "2026-10-28T08:01:37.560071+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "artSource": "host_image",
+  "operation": "AI generation from original text, byte-identical copy into project; no crop/resize/alpha processing",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-26",
+    "modelAndQualitySelectorsExposed": false,
+    "actualModel": null,
+    "actualQuality": null,
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/"
+    }
+  },
+  "actualSubmittedToolArguments": {
+    "promptTextFile": "records/prompts/utility_effects.txt",
+    "transparent_background": true,
+    "referenced_image_paths": "omitted",
+    "num_last_images_to_include": "omitted"
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Host tool exposed no model or quality selector and returned no identifying model/quality metadata; configuration target is not actual proof",
+  "prompt": "records/prompts/utility_effects.txt",
+  "promptSha256": "d195349272948757511a72e8ef8ee35f3dab1e94bd41deb32dd916f634d963db",
+  "references": [],
+  "sourceArtFromFDrive": false,
+  "upstreamArtInput": false,
+  "returnedInformation": {
+    "outputFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a18162-3d41-74b3-9822-1b45218ee8dc\\exec-0e2a9ee7-8ca6-422a-8f81-eb0ce74f238e.png",
+    "output_hint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a18162-3d41-74b3-9822-1b45218ee8dc as C:\\Users\\luyua\\.codex\\generated_images\\01a18162-3d41-74b3-9822-1b45218ee8dc\\exec-0e2a9ee7-8ca6-422a-8f81-eb0ce74f238e.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+    "imageDataOmittedFromText": true
+  },
+  "nativeGeometryNotes": {
+    "threeObjectsPresent": true,
+    "layout": "Intended2x2, actual enlarged gravity well spans nominal equal-grid boundary; do not equal-quarter slice",
+    "native70PercentEnvelopeAchieved": false,
+    "sourceEdgeMaxAlphaLTRB": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "nearZeroAlphaVerticalGapsX": [
+      [
+        659,
+        789
+      ]
+    ],
+    "nearZeroAlphaHorizontalGapsY": [
+      [
+        695,
+        955
+      ]
+    ],
+    "shadowROIY800PlusAlphaRange": [
+      0,
+      133
+    ],
+    "nominalBottomRightCellVisibleAlpha16Pixels": 0,
+    "allSubjectsUnclippedAtVisibleAlpha16": true,
+    "needsOwnershipAndLightDarkReviewBeforeRuntimeExport": true,
+    "shadowOpacityNote": "Requested about35percent central opacity; actual shadow ROI maximumAlpha133 (about52percent). Remains genuinely translucent; if adopting35percent target, document later Unity tint/opacity or a technical derivative, not a new painting."
+  },
+  "unityVerified": false,
+  "animationClaimed": false
+}

@@ -1,0 +1,16 @@
+{
+  "prompt": "Use case: precise-object-edit. Reference-guided clean panel texture repaint for 一符镇万妖 Daoist chibi game. Image 1 is the existing accepted landscape EMPTY PANEL and exact layout authority: a low thin rectangular warm ivory paper surface with jade green inner line, narrow mellow gold edge and four compact ivory/jade cloud-scroll corner ornaments. Image 2 supplies approved Q game UI jade/ivory/gold hierarchy and hand-painted control edge finish ONLY, DO NOT reproduce its text, rows, portraits or interface contents. Image 3 supplies subtle warm paper fibre texture and painted gold/jade edge finish ONLY, do not copy its header badge or portrait orientation. Produce ONE landscape 3:2 clean EMPTY low-contrast warm ivory paper panel with the same thin understated frame and compact four corners as image 1, complete silhouette centered with 7% transparent outside margin. Interior is 85% usable calm blank writing area, faint natural painted paper texture, no stains, stripes, inset divisions, strong veins or symbols. Fine hand-painted Daoist Q game material, soft rounded corners, restrained mellow gold and muted jade, not realistic photo, plastic render or vector. TRUE transparency OUTSIDE the panel; interior OPAQUE ivory paper. No brown glow background, no drop shadow, no checkerboard, no UI demo, NO TEXT, characters, letters, numbers, icons, heading strip or watermark.",
+  "referenced_image_paths": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\clean_panel_native.png",
+    "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+    "F:\\work\\image\\designs\\equipment-ui-20261009\\tooltip-paper-source.png"
+  ],
+  "transparent_background": true,
+  "sourceGroup": 19,
+  "referencePurposes": [
+    "已采用空面板的尺寸布局、细边和四角造型",
+    "用户指定面板与控件的玉绿/暖金层次与边缘处理",
+    "用户指定提示框的暖纸纤维材质，不引入标题章"
+  ],
+  "referenceViewedAtUtc": "2026-11-28T13:53:58.063Z"
+}

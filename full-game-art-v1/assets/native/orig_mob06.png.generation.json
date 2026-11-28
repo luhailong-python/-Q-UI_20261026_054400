@@ -1,0 +1,80 @@
+{
+  "file": "assets/native/orig_mob06.png",
+  "sha256": "eb60f1756d059d9def29ceee4d4b9ddad7d34f146c28888f1b9e2c02e97e05b2",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alphaRange": [
+    0,
+    255
+  ],
+  "generatedAt": "2026-10-28T07:40:38.673696+00:00",
+  "generationTimeEvidence": "Source output-file LastWriteTimeUtc; tool returned no time field",
+  "recordedAt": "2026-10-28T07:41:52.692213+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "operation": "AI-generated from text; byte-identical copy into project",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-26",
+    "modelAndQualitySelectorsExposed": false,
+    "actualModel": null,
+    "actualQuality": null,
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Host manages model and quality; exposed tool has no selector and returned no identifying metadata",
+  "prompt": "records/prompts/orig_mob06.txt",
+  "references": [],
+  "externalReferenceImagesUsed": false,
+  "sourceArtFromFDrive": false,
+  "returnedInformation": {
+    "keys": [
+      "image_url",
+      "output_hint"
+    ],
+    "outputFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a18167-3b32-78a3-9ca8-a7538107fa5d\\exec-5166250a-95c1-4ab5-b0c8-2e51719d1da6.png",
+    "imageDataOmittedFromText": true
+  },
+  "actualSubmittedToolArguments": {
+    "promptFile": "records/prompts/orig_mob06.txt",
+    "transparent_background": true,
+    "referenced_image_paths": "omitted",
+    "num_last_images_to_include": "omitted"
+  },
+  "promptFileSha256": "2a79961070c814d31c31f537ebb95239761ee8cc36ca569646c3794cc2b1a0e8",
+  "visualReview": {
+    "actuallyViewedBuiltinReturnedImage": true,
+    "fullBodyAndFeetVisible": true,
+    "singleIdentityPresent": true,
+    "visibleAlpha16BBox": [
+      184,
+      128,
+      1095,
+      1125
+    ],
+    "sourceEdgeMaxAlphaLTRB": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "prompt70PercentEnvelopeObeyed": false,
+    "note": "Source is complete but occupies more than70percent of native canvas. Preserve original; parent will perform shared framing/downscale export. Live dark-blue-gray furry mountain imp with pale face, small horns and ears, jade armor and short stone pestle; not a statue or bell guardian. No edge editing performed; light/dark runtime QA still pending."
+  }
+}

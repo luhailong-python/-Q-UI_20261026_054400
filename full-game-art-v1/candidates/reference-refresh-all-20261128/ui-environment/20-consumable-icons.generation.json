@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "20-consumable-icons",
+  "sourceGroup": 20,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\consumable_icons_atlas.png",
+  "sourceSha256": "c19c8a2b34818c1ff510488fc84e20e2f47fd698f75decdce7006ac8b3c9acf7",
+  "historicalInputFactsPreserved": true,
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Builtin tool exposes no model/quality selector or returned model identity.",
+  "actualSubmittedToolArguments": {
+    "prompt": "Use case: precise-object-edit. Fresh referenced repaint of exact FOUR consumable pickup icons from image 1 for 一符镇万妖 Daoist chibi game. Image 1 locks item identities/order; image 2 supplies game's delicate hand-painted chibi palette/materials only. Square equal 2x2 atlas, top left round squat green jade bomb with gold cloud bands, short red braided fuse and tiny warm spark; top right rounded mellow gold cloud-engraved handbell hanging from a pale jade loop with small green clapper and soft ivory cloud wisp; bottom left ONE pink longevity peach with two green leaves and tiny ivory cloud ornament near stem; bottom right round squat ivory medicine bottle, jade orb stopper and teal ribbon with gold cloud trim. EXACTLY those four icons, no character, no UI card. Keep complete silhouettes within central 72% of each equal quadrant, generous transparent gutters, rounded Q forms and fine soft painted brushwork, jade green/ivory/teal, mellow gold, peach cinnabar. Bomb effect and bell mist stay tightly local, no large smoke clouds, no sheetwide haze. TRUE transparent RGBA background, no floor or brown matte, no checkerboard, no labels, no writing, no numerals, no watermarks. Preserve functional visual identities for bomb/magnet/heal/regen.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\consumable_icons_atlas.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\consumable_icons_atlas.png",
+      "purpose": "四种消耗品身份、顺序及道具造型",
+      "sha256": "c19c8a2b34818c1ff510488fc84e20e2f47fd698f75decdce7006ac8b3c9acf7",
+      "actuallyViewed": true,
+      "viewedAtUtc": "2026-11-28T13:57:11.074Z",
+      "viewMethod": "original opened; actual image visually inspected directly or via a faithful full-image reduced inspection preview",
+      "inspectionPreview": null
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "已采用道童配色材质与Q版手绘风格",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actuallyViewed": true,
+      "viewedAtUtc": "2026-11-28T13:57:11.074Z",
+      "viewMethod": "original opened; actual image visually inspected directly or via a faithful full-image reduced inspection preview",
+      "inspectionPreview": null
+    }
+  ],
+  "actualCallCompleted": true,
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-1d1a-7e70-a40d-92378e616268\\exec-66d4d377-0911-453b-b728-945feb00d8fb.png",
+  "toolResultRecordedAtUtc": "2026-11-28T14:32:28.257131+00:00",
+  "nativeFileMtimeObservedUtc": "2026-11-28T13:59:51.286564+00:00",
+  "timeEvidence": "Native file mtime observed; not claimed as exact remote generation time.",
+  "output": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\20-consumable-icons.png",
+    "width": 1254,
+    "height": 1254,
+    "mode": "RGBA",
+    "sha256": "ab0e2036e98c6fabd125bd072ea2785797ad21fa93beffa6e242b04a917de242",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "alphaZeroFraction": 0.6756122036278168,
+    "outerBorderAlphaMax": 1,
+    "byteIdenticalToToolSavedNative": true
+  },
+  "formalReplacement": false,
+  "userVisualApproval": false,
+  "visualReview": {
+    "viewed": true,
+    "method": "Tool result and actual local light/dark alpha composite contact sheet",
+    "note": "四消耗品身份与顺序保持，透明外边正常；尚待游戏尺寸和目验。",
+    "style": "Daoist chibi jade/ivory/mellow gold hand-painted",
+    "normalizationCompleted": false,
+    "animationCompatibilityVerified": false,
+    "unityVerified": false
+  },
+  "candidateStatus": "pending-user-visual-review-and-production-normalization"
+}

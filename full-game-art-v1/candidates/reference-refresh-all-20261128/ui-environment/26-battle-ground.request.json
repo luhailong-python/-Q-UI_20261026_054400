@@ -1,0 +1,18 @@
+{
+  "prompt": "Use case: precise-object-edit. Fresh reference-guided terrain candidate for 一符镇万妖 Daoist chibi survival game. Image 1 is the current accepted top-down WALKABLE GROUND, exact scale, quiet values and motif authority. Image 2 is the user's Daoist Q world map reference ONLY for delicate hand-painted natural surface brushwork and muted environmental color relationships. Do NOT reproduce map composition, scenery, buildings, mountains, paths, labels, people, icons or UI. Make ONE seamless repeatable square ground texture, orthographic straight-down view, desired 2048x2048 if supported. Entire square flat warm light-gray soil interspersed with low blue-gray worn irregular stone patches, very sparse pale desaturated jade moss. Soft rounded irregular stone shapes with fine hand-painted brush texture, low contrast so small jade-clothed sprites and projectiles remain legible. Similar ground-scale density to image 1, no focal feature. Absolutely UNIFORM lighting/density up to corners, no vignette or edge fade, no border. Opposite edges wrap in BOTH axes, cut stones and moss continue exactly through left/right and top/bottom. 3x3 tiling must read as continuous natural walkable ground with no seam grid or distinctive landmarks. NO big rocks, cliffs, walls, upright plants, trees, buildings, water, roads, steps, horizons, perspective, glyphs, taiji, objects, cast shadows, letters, map labels or interface chrome. OPAQUE RGB terrain covering the entire square, no transparency, no photorealism/plastic3D/pixel art. Palette in soft jade-green/ivory Daoist Q world, restrained quiet neutral gray ground.",
+  "referenced_image_paths": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\env_battle_ground_01.png",
+    "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+  ],
+  "transparent_background": false,
+  "sourceGroup": 26,
+  "referencePurposes": [
+    "已采用战斗地面的小石块尺度、俯视角度、低对比环境基调",
+    "用户指定道家Q地图的自然环境画法与环境色，不复制地图建筑/UI"
+  ],
+  "referenceInspectionPreviews": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\26-reference-ground.jpg",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\26-reference-world.jpg"
+  ],
+  "referenceViewedAtUtc": "2026-11-28T14:27:19.631Z"
+}

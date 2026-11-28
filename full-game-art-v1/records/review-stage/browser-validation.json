@@ -1,5 +1,5 @@
 {
-  "checkedAtUtc": "2026-11-28T10:58:15.546Z",
+  "checkedAtUtc": "2026-11-28T14:42:09.634Z",
   "method": "Installed Chrome via Playwright, real HTTP image decode/SHA and rendered controls",
   "scope": "gallery-and-players",
   "passed": true,
@@ -60,11 +60,13 @@
       }
     },
     {
-      "name": "New dagger remains a separately reviewable candidate",
+      "name": "Approved dagger has a traceable runtime override and comparison",
       "passed": true,
       "detail": {
         "threeWayComparison": true,
-        "formalReplacement": false,
+        "frozenBaselineReplacement": false,
+        "runtimeOverrideAdopted": true,
+        "runtimeShaVerified": true,
         "mobileFits": true
       }
     },
@@ -91,7 +93,7 @@
       "name": "playback.html half speed uses continuous time",
       "passed": true,
       "detail": {
-        "observedAdvanceMs": 141.0999999999767,
+        "observedAdvanceMs": 141.55000000004654,
         "wallWaitMs": 240
       }
     },
@@ -174,7 +176,7 @@
       "name": "composite-playback.html half speed uses continuous time",
       "passed": true,
       "detail": {
-        "observedAdvanceMs": 141.29999999993012,
+        "observedAdvanceMs": 142.99999999999997,
         "wallWaitMs": 240
       }
     },
@@ -221,7 +223,7 @@
       "name": "fx-playback.html half speed uses continuous time",
       "passed": true,
       "detail": {
-        "observedAdvanceMs": 141.79999999993012,
+        "observedAdvanceMs": 141.9499999999534,
         "wallWaitMs": 240
       }
     },

@@ -32,7 +32,7 @@ def main():
     (R/'IntegrationReports/disk-validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     syntax=subprocess.run(['dotnet','run','--project',str(R/'Tools/SyntaxCheck/SyntaxCheck.csproj'),'--',str(R/'Assets')],capture_output=True,text=True,encoding='utf-8')
     result=json.loads(syntax.stdout.strip().splitlines()[-1])
-    evidence={'recordedAtUtc':datetime.now(timezone.utc).isoformat(),'method':'Executed dotnet Roslyn CSharpSyntaxTree.ParseText','commandExitCode':syntax.returncode,**result,'unityCompilationVerified':False,'unityImportVerified':False,'runtimePlaybackVerified':False,'sourceSha256':{p.relative_to(R).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in source_files},'limitation':'No actual Unity Editor available; syntax is not API/type/import/playback verification.'}
+    evidence={'recordedAtUtc':datetime.now(timezone.utc).isoformat(),'method':'Executed dotnet Roslyn CSharpSyntaxTree.ParseText','commandExitCode':syntax.returncode,**result,'unityCompilationVerified':False,'unityImportVerified':False,'runtimePlaybackVerified':False,'sourceSha256':{p.relative_to(R).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in source_files},'limitation':'This method checks syntax only, not Unity API/type/import/playback. Actual Editor evidence is recorded separately.'}
     (R/'IntegrationReports/csharp-syntax.json').write_text(json.dumps(evidence,ensure_ascii=False,indent=2),encoding='utf-8')
     if syntax.returncode or result['syntaxErrors']:raise SystemExit('CSharp syntax failed')
     print(json.dumps(report,ensure_ascii=False))

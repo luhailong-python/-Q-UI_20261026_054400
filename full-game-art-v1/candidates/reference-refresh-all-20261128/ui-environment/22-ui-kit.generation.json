@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "22-ui-kit",
+  "sourceGroup": 22,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ui_kit_atlas.png",
+  "sourceSha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+  "historicalInputFactsPreserved": true,
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Builtin tool exposes no model/quality selector or returned model identity.",
+  "actualSubmittedToolArguments": {
+    "prompt": "Use case: precise-object-edit. Fresh reference-guided repaint of the EXACT SIX EMPTY UI components in image 1 for 一符镇万妖 Daoist chibi game. Image 1 locks the six components, shapes and equal-cell order. Image 2 supplies the user's approved jade green and warm ivory hand-painted Q game UI panel/control materials and restrained mellow gold finish ONLY; never copy its text, people, portraits or row layout. Landscape 3:2 atlas, equal 3-column x 2-row layout, EXACT SIX isolated pieces: top left broad landscape main ivory paper panel with thin mellow gold/jade rim and four small cloud corners; top middle portrait normal ivory card panel with rounded cloud top and bottom, jade medallions; top right same portrait card selected state with clear jade/darker gold top trim and brighter gold outline, same size as normal; bottom left long slim dark teal jade title plaque with tiny ivory cloud end caps and gold rim; bottom middle compact pill shaped jade green primary button with gold rim and two tiny corner cloud details; bottom right SAME-size warm ivory secondary pill button with jade/ivory cloud ends and gold rim. All interior paper and button fills OPAQUE, outside silhouettes genuinely TRANSPARENT; top card panels blank with at least80% usable text area. Each full silhouette inside central78%cell, wide transparent gutters, no glow fog. Fine softly brushed Daoist Q hand-painted painted paper/jade/gold, restrained ornament and soft rounded edges. NO TEXT, letters, Chinese writing, labels, numbers, portraits, icons, dashboard, checkerboard or surrounding scene.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ui_kit_atlas.png",
+      "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+    ],
+    "transparent_background": true
+  },
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ui_kit_atlas.png",
+      "purpose": "六控件身份、顺序、空白区与选中状态",
+      "sha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+      "actuallyViewed": true,
+      "viewedAtUtc": "2026-11-28T14:03:53.997Z",
+      "viewMethod": "original opened; actual image visually inspected directly or via a faithful full-image reduced inspection preview",
+      "inspectionPreview": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-reference-old.jpg"
+    },
+    {
+      "path": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "purpose": "用户指定面板和控件的色材与细边处理，不复制其文字",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+      "actuallyViewed": true,
+      "viewedAtUtc": "2026-11-28T14:03:53.997Z",
+      "viewMethod": "original opened; actual image visually inspected directly or via a faithful full-image reduced inspection preview",
+      "inspectionPreview": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-reference-team.jpg"
+    }
+  ],
+  "actualCallCompleted": true,
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-1d1a-7e70-a40d-92378e616268\\exec-4f4ee240-38e4-4656-80bd-47e5882883e7.png",
+  "toolResultRecordedAtUtc": "2026-11-28T14:32:28.406510+00:00",
+  "nativeFileMtimeObservedUtc": "2026-11-28T14:05:04.809213+00:00",
+  "timeEvidence": "Native file mtime observed; not claimed as exact remote generation time.",
+  "output": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.png",
+    "width": 1536,
+    "height": 1024,
+    "mode": "RGBA",
+    "sha256": "6b6da251fdbf1ee58e6d619e83697d157d9fc69bfaf832428ffd54b087a63e17",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "alphaZeroFraction": 0.36977259318033856,
+    "outerBorderAlphaMax": 1,
+    "byteIdenticalToToolSavedNative": true
+  },
+  "formalReplacement": false,
+  "userVisualApproval": false,
+  "visualReview": {
+    "viewed": true,
+    "method": "Tool result and actual local light/dark alpha composite contact sheet",
+    "note": "六个空面板/控件和选中状态保持；三列宽度并非严格均等，正式采用前需新切片与九宫格验收。",
+    "style": "Daoist chibi jade/ivory/mellow gold hand-painted",
+    "normalizationCompleted": false,
+    "animationCompatibilityVerified": false,
+    "unityVerified": false
+  },
+  "candidateStatus": "pending-user-visual-review-and-production-normalization"
+}

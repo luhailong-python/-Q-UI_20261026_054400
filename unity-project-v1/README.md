@@ -4,7 +4,7 @@
 
 ## 已落盘
 
-- 242张正式PNG已复制到 `Assets/Resources/DaoArt/`，逐文件SHA与美术统一清单一致。
+- 242张PNG已复制到 `Assets/Resources/DaoArt/`；241张SHA与冻结美术统一清单一致，匕首使用用户于2026-11-28明确批准的运行覆盖层，详见 `../full-game-art-v1/runtime-overrides-v2/manifest.json`。冻结旧PNG和ZIP保留原字节。
 - 11身份/44帧的动作与静态尺度、真实Pivot、逐帧时长、9宫格Border已转成 `Assets/Resources/DaoArtCatalog.json`。
 - 两套中文字体及OFL已复制；运行预览用包内Noto CJK，不依赖Windows系统字体。
 - `DaoArtImporter.cs`：Sprite/透明/原生尺寸/PPU128/九宫格，地面与噪声分开按Repeat Texture导入。
@@ -13,7 +13,11 @@
 
 **2026-11-28已在真实Unity 6000.6.0f1执行生成器。** `Assets/Resources/DaoActors/` 已生成11个Prefab，`Assets/Generated/Animations/` 已生成22个Clip和11个Controller，`Assets/Scenes/ArtIntegration.unity` 已生成；实际导入报告为 `IntegrationReports/editor-import.json`。首次实测发现PNG被错误导成Cubemap，现已在导入器明确设置Texture2D，修复后的Sprite读取成功。批处理新场景创建也已修复，避免空白未命名场景阻止Additive生成。
 
-`IntegrationReports/playmode-review.json` 来自真实Editor PlayMode：菜单三角色与Logo、11身份的44帧实际Sprite变化、半速、移动/停走/翻转、超出旧100单位边界后的地面跟随共13项功能检查通过。**整体验证仍为passed=false**：当前编辑器自身 `UnityEditor.Search.SearchDatabase` 在启动索引时抛出异常，重复运行仍保留；日志没有被忽略，`editorDiagnostics`与`runtimeErrors`已分别记录。不能将功能检查通过说成编辑器全程无错。
+`IntegrationReports/playmode-review.json` 来自真实Editor PlayMode：菜单三角色与Logo、11身份的44帧实际Sprite变化、半速、移动/停走/翻转、超出旧100单位边界后的地面跟随共13项功能检查通过。2026-11-28 13:48Z复测的 `passed=true`、`editorSessionClean=true`，`runtimeErrors`和`editorDiagnostics`均为空。
+
+此前立即进入Play的命令会撞上首次Search索引初始化；批处理与普通编辑器均已真实复现，历史错误保存在 `playmode-review-batch-repro.json` 与 `playmode-review-normal-repro.json`。审片命令现等待Editor启动回调完成再进入Play，没有屏蔽日志或修改全局设置。原因判断与复测证据见 `IntegrationReports/search-startup-race-review.json`。此项修复针对审片命令启动时序。
+
+已批准匕首等比缩小为512×256，真实Alpha与原握持pivot保留；准备脚本读取明确的批准覆盖清单，不会将新图伪装为旧基线。 `IntegrationReports/dagger-override-review.json` 对真实PlayMode的资源SHA、Sprite/Texture2D导入、(104,128)像素pivot及Camera截图检查通过，编辑器会话无错；截图为 `captures/dagger-approved-runtime.png`。此图不是完整战斗截图，也未证明战斗武器挂点业务。
 
 五张横竖审片截图在 `IntegrationReports/captures/`。这些是实际PlayMode对象和UI经Camera RenderTexture渲染的1920×1080/1080×1920图，字体按目标像素重新布局；不是完整战斗游戏截图。移动通过实际控制器方法测试，尚未证明实体键盘、手柄或触屏设备表现。旧disk/syntax JSON保留各次静态检查事实，不能覆盖后来的真实Editor报告。
 
@@ -34,8 +38,8 @@
 
 ## 当前未完成的下一阶段工作
 
-编辑器Search索引异常的干净复测、用户横竖画面目验、真实移动端触控/旋转/安全区/设备表现。完整战斗还需怪物波次与伤害、经验/掉落/升级选卡、能力、Boss、任务与原UI业务状态、存档及胜负闭环。本批是资源接入审片阶段，尚不能标记整款游戏终版。
+用户横竖画面目验、真实移动端触控/旋转/安全区/设备表现仍需完成。完整战斗还需怪物波次与伤害、经验/掉落/升级选卡、能力、Boss、任务与原UI业务状态、存档及胜负闭环。本批是资源接入审片阶段，尚不能标记整款游戏终版。
 
 真实PlayMode复测入口为 `YifuArt.Editor.DaoPlayModeReview.Run`，批处理调用时不要加 `-quit`，方法会在完成或失败后主动退出并写报告；`DaoProjectBuilder.BuildAndValidate` 的纯导入批处理可加 `-quit`。
 
-本次C#与工程设置为本项目新写；没有复制上游图片、代码或第三方场景。原美术与131张设计图保持不变。Git仅版本化源文件与美术，Library/Temp/Obj/Logs/本地构建/工具bin、obj必须忽略，LFS缓存可在远端验证后清理。
+本次C#与工程设置为本项目新写；没有复制上游图片、代码或第三方场景。冻结美术与131张设计图保持不变，获批匕首按版本化运行覆盖层采用。Git仅版本化源文件与美术，Library/Temp/Obj/Logs/本地构建/工具bin、obj必须忽略，LFS缓存可在远端验证后清理。

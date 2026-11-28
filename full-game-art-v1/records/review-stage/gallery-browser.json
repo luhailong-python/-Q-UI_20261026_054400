@@ -1,5 +1,5 @@
 {
-  "checkedAtUtc": "2026-11-28T10:51:09.142Z",
+  "checkedAtUtc": "2026-11-28T14:36:53.600Z",
   "method": "Installed Chrome via Playwright, real HTTP image decode/SHA and rendered controls",
   "scope": "gallery",
   "passed": true,
@@ -60,7 +60,7 @@
       }
     },
     {
-      "name": "New dagger remains a separately reviewable candidate",
+      "name": "Approved dagger has a traceable runtime override and comparison",
       "passed": true,
       "detail": {
         "threeWayComparison": true,

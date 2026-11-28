@@ -1,0 +1,2301 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-11-28T14:40:59.518412+00:00",
+  "scope": "Read-only comparison of26 returned source-group candidates. Final in this filename denotes completed review record, not final art/game acceptance.",
+  "expectedGroups": 26,
+  "actualCandidateGroupsReviewed": 26,
+  "missingCandidateGroups": [],
+  "newAIImagesGeneratedByThisReadOnlyReview": false,
+  "formalImagesModified": false,
+  "all242HaveNewAttachedReferences": false,
+  "wholeGameFinalAccepted": false,
+  "integrityErrors": [],
+  "groups": [
+    {
+      "group": 1,
+      "name": "能力图标A",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+        "name": "ability_pack_a.png",
+        "url": "../../sources/abilities/assets/native/ability_pack_a.png",
+        "sha256": "3ab5d1dd391cc511a74a77e3f43e43ed4038164a101118bafbc86cdb00b48364"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.png",
+        "url": "ui-environment/01-ability-pack-a.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "sha256": "e8f3826866233ac027e2a5b23f78a96c8dd69db6e0db9f2f9d33a76114d57d5c",
+        "alphaRange": [
+          0,
+          254
+        ],
+        "visibleBBoxAlpha16": [
+          54,
+          20,
+          1503,
+          989
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+          "url": "../../sources/abilities/assets/native/ability_pack_a.png",
+          "purpose": "原六物件身份、顺序与构图",
+          "currentSha256": "3ab5d1dd391cc511a74a77e3f43e43ed4038164a101118bafbc86cdb00b48364",
+          "recordedSha256": "3ab5d1dd391cc511a74a77e3f43e43ed4038164a101118bafbc86cdb00b48364",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T13:38:32.020Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金材质与手绘笔触",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T13:38:32.020Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-01.jpg",
+      "daoistChibiStyleFinding": "六件葫芦、符雷球、莲花、木槌、匕首、旋刃身份保持；玉绿象牙暖金与圆润手绘同系。",
+      "identityCountOrderAndDirectionFinding": "3列2行共6件，行序及斜刃朝向与旧源保持。",
+      "requiredWorkAndLimits": "外廓留白不同，需重新测ownership、切片与小尺寸读形。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 2,
+      "name": "能力图标B",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_b.png",
+        "name": "ability_pack_b.png",
+        "url": "../../sources/abilities/assets/native/ability_pack_b.png",
+        "sha256": "469d938e53c21eaa33aab341bca78b0cb59e451a16ad63e542e317c13c2b46f5"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.png",
+        "url": "ui-environment/02-ability-pack-b.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "sha256": "857def692df8c3b68696883db14c50e9d42969dfb17bfdf4d46bf2883df9cee2",
+        "alphaRange": [
+          0,
+          254
+        ],
+        "visibleBBoxAlpha16": [
+          33,
+          55,
+          1505,
+          955
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_b.png",
+          "url": "../../sources/abilities/assets/native/ability_pack_b.png",
+          "purpose": "原六图标身份、顺序和道具结构",
+          "currentSha256": "469d938e53c21eaa33aab341bca78b0cb59e451a16ad63e542e317c13c2b46f5",
+          "recordedSha256": "469d938e53c21eaa33aab341bca78b0cb59e451a16ad63e542e317c13c2b46f5",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T13:41:28.095Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "已采用道童的材质、色彩与手绘轮廓",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T13:41:28.095Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-01.jpg",
+      "daoistChibiStyleFinding": "飞匣、卷轴、玉环、沙漏、印章和靴保留道家云纹与短圆体积。",
+      "identityCountOrderAndDirectionFinding": "3列2行6件，行序与卷轴/靴方向保持。",
+      "requiredWorkAndLimits": "新高光与轮廓更清晰，仍待384图标归一和实际UI读形。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 3,
+      "name": "能力图标C",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_c.png",
+        "name": "ability_pack_c.png",
+        "url": "../../sources/abilities/assets/native/ability_pack_c.png",
+        "sha256": "2ddae452c0fd20ffacf4e86bc80555eaedf2080fa2deeef938ead8cd6495f8fd"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.png",
+        "url": "ui-environment/03-ability-pack-c.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "sha256": "fe64c5b4b2c7a15b814374cc345d32fbb418e0ac4d2a953c97d84ffe60452d8b",
+        "alphaRange": [
+          0,
+          253
+        ],
+        "visibleBBoxAlpha16": [
+          35,
+          71,
+          1491,
+          944
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_c.png",
+          "url": "../../sources/abilities/assets/native/ability_pack_c.png",
+          "purpose": "五图标身份顺序与空第六格",
+          "currentSha256": "2ddae452c0fd20ffacf4e86bc80555eaedf2080fa2deeef938ead8cd6495f8fd",
+          "recordedSha256": "2ddae452c0fd20ffacf4e86bc80555eaedf2080fa2deeef938ead8cd6495f8fd",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T13:44:55.879Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "已采用道童的材质色彩和手绘细节",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T13:44:55.879Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-01.jpg",
+      "daoistChibiStyleFinding": "铃、三符、翎弹、玉环、风刃五件同系，金玉色与柔光身份保持。",
+      "identityCountOrderAndDirectionFinding": "上3下2共5件，原右向翎弹与斜向风刃保持，最后空格保留。",
+      "requiredWorkAndLimits": "风纹和柔光Alpha范围须重新测量；不能直接复用旧bbox。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 4,
+      "name": "爆炸六帧",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+        "name": "fx_explosion.png",
+        "url": "../../sources/combat/assets/native/fx_explosion.png",
+        "sha256": "356a3b324ea126f4b4581a2bba08009ae04170ead1a397addee66db690e593b3"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion-candidate.png",
+        "url": "combat/fx_explosion-candidate.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "sha256": "ca374b2ef45f3230a1fb06ea968def95c6663a9f5b07b3dc61904d9370efbe1a",
+        "alphaRange": [
+          0,
+          253
+        ],
+        "visibleBBoxAlpha16": [
+          69,
+          54,
+          1471,
+          958
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+          "url": "../../sources/combat/assets/native/fx_explosion.png",
+          "purpose": "同类旧源身份与道家Q版色材；具体用途见原始prompt",
+          "currentSha256": "356a3b324ea126f4b4581a2bba08009ae04170ead1a397addee66db690e593b3",
+          "recordedSha256": null,
+          "hashMatches": null,
+          "viewedAtUtc": "2026-11-28T13:38:27.361Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "同类旧源身份与道家Q版色材；具体用途见原始prompt",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": null,
+          "hashMatches": null,
+          "viewedAtUtc": "2026-11-28T13:38:27.361Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-01.jpg",
+      "daoistChibiStyleFinding": "玉叶、象牙云团与朱砂火星保持旧爆炸身份，未见写实或异色漂移。",
+      "identityCountOrderAndDirectionFinding": "3列2行6阶段：火星、扩张、最大、散环、消散、末星，行序可辨。",
+      "requiredWorkAndLimits": "逐帧中心、比例、时间连续性和实际连播仍待验；静态比较不能证明无跳帧。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 5,
+      "name": "火场六帧",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+        "name": "fx_firefield.png",
+        "url": "../../sources/combat/assets/native/fx_firefield.png",
+        "sha256": "b08ad6c9ea2c10e39d459f68bdbd589f4d7a0859a7ae2dd0490c6891fa49c01f"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield-candidate.png",
+        "url": "combat/fx_firefield-candidate.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "sha256": "e4bf43f80d4232261f58852e3779ca224cd4ded70cacff2b9dc5cdfc9128309d",
+        "alphaRange": [
+          0,
+          254
+        ],
+        "visibleBBoxAlpha16": [
+          26,
+          112,
+          1512,
+          880
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+          "url": "../../sources/combat/assets/native/fx_firefield.png",
+          "purpose": "同类旧源身份与道家Q版色材；具体用途见原始prompt",
+          "currentSha256": "b08ad6c9ea2c10e39d459f68bdbd589f4d7a0859a7ae2dd0490c6891fa49c01f",
+          "recordedSha256": null,
+          "hashMatches": null,
+          "viewedAtUtc": "2026-11-28T13:40:56.174Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "同类旧源身份与道家Q版色材；具体用途见原始prompt",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": null,
+          "hashMatches": null,
+          "viewedAtUtc": "2026-11-28T13:40:56.174Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-01.jpg",
+      "daoistChibiStyleFinding": "六件朱砂火舌与玉绿云托延续同系手绘。",
+      "identityCountOrderAndDirectionFinding": "3列2行6帧，原循环次序保持，火舌有独立变化。",
+      "requiredWorkAndLimits": "固定中心、循环首尾闭合仍须新切片及实际播放；不以6张静图等同通过动画验收。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 6,
+      "name": "粒子六件",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\particles.png",
+        "name": "particles.png",
+        "url": "../../sources/combat/assets/native/particles.png",
+        "sha256": "a98972a2255b6874be0b98c9922ac22ae68e9191badc9e773c26f0f98b9cae1e"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2-candidate.png",
+        "url": "combat/particles-v2-candidate.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "sha256": "fe16d992b20e986d046aec8f05921bd88e0e0b3d19901c98eb08afa8c09e6200",
+        "alphaRange": [
+          0,
+          254
+        ],
+        "visibleBBoxAlpha16": [
+          97,
+          109,
+          1463,
+          888
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-candidate.png",
+          "url": "combat/particles-candidate.png",
+          "purpose": "同类旧源身份与道家Q版色材；具体用途见原始prompt",
+          "currentSha256": "0c1e7c22d3c17b9d9da43833463ab86c451bf572fb868b8d8301a14f4dc380ec",
+          "recordedSha256": null,
+          "hashMatches": null,
+          "viewedAtUtc": "2026-11-28T14:02:55.473Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "同类旧源身份与道家Q版色材；具体用途见原始prompt",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": null,
+          "hashMatches": null,
+          "viewedAtUtc": "2026-11-28T14:02:55.473Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-02.jpg",
+      "daoistChibiStyleFinding": "象牙云、金星、绿叶、朱砂火、玉光点、椭圆圈六种粒子全在；色材与旧同系。",
+      "identityCountOrderAndDirectionFinding": "3列2行实际6件，旧新数量顺序一致；此前五件页签是标签错误，现已改为六件。",
+      "requiredWorkAndLimits": "细长圈、柔光Alpha、游戏混合方式与小尺寸读形待实际渲染。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 7,
+      "name": "经验与钱币掉落",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+        "name": "pickups.png",
+        "url": "../../sources/combat/assets/native/pickups.png",
+        "sha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups-candidate.png",
+        "url": "combat/pickups-candidate.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "sha256": "6af3368b420556e8cffe957011d780109b5d27d0a3b6ce349dee735ba5067d8f",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          77,
+          100,
+          1196,
+          1187
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+          "url": "../../sources/combat/assets/native/pickups.png",
+          "purpose": "同类旧源身份与道家Q版色材；具体用途见原始prompt",
+          "currentSha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0",
+          "recordedSha256": null,
+          "hashMatches": null,
+          "viewedAtUtc": "2026-11-28T13:46:55.049Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "同类旧源身份与道家Q版色材；具体用途见原始prompt",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": null,
+          "hashMatches": null,
+          "viewedAtUtc": "2026-11-28T13:46:55.049Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-02.jpg",
+      "daoistChibiStyleFinding": "白蓝绿红晶体、铜银金币与两钱袋身份保持；新绿晶略浅但功能色仍可区分。",
+      "identityCountOrderAndDirectionFinding": "3列3行9件，四晶体、三币、两袋的行序与旧源一致。",
+      "requiredWorkAndLimits": "游戏掉落小尺寸色辨、数值档位和缩放待实际战斗验证。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 8,
+      "name": "弹体A",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_a.png",
+        "name": "projectiles_a.png",
+        "url": "../../sources/combat/assets/native/projectiles_a.png",
+        "sha256": "89b3a2e198382c27eb7e87b094a0aea1fc8b1c8983bb1b276ac0b3e4298e108c"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a-candidate.png",
+        "url": "combat/projectiles_a-candidate.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "sha256": "885a4baab5526b07dff3b25adf0134f46d4adbedee1f75bbf5665cb88ce2583b",
+        "alphaRange": [
+          0,
+          254
+        ],
+        "visibleBBoxAlpha16": [
+          95,
+          97,
+          1490,
+          907
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_a.png",
+          "url": "../../sources/combat/assets/native/projectiles_a.png",
+          "purpose": "同类旧源身份与道家Q版色材；具体用途见原始prompt",
+          "currentSha256": "89b3a2e198382c27eb7e87b094a0aea1fc8b1c8983bb1b276ac0b3e4298e108c",
+          "recordedSha256": null,
+          "hashMatches": null,
+          "viewedAtUtc": "2026-11-28T13:49:36.206Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "同类旧源身份与道家Q版色材；具体用途见原始prompt",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": null,
+          "hashMatches": null,
+          "viewedAtUtc": "2026-11-28T13:49:36.206Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-02.jpg",
+      "daoistChibiStyleFinding": "旋刃、玉箭、雷镖、雷球、碎片和火壶六件均保留，金玉线条更清晰。",
+      "identityCountOrderAndDirectionFinding": "3列2行6件，行序保持；长箭/镖/三角尖端朝右，壶口朝上。",
+      "requiredWorkAndLimits": "尖端/旋转轴/投掷pivot重新注册后才可接入；未发现静态必须重画。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 9,
+      "name": "弹体B与发射物",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png",
+        "name": "projectiles_b.png",
+        "url": "../../sources/combat/assets/native/projectiles_b.png",
+        "sha256": "3c3325a7d474553e231b4ef8ef3853951c2ed8f9348353b852531a2854c80d9b"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b-candidate.png",
+        "url": "combat/projectiles_b-candidate.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "sha256": "4e87b1ca7c32b659ab1ab8a74381031eb581bf44847a9cb9475f1260b86f25d2",
+        "alphaRange": [
+          0,
+          254
+        ],
+        "visibleBBoxAlpha16": [
+          33,
+          57,
+          1490,
+          901
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png",
+          "url": "../../sources/combat/assets/native/projectiles_b.png",
+          "purpose": "同类旧源身份与道家Q版色材；具体用途见原始prompt",
+          "currentSha256": "3c3325a7d474553e231b4ef8ef3853951c2ed8f9348353b852531a2854c80d9b",
+          "recordedSha256": null,
+          "hashMatches": null,
+          "viewedAtUtc": "2026-11-28T13:57:55.855Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "同类旧源身份与道家Q版色材；具体用途见原始prompt",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": null,
+          "hashMatches": null,
+          "viewedAtUtc": "2026-11-28T13:57:55.855Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-02.jpg",
+      "daoistChibiStyleFinding": "玉轮、曲刀、书卷和三种红色敌弹身份与敌我色组保持。",
+      "identityCountOrderAndDirectionFinding": "3列2行6件，行序一致；长弹向右，其余圆形旋转物完整。",
+      "requiredWorkAndLimits": "飞行/旋转与敌我色辨在游戏中待验，书页和尾带留白须重新测量。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 10,
+      "name": "武器实体",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png",
+        "name": "weapons.png",
+        "url": "../../sources/combat/assets/native/weapons.png",
+        "sha256": "bdc018345a918c0af8375ae2d23badf7a7c879cf5082684c2f89f37c0773f5b8"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons-candidate.png",
+        "url": "combat/weapons-candidate.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "sha256": "734fc8eaeea7588c1fa2adf2739272827d51f735cfc2ea77823b28b4bbb621fa",
+        "alphaRange": [
+          0,
+          254
+        ],
+        "visibleBBoxAlpha16": [
+          30,
+          170,
+          1511,
+          842
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png",
+          "url": "../../sources/combat/assets/native/weapons.png",
+          "purpose": "同类旧源身份与道家Q版色材；具体用途见原始prompt",
+          "currentSha256": "bdc018345a918c0af8375ae2d23badf7a7c879cf5082684c2f89f37c0773f5b8",
+          "recordedSha256": null,
+          "hashMatches": null,
+          "viewedAtUtc": "2026-11-28T13:59:54.434Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\dagger-horizontal-v2-candidate.png",
+          "url": "../reference-refresh-20261128/dagger-horizontal-v2-candidate.png",
+          "purpose": "同类旧源身份与道家Q版色材；具体用途见原始prompt",
+          "currentSha256": "ac0451ec535852bcf79634668d4ba393761ec0f4d3bd55fc0345f563b50295ea",
+          "recordedSha256": null,
+          "hashMatches": null,
+          "viewedAtUtc": "2026-11-28T13:59:54.434Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "同类旧源身份与道家Q版色材；具体用途见原始prompt",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": null,
+          "hashMatches": null,
+          "viewedAtUtc": "2026-11-28T13:59:54.434Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-02.jpg",
+      "daoistChibiStyleFinding": "玉剑、木槌、匕首、符匣与雷筒五件保持；新匕首玉云护手更贴近另行获批的实体。",
+      "identityCountOrderAndDirectionFinding": "上3下2共5件，行序保留；三个长武器握柄左/尖端右，发射筒口朝右。",
+      "requiredWorkAndLimits": "本图集仍候选，不因独立匕首获批而自动采用；新切片与握持pivot待验。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 11,
+      "name": "玄坛石尊",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss01\\orig_boss01_master_E.png",
+        "name": "orig_boss01_master_E.png",
+        "url": "../../sources/original-base/assets/orig_boss01/orig_boss01_master_E.png",
+        "sha256": "c50d48f1fcc80eb01b6b7ce0334141dccbbe013c988be5be6b96fab63fdd5ce1"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss01-candidate.png",
+        "url": "characters/orig_boss01-candidate.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "sha256": "f890f5c7268e251c2a7433eac47b8b8f2069273c51107f6bee63acb304fb6b8f",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          64,
+          95,
+          1192,
+          1149
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss01\\orig_boss01_master_E.png",
+          "url": "../../sources/original-base/assets/orig_boss01/orig_boss01_master_E.png",
+          "purpose": "石尊旧母图：身份、装备、比例和朝向",
+          "currentSha256": "c50d48f1fcc80eb01b6b7ce0334141dccbbe013c988be5be6b96fab63fdd5ce1",
+          "recordedSha256": "c50d48f1fcc80eb01b6b7ce0334141dccbbe013c988be5be6b96fab63fdd5ce1",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:41:14 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_boss01\\walk\\orig_boss01_walk_00.png",
+          "url": "../../assets/motion/orig_boss01/walk/orig_boss01_walk_00.png",
+          "purpose": "已采用同行走首帧：对照原四帧动作身份连续性",
+          "currentSha256": "2547f49d530beef6ec7290b3a1ced90f4257d0423754fbdd55df69454663a514",
+          "recordedSha256": "2547f49d530beef6ec7290b3a1ced90f4257d0423754fbdd55df69454663a514",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:41:14 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "本项目道童：道家Q版玉绿/象牙/暖金色材与手绘边缘",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:41:14 UTC",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-03.jpg",
+      "daoistChibiStyleFinding": "玄坛石尊锤盾、玉云眉肩、太极胸饰和三玉金环保持，石材更圆整。",
+      "identityCountOrderAndDirectionFinding": "单体完整，三分之四朝右，锤在图左盾在右。",
+      "requiredWorkAndLimits": "脚部站姿/轮廓变化，与原4帧的体积、装备和baseline兼容尚未动态验收。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-verified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 12,
+      "name": "铜铃卫",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss_minor\\orig_boss_minor_master_E.png",
+        "name": "orig_boss_minor_master_E.png",
+        "url": "../../sources/original-base/assets/orig_boss_minor/orig_boss_minor_master_E.png",
+        "sha256": "8f07673716f4d36e367fa4beb05a3eab2e96fbc91eafb27e1aed825f9d42980c"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor-candidate.png",
+        "url": "characters/orig_boss_minor-candidate.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "sha256": "ef35f77dc96ef8d3be4fd9b5d2aa0e566fa718146cda1789d81aa638034a2ab1",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          107,
+          79,
+          1199,
+          1155
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss_minor\\orig_boss_minor_master_E.png",
+          "url": "../../sources/original-base/assets/orig_boss_minor/orig_boss_minor_master_E.png",
+          "purpose": "铜铃卫旧母图：铃体、云纹、白腰带、锤盾与短肢身份",
+          "currentSha256": "8f07673716f4d36e367fa4beb05a3eab2e96fbc91eafb27e1aed825f9d42980c",
+          "recordedSha256": "8f07673716f4d36e367fa4beb05a3eab2e96fbc91eafb27e1aed825f9d42980c",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:44:39 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_boss_minor\\walk\\orig_boss_minor_walk_00.png",
+          "url": "../../assets/motion/orig_boss_minor/walk/orig_boss_minor_walk_00.png",
+          "purpose": "已采用同角色行走首帧：对照原动画装备及朝向连续性",
+          "currentSha256": "2fdf695ed330076952876abd143c10526be18ccf31b23bc3feb2280ddfa37cbd",
+          "recordedSha256": "2fdf695ed330076952876abd143c10526be18ccf31b23bc3feb2280ddfa37cbd",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:44:39 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "本项目道童：道家Q版手绘边缘与玉绿/象牙/暖金色材",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:44:39 UTC",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-03.jpg",
+      "daoistChibiStyleFinding": "铜铃卫铃身、大眼、玉甲、绳结、锤盾保持，金属新高光略亮仍为道家Q版。",
+      "identityCountOrderAndDirectionFinding": "单体，锤左盾右，提环和两只短脚齐全。",
+      "requiredWorkAndLimits": "盾轮廓与高光变化，旧4帧兼容及静动尺度待验。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-verified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 13,
+      "name": "青符灵",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob01\\orig_mob01_master_E.png",
+        "name": "orig_mob01_master_E.png",
+        "url": "../../sources/original-base/assets/orig_mob01/orig_mob01_master_E.png",
+        "sha256": "c8ab25c8440bb50277a48aa188d580a858ce83de65f2ceaba77ca46443642945"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob01-candidate.png",
+        "url": "characters/orig_mob01-candidate.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "sha256": "445d662690bfc785e74ae52613c1bd7113bdf7960779835f55ef9e1b2551eea9",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          95,
+          23,
+          1160,
+          1211
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob01\\orig_mob01_master_E.png",
+          "url": "../../sources/original-base/assets/orig_mob01/orig_mob01_master_E.png",
+          "purpose": "符纸小妖旧母图：纸折大头、云帽、双飘带和朱砂纹身份",
+          "currentSha256": "c8ab25c8440bb50277a48aa188d580a858ce83de65f2ceaba77ca46443642945",
+          "recordedSha256": "c8ab25c8440bb50277a48aa188d580a858ce83de65f2ceaba77ca46443642945",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:48:06 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob01\\walk\\orig_mob01_walk_00.png",
+          "url": "../../assets/motion/orig_mob01/walk/orig_mob01_walk_00.png",
+          "purpose": "已采用同角色行走首帧：对照原动画比例及朝向连续性",
+          "currentSha256": "88cc655926bda41f3ea3b3ab4dc3ba357b3f1345543c6794f41f075c20b658b4",
+          "recordedSha256": "88cc655926bda41f3ea3b3ab4dc3ba357b3f1345543c6794f41f075c20b658b4",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:48:06 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:48:06 UTC",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-03.jpg",
+      "daoistChibiStyleFinding": "青符灵折纸发身、青绿云帽与朱砂面符保持，大头短体未偏移。",
+      "identityCountOrderAndDirectionFinding": "单体三分之四朝右，两条飘带、纸层和双脚齐全。",
+      "requiredWorkAndLimits": "纸层间距、脚位与细轮廓变化，旧4帧兼容和pivot待验。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-verified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 14,
+      "name": "苔玉小魁",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob02\\orig_mob02_master_E.png",
+        "name": "orig_mob02_master_E.png",
+        "url": "../../sources/original-base/assets/orig_mob02/orig_mob02_master_E.png",
+        "sha256": "e3ea7f1df28c1defd80065f12a591dc65c341f50d7029aa60d33a7abb36b72d7"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob02-candidate.png",
+        "url": "characters/orig_mob02-candidate.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "sha256": "7e46d625954551535e4c05c96f602146274dc244ae7c57b173c4ac94dabea0f4",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          180,
+          43,
+          1071,
+          1203
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob02\\orig_mob02_master_E.png",
+          "url": "../../sources/original-base/assets/orig_mob02/orig_mob02_master_E.png",
+          "purpose": "苔石小魁旧母图：单角、三叶、石体、玉云眉及衣饰身份",
+          "currentSha256": "e3ea7f1df28c1defd80065f12a591dc65c341f50d7029aa60d33a7abb36b72d7",
+          "recordedSha256": "e3ea7f1df28c1defd80065f12a591dc65c341f50d7029aa60d33a7abb36b72d7",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:51:47 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob02\\walk\\orig_mob02_walk_00.png",
+          "url": "../../assets/motion/orig_mob02/walk/orig_mob02_walk_00.png",
+          "purpose": "已采用同角色行走首帧：核对原动画装备及方向连续性",
+          "currentSha256": "57de05a1a9ef06c20b3d471e96ae58fedcd7c067680ca01c118930d529a20df6",
+          "recordedSha256": "57de05a1a9ef06c20b3d471e96ae58fedcd7c067680ca01c118930d529a20df6",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:51:47 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:51:47 UTC",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-03.jpg",
+      "daoistChibiStyleFinding": "苔玉小魁石头、玉眉、叶冠、短拳脚与象牙腰带保持。",
+      "identityCountOrderAndDirectionFinding": "单体三分之四朝右，双拳双脚和头顶叶齐全。",
+      "requiredWorkAndLimits": "石纹/腿位变化，旧4帧切换连续性尚未验收。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-verified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 15,
+      "name": "灯芯小魅",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob03\\orig_mob03_master_E.png",
+        "name": "orig_mob03_master_E.png",
+        "url": "../../sources/original-base/assets/orig_mob03/orig_mob03_master_E.png",
+        "sha256": "286cfd3fcc4e8e8f235521b00e6a95856f73320ab5734151de11ab1a52993926"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03-candidate.png",
+        "url": "characters/orig_mob03-candidate.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "sha256": "1027d679a736717ed13a15d894ae894e74a4c004d00151c513eb4a7b805025ab",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          45,
+          56,
+          1209,
+          1185
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob03\\orig_mob03_master_E.png",
+          "url": "../../sources/original-base/assets/orig_mob03/orig_mob03_master_E.png",
+          "purpose": "灯芯小魅旧母图：圆灯体、玉檐、双飘带、三金穗及表情身份",
+          "currentSha256": "286cfd3fcc4e8e8f235521b00e6a95856f73320ab5734151de11ab1a52993926",
+          "recordedSha256": "286cfd3fcc4e8e8f235521b00e6a95856f73320ab5734151de11ab1a52993926",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:55:18 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob03\\walk\\orig_mob03_walk_00.png",
+          "url": "../../assets/motion/orig_mob03/walk/orig_mob03_walk_00.png",
+          "purpose": "已采用同角色漂浮首帧：对照三穗数量、系点及朝向连续性",
+          "currentSha256": "860b1f49cacd8563129f65894c291006b063f2b3d674b5a3c6c62891d539a331",
+          "recordedSha256": "860b1f49cacd8563129f65894c291006b063f2b3d674b5a3c6c62891d539a331",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:55:18 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:55:18 UTC",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-03.jpg",
+      "daoistChibiStyleFinding": "灯芯小魅暖纸灯身、青绿檐盖、大眼、左右飘带与三穗保持，灯身稍圆。",
+      "identityCountOrderAndDirectionFinding": "单体面朝右，三条灯穗和左右飘带无数量遗漏。",
+      "requiredWorkAndLimits": "悬浮和穗摆循环的体积与基线仍待旧4帧比较；静图不证明动作兼容。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-verified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 16,
+      "name": "竹甲小妖",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob04\\orig_mob04_master_E.png",
+        "name": "orig_mob04_master_E.png",
+        "url": "../../sources/original-base/assets/orig_mob04/orig_mob04_master_E.png",
+        "sha256": "f5d3dc8b8c0f1bf3f0845d346cb32401a7fd469702d838f6710a3be4500caf8d"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob04-candidate.png",
+        "url": "characters/orig_mob04-candidate.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "sha256": "dcd35859546430dce74827b597ae00113700f0a8118bbc37463b0ab5b721c948",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          140,
+          28,
+          1196,
+          1149
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob04\\orig_mob04_master_E.png",
+          "url": "../../sources/original-base/assets/orig_mob04/orig_mob04_master_E.png",
+          "purpose": "竹甲小妖旧母图：竹筒大头、叶冠、藤盾/竹杖和白金衣带身份",
+          "currentSha256": "f5d3dc8b8c0f1bf3f0845d346cb32401a7fd469702d838f6710a3be4500caf8d",
+          "recordedSha256": "f5d3dc8b8c0f1bf3f0845d346cb32401a7fd469702d838f6710a3be4500caf8d",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:58:52 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob04\\walk\\orig_mob04_walk_00.png",
+          "url": "../../assets/motion/orig_mob04/walk/orig_mob04_walk_00.png",
+          "purpose": "已采用同角色行走首帧：核对原动画装备及朝向连续性",
+          "currentSha256": "4627ea114ae5822c3e0f4d996106c2b4c461e1c6d5658cfb973d0e81953338fe",
+          "recordedSha256": "4627ea114ae5822c3e0f4d996106c2b4c461e1c6d5658cfb973d0e81953338fe",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:58:52 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 13:58:52 UTC",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-04.jpg",
+      "daoistChibiStyleFinding": "竹甲小妖竹节冠、叶、短手脚、藤盾和枝杖保持，竹青玉绿金饰协调。",
+      "identityCountOrderAndDirectionFinding": "单体朝右，图左藤盾/右枝杖，脚与叶冠完整。",
+      "requiredWorkAndLimits": "脸部与站姿细变；旧4帧装备位置、baseline和尺度兼容待验。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-verified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 17,
+      "name": "四基础能力图标",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ability_icons_atlas.png",
+        "name": "ability_icons_atlas.png",
+        "url": "../../sources/original-base/assets/ui-kit/ability_icons_atlas.png",
+        "sha256": "65189866ae6f00df20ba819fb09764363d5e25a33fe80f32314ac808b07b7dec"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.png",
+        "url": "ui-environment/17-base-ability-icons.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "sha256": "c975e0f8cdb808e7b3eb85c3b681db41af23e007f0b4eb3931dfbede81e5a98f",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          90,
+          54,
+          1193,
+          1230
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ability_icons_atlas.png",
+          "url": "../../sources/original-base/assets/ui-kit/ability_icons_atlas.png",
+          "purpose": "四基础图标身份、位置与材质细节",
+          "currentSha256": "65189866ae6f00df20ba819fb09764363d5e25a33fe80f32314ac808b07b7dec",
+          "recordedSha256": "65189866ae6f00df20ba819fb09764363d5e25a33fe80f32314ac808b07b7dec",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T13:48:28.579Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "已采用道童的色材与细腻Q版手绘风格",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T13:48:28.579Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-04.jpg",
+      "daoistChibiStyleFinding": "玉剑、护盾、葫芦、雷符四基础身份同系，朱砂符印为装饰。",
+      "identityCountOrderAndDirectionFinding": "2列2行4件，左上剑斜朝左下，其余位置顺序与旧源一致。",
+      "requiredWorkAndLimits": "旧四图有额外字节复用链；当前候选不自动替换其全部下游8个文件ID。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 18,
+      "name": "宝箱三状态",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\chest_states_atlas.png",
+        "name": "chest_states_atlas.png",
+        "url": "../../sources/original-base/assets/ui-kit/chest_states_atlas.png",
+        "sha256": "23d8f6e1bf34c9f5e21986383de3fb03d1270c4cc2090ba63a3ae04209d12ffe"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\18-chest-states.png",
+        "url": "ui-environment/18-chest-states.png",
+        "size": [
+          2172,
+          724
+        ],
+        "mode": "RGBA",
+        "sha256": "cbd458db7b6333de60d92e21c21d171eb48ecfad97c8eff6b43f5e5d45c2ca6a",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          83,
+          29,
+          2097,
+          659
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\chest_states_atlas.png",
+          "url": "../../sources/original-base/assets/ui-kit/chest_states_atlas.png",
+          "purpose": "宝箱三态身份、铰链与状态顺序",
+          "currentSha256": "23d8f6e1bf34c9f5e21986383de3fb03d1270c4cc2090ba63a3ae04209d12ffe",
+          "recordedSha256": "23d8f6e1bf34c9f5e21986383de3fb03d1270c4cc2090ba63a3ae04209d12ffe",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T13:51:10.783Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "已采用Q版道童的配色与手绘材质",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T13:51:10.783Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-04.jpg",
+      "daoistChibiStyleFinding": "同一玉绿暖金宝箱闭合、半开和大开身份一致，内金光与云纹保留。",
+      "identityCountOrderAndDirectionFinding": "一行3状态从左闭到中半开到右大开，未见错序。",
+      "requiredWorkAndLimits": "开盖角度、底座像素对齐和状态闪动待专门归一，不能仅凭静图证明状态动画通过。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 19,
+      "name": "纸质面板",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\clean_panel_native.png",
+        "name": "clean_panel_native.png",
+        "url": "../../sources/original-base/assets/ui-kit/clean_panel_native.png",
+        "sha256": "d45ccd3e77813621d9e50182f119ec1c9b02f52f78ac6e98926852e56ae19182"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\19-clean-panel.png",
+        "url": "ui-environment/19-clean-panel.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "sha256": "60fb1107cb7888a7174eda84f5310743a6ddec97cc269c1f7b470a0ffe401d84",
+        "alphaRange": [
+          0,
+          254
+        ],
+        "visibleBBoxAlpha16": [
+          56,
+          126,
+          1480,
+          866
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\clean_panel_native.png",
+          "url": "../../sources/original-base/assets/ui-kit/clean_panel_native.png",
+          "purpose": "已采用空面板的尺寸布局、细边和四角造型",
+          "currentSha256": "d45ccd3e77813621d9e50182f119ec1c9b02f52f78ac6e98926852e56ae19182",
+          "recordedSha256": "d45ccd3e77813621d9e50182f119ec1c9b02f52f78ac6e98926852e56ae19182",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T13:53:58.063Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+          "url": "file:///F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+          "purpose": "用户指定面板与控件的玉绿/暖金层次与边缘处理",
+          "currentSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "recordedSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T13:53:58.063Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "F:\\work\\image\\designs\\equipment-ui-20261009\\tooltip-paper-source.png",
+          "url": "file:///F:/work/image/designs/equipment-ui-20261009/tooltip-paper-source.png",
+          "purpose": "用户指定提示框的暖纸纤维材质，不引入标题章",
+          "currentSha256": "745cad83be9a594a6cb939dabaea7c56aa67e52642e2fb77b3774c7b0f84d644",
+          "recordedSha256": "745cad83be9a594a6cb939dabaea7c56aa67e52642e2fb77b3774c7b0f84d644",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T13:53:58.063Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-04.jpg",
+      "daoistChibiStyleFinding": "象牙暖纸、细金线与四角玉云延续原面板色材。",
+      "identityCountOrderAndDirectionFinding": "一个横向空面板，长宽朝向保持，没有新增正文。",
+      "requiredWorkAndLimits": "角饰纸纹变化；正式两尺寸和九宫格border重测，内容遮盖及可读性待界面运行。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 20,
+      "name": "四消耗品",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\consumable_icons_atlas.png",
+        "name": "consumable_icons_atlas.png",
+        "url": "../../sources/original-base/assets/ui-kit/consumable_icons_atlas.png",
+        "sha256": "c19c8a2b34818c1ff510488fc84e20e2f47fd698f75decdce7006ac8b3c9acf7"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\20-consumable-icons.png",
+        "url": "ui-environment/20-consumable-icons.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "sha256": "ab0e2036e98c6fabd125bd072ea2785797ad21fa93beffa6e242b04a917de242",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          95,
+          76,
+          1162,
+          1164
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\consumable_icons_atlas.png",
+          "url": "../../sources/original-base/assets/ui-kit/consumable_icons_atlas.png",
+          "purpose": "四种消耗品身份、顺序及道具造型",
+          "currentSha256": "c19c8a2b34818c1ff510488fc84e20e2f47fd698f75decdce7006ac8b3c9acf7",
+          "recordedSha256": "c19c8a2b34818c1ff510488fc84e20e2f47fd698f75decdce7006ac8b3c9acf7",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T13:57:11.074Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "已采用道童配色材质与Q版手绘风格",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T13:57:11.074Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-04.jpg",
+      "daoistChibiStyleFinding": "雷球、金铃、桃、药瓶四消耗品身份清楚，玉绿象牙暖金朱砂协调。",
+      "identityCountOrderAndDirectionFinding": "2列2行4件，雷球、铃、桃、瓶位序保持。",
+      "requiredWorkAndLimits": "桃叶/飘带外扩和瓶盖留白改变，ownership及64/128小尺寸读形待验。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 21,
+      "name": "三名英雄名册",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\hero_roster_atlas.png",
+        "name": "hero_roster_atlas.png",
+        "url": "../../sources/original-base/assets/ui-kit/hero_roster_atlas.png",
+        "sha256": "a63d5e30490d4bc0917471b96a40030a127d2abb910e08492eb8c88914762404"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+        "url": "ui-environment/21-hero-roster.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+        "alphaRange": [
+          0,
+          254
+        ],
+        "visibleBBoxAlpha16": [
+          16,
+          89,
+          1523,
+          942
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\hero_roster_atlas.png",
+          "url": "../../sources/original-base/assets/ui-kit/hero_roster_atlas.png",
+          "purpose": "三英雄身份服装道具、顺序与姿态",
+          "currentSha256": "a63d5e30490d4bc0917471b96a40030a127d2abb910e08492eb8c88914762404",
+          "recordedSha256": "a63d5e30490d4bc0917471b96a40030a127d2abb910e08492eb8c88914762404",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T14:00:45.725Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "已采用道童脸型和细腻手绘材质",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T14:00:45.725Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\Forge_道家卡牌美术_20261029_021828\\references\\art\\character-calligrapher-style.png",
+          "url": "../../../../Forge_%E9%81%93%E5%AE%B6%E5%8D%A1%E7%89%8C%E7%BE%8E%E6%9C%AF_20261029_021828/references/art/character-calligrapher-style.png",
+          "purpose": "用户指定道家Q版大头短肢比例和道服，已打开原图并查看完整512px检查预览",
+          "currentSha256": "34d13fe2558dee7ab8403180a7cd4c26e95b0b9795181053057b5759c69a5614",
+          "recordedSha256": "34d13fe2558dee7ab8403180a7cd4c26e95b0b9795181053057b5759c69a5614",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T14:00:45.725Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-05.jpg",
+      "daoistChibiStyleFinding": "道童、灵医、雷修大头短身与道服色材保持，未见明显身份漂移。",
+      "identityCountOrderAndDirectionFinding": "一行3英雄顺序保持，但分栏窄、武器和飘带近边界，不能按旧等宽切片。",
+      "requiredWorkAndLimits": "须重新制定ownership矩形并核对武器/飘带/脚完整；禁止直接替换静态与原4帧。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-verified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 22,
+      "name": "界面控件",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ui_kit_atlas.png",
+        "name": "ui_kit_atlas.png",
+        "url": "../../sources/original-base/assets/ui-kit/ui_kit_atlas.png",
+        "sha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.png",
+        "url": "ui-environment/22-ui-kit.png",
+        "size": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "sha256": "6b6da251fdbf1ee58e6d619e83697d157d9fc69bfaf832428ffd54b087a63e17",
+        "alphaRange": [
+          0,
+          254
+        ],
+        "visibleBBoxAlpha16": [
+          22,
+          52,
+          1515,
+          919
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ui_kit_atlas.png",
+          "url": "../../sources/original-base/assets/ui-kit/ui_kit_atlas.png",
+          "purpose": "六控件身份、顺序、空白区与选中状态",
+          "currentSha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+          "recordedSha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T14:03:53.997Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+          "url": "file:///F:/work/image/designs/team-ui-v2/team-ui-v2.png",
+          "purpose": "用户指定面板和控件的色材与细边处理，不复制其文字",
+          "currentSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "recordedSha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T14:03:53.997Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-05.jpg",
+      "daoistChibiStyleFinding": "三纸卡面和三按钮条的玉绿金边云饰延续UI方向，没有正文。",
+      "identityCountOrderAndDirectionFinding": "上3面板、下3横条共6件，但实际列宽不同，不可直接等分3列2行。",
+      "requiredWorkAndLimits": "旧自动切片可能截角或混入邻格；新矩形和九宫格border未完成，保待审。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 23,
+      "name": "桃木小傀",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\orig_mob05.png",
+        "name": "orig_mob05.png",
+        "url": "../../assets/native/orig_mob05.png",
+        "sha256": "4a22ea7f76e17bccc3b21ab841ad33179b7c967cec4b48753337986e5a085ed0"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05-candidate.png",
+        "url": "characters/orig_mob05-candidate.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "sha256": "673fd38d1afdaf798fe559e20863ad2afd1c69048fc1c31a2489964d899b0f7f",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          193,
+          69,
+          976,
+          1182
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\orig_mob05.png",
+          "url": "../../assets/native/orig_mob05.png",
+          "purpose": "桃木小傀旧母图：桃木头簇、木体、玉饰、云杖和红绳身份",
+          "currentSha256": "4a22ea7f76e17bccc3b21ab841ad33179b7c967cec4b48753337986e5a085ed0",
+          "recordedSha256": "4a22ea7f76e17bccc3b21ab841ad33179b7c967cec4b48753337986e5a085ed0",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 14:01:48 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob05\\walk\\orig_mob05_walk_00.png",
+          "url": "../../assets/motion/orig_mob05/walk/orig_mob05_walk_00.png",
+          "purpose": "已采用同角色行走首帧：核对原动画装备及朝向连续性",
+          "currentSha256": "dec97774bf980f4f9a3ec29872dc1b76afbcb177f7ddf57c090eba11db424388",
+          "recordedSha256": "dec97774bf980f4f9a3ec29872dc1b76afbcb177f7ddf57c090eba11db424388",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 14:01:48 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 14:01:48 UTC",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-05.jpg",
+      "daoistChibiStyleFinding": "桃木小傀木纹盔、顶叶、短棒、玉圆甲与短体保持，红棕木色和玉绿协调。",
+      "identityCountOrderAndDirectionFinding": "单体朝右，图左棒/右拳，叶和双脚完整。",
+      "requiredWorkAndLimits": "甲片腰饰与脚位细变，旧4帧兼容和static根点未验。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-verified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 24,
+      "name": "玄甲山魈",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\orig_mob06.png",
+        "name": "orig_mob06.png",
+        "url": "../../assets/native/orig_mob06.png",
+        "sha256": "eb60f1756d059d9def29ceee4d4b9ddad7d34f146c28888f1b9e2c02e97e05b2"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob06-candidate.png",
+        "url": "characters/orig_mob06-candidate.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "sha256": "1bd05a11eadde852e411fe55a83681a54e502cfe643f88187ce7610b203f4df1",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          122,
+          113,
+          1096,
+          1157
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\orig_mob06.png",
+          "url": "../../assets/native/orig_mob06.png",
+          "purpose": "玄甲山魈旧母图：双角、灰毛白脸、双小牙、石棍和玉甲身份",
+          "currentSha256": "eb60f1756d059d9def29ceee4d4b9ddad7d34f146c28888f1b9e2c02e97e05b2",
+          "recordedSha256": "eb60f1756d059d9def29ceee4d4b9ddad7d34f146c28888f1b9e2c02e97e05b2",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 14:35:12 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob06\\walk\\orig_mob06_walk_00.png",
+          "url": "../../assets/motion/orig_mob06/walk/orig_mob06_walk_00.png",
+          "purpose": "已采用同角色行走首帧：核对原动画装备及朝向连续性",
+          "currentSha256": "9bf3192b6c33a696255d69b4d34d97a58a2a92e8ab1d46bf905982a1ef75c31e",
+          "recordedSha256": "9bf3192b6c33a696255d69b4d34d97a58a2a92e8ab1d46bf905982a1ef75c31e",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 14:35:12 UTC",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "url": "../../assets/final/original-base/heroes/hero_daotong.png",
+          "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+          "currentSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "recordedSha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28 14:35:12 UTC",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-06.jpg",
+      "daoistChibiStyleFinding": "玄甲山魈深灰绒毛、白脸眉、双玉角、石棒、玉云甲和白腰带保持，大头短体同系。",
+      "identityCountOrderAndDirectionFinding": "单体完整朝右，石棒在图左，右拳朝下；双角双耳及双脚无遗漏。",
+      "requiredWorkAndLimits": "眼神和面部圆度略变，棒顶/甲片细节变化；旧4帧兼容、根点与静动尺度尚待验。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-verified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 25,
+      "name": "辅助效果",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\utility_effects.png",
+        "name": "utility_effects.png",
+        "url": "../../assets/native/utility_effects.png",
+        "sha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects.png",
+        "url": "ui-environment/25-utility-effects.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "sha256": "a29297ec2df1e57085b73c10c1da0262d0ba50bb5e226f92e4d1fc7b6c780465",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          169,
+          199,
+          1086,
+          978
+        ],
+        "hasTrueTransparency": true
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects-rejected-haze.png",
+          "url": "ui-environment/25-utility-effects-rejected-haze.png",
+          "purpose": "编辑目标：原三件道家Q版效果与色材，收紧占格和透明边缘",
+          "currentSha256": "37ba9f4cb9defd6621e011738d2eb12c7a332cd89cd496956a622306ca508095",
+          "recordedSha256": "37ba9f4cb9defd6621e011738d2eb12c7a332cd89cd496956a622306ca508095",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T14:31:55.079594+00:00",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\utility_effects.png",
+          "url": "../../assets/native/utility_effects.png",
+          "purpose": "原始同类母图：中空引力圈、右箭头方向圈、软影身份与2x2三件布局",
+          "currentSha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e",
+          "recordedSha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T14:31:55.079594+00:00",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-05.jpg",
+      "daoistChibiStyleFinding": "玉云引力圈、薄金玉方向环与深玉软影符合旧色材；本地深浅合成未见大雾。",
+      "identityCountOrderAndDirectionFinding": "2列2行三件：左上引力圈中空，右上方向环/箭向右，左下软影，右下空。",
+      "requiredWorkAndLimits": "Alpha16主体占格最大58%，但外围10%、gutter、空格和孔洞有随机Alpha1尾值；严格全0透明未通过，不伪称清边。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    },
+    {
+      "group": 26,
+      "name": "连续战斗地面",
+      "oldSource": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\env_battle_ground_01.png",
+        "name": "env_battle_ground_01.png",
+        "url": "../../assets/native/env_battle_ground_01.png",
+        "sha256": "1ed2d2eae867411ecf1a6688554392e4794c416ad8e002b689f382d4c8b88c5b"
+      },
+      "candidate": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\26-battle-ground.png",
+        "url": "ui-environment/26-battle-ground.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "mode": "RGB",
+        "sha256": "718f3c428fe14e125ef6e75cdeb888a757df9a54e9fb83c5de14fa46f9dd6dfc",
+        "alphaRange": null,
+        "visibleBBoxAlpha16": null,
+        "hasTrueTransparency": false
+      },
+      "actualReferenceInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\env_battle_ground_01.png",
+          "url": "../../assets/native/env_battle_ground_01.png",
+          "purpose": "已采用战斗地面的小石块尺度、俯视角度、低对比环境基调",
+          "currentSha256": "1ed2d2eae867411ecf1a6688554392e4794c416ad8e002b689f382d4c8b88c5b",
+          "recordedSha256": "1ed2d2eae867411ecf1a6688554392e4794c416ad8e002b689f382d4c8b88c5b",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T14:27:19.631Z",
+          "actualCallConfirmed": true
+        },
+        {
+          "file": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png",
+          "url": "file:///F:/work/image/designs/world-map-original-20260925/world-map-original.png",
+          "purpose": "用户指定道家Q地图的自然环境画法与环境色，不复制地图建筑/UI",
+          "currentSha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "recordedSha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "hashMatches": true,
+          "viewedAtUtc": "2026-11-28T14:27:19.631Z",
+          "actualCallConfirmed": true
+        }
+      ],
+      "actuallyViewed": true,
+      "viewMethod": "Actual opened original-versus-candidate contact sheet; assessment of visible pixels, not filenames.",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-05.jpg",
+      "daoistChibiStyleFinding": "低饱和苔灰玉灰土与圆石手绘保持环境色；无人物不套用人物比例判断。",
+      "identityCountOrderAndDirectionFinding": "一张方形地面，未添加道路边框；3乘3重复能见节律和微弱网格。",
+      "requiredWorkAndLimits": "左右/上下边不exact匹配，边差mean约10至12/max64；须接缝处理及实际移动地面复验，当前不可自动采用。",
+      "styleRepaintRequiredByThisReview": false,
+      "formalReplacementReady": false,
+      "animationCompatibility": "not-applicable-or-state-playback-unverified",
+      "formalReplacement": false,
+      "userVisualApproval": false,
+      "realGameplayVerified": false
+    }
+  ],
+  "contacts": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-01.jpg",
+      "sha256": "412824e856d1ca5726a822ea937c7819656102477033c4736acd673fd8e8f9d4",
+      "groups": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "includedOriginals": [
+        {
+          "group": 1,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+          "sha256": "3ab5d1dd391cc511a74a77e3f43e43ed4038164a101118bafbc86cdb00b48364"
+        },
+        {
+          "group": 1,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.png",
+          "sha256": "e8f3826866233ac027e2a5b23f78a96c8dd69db6e0db9f2f9d33a76114d57d5c"
+        },
+        {
+          "group": 2,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_b.png",
+          "sha256": "469d938e53c21eaa33aab341bca78b0cb59e451a16ad63e542e317c13c2b46f5"
+        },
+        {
+          "group": 2,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.png",
+          "sha256": "857def692df8c3b68696883db14c50e9d42969dfb17bfdf4d46bf2883df9cee2"
+        },
+        {
+          "group": 3,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_c.png",
+          "sha256": "2ddae452c0fd20ffacf4e86bc80555eaedf2080fa2deeef938ead8cd6495f8fd"
+        },
+        {
+          "group": 3,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.png",
+          "sha256": "fe64c5b4b2c7a15b814374cc345d32fbb418e0ac4d2a953c97d84ffe60452d8b"
+        },
+        {
+          "group": 4,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+          "sha256": "356a3b324ea126f4b4581a2bba08009ae04170ead1a397addee66db690e593b3"
+        },
+        {
+          "group": 4,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion-candidate.png",
+          "sha256": "ca374b2ef45f3230a1fb06ea968def95c6663a9f5b07b3dc61904d9370efbe1a"
+        },
+        {
+          "group": 5,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+          "sha256": "b08ad6c9ea2c10e39d459f68bdbd589f4d7a0859a7ae2dd0490c6891fa49c01f"
+        },
+        {
+          "group": 5,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield-candidate.png",
+          "sha256": "e4bf43f80d4232261f58852e3779ca224cd4ded70cacff2b9dc5cdfc9128309d"
+        }
+      ],
+      "purpose": "Deterministic side-by-side QA contact for actual visual review; no AI generation input."
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-02.jpg",
+      "sha256": "1c59ca5e3e201ef02ccf40929bbc1067fe83766f11d0486b89fc58c82ea21a2d",
+      "groups": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "includedOriginals": [
+        {
+          "group": 6,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\particles.png",
+          "sha256": "a98972a2255b6874be0b98c9922ac22ae68e9191badc9e773c26f0f98b9cae1e"
+        },
+        {
+          "group": 6,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2-candidate.png",
+          "sha256": "fe16d992b20e986d046aec8f05921bd88e0e0b3d19901c98eb08afa8c09e6200"
+        },
+        {
+          "group": 7,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+          "sha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0"
+        },
+        {
+          "group": 7,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups-candidate.png",
+          "sha256": "6af3368b420556e8cffe957011d780109b5d27d0a3b6ce349dee735ba5067d8f"
+        },
+        {
+          "group": 8,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_a.png",
+          "sha256": "89b3a2e198382c27eb7e87b094a0aea1fc8b1c8983bb1b276ac0b3e4298e108c"
+        },
+        {
+          "group": 8,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a-candidate.png",
+          "sha256": "885a4baab5526b07dff3b25adf0134f46d4adbedee1f75bbf5665cb88ce2583b"
+        },
+        {
+          "group": 9,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png",
+          "sha256": "3c3325a7d474553e231b4ef8ef3853951c2ed8f9348353b852531a2854c80d9b"
+        },
+        {
+          "group": 9,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b-candidate.png",
+          "sha256": "4e87b1ca7c32b659ab1ab8a74381031eb581bf44847a9cb9475f1260b86f25d2"
+        },
+        {
+          "group": 10,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png",
+          "sha256": "bdc018345a918c0af8375ae2d23badf7a7c879cf5082684c2f89f37c0773f5b8"
+        },
+        {
+          "group": 10,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons-candidate.png",
+          "sha256": "734fc8eaeea7588c1fa2adf2739272827d51f735cfc2ea77823b28b4bbb621fa"
+        }
+      ],
+      "purpose": "Deterministic side-by-side QA contact for actual visual review; no AI generation input."
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-03.jpg",
+      "sha256": "211d79faa453f57c5301f9bb3e3c8114f6765134faa427d91e093d002e32e5d8",
+      "groups": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "includedOriginals": [
+        {
+          "group": 11,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss01\\orig_boss01_master_E.png",
+          "sha256": "c50d48f1fcc80eb01b6b7ce0334141dccbbe013c988be5be6b96fab63fdd5ce1"
+        },
+        {
+          "group": 11,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss01-candidate.png",
+          "sha256": "f890f5c7268e251c2a7433eac47b8b8f2069273c51107f6bee63acb304fb6b8f"
+        },
+        {
+          "group": 12,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss_minor\\orig_boss_minor_master_E.png",
+          "sha256": "8f07673716f4d36e367fa4beb05a3eab2e96fbc91eafb27e1aed825f9d42980c"
+        },
+        {
+          "group": 12,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor-candidate.png",
+          "sha256": "ef35f77dc96ef8d3be4fd9b5d2aa0e566fa718146cda1789d81aa638034a2ab1"
+        },
+        {
+          "group": 13,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob01\\orig_mob01_master_E.png",
+          "sha256": "c8ab25c8440bb50277a48aa188d580a858ce83de65f2ceaba77ca46443642945"
+        },
+        {
+          "group": 13,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob01-candidate.png",
+          "sha256": "445d662690bfc785e74ae52613c1bd7113bdf7960779835f55ef9e1b2551eea9"
+        },
+        {
+          "group": 14,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob02\\orig_mob02_master_E.png",
+          "sha256": "e3ea7f1df28c1defd80065f12a591dc65c341f50d7029aa60d33a7abb36b72d7"
+        },
+        {
+          "group": 14,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob02-candidate.png",
+          "sha256": "7e46d625954551535e4c05c96f602146274dc244ae7c57b173c4ac94dabea0f4"
+        },
+        {
+          "group": 15,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob03\\orig_mob03_master_E.png",
+          "sha256": "286cfd3fcc4e8e8f235521b00e6a95856f73320ab5734151de11ab1a52993926"
+        },
+        {
+          "group": 15,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03-candidate.png",
+          "sha256": "1027d679a736717ed13a15d894ae894e74a4c004d00151c513eb4a7b805025ab"
+        }
+      ],
+      "purpose": "Deterministic side-by-side QA contact for actual visual review; no AI generation input."
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-04.jpg",
+      "sha256": "35183ccc52923c84f57fa4c91a17c314c26e7ab43babd4755f036e33a5defa2c",
+      "groups": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "includedOriginals": [
+        {
+          "group": 16,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob04\\orig_mob04_master_E.png",
+          "sha256": "f5d3dc8b8c0f1bf3f0845d346cb32401a7fd469702d838f6710a3be4500caf8d"
+        },
+        {
+          "group": 16,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob04-candidate.png",
+          "sha256": "dcd35859546430dce74827b597ae00113700f0a8118bbc37463b0ab5b721c948"
+        },
+        {
+          "group": 17,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ability_icons_atlas.png",
+          "sha256": "65189866ae6f00df20ba819fb09764363d5e25a33fe80f32314ac808b07b7dec"
+        },
+        {
+          "group": 17,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.png",
+          "sha256": "c975e0f8cdb808e7b3eb85c3b681db41af23e007f0b4eb3931dfbede81e5a98f"
+        },
+        {
+          "group": 18,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\chest_states_atlas.png",
+          "sha256": "23d8f6e1bf34c9f5e21986383de3fb03d1270c4cc2090ba63a3ae04209d12ffe"
+        },
+        {
+          "group": 18,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\18-chest-states.png",
+          "sha256": "cbd458db7b6333de60d92e21c21d171eb48ecfad97c8eff6b43f5e5d45c2ca6a"
+        },
+        {
+          "group": 19,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\clean_panel_native.png",
+          "sha256": "d45ccd3e77813621d9e50182f119ec1c9b02f52f78ac6e98926852e56ae19182"
+        },
+        {
+          "group": 19,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\19-clean-panel.png",
+          "sha256": "60fb1107cb7888a7174eda84f5310743a6ddec97cc269c1f7b470a0ffe401d84"
+        },
+        {
+          "group": 20,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\consumable_icons_atlas.png",
+          "sha256": "c19c8a2b34818c1ff510488fc84e20e2f47fd698f75decdce7006ac8b3c9acf7"
+        },
+        {
+          "group": 20,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\20-consumable-icons.png",
+          "sha256": "ab0e2036e98c6fabd125bd072ea2785797ad21fa93beffa6e242b04a917de242"
+        }
+      ],
+      "purpose": "Deterministic side-by-side QA contact for actual visual review; no AI generation input."
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-05.jpg",
+      "sha256": "c4285adf4d163f315843f95af3e076eeaf5cbbc70f413494c6c1fa8ab6711afb",
+      "groups": [
+        21,
+        22,
+        23,
+        25,
+        26
+      ],
+      "includedOriginals": [
+        {
+          "group": 21,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\hero_roster_atlas.png",
+          "sha256": "a63d5e30490d4bc0917471b96a40030a127d2abb910e08492eb8c88914762404"
+        },
+        {
+          "group": 21,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        },
+        {
+          "group": 22,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ui_kit_atlas.png",
+          "sha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d"
+        },
+        {
+          "group": 22,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.png",
+          "sha256": "6b6da251fdbf1ee58e6d619e83697d157d9fc69bfaf832428ffd54b087a63e17"
+        },
+        {
+          "group": 23,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\orig_mob05.png",
+          "sha256": "4a22ea7f76e17bccc3b21ab841ad33179b7c967cec4b48753337986e5a085ed0"
+        },
+        {
+          "group": 23,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05-candidate.png",
+          "sha256": "673fd38d1afdaf798fe559e20863ad2afd1c69048fc1c31a2489964d899b0f7f"
+        },
+        {
+          "group": 25,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\utility_effects.png",
+          "sha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e"
+        },
+        {
+          "group": 25,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects.png",
+          "sha256": "a29297ec2df1e57085b73c10c1da0262d0ba50bb5e226f92e4d1fc7b6c780465"
+        },
+        {
+          "group": 26,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\env_battle_ground_01.png",
+          "sha256": "1ed2d2eae867411ecf1a6688554392e4794c416ad8e002b689f382d4c8b88c5b"
+        },
+        {
+          "group": 26,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\26-battle-ground.png",
+          "sha256": "718f3c428fe14e125ef6e75cdeb888a757df9a54e9fb83c5de14fa46f9dd6dfc"
+        }
+      ],
+      "purpose": "Deterministic side-by-side QA contact for actual visual review; no AI generation input."
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-contact-06.jpg",
+      "sha256": "35dcefcf9ec45315aff3fe23304ed4a23bb5b0aa0f85405d4731736280a4d7d5",
+      "groups": [
+        24
+      ],
+      "includedOriginals": [
+        {
+          "group": 24,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\orig_mob06.png",
+          "sha256": "eb60f1756d059d9def29ceee4d4b9ddad7d34f146c28888f1b9e2c02e97e05b2"
+        },
+        {
+          "group": 24,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob06-candidate.png",
+          "sha256": "1bd05a11eadde852e411fe55a83681a54e502cfe643f88187ce7610b203f4df1"
+        }
+      ],
+      "purpose": "Supplementary actual side-by-side review of the26th returned candidate, no AI input."
+    }
+  ],
+  "groundRepeatContact": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-final-ground-repeat-3x3.jpg",
+    "sha256": "87500c53991d8d127a4b55e0ab3531f6b0a8731f946c2a0dcb2ae5fcec2b2d8a",
+    "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\26-battle-ground.png",
+    "sourceSha256": "718f3c428fe14e125ef6e75cdeb888a757df9a54e9fb83c5de14fa46f9dd6dfc",
+    "operation": "512px deterministic downscale repeated3x3; no seam edit. Actually opened.",
+    "lrEdgeMeanRGB": [
+      10.248006379585327,
+      9.788676236044656,
+      10.239234449760765
+    ],
+    "tbEdgeMeanRGB": [
+      11.594098883572567,
+      10.974481658692184,
+      11.248006379585327
+    ],
+    "maximumRGBEdgeDifference": 64,
+    "exactTileVerified": false
+  },
+  "unityEvidenceReview": {
+    "reports": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\playmode-review.json",
+        "sha256": "c0b5d4313ae25f58245066711353e84b927eff954268d7f1a562e3acbed51d20",
+        "passed": true,
+        "checks": [
+          "Runtime preview bootstrap instantiated",
+          "Menu displays adopted logo",
+          "Menu displays hero_daotong",
+          "Menu displays hero_lingyi",
+          "Menu displays hero_leixiu",
+          "Eleven instantiated actor prefabs",
+          "All eleven Animator loops rendered four distinct sprites",
+          "Half-speed UI route updates all eleven Animator speeds",
+          "Movement command sets walking and left flip",
+          "Right movement restores right-facing sprite",
+          "Stop command clears walking",
+          "Ground follows beyond the old 100-unit boundary",
+          "Ground moves by whole texture repeats without UV phase jumps"
+        ],
+        "functionalChecksPassed": true,
+        "editorSessionClean": true,
+        "runtimeErrors": [],
+        "editorDiagnostics": []
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\dagger-override-review.json",
+        "sha256": "bd997a29d50b0776fee92f2b5d1eccf69e5a43ba6e7b85cae312d9a1568e6d8e",
+        "passed": true,
+        "checks": null,
+        "functionalChecksPassed": true,
+        "editorSessionClean": true,
+        "runtimeErrors": [],
+        "editorDiagnostics": []
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\search-startup-race-review.json",
+        "sha256": "5d0330879ace2438e973989c6b4f4d886fa4bd94495a21d6fa32eb185414d9e2",
+        "passed": null,
+        "checks": null,
+        "functionalChecksPassed": null,
+        "editorSessionClean": null,
+        "runtimeErrors": null,
+        "editorDiagnostics": null
+      }
+    ],
+    "thirteenChecksAllPresent": true,
+    "daggerCapture": {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\captures\\dagger-approved-runtime.png",
+      "sha256": "14a43b3c791c96aa5f4b22d2674e2f7aa473211bb82f3f6e2df43856de06f73d",
+      "actuallyViewed": true,
+      "finding": "Actual Camera capture shows approved dagger large/small/rotated, jade-cloud guard and ivory wrapped grip clearly. Hero placement is art review, not a tested combat hand-attachment implementation."
+    },
+    "startupTimingReview": {
+      "sourceFiles": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\Assets\\Editor\\DaoPlayModeReview.cs",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\Assets\\Editor\\DaoDaggerOverrideReview.cs"
+      ],
+      "currentBehavior": "Waits at least1second and for isCompiling/isUpdating false before enteringPlay.",
+      "observedResult": "13-check and dagger reports currentlypassed/clean; runtimeErrors/editorDiagnostics empty. Prior batch+normal Search errors retained.",
+      "limits": "The1second wait is a minimum delay, not an explicit Search-ready synchronization primitive. Existing evidence includes first-use index creation with this delay, but no guarantee across arbitrarily slow machines/other Editor versions. If race recurs, prefer explicit completion/event readiness over increased magic delay or suppressed errors.",
+      "codeFaultFoundRequiringEditorRerun": false,
+      "editorStartedByThisReadOnlyReview": false
+    },
+    "realCombatGameplayVerified": false,
+    "physicalInputDevicesVerified": false
+  },
+  "metadataCorrection": {
+    "group": 6,
+    "oldLabel": "粒子五件",
+    "correctedLabel": "粒子六件",
+    "basis": "Six distinct old/new visible subjects, no missing artwork."
+  },
+  "mustRemainPendingForSpecificTechnicalReasons": [
+    21,
+    22,
+    25,
+    26
+  ],
+  "allNewCandidatesStillAwaitUserAdoptionAndNormalization": true
+}

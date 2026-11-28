@@ -1,0 +1,18 @@
+{
+  "id": "fx_explosion",
+  "group": 4,
+  "refs": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+  ],
+  "args": {
+    "prompt": "Use case: style-transfer. Production candidate sprite atlas for the Chinese Daoist chibi game 一符镇万妖. Image 1 is the exact existing explosion atlas: preserve six separated frames, their row-major order and relative sizes. Image 2 is the approved hero: use its hand-painted jade-green, ivory cloud, warm-gold edge and tiny cinnabar accents; do not draw the hero. Redraw a clean 3 columns × 2 rows atlas on genuine transparent background, landscape 3:2. Six equally sized cells: top-left tiny cinnabar ignition spark; top-middle ivory/jade cloud burst expanding; top-right maximum round jade cloud explosion; bottom-left expanding hollow broken cloud ring with jade chips; bottom-middle dissipating few cloud curls and gold sparks; bottom-right only a tiny last spark. Preserve this time progression and fixed center in each cell. Clean storybook gouache shading, compact friendly rounded cloud shapes, restrained gold sparkle, readable silhouettes at game scale. Each frame fully inside its own equal cell with at least 10% clear padding; all pixels outside effects fully transparent including the gutters; soft glow alpha allowed but no rectangular painted matte. No text, captions, grid lines, black background, borders, watermark, floor, scene, extra frames or characters. New image-reference-guided candidate; not a screenshot.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "startedAtUtc": "2026-11-28T13:38:27.361Z",
+  "viewedAtUtc": "2026-11-28T13:38:27.361Z"
+}

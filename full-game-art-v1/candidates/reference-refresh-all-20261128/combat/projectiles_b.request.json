@@ -1,0 +1,18 @@
+{
+  "id": "projectiles_b",
+  "group": 9,
+  "refs": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+  ],
+  "args": {
+    "prompt": "Use case: style-transfer. Production reference-guided candidate sprite atlas for Daoist chibi game 一符镇万妖. Image 1 is old atlas, preserve six object identities, their exact 3-column x 2-row row-major positions and pointing directions. Image 2 is approved hero, solely the hand-painted soft jade/ivory/warm-gold style reference; no character. Redraw on genuine transparent background. Top row: LEFT a round jade/ivory returning blade-ring with three curved ivory blades, warm-gold cloud filigree and three jade jewels, transparent central hole; CENTER one horizontal curved ivory/jade flying knife, hilt LEFT blade tip RIGHT, jade-wrapped hilt and jade tassel; RIGHT an OPEN floating ivory Daoist scroll/book, jade roller ends and jade cloud decoration, no writing. Bottom row: LEFT a horizontal cinnabar-red folded paper dart, tail LEFT and ivory point RIGHT with tiny gold collar; CENTER one bronze/cinnabar-red enemy returning three-blade disc with a red center jewel, clearly distinct from friendly jade ring; RIGHT one round ivory enemy lobbed orb wrapped in cinnabar-red ribbon with tiny warm-gold bead, jade-free enemy color cue. Compact rounded chibi-prop shapes and clean illustrated highlights like the hero. Every item wholly inside one equal cell, at least 10% transparent padding, no touching adjacent effects. Landscape3:2 atlas, genuine alpha, very restrained local glow only. No floor, opaque/black background, grid, lettering, icons overlaid on objects, extra objects, duplicate frames, watermark or scenery. Retain red enemy versus jade friendly readability.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "startedAtUtc": "2026-11-28T13:57:55.855Z",
+  "viewedAtUtc": "2026-11-28T13:57:55.855Z"
+}

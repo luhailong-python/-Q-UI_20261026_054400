@@ -1,0 +1,108 @@
+{
+  "checkedAtUtc": "2026-11-28T14:38:17.612855+00:00",
+  "candidateCount": 8,
+  "allTechnicalAndRecordChecksPass": true,
+  "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\characters-old-walk-new-contact.jpg",
+  "contactSheetActuallyViewed": true,
+  "visualContactFinding": "8组均保留既有身份与道家Q版色材，未见新增人物装备或错数；新图站姿、细节和原动画存在绘制差异。联系图按各原生画布缩略显示，不代表尺寸/根节点已注册或连续动作验收。",
+  "wholeGameFinalAccepted": false,
+  "physicalDeviceOrUnityVerificationByThisCandidateReview": false,
+  "checks": [
+    {
+      "key": "orig_boss01",
+      "outputShaMatches": true,
+      "actualAttachedImageCount": 3,
+      "allReferenceHashesMatch": true,
+      "trueAlpha": true,
+      "sourceGroupDerivativeCount": 3,
+      "outputActuallyViewed": true,
+      "oldMasterWalkNewContactActuallyViewed": true,
+      "userVisualApproval": false,
+      "formalReplacement": false
+    },
+    {
+      "key": "orig_boss_minor",
+      "outputShaMatches": true,
+      "actualAttachedImageCount": 3,
+      "allReferenceHashesMatch": true,
+      "trueAlpha": true,
+      "sourceGroupDerivativeCount": 3,
+      "outputActuallyViewed": true,
+      "oldMasterWalkNewContactActuallyViewed": true,
+      "userVisualApproval": false,
+      "formalReplacement": false
+    },
+    {
+      "key": "orig_mob01",
+      "outputShaMatches": true,
+      "actualAttachedImageCount": 3,
+      "allReferenceHashesMatch": true,
+      "trueAlpha": true,
+      "sourceGroupDerivativeCount": 3,
+      "outputActuallyViewed": true,
+      "oldMasterWalkNewContactActuallyViewed": true,
+      "userVisualApproval": false,
+      "formalReplacement": false
+    },
+    {
+      "key": "orig_mob02",
+      "outputShaMatches": true,
+      "actualAttachedImageCount": 3,
+      "allReferenceHashesMatch": true,
+      "trueAlpha": true,
+      "sourceGroupDerivativeCount": 3,
+      "outputActuallyViewed": true,
+      "oldMasterWalkNewContactActuallyViewed": true,
+      "userVisualApproval": false,
+      "formalReplacement": false
+    },
+    {
+      "key": "orig_mob03",
+      "outputShaMatches": true,
+      "actualAttachedImageCount": 3,
+      "allReferenceHashesMatch": true,
+      "trueAlpha": true,
+      "sourceGroupDerivativeCount": 3,
+      "outputActuallyViewed": true,
+      "oldMasterWalkNewContactActuallyViewed": true,
+      "userVisualApproval": false,
+      "formalReplacement": false
+    },
+    {
+      "key": "orig_mob04",
+      "outputShaMatches": true,
+      "actualAttachedImageCount": 3,
+      "allReferenceHashesMatch": true,
+      "trueAlpha": true,
+      "sourceGroupDerivativeCount": 3,
+      "outputActuallyViewed": true,
+      "oldMasterWalkNewContactActuallyViewed": true,
+      "userVisualApproval": false,
+      "formalReplacement": false
+    },
+    {
+      "key": "orig_mob05",
+      "outputShaMatches": true,
+      "actualAttachedImageCount": 3,
+      "allReferenceHashesMatch": true,
+      "trueAlpha": true,
+      "sourceGroupDerivativeCount": 3,
+      "outputActuallyViewed": true,
+      "oldMasterWalkNewContactActuallyViewed": true,
+      "userVisualApproval": false,
+      "formalReplacement": false
+    },
+    {
+      "key": "orig_mob06",
+      "outputShaMatches": true,
+      "actualAttachedImageCount": 3,
+      "allReferenceHashesMatch": true,
+      "trueAlpha": true,
+      "sourceGroupDerivativeCount": 3,
+      "outputActuallyViewed": true,
+      "oldMasterWalkNewContactActuallyViewed": true,
+      "userVisualApproval": false,
+      "formalReplacement": false
+    }
+  ]
+}

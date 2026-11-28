@@ -1,0 +1,80 @@
+{
+  "file": "assets/native/orig_mob05.png",
+  "sha256": "4a22ea7f76e17bccc3b21ab841ad33179b7c967cec4b48753337986e5a085ed0",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alphaRange": [
+    0,
+    255
+  ],
+  "generatedAt": "2026-10-28T07:36:59.994409+00:00",
+  "generationTimeEvidence": "Source output-file LastWriteTimeUtc; tool returned no time field",
+  "recordedAt": "2026-10-28T07:38:06.648855+00:00",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "operation": "AI-generated from text; byte-identical copy into project",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-26",
+    "modelAndQualitySelectorsExposed": false,
+    "actualModel": null,
+    "actualQuality": null,
+    "sources": {
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Host manages model and quality; exposed tool has no selector and returned no identifying metadata",
+  "prompt": "records/prompts/orig_mob05.txt",
+  "references": [],
+  "externalReferenceImagesUsed": false,
+  "sourceArtFromFDrive": false,
+  "returnedInformation": {
+    "keys": [
+      "image_url",
+      "output_hint"
+    ],
+    "outputFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a18167-3b32-78a3-9ca8-a7538107fa5d\\exec-100db026-7a4b-4439-9aa6-86ef777e08dc.png",
+    "imageDataOmittedFromText": true
+  },
+  "actualSubmittedToolArguments": {
+    "promptFile": "records/prompts/orig_mob05.txt",
+    "transparent_background": true,
+    "referenced_image_paths": "omitted",
+    "num_last_images_to_include": "omitted"
+  },
+  "promptFileSha256": "466b9c5a5d3f245bcaaf50d01af4c15f517633bba2ca33f790572870734f0954",
+  "visualReview": {
+    "actuallyViewedBuiltinReturnedImage": true,
+    "fullBodyAndFeetVisible": true,
+    "singleIdentityPresent": true,
+    "visibleAlpha16BBox": [
+      171,
+      41,
+      984,
+      1206
+    ],
+    "sourceEdgeMaxAlphaLTRB": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "prompt70PercentEnvelopeObeyed": false,
+    "note": "Source is complete but occupies more than70percent of native canvas. Preserve original; parent will perform shared framing/downscale export. Raw transparent preview shows near-zero-alpha colored rim pixels; no edge editing performed. Light/dark runtime QA still pending."
+  }
+}

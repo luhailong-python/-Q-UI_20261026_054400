@@ -1,0 +1,38 @@
+{
+    "passed": false,
+    "editorVersion": "6000.6.0f1",
+    "timestampUtc": "2026-11-28T13:34:28.2797346Z",
+    "method": "Actual Unity Editor PlayMode; live Animator/UI; camera RenderTexture captures at1920x1080 and1080x1920. Movement invoked through the same controller method, not physical input devices.",
+    "failure": "",
+    "checks": [
+        "Runtime preview bootstrap instantiated",
+        "Menu displays adopted logo",
+        "Menu displays hero_daotong",
+        "Menu displays hero_lingyi",
+        "Menu displays hero_leixiu",
+        "Eleven instantiated actor prefabs",
+        "All eleven Animator loops rendered four distinct sprites",
+        "Half-speed UI route updates all eleven Animator speeds",
+        "Movement command sets walking and left flip",
+        "Right movement restores right-facing sprite",
+        "Stop command clears walking",
+        "Ground follows beyond the old 100-unit boundary",
+        "Ground moves by whole texture repeats without UV phase jumps"
+    ],
+    "runtimeErrors": [],
+    "editorDiagnostics": [
+        "ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.\r\nParameter name: index\nSystem.Collections.Generic.List`1[T].get_Item (System.Int32 index) (at <c5ae8a4eeb824526b5df2932bc2395e0>:0)\nUnityEditor.Search.SearchDatabase+<EnumerateAll>d__78.MoveNext () (at <f03e16b4b58248838607cefa048bd30a>:0)\nSystem.Linq.Enumerable.TryGetFirst[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Boolean& found) (at <f1b392d8fe224ca2b1f9fab1000b77eb>:0)\nSystem.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source) (at <f1b392d8fe224ca2b1f9fab1000b77eb>:0)\nUnityEditor.Search.SearchDatabase.GetDefaultSearchDatabase () (at <f03e16b4b58248838607cefa048bd30a>:0)\nUnityEditor.Search.SearchInit.IndexationOnStartup () (at <f03e16b4b58248838607cefa048bd30a>:0)\nUnityEditor.EditorApplication.Internal_CallDelayFunctions () (at <2194b77af8ea43e69caba13ba778a69a>:0)\nUnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)\n"
+    ],
+    "captureFiles": [
+        "IntegrationReports/captures/menu-landscape.png",
+        "IntegrationReports/captures/menu-portrait.png",
+        "IntegrationReports/captures/actors-landscape.png",
+        "IntegrationReports/captures/actors-portrait-half.png",
+        "IntegrationReports/captures/movement-far-landscape.png"
+    ],
+    "functionalChecksPassed": true,
+    "editorSessionClean": false,
+    "realCombatGameplayVerified": false,
+    "physicalInputDevicesVerified": false,
+    "userVisualApproval": false
+}

@@ -36,16 +36,16 @@ fs.mkdirSync(out,{recursive:true}); fs.mkdirSync(images,{recursive:true});
     await check('Actual browser decodes all 373 final images and verifies response hashes',async()=>{
       const result=await page.evaluate(async()=>{const rows=[...DAO_REVIEW_CATALOG.assets,...DAO_REVIEW_CATALOG.screens],errors=[];let cursor=0,decoded=0;async function worker(){while(cursor<rows.length){const a=rows[cursor++];try{const response=await fetch('../'+a.file);if(!response.ok)throw Error('HTTP '+response.status);const bytes=await response.arrayBuffer();const digest=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(x=>x.toString(16).padStart(2,'0')).join('');if(digest!==a.sha256)throw Error('SHA mismatch');const bitmap=await createImageBitmap(new Blob([bytes],{type:'image/png'}));if(a.size&&(bitmap.width!==a.size[0]||bitmap.height!==a.size[1]))throw Error('Size mismatch');bitmap.close();decoded++;}catch(e){errors.push(a.file+': '+e.message);}}}await Promise.all([worker(),worker()]);return {decoded,errors};});assert.deepEqual(result.errors,[]);assert.equal(result.decoded,373);return result;
     });
-    await check('New dagger remains a separately reviewable candidate',async()=>{
+    await check('Approved dagger has a traceable runtime override and comparison',async()=>{
       await page.setViewportSize({width:1320,height:960});
       await page.goto(base+'/candidates/reference-refresh-20261128/index.html');
       await page.waitForFunction(()=>[...document.images].every(im=>im.complete&&im.naturalWidth>0));
       assert.equal(await page.locator('.box').count(),3);
-      assert.ok((await page.locator('.note').textContent()).includes('尚未替换'));
-      await page.screenshot({path:path.join(images,'candidate-comparison.png'),fullPage:false});
+      assert.ok((await page.locator('.note').textContent()).includes('用户已明确确认采用'));
+      await page.screenshot({path:path.join(images,'candidate-adopted-comparison-v2.png'),fullPage:false});
       await page.setViewportSize({width:390,height:844});
       const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);
-      assert.equal(overflow,false);return {threeWayComparison:true,formalReplacement:false,mobileFits:true};
+      assert.equal(overflow,false);const adopted=JSON.parse(fs.readFileSync(path.join(root,"runtime-overrides-v2/manifest.json"),"utf8")).assets[0]; assert.equal(adopted.userAdoptionApproved,true); const bytes=fs.readFileSync(path.join(root,adopted.file)); assert.equal(require("crypto").createHash("sha256").update(bytes).digest("hex"),adopted.sha256); return {threeWayComparison:true,frozenBaselineReplacement:false,runtimeOverrideAdopted:true,runtimeShaVerified:true,mobileFits:true};
     });
     if (!galleryOnly) {
       for (const file of ['playback.html','composite-playback.html','fx-playback.html']) {

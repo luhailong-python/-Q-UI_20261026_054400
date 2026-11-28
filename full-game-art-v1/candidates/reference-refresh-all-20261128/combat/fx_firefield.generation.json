@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "group": 5,
+  "id": "fx_firefield",
+  "status": "candidate-awaiting-user-visual-review",
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield-candidate.png",
+  "sha256": "e4bf43f80d4232261f58852e3779ca224cd4ded70cacff2b9dc5cdfc9128309d",
+  "sourceGroup": "combat",
+  "oldSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+  "oldSourceSha256": "b08ad6c9ea2c10e39d459f68bdbd589f4d7a0859a7ae2dd0490c6891fa49c01f",
+  "historicalSourceInputKind": "text-only-no-attached-image",
+  "historicalRecordsModified": false,
+  "formalDerivedAssets": [
+    {
+      "id": "combat__fx_firefield_00",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_firefield\\fx_firefield_00.png",
+      "sha256": "1b6cbd5ca5f55e0e7818a3214415d5c36978f3a3f0b513184258da4e6eaa5eea",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_firefield\\fx_firefield_00.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__fx_firefield_01",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_firefield\\fx_firefield_01.png",
+      "sha256": "acfa11a84ffc8e5842a8495c2a90d680f0d48860fc24e7f2b3b2b0f3adc39a4a",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_firefield\\fx_firefield_01.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__fx_firefield_02",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_firefield\\fx_firefield_02.png",
+      "sha256": "0dc5f2653c409fa12d9e44b3cbed0720380dc30eae04b86bd5dcffff81030a6f",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_firefield\\fx_firefield_02.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__fx_firefield_03",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_firefield\\fx_firefield_03.png",
+      "sha256": "2314c1ca96e6235684b019cda0f9b0aa092f77d21c6b8a9b4c6eb3968b0241e8",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_firefield\\fx_firefield_03.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__fx_firefield_04",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_firefield\\fx_firefield_04.png",
+      "sha256": "7622700343fa42e39be7655d509ca828202a5fedaa063bfea14182c98462a0d0",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_firefield\\fx_firefield_04.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__fx_firefield_05",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_firefield\\fx_firefield_05.png",
+      "sha256": "bc1484d4a79895657fe571634e1273e255b04ffe5a7fdebee397e850446ff100",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_firefield\\fx_firefield_05.png.derived.json"
+      ]
+    }
+  ],
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "route": "builtin",
+    "operation": "image-reference-guided-edit",
+    "requestedConfig": {
+      "model": "gpt-image-2.5-sunburst",
+      "quality": "max"
+    },
+    "actualModel": null,
+    "actualQuality": null,
+    "unverifiedReason": "Builtin exposes no model/quality selector or metadata.",
+    "actualSubmittedToolArguments": {
+      "prompt": "Use case: style-transfer. Production sprite-atlas candidate for Daoist chibi game 一符镇万妖. Image 1 is existing six-frame looping fire-field atlas; preserve the same 3-column by 2-row layout, six distinct frame phases and fixed center/oval footprint. Image 2 is approved hero; use its jade-green/ivory/warm-gold hand-painted material language, do not draw character. Repaint six individual small circular Daoist fire fields, viewed at slight overhead 3/4 top-down angle; each is a flat oval ground ring of ivory and jade cloud curls with warm-gold trim around three clear cinnabar-orange flame tongues. Phases in row-major sequence flicker left / center / right / dip / rise / return, each frame recognizably same area ring. Match original rounded friendly cloud shapes and richly but cleanly brushed surfaces, legible for action gameplay; no realistic smoke photo. Genuine transparent background, including center gaps, all gutters and outside the six effects. Horizontal 3:2 canvas with six equal square cells, each ring/effect fully within its cell and at least 8% clear padding. Restrained semitransparent local glow allowed, never an opaque matte. No grid lines, labels, text, watermarks, creatures, floor image, environment or extra cells.",
+      "referenced_image_paths": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+      ],
+      "transparent_background": true
+    },
+    "startedAtUtc": "2026-11-28T13:40:56.174Z",
+    "completedAtUtc": "2026-11-28T13:42:56.609Z",
+    "generatedOriginal": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-c330-7743-9ae1-6b6e3c9a2501\\exec-13414884-9af1-4921-b92f-8f7d059974ef.png",
+    "originalOutputByteIdentical": true
+  },
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+      "sha256": "b08ad6c9ea2c10e39d459f68bdbd589f4d7a0859a7ae2dd0490c6891fa49c01f",
+      "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "view_image tool image actually opened before corresponding builtin call",
+      "viewRecordedAfterAtUtc": "2026-11-28T13:40:56.174Z",
+      "actuallyAttached": true
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "view_image tool image actually opened before corresponding builtin call",
+      "viewRecordedAfterAtUtc": "2026-11-28T13:40:56.174Z",
+      "actuallyAttached": true
+    }
+  ],
+  "technicalReview": {
+    "nativeSize": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "fullyTransparentPixelPercent": 54.4784,
+    "outerEdgeAlphaMax": 1,
+    "outerEdgePixelsAlphaAbove16": 0,
+    "nativeGrid": [
+      3,
+      2
+    ],
+    "cells": [
+      {
+        "index": 0,
+        "expectedOccupied": true,
+        "rect": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "alpha16BoundsWithinCell": [
+          27,
+          126,
+          501,
+          425
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 68313
+      },
+      {
+        "index": 1,
+        "expectedOccupied": true,
+        "rect": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "alpha16BoundsWithinCell": [
+          21,
+          164,
+          493,
+          426
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 67633
+      },
+      {
+        "index": 2,
+        "expectedOccupied": true,
+        "rect": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "alpha16BoundsWithinCell": [
+          14,
+          112,
+          487,
+          427
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 70849
+      },
+      {
+        "index": 3,
+        "expectedOccupied": true,
+        "rect": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "alpha16BoundsWithinCell": [
+          26,
+          110,
+          501,
+          365
+        ],
+        "edgeAlphaMax": 2,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 64592
+      },
+      {
+        "index": 4,
+        "expectedOccupied": true,
+        "rect": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "alpha16BoundsWithinCell": [
+          21,
+          63,
+          494,
+          367
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 67047
+      },
+      {
+        "index": 5,
+        "expectedOccupied": true,
+        "rect": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "alpha16BoundsWithinCell": [
+          13,
+          70,
+          488,
+          368
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 67356
+      }
+    ],
+    "trueAlpha": true,
+    "cellBoundaryAlphaAbove16": 0,
+    "interpretation": "Numerical evidence only; does not prove pivots, playback or game approval."
+  },
+  "visualReview": {
+    "reviewed": true,
+    "method": "actual image generated tool display, six cells checked",
+    "finding": "Six equal cell rings with distinct flame phases; consistent oval footprint and Daoist jade/ivory curls. Cell gutters, slicing and actual engine loop pending."
+  },
+  "userVisualApproval": false,
+  "formalReplacement": false,
+  "unityImported": false,
+  "pivotRegistered": false,
+  "animationPlaybackVerified": false,
+  "candidateSameBytesAsOld": false,
+  "sameNativeSizeAsOld": true,
+  "changedPixelPercentFromOld": 99.9928
+}

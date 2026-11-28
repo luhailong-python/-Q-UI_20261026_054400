@@ -1,0 +1,103 @@
+{
+  "key": "orig_mob05",
+  "historicalGroup": null,
+  "args": {
+    "prompt": "Use case: identity-preserve. Asset type: one full-body master candidate of the peachwood puppet creature from attached reference 1 for 一符镇万妖, a Daoist chibi hand-painted 2D game. Preserve the friendly mischievous wooden guardian: large rounded peach-colored carved wood head with three upswept leaf-like wooden tufts and gold cloud edge details, pale ivory wood face, brown eyes and round small orange nose, short peachwood armor body with round teal jade shoulder/knee gems, ivory wrap undershirt and short trousers, vermilion rope belt and a single small tassel, chunky segmented wooden hands and feet, carved peachwood cloud baton on viewer-left. Reference image 2 locks existing same-character four-frame walk identity and three-quarter facing-right orientation. Image 3 sets only the game's accepted hand-painted contours and jade/ivory/warm gold palette. Keep original wooden puppet identity and peachwood color; do not turn it into a real monkey, boy, armored human or plastic toy. New neutral ready stance as image 1, full baton tip, hair tuft, fingers and both feet visible. Large head and very short sturdy limbs, clean silhouette, controlled wood grain, warm soft upper-left lighting, polished 2D painted sprite. Square canvas, exactly one complete character centered with at least 8% genuine transparent padding all around. No scenery, ground, shadow puddle, extra weapon, shield, text, frame, duplicate or watermark. This new reference-backed candidate will be compared against the accepted four walk frames; preserve equipment and proportion continuity.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\orig_mob05.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob05\\walk\\orig_mob05_walk_00.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "viewedBeforeCallUtc": "2026-11-28 14:01:48 UTC",
+  "referencePurposes": [
+    "桃木小傀旧母图：桃木头簇、木体、玉饰、云杖和红绳身份",
+    "已采用同角色行走首帧：核对原动画装备及朝向连续性",
+    "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材"
+  ],
+  "schemaVersion": 1,
+  "phase": "generated-candidate-pending-review",
+  "route": "builtin-image_gen",
+  "historicalSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\orig_mob05.png",
+  "historicalSourceSha256": "4a22ea7f76e17bccc3b21ab841ad33179b7c967cec4b48753337986e5a085ed0",
+  "oldHistoricalInputRecordUnmodified": true,
+  "existingFormalDerivatives": [
+    {
+      "id": "orig_mob05_runtime",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\actors\\orig_mob05.png",
+      "sha256": "7dcbd5709f7c73ffbdbab1bd47ad7520166d88963aa81dc239685c80dcc30e71"
+    },
+    {
+      "id": "orig_mob05_portrait",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\portraits\\orig_mob05.png",
+      "sha256": "d41f18418e67ba8948e6cdfa7731730a89cad98b5d98e24cd5950aae41e60c32"
+    },
+    {
+      "id": "orig_mob05_target",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\targets\\orig_mob05.png",
+      "sha256": "8e722752e5ccfb36ea2bb045e0988d419b2e19a5bf4aeca92f806c31e5a1e277"
+    }
+  ],
+  "modelAndQualitySelectorsExposed": false,
+  "actualSubmittedModel": null,
+  "actualSubmittedQuality": null,
+  "actualReturnedModel": null,
+  "actualReturnedQuality": null,
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\orig_mob05.png",
+      "sha256": "4a22ea7f76e17bccc3b21ab841ad33179b7c967cec4b48753337986e5a085ed0",
+      "purpose": "桃木小傀旧母图：桃木头簇、木体、玉饰、云杖和红绳身份",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 14:01:48 UTC"
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob05\\walk\\orig_mob05_walk_00.png",
+      "sha256": "dec97774bf980f4f9a3ec29872dc1b76afbcb177f7ddf57c090eba11db424388",
+      "purpose": "已采用同角色行走首帧：核对原动画装备及朝向连续性",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 14:01:48 UTC"
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 14:01:48 UTC"
+    }
+  ],
+  "formalReplacement": false,
+  "userVisualApproval": false,
+  "animationCompatibilityVerified": false,
+  "generatedAtUtc": "2026-11-28T14:05:19.759258+00:00",
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-9512-7901-8ee3-6d16c658dd07\\exec-7a3f8bd4-336b-466b-a717-96b2a0cbde8e.png",
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05-candidate.png",
+  "sha256": "673fd38d1afdaf798fe559e20863ad2afd1c69048fc1c31a2489964d899b0f7f",
+  "rawCopyByteIdentical": true,
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alphaRange": [
+    0,
+    255
+  ],
+  "visibleBBoxAlpha16": [
+    193,
+    69,
+    976,
+    1182
+  ],
+  "visibleMarginsLTRB": [
+    193,
+    69,
+    278,
+    72
+  ],
+  "trueTransparency": true,
+  "technicalNormalizationDone": false,
+  "engineImported": false,
+  "currentReview": "已实际查看成图：桃木三簇头、浅木脸、云杖、青玉肩膝、白衣和红绳保留，同系Q版身份成立；新站姿/比例稍调整，尚未做根节点注册或与四帧动态换帧验收。"
+}

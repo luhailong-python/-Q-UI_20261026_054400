@@ -1,0 +1,21 @@
+{
+  "prompt": "Use case: identity-preserve. Create a fresh reference-guided candidate of the THREE HERO ROSTER for 一符镇万妖 Daoist chibi game. Image 1 is exact authority for the three established identities, costumes, props, camera and order; image 2 is accepted hero close-up and rendering authority; image 3 is ONLY Daoist chibi large-head/short-limb proportion and traditional robe reference, do not copy its brush, scroll or blue ghosts. Paint exact THREE full body standing characters, each in its own equal cell in a wide 3:2 atlas: LEFT cheerful young brown-haired Daoist boy with jade-medallion gold headband, green/ivory cloud robes, diagonal jade sword held in right hand, small jade gourd at belt; MIDDLE young black-haired female healer with lotus hair pin, two long braids, ivory/jade soft robes, holding small jade medicine gourd with both hands; RIGHT kindly white-haired white-bearded elder thunder cultivator with tall jade crown, jade-orb staff in right hand and small golden lightning-shaped talisman in left, ivory/jade cloud robes. All 2.5-head tall chibi, large expressive eyes, rounded short limbs, fine softly brushed painted finish, jade green/ivory/mellow gold/teal. Retain all identities and right-facing three-quarter pose matching source. Full silhouettes, feet/props/hair/ribbons stay within each cell with generous empty gutters (at least12%cell width), same baseline, same camera and scale. TRUE transparent background, no halos or mist, no floor or scene, no text, labels, cards or grid, no additional figures. Do not copy calligrapher props or add ghosts. Keep candidate separate from already accepted walk animation.",
+  "referenced_image_paths": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\hero_roster_atlas.png",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+    "E:\\work\\image\\Forge_道家卡牌美术_20261029_021828\\references\\art\\character-calligrapher-style.png"
+  ],
+  "transparent_background": true,
+  "sourceGroup": 21,
+  "referencePurposes": [
+    "三英雄身份服装道具、顺序与姿态",
+    "已采用道童脸型和细腻手绘材质",
+    "用户指定道家Q版大头短肢比例和道服，已打开原图并查看完整512px检查预览"
+  ],
+  "referenceInspectionPreviews": [
+    null,
+    null,
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\calligrapher-reference-inspection.jpg"
+  ],
+  "referenceViewedAtUtc": "2026-11-28T14:00:45.725Z"
+}

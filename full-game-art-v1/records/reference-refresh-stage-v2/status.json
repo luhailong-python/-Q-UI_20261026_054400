@@ -1,0 +1,32 @@
+{
+  "recordedAtUtc": "2026-11-28T14:46:01.746802+00:00",
+  "stage": "reference-backed-candidates-and-approved-dagger-runtime",
+  "generatedSourceGroups": 26,
+  "confirmedActualReferenceCallGroups": 26,
+  "newCandidateGroupsAdopted": 0,
+  "approvedDaggerRuntimeOverrideAdopted": true,
+  "frozenBaselineImagesModified": false,
+  "unityReviewChecksPassed": 13,
+  "unityEditorSessionClean": true,
+  "candidateBrowserPassed": true,
+  "realCombatGameplayVerified": false,
+  "physicalInputDevicesVerified": false,
+  "wholeGameFinalAccepted": false,
+  "remaining": [
+    "User visual review of26 candidate groups",
+    "Production slicing/pivots/9-slice and native-scale checks",
+    "Character candidate identity/outline matching against approved walk frames",
+    "Ground seam repair and repeat recheck before adoption",
+    "Real combat/UI workflows and physical device review"
+  ],
+  "dependencies": [
+    {
+      "file": "yifu_zhen_wanyao_complete_art_20261029.zip",
+      "sha256": "0d3508919e88fa2eb56a8dab9be6f02b006df41f5955e3988e5f90d5e0d7d9a4",
+      "purpose": "Existing baseline source art directory; extract this stage into the same yifu_zhen_wanyao_art root."
+    }
+  ],
+  "unityProjectRecovery": "Use the own-project Git LFS branch; this overlay is not a game installer.",
+  "historicalReferenceFactsPreserved": true,
+  "motherLibraryUpdated": false
+}

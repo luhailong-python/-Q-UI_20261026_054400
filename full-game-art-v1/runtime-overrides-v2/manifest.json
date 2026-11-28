@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-11-28T13:49:10.006522+00:00",
+  "scope": "Explicitly approved replacements over frozen242-file baseline; baseline image files, ZIP and historical provenance remain unchanged.",
+  "assets": [
+    {
+      "id": "combat__weapon_dagger",
+      "file": "runtime-overrides-v2/assets/combat/weapons/weapon_dagger.png",
+      "sha256": "827d2692a18187dbe324d637b9e04dcc2d40f2ed2ce51bd385c440b5d9bdb11a",
+      "size": [
+        512,
+        256
+      ],
+      "pivot": [
+        0.203125,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/weapons/weapon_dagger.png",
+      "baselineSha256": "d640cbad3bda0acc871c36275c43d9545a92a0f0ffdb8f9b7be0d55557634711",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\dagger-horizontal-v2-candidate.png",
+      "nativeCandidateSha256": "ac0451ec535852bcf79634668d4ba393761ec0f4d3bd55fc0345f563b50295ea",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\generation-request.json",
+      "nativeGenerationRecordSha256": "2f0157705bef0ed7a4d38408ae65e22380c0237b930c0df4e7c54a273408a4b8",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\weapons\\weapon_dagger.png",
+          "purpose": "Current horizontal world dagger: retain orientation and physical role",
+          "sha256": "d640cbad3bda0acc871c36275c43d9545a92a0f0ffdb8f9b7be0d55557634711",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\generation-request.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_dagger.png",
+          "purpose": "Approved ability_dagger icon: ivory wrap, jade cloud guard and tassel design authority",
+          "sha256": "6198ad1b34fc6ea5f50591b753fb242565508f38d584115ac20224a3908afaca",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\generation-request.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "Approved hero_daotong: Daoist chibi material/edge/palette consistency",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\generation-request.json"
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply: 采用新候选替换旧实体（推荐）",
+      "operation": "Whole-canvas premultiplied-alpha Lanczos uniform downscale1774x887 to512x256; integer placement(0,1); no repaint, masking, or alpha threshold cleanup.",
+      "sourceAnchorXY": [
+        360,
+        440
+      ],
+      "sourceAnchorMeaning": "Manually viewed ivory wrap near grip start, corresponding to prior left-hand attachment point.",
+      "outputAnchorTopLeftXY": [
+        104,
+        128
+      ],
+      "actualTransformedAnchorXY": [
+        103.90078917700113,
+        127.98985343855693
+      ],
+      "transform": {
+        "scale": 0.28861330326944756,
+        "resizedSize": [
+          512,
+          256
+        ],
+        "offsetTopLeft": [
+          0,
+          1
+        ],
+        "croppedNonzeroAlphaPixels": 0,
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          47,
+          57,
+          457,
+          227
+        ]
+      },
+      "runtimeSourceStatus": "adopted-user-approved-runtime-override",
+      "unityImportVerified": true,
+      "realCombatGameplayVerified": false,
+      "unityPlayModeResourceVerified": true,
+      "unityEditorSessionClean": true,
+      "unityReport": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\dagger-override-review.json",
+      "unityReportSha256": "bd997a29d50b0776fee92f2b5d1eccf69e5a43ba6e7b85cae312d9a1568e6d8e",
+      "unityEvidenceLimit": "Real PlayMode import/resource/pivot/art-capture verification; combat and physical devices remain unverified."
+    }
+  ],
+  "wholeGameFinalAccepted": false
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "19-clean-panel",
+  "sourceGroup": 19,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\clean_panel_native.png",
+  "sourceSha256": "d45ccd3e77813621d9e50182f119ec1c9b02f52f78ac6e98926852e56ae19182",
+  "historicalInputFactsPreserved": true,
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Builtin tool exposes no model/quality selector or returned model identity.",
+  "actualSubmittedToolArguments": {
+    "prompt": "Use case: precise-object-edit. Reference-guided clean panel texture repaint for 一符镇万妖 Daoist chibi game. Image 1 is the existing accepted landscape EMPTY PANEL and exact layout authority: a low thin rectangular warm ivory paper surface with jade green inner line, narrow mellow gold edge and four compact ivory/jade cloud-scroll corner ornaments. Image 2 supplies approved Q game UI jade/ivory/gold hierarchy and hand-painted control edge finish ONLY, DO NOT reproduce its text, rows, portraits or interface contents. Image 3 supplies subtle warm paper fibre texture and painted gold/jade edge finish ONLY, do not copy its header badge or portrait orientation. Produce ONE landscape 3:2 clean EMPTY low-contrast warm ivory paper panel with the same thin understated frame and compact four corners as image 1, complete silhouette centered with 7% transparent outside margin. Interior is 85% usable calm blank writing area, faint natural painted paper texture, no stains, stripes, inset divisions, strong veins or symbols. Fine hand-painted Daoist Q game material, soft rounded corners, restrained mellow gold and muted jade, not realistic photo, plastic render or vector. TRUE transparency OUTSIDE the panel; interior OPAQUE ivory paper. No brown glow background, no drop shadow, no checkerboard, no UI demo, NO TEXT, characters, letters, numbers, icons, heading strip or watermark.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\clean_panel_native.png",
+      "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "F:\\work\\image\\designs\\equipment-ui-20261009\\tooltip-paper-source.png"
+    ],
+    "transparent_background": true
+  },
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\clean_panel_native.png",
+      "purpose": "已采用空面板的尺寸布局、细边和四角造型",
+      "sha256": "d45ccd3e77813621d9e50182f119ec1c9b02f52f78ac6e98926852e56ae19182",
+      "actuallyViewed": true,
+      "viewedAtUtc": "2026-11-28T13:53:58.063Z",
+      "viewMethod": "original opened; actual image visually inspected directly or via a faithful full-image reduced inspection preview",
+      "inspectionPreview": null
+    },
+    {
+      "path": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "purpose": "用户指定面板与控件的玉绿/暖金层次与边缘处理",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+      "actuallyViewed": true,
+      "viewedAtUtc": "2026-11-28T13:53:58.063Z",
+      "viewMethod": "original opened; actual image visually inspected directly or via a faithful full-image reduced inspection preview",
+      "inspectionPreview": null
+    },
+    {
+      "path": "F:\\work\\image\\designs\\equipment-ui-20261009\\tooltip-paper-source.png",
+      "purpose": "用户指定提示框的暖纸纤维材质，不引入标题章",
+      "sha256": "745cad83be9a594a6cb939dabaea7c56aa67e52642e2fb77b3774c7b0f84d644",
+      "actuallyViewed": true,
+      "viewedAtUtc": "2026-11-28T13:53:58.063Z",
+      "viewMethod": "original opened; actual image visually inspected directly or via a faithful full-image reduced inspection preview",
+      "inspectionPreview": null
+    }
+  ],
+  "actualCallCompleted": true,
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-1d1a-7e70-a40d-92378e616268\\exec-486f1d95-b475-47b5-9d7c-a02318ac3ac4.png",
+  "toolResultRecordedAtUtc": "2026-11-28T14:32:28.221921+00:00",
+  "nativeFileMtimeObservedUtc": "2026-11-28T13:55:53.973381+00:00",
+  "timeEvidence": "Native file mtime observed; not claimed as exact remote generation time.",
+  "output": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\19-clean-panel.png",
+    "width": 1536,
+    "height": 1024,
+    "mode": "RGBA",
+    "sha256": "60fb1107cb7888a7174eda84f5310743a6ddec97cc269c1f7b470a0ffe401d84",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "alphaZeroFraction": 0.36306126912434894,
+    "outerBorderAlphaMax": 1,
+    "byteIdenticalToToolSavedNative": true
+  },
+  "formalReplacement": false,
+  "userVisualApproval": false,
+  "visualReview": {
+    "viewed": true,
+    "method": "Tool result and actual local light/dark alpha composite contact sheet",
+    "note": "暖纸空面板与四角、细边保持，深底合成外部透明正常；九宫格与伸缩未验。",
+    "style": "Daoist chibi jade/ivory/mellow gold hand-painted",
+    "normalizationCompleted": false,
+    "animationCompatibilityVerified": false,
+    "unityVerified": false
+  },
+  "candidateStatus": "pending-user-visual-review-and-production-normalization"
+}

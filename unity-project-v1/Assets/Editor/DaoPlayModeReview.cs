@@ -15,7 +15,7 @@ namespace YifuArt.Editor
     public static class DaoPlayModeReview
     {
         private const string Active = "DaoReview.Active";
-        private static double started, since;
+        private static double started, since, queuedAt;
         private static int stage;
         private static ArtIntegrationPreview preview;
         private static readonly List<string> checks = new List<string>();
@@ -32,6 +32,16 @@ namespace YifuArt.Editor
         {
             if (!File.Exists("Assets/Scenes/ArtIntegration.unity")) DaoProjectBuilder.BuildAndValidate();
             EditorSceneManager.OpenScene("Assets/Scenes/ArtIntegration.unity", OpenSceneMode.Single);
+            // A fresh Editor's delayed Search initialization must finish before
+            // entering Play. Its first-use index setup is skipped while playing.
+            queuedAt = EditorApplication.timeSinceStartup;
+            EditorApplication.update -= EnterWhenReady;
+            EditorApplication.update += EnterWhenReady;
+        }
+        private static void EnterWhenReady()
+        {
+            if (EditorApplication.isCompiling || EditorApplication.isUpdating || EditorApplication.timeSinceStartup - queuedAt < 1) return;
+            EditorApplication.update -= EnterWhenReady;
             SessionState.SetBool(Active, true);
             EditorApplication.isPlaying = true;
         }

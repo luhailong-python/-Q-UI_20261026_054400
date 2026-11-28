@@ -9,15 +9,20 @@ def write(p,v):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dump
 def main():
     source=json.loads((ART/'records/complete-art-manifest.json').read_text(encoding='utf-8'))
     frames=json.loads((ART/'records/walk-exports.json').read_text(encoding='utf-8'))
+    override_path=ART/'runtime-overrides-v2/manifest.json'
+    overrides={a['id']:a for a in json.loads(override_path.read_text(encoding='utf-8'))['assets']} if override_path.exists() else {}
     rows=[];proof=[];ids={};textures={'env_battle_ground_01','env_repeat_noise'}
     for a in source['assets']:
-        original=ART/a['file'];key=a['id'];dest=R/'Assets/Resources/DaoArt'/f'{key}.png';dest.parent.mkdir(parents=True,exist_ok=True)
-        if sha(original)!=a['sha256']:raise ValueError('Source changed '+str(original))
-        if not dest.exists() or sha(dest)!=a['sha256']:shutil.copyfile(original,dest)
-        if sha(dest)!=a['sha256']:raise ValueError('Copy mismatch')
-        row={'id':key,'resource':'DaoArt/'+key,'kind':a.get('kind','branding'),'sourceSha256':a['sha256'],'width':a['size'][0],'height':a['size'][1],'pivot':a.get('pivot') or [.5,.5],'border':a.get('borderLeftBottomRightTop') or [0,0,0,0],'textureOnly':key in textures}
+        baseline=ART/a['file'];key=a['id'];dest=R/'Assets/Resources/DaoArt'/f'{key}.png';dest.parent.mkdir(parents=True,exist_ok=True)
+        if sha(baseline)!=a['sha256']:raise ValueError('Frozen baseline changed '+str(baseline))
+        selected=overrides.get(key,a);original=ART/selected['file']
+        if key in overrides and (not selected.get('userAdoptionApproved') or selected['baselineSha256']!=a['sha256']):raise ValueError('Unapproved/mismatched override '+key)
+        if sha(original)!=selected['sha256']:raise ValueError('Source changed '+str(original))
+        if not dest.exists() or sha(dest)!=selected['sha256']:shutil.copyfile(original,dest)
+        if sha(dest)!=selected['sha256']:raise ValueError('Copy mismatch')
+        row={'id':key,'resource':'DaoArt/'+key,'kind':a.get('kind','branding'),'sourceSha256':selected['sha256'],'width':selected['size'][0],'height':selected['size'][1],'pivot':selected.get('pivot') or [.5,.5],'border':selected.get('borderLeftBottomRightTop') or [0,0,0,0],'textureOnly':key in textures,'baselineSha256':a['sha256'],'runtimeOverride':key in overrides,'sourceFile':selected['file']}
         rows.append(row);ids[key]=row
-        proof.append({'id':key,'source':str(original),'file':dest.relative_to(R).as_posix(),'sha256':sha(dest),'bytes':dest.stat().st_size})
+        proof.append({'id':key,'source':str(original),'file':dest.relative_to(R).as_posix(),'sha256':sha(dest),'bytes':dest.stat().st_size,'baselineSha256':a['sha256'],'runtimeOverride':key in overrides})
     actors=[]
     for clip in frames['clips']:
         actor=clip['actor']
@@ -30,7 +35,7 @@ def main():
         names=[actor+f'_walk_{i:02d}' for i in range(4)]
         if any(k not in ids for k in names):raise ValueError('Missing frames '+actor)
         actors.append({'id':actor,'name':clip['name'],'staticArt':static,'frames':names,'seconds':[f['durationMs']/1000 for f in clip['frames']],'displayHeight':1.8 if actor.startswith('orig_boss') else 1.35 if actor.startswith('hero') else 1.05,'staticVisibleHeightPx':height,'floating':clip['animationKind']=='hover-walk'})
-    write(R/'Assets/Resources/DaoArtCatalog.json',{'gameName':'一符镇万妖','assets':rows,'actors':actors})
+    write(R/'Assets/Resources/DaoArtCatalog.json',{'gameName':'一符镇万妖','assets':rows,'actors':actors,'runtimeOverrideManifest':str(override_path) if overrides else None})
     fonts=json.loads((ART/'records/font-sources.json').read_text(encoding='utf-8'))
     for f in fonts['fontFiles']:
         dest=R/'Assets/Resources/DaoFonts'/Path(f['fontFile']).name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ART/f['fontFile'],dest)
@@ -68,6 +73,6 @@ PlayerSettings:
         elif p.suffix=='.cs':content+='MonoImporter:\n  externalObjects: {}\n  serializedVersion: 2\n  defaultReferences: []\n  executionOrder: 0\n  icon: {instanceID: 0}\n  userData:\n  assetBundleName:\n  assetBundleVariant:\n'
         meta.write_text(content,encoding='utf-8')
     editor=Path(os.environ.get('UNITY_EDITOR_PATH','E:/u3d/6000.6.0f1/Editor/Unity.exe'))
-    write(R/'IntegrationReports/disk-preparation.json',{'completedAtUtc':datetime.now(timezone.utc).isoformat(),'diskPreparationPassed':True,'sourcePNGCount':len(rows),'actorCount':len(actors),'walkFrameCount':sum(len(a['frames']) for a in actors),'fontCount':len(fonts['fontFiles']),'allCopiesByteIdentical':True,'unityEditorDetected':editor.is_file(),'editorExecutableProbe':str(editor),'unityCompilationVerified':False,'unityImportVerified':False,'runtimePlaybackVerified':False,'scopeNote':'Disk preparation only; actual Editor/PlayMode evidence is recorded separately.','expectedGeneratedAfterUnityRun':{'actorPrefabs':11,'animationClips':22,'animatorControllers':11,'reviewScenes':1},'copies':proof})
+    write(R/'IntegrationReports/disk-preparation.json',{'completedAtUtc':datetime.now(timezone.utc).isoformat(),'diskPreparationPassed':True,'sourcePNGCount':len(rows),'actorCount':len(actors),'walkFrameCount':sum(len(a['frames']) for a in actors),'fontCount':len(fonts['fontFiles']),'allCopiesByteIdenticalToSelectedSource':True,'allCopiesByteIdenticalToFrozenBaseline':not overrides,'approvedRuntimeOverrideCount':len(overrides),'unityEditorDetected':editor.is_file(),'editorExecutableProbe':str(editor),'unityCompilationVerified':False,'unityImportVerified':False,'runtimePlaybackVerified':False,'scopeNote':'Disk preparation only; actual Editor/PlayMode evidence is recorded separately. Approved runtime overrides are explicit, frozen baseline remains intact.','expectedGeneratedAfterUnityRun':{'actorPrefabs':11,'animationClips':22,'animatorControllers':11,'reviewScenes':1},'copies':proof})
     print(json.dumps({'copiedPNGs':len(rows),'actorContracts':len(actors),'fontFiles':len(fonts['fontFiles']),'UnityActualValidation':'See separate real Editor and PlayMode reports'},ensure_ascii=False))
 if __name__=='__main__':main()

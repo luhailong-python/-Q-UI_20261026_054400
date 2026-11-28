@@ -1,0 +1,14 @@
+{
+  "prompt": "Use case: precise-object-edit. Production reference refresh candidate for the Daoist chibi game 一符镇万妖. Image 1 is the approved six-object ability atlas and is the identity/layout authority. Image 2 is the approved hero and is the painted material/palette authority only. Repaint this six-object atlas as fresh high-definition hand-painted Daoist Q-style art, retaining EXACT six objects and 3-column x 2-row reading order: top left ivory-and-jade fire flask with cinnabar flame; top middle round jade cloud-pattern grenade with lit red fuse; top right jade/ivory lotus holding a cinnabar fiery orb; bottom left short round wooden-and-jade gold-bound mace; bottom middle ivory wrapped dagger with jade cloud guard, ivory blade and small tassel; bottom right jade and ivory three-bladed shuriken with round jade center. Preserve rounded compact toy-like silhouette, jade green/ivory/mellow gold/cinnabar highlights and the delicate painted brush texture of references. No new objects or characters. Each object fully fits within 74% of its equal cell with wide transparent separation. Output landscape 3:2 atlas, genuinely transparent RGBA background, no sheet-wide haze, no brown background, no checkerboard, no text, no labels, no border. Keep effects isolated to their own cell. Original new referenced candidate; do not merge the hero into the art.",
+  "referenced_image_paths": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+  ],
+  "transparent_background": true,
+  "sourceGroup": 1,
+  "referencePurposes": [
+    "原六物件身份、顺序与构图",
+    "已采用道童的玉绿/象牙/暖金材质与手绘笔触"
+  ],
+  "referenceViewedAtUtc": "2026-11-28T13:38:32.020Z"
+}

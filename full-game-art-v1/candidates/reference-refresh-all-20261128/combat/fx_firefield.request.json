@@ -1,0 +1,18 @@
+{
+  "id": "fx_firefield",
+  "group": 5,
+  "refs": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+  ],
+  "args": {
+    "prompt": "Use case: style-transfer. Production sprite-atlas candidate for Daoist chibi game 一符镇万妖. Image 1 is existing six-frame looping fire-field atlas; preserve the same 3-column by 2-row layout, six distinct frame phases and fixed center/oval footprint. Image 2 is approved hero; use its jade-green/ivory/warm-gold hand-painted material language, do not draw character. Repaint six individual small circular Daoist fire fields, viewed at slight overhead 3/4 top-down angle; each is a flat oval ground ring of ivory and jade cloud curls with warm-gold trim around three clear cinnabar-orange flame tongues. Phases in row-major sequence flicker left / center / right / dip / rise / return, each frame recognizably same area ring. Match original rounded friendly cloud shapes and richly but cleanly brushed surfaces, legible for action gameplay; no realistic smoke photo. Genuine transparent background, including center gaps, all gutters and outside the six effects. Horizontal 3:2 canvas with six equal square cells, each ring/effect fully within its cell and at least 8% clear padding. Restrained semitransparent local glow allowed, never an opaque matte. No grid lines, labels, text, watermarks, creatures, floor image, environment or extra cells.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "startedAtUtc": "2026-11-28T13:40:56.174Z",
+  "viewedAtUtc": "2026-11-28T13:40:56.174Z"
+}

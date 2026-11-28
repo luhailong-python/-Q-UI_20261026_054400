@@ -25,6 +25,10 @@
 | native-size-below-prompt-target | [1254,1254] | requested [2048,2048] | assets/native/env_battle_ground_01.png | 保留原生1254²，不放大或宣称2048原生细节 |
 | opposite-edge-not-identical | leftRightMeanAbsRGB 11.144869804382324; topBottomMeanAbsRGB 11.169590950012207 | 0 | assets/native/env_battle_ground_01.png | 实际平铺及移动审片通过；不称数学逐像素无缝 |
 
-Unity接入已在6000.6.0f1真实编译/导入并生成Prefab、动画与场景。13项PlayMode审片功能检查有实际证据，横竖Camera RenderTexture截图已保存；编辑器Search索引异常导致整体验证仍未通过，真实战斗与设备表现仍待验。技术导入、审片功能、整款终版验收分开记录，最新详情见 `REVIEW_STAGE_20261128.md`。
+Unity接入已在6000.6.0f1真实编译/导入并生成Prefab、动画与场景。13项PlayMode审片功能检查有实际证据，横竖Camera RenderTexture截图已保存；此前Search首次索引竞态已在审片启动时序中修正，完整13项及匕首专项当前均通过且编辑器错误数组为空；真实战斗与设备表现仍待验。技术导入、审片功能、整款终版验收分开记录，最新详情见 `REVIEW_STAGE_20261128.md`。
 
 美术已经Git提交并Push至 `codex/deliver-yifu-zhen-wanyao-lfs`，后续工作在 `codex/unity-art-integration-v1`。旧“未提交”字段保留在原验收JSON及冻结ZIP中，表示当时的历史状态；当前以本说明和已发布分支为准。
+
+## 第二阶段当前状态
+
+用户要求原22组全部实际附参考制作新候选，另4组追溯补齐，共26组；匕首独立获批并接入运行覆盖层。新26组保持待目验/切片/动作兼容验收状态。整库实际参考事实与当前边界见 [第二阶段说明](REFERENCE_REFRESH_STAGE_V2_20261128.md)，不因候选齐全而标整款终版。

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "reviewedAtUtc": "2026-11-28T13:58:29.307411+00:00",
+  "reviewMethod": "Actually opened the two light-background QA contacts with original/candidate columns after independent PNG measurements.",
+  "reviewedGroups": [
+    4,
+    5,
+    6,
+    7,
+    11,
+    12,
+    13
+  ],
+  "all26VisuallyAccepted": false,
+  "formalReplacement": false,
+  "findings": [
+    {
+      "groups": [
+        11,
+        12,
+        13
+      ],
+      "finding": "保持石尊锤盾与三玉金环、铜铃卫铃体与盾锤、青符灵折纸与朱砂脸纹身份。三组均为短体大头、玉绿象牙暖金的道家Q版；未见明确风格偏离。新轮廓更圆整、石尊脚部站姿及铜铃卫高光有变化，不能凭静态比较宣告兼容旧四帧动作。"
+    },
+    {
+      "groups": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "finding": "爆炸/火场的圆云与朱砂火焰、五粒子、9个经验钱币与布袋轮廓延续旧身份。颜色仍属道家Q版；未见明显写实或异材质漂移。新图边缘更清晰，掉落玉绿略浅；正式切片/居中/时间连续性与游戏小尺寸色辨尚待验。"
+    }
+  ],
+  "contacts": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-characters-comparison.jpg",
+      "sha256": "3f778570e2d2385b814e63571ef5e03f337c156d161fce4f8a8f18e95fde95ad",
+      "purpose": "Deterministic QA comparison contact; never used as AI image-generation input.",
+      "includedOriginals": [
+        {
+          "group": 11,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss01\\orig_boss01_master_E.png",
+          "sha256": "c50d48f1fcc80eb01b6b7ce0334141dccbbe013c988be5be6b96fab63fdd5ce1"
+        },
+        {
+          "group": 11,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss01-candidate.png",
+          "sha256": "f890f5c7268e251c2a7433eac47b8b8f2069273c51107f6bee63acb304fb6b8f"
+        },
+        {
+          "group": 12,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss_minor\\orig_boss_minor_master_E.png",
+          "sha256": "8f07673716f4d36e367fa4beb05a3eab2e96fbc91eafb27e1aed825f9d42980c"
+        },
+        {
+          "group": 12,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor-candidate.png",
+          "sha256": "ef35f77dc96ef8d3be4fd9b5d2aa0e566fa718146cda1789d81aa638034a2ab1"
+        },
+        {
+          "group": 13,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob01\\orig_mob01_master_E.png",
+          "sha256": "c8ab25c8440bb50277a48aa188d580a858ce83de65f2ceaba77ca46443642945"
+        },
+        {
+          "group": 13,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob01-candidate.png",
+          "sha256": "445d662690bfc785e74ae52613c1bd7113bdf7960779835f55ef9e1b2551eea9"
+        }
+      ]
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\qa-combat-comparison.jpg",
+      "sha256": "c0ca64745917ba810c47e6e41e531b0e51ea747212a3009962482ce4e0bdf89e",
+      "purpose": "Deterministic QA comparison contact; never used as AI image-generation input.",
+      "includedOriginals": [
+        {
+          "group": 4,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+          "sha256": "356a3b324ea126f4b4581a2bba08009ae04170ead1a397addee66db690e593b3"
+        },
+        {
+          "group": 4,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion-candidate.png",
+          "sha256": "ca374b2ef45f3230a1fb06ea968def95c6663a9f5b07b3dc61904d9370efbe1a"
+        },
+        {
+          "group": 5,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+          "sha256": "b08ad6c9ea2c10e39d459f68bdbd589f4d7a0859a7ae2dd0490c6891fa49c01f"
+        },
+        {
+          "group": 5,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield-candidate.png",
+          "sha256": "e4bf43f80d4232261f58852e3779ca224cd4ded70cacff2b9dc5cdfc9128309d"
+        },
+        {
+          "group": 6,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\particles.png",
+          "sha256": "a98972a2255b6874be0b98c9922ac22ae68e9191badc9e773c26f0f98b9cae1e"
+        },
+        {
+          "group": 6,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-candidate.png",
+          "sha256": "0c1e7c22d3c17b9d9da43833463ab86c451bf572fb868b8d8301a14f4dc380ec"
+        },
+        {
+          "group": 7,
+          "role": "oldSource",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+          "sha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0"
+        },
+        {
+          "group": 7,
+          "role": "candidate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups-candidate.png",
+          "sha256": "6af3368b420556e8cffe957011d780109b5d27d0a3b6ce349dee735ba5067d8f"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "fx_gravity_well",
+  "name": "地面引力井",
+  "purpose": "static_effect",
+  "file": "assets/effects/fx_gravity_well.png",
+  "sha256": "96a3c08991e1e2edf65064cbd00f477de73a7f5fab09efd793117ffba95dcc58",
+  "size": [
+    512,
+    512
+  ],
+  "mode": "RGBA",
+  "alphaRange": [
+    0,
+    254
+  ],
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "borderLeftBottomRightTop": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "sourceAtlas": "assets/native/utility_effects.png",
+  "sourceSha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e",
+  "sourceGenerationRecord": "assets/native/utility_effects.png.generation.json",
+  "sourceRectTopLeftXYWH": [
+    0,
+    0,
+    724,
+    825
+  ],
+  "sourceMeasurements": {
+    "size": [
+      724,
+      825
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "visibleBBoxAlpha16": [
+      72,
+      146,
+      646,
+      676
+    ],
+    "visibleMarginsLTRB": [
+      72,
+      146,
+      78,
+      149
+    ],
+    "edgeMaxAlphaLTRB": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "alphaExactly1Pixels": 16652
+  },
+  "transform": {
+    "requestedUniformScale": 0.7804878048780488,
+    "actualRasterScaleXY": [
+      0.7803867403314917,
+      0.7806060606060606
+    ],
+    "resizedWholeOwnershipCanvas": [
+      565,
+      644
+    ],
+    "offsetTopLeft": [
+      -24,
+      -64
+    ],
+    "sourceAnchorXY": [
+      359.0,
+      411.0
+    ],
+    "outputAnchorTopLeftXY": [
+      256,
+      256
+    ],
+    "sourceSubjectBBoxAlpha16": [
+      72,
+      146,
+      646,
+      676
+    ],
+    "anchorDefinition": "Static visible-subject center",
+    "pivotBottomLeft": [
+      0.5,
+      0.5
+    ],
+    "resampling": "Premultiplied-alpha Pillow RGBa Lanczos, then unpremultiply; never upscale",
+    "wholeSourceOrOwnershipCanvasPlaced": true,
+    "perFrameBBoxScaling": false,
+    "sourcePixelsDeletedToCleanEdges": false,
+    "outsideOutput": {
+      "nonzeroAlphaPixels": 474,
+      "visibleAlpha16Pixels": 0,
+      "maxAlpha": 1
+    }
+  },
+  "measurements": {
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "visibleBBoxAlpha16": [
+      32,
+      50,
+      480,
+      463
+    ],
+    "visibleMarginsLTRB": [
+      32,
+      50,
+      32,
+      49
+    ],
+    "edgeMaxAlphaLTRB": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "alphaExactly1Pixels": 9764
+  },
+  "operation": "Technical ownership crop/one uniform downscale/transparent placement of existing same-project original art; no AI edit or newly drawn details",
+  "newAIGeneration": false,
+  "nativeDetailIncreased": false,
+  "staticOnly": true,
+  "animationClaimed": false,
+  "sourceArtFromFDrive": false,
+  "unityVerified": false,
+  "exportedAtUtc": "2026-10-28T08:16:28.250400+00:00"
+}

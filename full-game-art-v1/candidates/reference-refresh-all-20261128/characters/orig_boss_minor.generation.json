@@ -1,0 +1,115 @@
+{
+  "key": "orig_boss_minor",
+  "historicalGroup": 12,
+  "args": {
+    "prompt": "Use case: identity-preserve. Create one fresh full-body master candidate of this bell guardian for the Daoist chibi 2D game 一符镇万妖 using all three attached images. Reference 1 is the approved original design: squat antique warm-brass bell body with large stern brown eyes, gold cloud scroll ornaments, large round ring on top, pale jade cloud shoulder armor, short jade gauntlets and boots, ivory sash with cloud-knot buckle, small brass bell mace on viewer-left and round jade shield on viewer-right. Reference 2 is the accepted same-character walk frame; keep equipment placement, proportions and three-quarter facing right consistent with it. Reference 3 provides only the accepted game's hand-painted linework and jade/ivory/warm gold palette. Preserve the living bell creature rather than making a human or robot. Repaint a complete neutral ready stance as reference 1, expressive large eyes, very short limbs, readable cloud motif, restrained aged-metal texture, soft top-left light and crisp dark edge. Polished hand-painted 2D Q-version sprite, no photoreal or 3D toy style. Square canvas, full ring, mace, shield and boots fully visible, centered with 8% clear transparent padding. Exactly one creature, genuine transparent background, no ground plane, cast shadow puddle, scenery, added objects, lettering, border or watermark. Closely retain identity for review against the existing four-frame walk loop.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss_minor\\orig_boss_minor_master_E.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_boss_minor\\walk\\orig_boss_minor_walk_00.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "viewedBeforeCallUtc": "2026-11-28 13:44:39 UTC",
+  "referencePurposes": [
+    "铜铃卫旧母图：铃体、云纹、白腰带、锤盾与短肢身份",
+    "已采用同角色行走首帧：对照原动画装备及朝向连续性",
+    "本项目道童：道家Q版手绘边缘与玉绿/象牙/暖金色材"
+  ],
+  "schemaVersion": 1,
+  "phase": "generated-candidate-pending-review",
+  "route": "builtin-image_gen",
+  "historicalSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss_minor\\orig_boss_minor_master_E.png",
+  "historicalSourceSha256": "8f07673716f4d36e367fa4beb05a3eab2e96fbc91eafb27e1aed825f9d42980c",
+  "oldHistoricalInputRecordUnmodified": true,
+  "existingFormalDerivatives": [
+    {
+      "id": "original-base__orig_boss_minor_runtime_E",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\runtime\\orig_boss_minor_runtime_E.png",
+      "sha256": "f718cc687a20f74808e121af3178d330a67466b357854b024e6bc23986de8e09",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\runtime\\orig_boss_minor_runtime_E.png.derived.json"
+      ]
+    },
+    {
+      "id": "original-base__orig_boss_minor_portrait",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\portraits\\orig_boss_minor_portrait.png",
+      "sha256": "949c0d0bebba0c40b9e5a733ee541190b009b75742cc1305fee0aae5a7a66e82",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\portraits\\orig_boss_minor_portrait.png.derived.json"
+      ]
+    },
+    {
+      "id": "original-base__orig_boss_minor_target",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\targets\\orig_boss_minor_target.png",
+      "sha256": "ff8da2cf2abfca91e0fdb51a7df935cce1e8c5cc6c42a9de8613ec0595a6b53f",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\targets\\orig_boss_minor_target.png.derived.json"
+      ]
+    }
+  ],
+  "modelAndQualitySelectorsExposed": false,
+  "actualSubmittedModel": null,
+  "actualSubmittedQuality": null,
+  "actualReturnedModel": null,
+  "actualReturnedQuality": null,
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss_minor\\orig_boss_minor_master_E.png",
+      "sha256": "8f07673716f4d36e367fa4beb05a3eab2e96fbc91eafb27e1aed825f9d42980c",
+      "purpose": "铜铃卫旧母图：铃体、云纹、白腰带、锤盾与短肢身份",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 13:44:39 UTC"
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_boss_minor\\walk\\orig_boss_minor_walk_00.png",
+      "sha256": "2fdf695ed330076952876abd143c10526be18ccf31b23bc3feb2280ddfa37cbd",
+      "purpose": "已采用同角色行走首帧：对照原动画装备及朝向连续性",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 13:44:39 UTC"
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "purpose": "本项目道童：道家Q版手绘边缘与玉绿/象牙/暖金色材",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 13:44:39 UTC"
+    }
+  ],
+  "formalReplacement": false,
+  "userVisualApproval": false,
+  "animationCompatibilityVerified": false,
+  "generatedAtUtc": "2026-11-28T13:51:42.211424+00:00",
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-9512-7901-8ee3-6d16c658dd07\\exec-912887f4-28a8-4208-b996-c50e125a305e.png",
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor-candidate.png",
+  "sha256": "ef35f77dc96ef8d3be4fd9b5d2aa0e566fa718146cda1789d81aa638034a2ab1",
+  "rawCopyByteIdentical": true,
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alphaRange": [
+    0,
+    255
+  ],
+  "visibleBBoxAlpha16": [
+    107,
+    79,
+    1199,
+    1155
+  ],
+  "visibleMarginsLTRB": [
+    107,
+    79,
+    55,
+    99
+  ],
+  "trueTransparency": true,
+  "technicalNormalizationDone": false,
+  "engineImported": false,
+  "currentReview": "已实际查看成图：铜铃短身、圆环、玉云肩甲、白腰带和锤盾均保留，朝向与旧行走首帧一致。细节位置和腿部站姿有新绘差异，需用户目验及四帧换帧连续性复核后才可采用。"
+}

@@ -1,0 +1,12 @@
+{
+  "horizontalEdgeMeanAbsoluteDifference": 10.09197235513025,
+  "verticalEdgeMeanAbsoluteDifference": 11.272195640616694,
+  "interiorAdjacentHorizontalMeanAbsoluteDifference": 5.775338973810012,
+  "interiorAdjacentVerticalMeanAbsoluteDifference": 7.332207274577166,
+  "oppositeEdgesPixelIdentical": false,
+  "strictSeamlessAccepted": false,
+  "visualRepeatReviewPending": false,
+  "comment": "Prompt asks seamless; generation alone does not prove it. Compare 3x3 preview and inspect edge continuity before adoption.",
+  "visualRepeatReviewed": true,
+  "visualFinding": "Fine repeating grid can be detected on3x3; current candidate is not accepted as strictly seamless. Requires seam repair and another repeat review before production adoption."
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "scope": "Files intentionally owned/updated by dagger_integration_and_coverage subtask. Existing Unity-generated import metadata may also differ after actual Editor runs and must be reviewed by root.",
+  "unityFiles": [
+    "Assets/Editor/DaoDaggerOverrideReview.cs",
+    "Assets/Editor/DaoDaggerOverrideReview.cs.meta",
+    "Assets/Editor/DaoPlayModeReview.cs",
+    "Assets/Resources/DaoArtCatalog.json",
+    "Assets/Resources/DaoArt/combat__weapon_dagger.png",
+    "Tools/prepare_project.py",
+    "Tools/validate_disk_project.py",
+    "README.md",
+    "IntegrationReports/disk-preparation.json",
+    "IntegrationReports/disk-validation.json",
+    "IntegrationReports/csharp-syntax.json",
+    "IntegrationReports/meta-validation.json",
+    "IntegrationReports/playmode-review.json",
+    "IntegrationReports/playmode-review-batch-repro.json",
+    "IntegrationReports/playmode-review-normal-repro.json",
+    "IntegrationReports/dagger-override-review.json",
+    "IntegrationReports/dagger-override-first-attempt.json",
+    "IntegrationReports/search-startup-race-review.json",
+    "IntegrationReports/captures/dagger-approved-runtime.png"
+  ],
+  "artFiles": [
+    "source/adopt_approved_dagger.py",
+    "source/build_reference_coverage.py",
+    "runtime-overrides-v2/manifest.json",
+    "runtime-overrides-v2/README.md",
+    "runtime-overrides-v2/assets/combat/weapons/weapon_dagger.png",
+    "records/reference-coverage-20261128.json",
+    "records/reference-coverage-20261128.csv",
+    "records/reference-coverage-20261128.md"
+  ],
+  "ignoredLocalLogs": [
+    "IntegrationReports/unity-dagger-override.log",
+    "IntegrationReports/unity-normal-editor-review.log",
+    "IntegrationReports/unity-playmode-review.log"
+  ],
+  "gitModifiedBySubtask": false,
+  "allModifiedPathsUnderOwnProject": true,
+  "unityProcessesLeftRunning": false,
+  "freshBaseline242HashCheckPassed": true
+}

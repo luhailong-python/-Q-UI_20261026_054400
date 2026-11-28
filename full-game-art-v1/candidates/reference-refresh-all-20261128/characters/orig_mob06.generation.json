@@ -1,0 +1,103 @@
+{
+  "key": "orig_mob06",
+  "historicalGroup": null,
+  "args": {
+    "prompt": "Use case: identity-preserve. Repaint one new full-body master candidate of the dark-furred mountain guardian creature in attached reference image 1, for 一符镇万妖, the Daoist chibi hand-painted 2D game. Lock the exact identity: huge round dark slate-fur head, ivory furry face with cloud brow patch, central ivory hair tuft, two short curved dark jade horns, round ears, amber eyes, two tiny lower tusks and stern cute mouth, very short stout furry limbs, dark jade cloud armor with warm gold edging, ivory wrap collar and sash, three jade belt beads, jade/gold shoulder plates and cuffs, gray stone club in viewer-left hand, bare chunky paws with small ivory claws. Reference 2 is the accepted same-character walk frame and locks three-quarter facing right, equipment placement and relative proportions. Reference 3 supplies only clean hand-painted contour and accepted jade/ivory/warm gold material harmony. Preserve the original creature rather than human, panda, realistic animal, robot or 3D toy. New neutral ready stance as image 1; entire club tip, both horns, hair tuft, fingers and both feet clearly visible. Polished 2D painted sprite, soft upper-left shading, controlled fur texture and strong readable chibi silhouette. Square canvas, exactly one complete creature centered with 8% truly transparent padding all around. No environment, ground, cast shadow puddle, labels, text, frame, extra weapon, duplicate or watermark. This is a new reference-backed candidate for comparison to the existing four-frame walk loop, so preserve identity closely.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\orig_mob06.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob06\\walk\\orig_mob06_walk_00.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "viewedBeforeCallUtc": "2026-11-28 14:35:12 UTC",
+  "referencePurposes": [
+    "玄甲山魈旧母图：双角、灰毛白脸、双小牙、石棍和玉甲身份",
+    "已采用同角色行走首帧：核对原动画装备及朝向连续性",
+    "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材"
+  ],
+  "schemaVersion": 1,
+  "phase": "generated-candidate-pending-review",
+  "route": "builtin-image_gen",
+  "historicalSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\orig_mob06.png",
+  "historicalSourceSha256": "eb60f1756d059d9def29ceee4d4b9ddad7d34f146c28888f1b9e2c02e97e05b2",
+  "oldHistoricalInputRecordUnmodified": true,
+  "existingFormalDerivatives": [
+    {
+      "id": "orig_mob06_runtime",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\actors\\orig_mob06.png",
+      "sha256": "042b1eb1ea478e4163355b2b30aa003c639883cb9a8df0c2b5851c97b35194c6"
+    },
+    {
+      "id": "orig_mob06_portrait",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\portraits\\orig_mob06.png",
+      "sha256": "c6a39623052f64527babf0350ff4e8103983a563c2a0034337bbd04f175e9163"
+    },
+    {
+      "id": "orig_mob06_target",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\targets\\orig_mob06.png",
+      "sha256": "261ede6ddab93f27fb77e31a151f6c4901ce31dbb34ed98d8681eede09ded71b"
+    }
+  ],
+  "modelAndQualitySelectorsExposed": false,
+  "actualSubmittedModel": null,
+  "actualSubmittedQuality": null,
+  "actualReturnedModel": null,
+  "actualReturnedQuality": null,
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\orig_mob06.png",
+      "sha256": "eb60f1756d059d9def29ceee4d4b9ddad7d34f146c28888f1b9e2c02e97e05b2",
+      "purpose": "玄甲山魈旧母图：双角、灰毛白脸、双小牙、石棍和玉甲身份",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 14:35:12 UTC"
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob06\\walk\\orig_mob06_walk_00.png",
+      "sha256": "9bf3192b6c33a696255d69b4d34d97a58a2a92e8ab1d46bf905982a1ef75c31e",
+      "purpose": "已采用同角色行走首帧：核对原动画装备及朝向连续性",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 14:35:12 UTC"
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 14:35:12 UTC"
+    }
+  ],
+  "formalReplacement": false,
+  "userVisualApproval": false,
+  "animationCompatibilityVerified": false,
+  "generatedAtUtc": "2026-11-28T14:37:17.734528+00:00",
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-9512-7901-8ee3-6d16c658dd07\\exec-439afdc0-7cc5-4958-a65d-c214eac30435.png",
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob06-candidate.png",
+  "sha256": "1bd05a11eadde852e411fe55a83681a54e502cfe643f88187ce7610b203f4df1",
+  "rawCopyByteIdentical": true,
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alphaRange": [
+    0,
+    255
+  ],
+  "visibleBBoxAlpha16": [
+    122,
+    113,
+    1096,
+    1157
+  ],
+  "visibleMarginsLTRB": [
+    122,
+    113,
+    158,
+    97
+  ],
+  "trueTransparency": true,
+  "technicalNormalizationDone": false,
+  "engineImported": false,
+  "currentReview": "已实际查看本次成功成图：双玉角、白额毛/白脸、灰蓝绒毛、双小牙、三玉腰珠、石棍和玉金甲身份保留，大头短肢道家Q版一致。新图正面角度略增、毛发与站姿细节有差异，需用户目验和与旧四帧根节点/换帧连续性复核，未替换正式资源。"
+}

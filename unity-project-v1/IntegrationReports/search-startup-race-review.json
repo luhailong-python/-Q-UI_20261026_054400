@@ -1,0 +1,74 @@
+{
+  "recordedAtUtc": "2026-11-28T13:49:09.471269+00:00",
+  "scope": "Review command startup timing, not a general engine patch or gameplay acceptance.",
+  "reproducedInBatchAndNormalEditor": true,
+  "observedFailure": "SearchDatabase.EnumerateAll -> GetDefaultSearchDatabase -> IndexationOnStartup ArgumentOutOfRangeException when executeMethod immediately requested PlayMode on a first-use project.",
+  "causeAssessment": "Consistent with Unity official reference source: first-use search-index setup returns while the Editor is entering PlayMode, but EnumerateAll then accesses the first database. Waiting for initial Editor callbacks before Play allowed Unity to create its own default index.",
+  "primarySource": "https://github.com/Unity-Technologies/UnityCsReference/blob/master/Modules/QuickSearch/Editor/Indexing/SearchDatabase.cs",
+  "primarySourceMethods": [
+    "SetupDefaultIndexFirstUse",
+    "EnumerateAll"
+  ],
+  "officialSourceVersionLimit": "Master reference source consulted; actual executable is6000.6.0f1. Cause is an inference supported by matching stack and successful controlled reruns.",
+  "change": "Both review commands wait at least1second with EditorApplication.update while compilation/import is idle, then request PlayMode.",
+  "globalEditorSettingsChanged": false,
+  "errorsSuppressed": false,
+  "libraryDeleted": false,
+  "userSettingsWrittenByOurCode": false,
+  "defaultSearchIndexNowExists": true,
+  "searchIndexTracked": false,
+  "reports": [
+    {
+      "file": "playmode-review-batch-repro.json",
+      "sha256": "d9bd0a224e8b8eb4db19c7ea509ceb0f8669a43a582cc95c9074cc2575f28f24",
+      "timestampUtc": "2026-11-28T11:11:27.6680049Z",
+      "passed": false,
+      "functionalChecksPassed": true,
+      "editorSessionClean": false,
+      "runtimeErrorCount": 0,
+      "editorDiagnosticCount": 1
+    },
+    {
+      "file": "playmode-review-normal-repro.json",
+      "sha256": "ae4ca0e2adbb799cdc344d593e3394f39c05b6208361320636774318c789d2cc",
+      "timestampUtc": "2026-11-28T13:34:28.2797346Z",
+      "passed": false,
+      "functionalChecksPassed": true,
+      "editorSessionClean": false,
+      "runtimeErrorCount": 0,
+      "editorDiagnosticCount": 1
+    },
+    {
+      "file": "dagger-override-first-attempt.json",
+      "sha256": "26526861abbfdc7000ff42d227636d904062ddbb22e70a4db856045aa08f3c48",
+      "timestampUtc": "2026-11-28T13:44:37.4560327Z",
+      "passed": false,
+      "functionalChecksPassed": true,
+      "editorSessionClean": false,
+      "runtimeErrorCount": 0,
+      "editorDiagnosticCount": 1
+    },
+    {
+      "file": "dagger-override-review.json",
+      "sha256": "bd997a29d50b0776fee92f2b5d1eccf69e5a43ba6e7b85cae312d9a1568e6d8e",
+      "timestampUtc": "2026-11-28T13:47:00.1546452Z",
+      "passed": true,
+      "functionalChecksPassed": true,
+      "editorSessionClean": true,
+      "runtimeErrorCount": 0,
+      "editorDiagnosticCount": 0
+    },
+    {
+      "file": "playmode-review.json",
+      "sha256": "c0b5d4313ae25f58245066711353e84b927eff954268d7f1a562e3acbed51d20",
+      "timestampUtc": "2026-11-28T13:48:00.1276806Z",
+      "passed": true,
+      "functionalChecksPassed": true,
+      "editorSessionClean": true,
+      "runtimeErrorCount": 0,
+      "editorDiagnosticCount": 0
+    }
+  ],
+  "realCombatGameplayVerified": false,
+  "physicalInputDevicesVerified": false
+}

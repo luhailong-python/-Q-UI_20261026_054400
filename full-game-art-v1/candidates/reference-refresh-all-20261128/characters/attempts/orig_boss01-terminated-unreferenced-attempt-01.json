@@ -1,0 +1,13 @@
+{
+  "key": "orig_boss01",
+  "phase": "terminated-unadopted-attempt",
+  "toolCell": "g164:4",
+  "startedAtUtc": "2026-11-28 13:37:41 UTC",
+  "terminatedBeforeResult": true,
+  "resultReceived": false,
+  "outputFile": null,
+  "actualImageInputs": [],
+  "referenceParameterOmitted": true,
+  "reason": "Cross-exec load returned undefined; referenced_image_paths was absent. Detected before any adoption; terminated cell and redid this group with three explicit inputs. This attempt is excluded from the eight completed reference-backed candidates.",
+  "historicalAndFormalImagesChanged": false
+}
