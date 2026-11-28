@@ -1,0 +1,6 @@
+{
+    "passed": false,
+    "editorVersion": "6000.6.0f1",
+    "timestampUtc": "2026-11-28T10:53:55.2361694Z",
+    "message": "System.InvalidOperationException: Sprite not imported: preserved-ui__bg_courtyard_landscape\r\n  at YifuArt.ArtCatalog.Sprite (System.String id) [0x00073] in E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\Assets\\Scripts\\ArtCatalog.cs:53 \r\n  at YifuArt.Editor.DaoProjectBuilder.BuildAndValidate () [0x00077] in E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\Assets\\Editor\\DaoProjectBuilder.cs:35 "
+}

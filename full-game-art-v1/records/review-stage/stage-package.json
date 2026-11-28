@@ -1,0 +1,274 @@
+{
+  "stagePackage": true,
+  "wholeGameFinalAccepted": false,
+  "file": "delivery/yifu_zhen_wanyao_review_stage_20261128.zip",
+  "bytes": 18869581,
+  "sha256": "5d887b2ac5d295d35e9e713bbc7cc0e2821bd1d6c864b461f62e7a2f65d07717",
+  "requiresBasePackage": "delivery/yifu_zhen_wanyao_complete_art_20261029.zip",
+  "requiresBaseSha256": "0d3508919e88fa2eb56a8dab9be6f02b006df41f5955e3988e5f90d5e0d7d9a4",
+  "baseArchivePreserved": true,
+  "entryCount": 52,
+  "archiveHashesAndCrcVerified": true,
+  "entries": [
+    {
+      "file": "AGENTS.md",
+      "sha256": "44b4e552a7f1ec95676bcf59501cb178176affbc497123dc9bc92328f419df37",
+      "bytes": 2366
+    },
+    {
+      "file": "branding-v1/README.md",
+      "sha256": "5ba33dda45dd0da9d6c898f3e453a9e5da624b1c06db783f94b3e7e78e0fcb4e",
+      "bytes": 2480
+    },
+    {
+      "file": "candidates/reference-refresh-20261128/candidate-review.json",
+      "sha256": "738a659b94cdd1cd7efd32c880dc4a6ef917fd65f712b999fad2498578fcdd28",
+      "bytes": 2694
+    },
+    {
+      "file": "candidates/reference-refresh-20261128/dagger-horizontal-v2-candidate.png",
+      "sha256": "ac0451ec535852bcf79634668d4ba393761ec0f4d3bd55fc0345f563b50295ea",
+      "bytes": 660286
+    },
+    {
+      "file": "candidates/reference-refresh-20261128/generation-request.json",
+      "sha256": "2f0157705bef0ed7a4d38408ae65e22380c0237b930c0df4e7c54a273408a4b8",
+      "bytes": 2676
+    },
+    {
+      "file": "candidates/reference-refresh-20261128/index.html",
+      "sha256": "70fa998a8efbecf68637482e1438416419ac3961cff58a177107ee162ae8bd3c",
+      "bytes": 3205
+    },
+    {
+      "file": "candidates/reference-refresh-20261128/README.md",
+      "sha256": "e09a71922c609f0f64e3cbccc7c15041d88d78fdf396bd63b4e6a1eed33ad4a0",
+      "bytes": 2083
+    },
+    {
+      "file": "docs/ACCEPTANCE.md",
+      "sha256": "c9a5b33dcf12b6de4e1f87255f491c4306a007b762301119982b7f81496eed8c",
+      "bytes": 3659
+    },
+    {
+      "file": "docs/COMPLETE_DELIVERY.md",
+      "sha256": "fdb1bda37b36c680601ffcf3a90df187b17401b38d3c9782c4747022b5c06592",
+      "bytes": 3198
+    },
+    {
+      "file": "docs/REFERENCE_IMAGE_WORKFLOW.md",
+      "sha256": "eeaf1668433f7e8f11a095b1d89c0b4b5128b15ba47995f0b0baef3c3d8561ae",
+      "bytes": 2920
+    },
+    {
+      "file": "docs/REVIEW_STAGE_20261128.md",
+      "sha256": "e33ac5e1b0269788fc6f4113d3c9bef32fdae11a3081804e98308a01c7f9ecab",
+      "bytes": 3905
+    },
+    {
+      "file": "IMAGE_MODEL_POLICY.md",
+      "sha256": "6a035d0d5b5e004d33ebd78198863507aa7a2b0a425129cd9fd91ea5f379cbf5",
+      "bytes": 1285
+    },
+    {
+      "file": "previews/catalog-view.js",
+      "sha256": "07cf98849d9cf2b75127b8c7f757dfc76b1555fc45e729c5b0f575153267cb76",
+      "bytes": 5380
+    },
+    {
+      "file": "previews/catalog.css",
+      "sha256": "d95c8631d88226e61e291dbcc675541faf504b87fb34cca202cd035a7d628451",
+      "bytes": 4311
+    },
+    {
+      "file": "previews/catalog.js",
+      "sha256": "a28ce60e832d017bbed758bd9e6886ed4e18cf7f1a75c3dc8dae9664948ac464",
+      "bytes": 118212
+    },
+    {
+      "file": "previews/composite-playback.html",
+      "sha256": "eb4e887e44216185d062e53ef0c71b31c4b071b3f11b036d633a3ce16d890457",
+      "bytes": 1661
+    },
+    {
+      "file": "previews/fx-playback.html",
+      "sha256": "1fd5f814ff649a06a4d8b278e9a8f9675f6fe1b925fb9e598587357ea5b9fa24",
+      "bytes": 1655
+    },
+    {
+      "file": "previews/history-reference-review/sources-01.jpg",
+      "sha256": "c564c9eae8b485e195048ba8d6dece98ebec93fef8d02216e5b6a2fb3a5a81b8",
+      "bytes": 321568
+    },
+    {
+      "file": "previews/history-reference-review/sources-02.jpg",
+      "sha256": "fd42d9768c2604a060367e6ba09c77c66790fa26e98f0d35ada24f12a62d9019",
+      "bytes": 215943
+    },
+    {
+      "file": "previews/history-reference-review/sources-03.jpg",
+      "sha256": "8428f2762bd7ba8a0bf3a952a5771621ff13e868f7fc256f6bc9d637ea073fd2",
+      "bytes": 277292
+    },
+    {
+      "file": "previews/history-reference-review/sources-04.jpg",
+      "sha256": "fd8e731be014755600f92ee52b9aba9db7c16d64b28f381769f7614974616435",
+      "bytes": 264175
+    },
+    {
+      "file": "previews/history-reference-review/sources-05.jpg",
+      "sha256": "da244c9930fe5ef763a7921eb90b04bbe87c29e4785c332fa43379907ec13cec",
+      "bytes": 240408
+    },
+    {
+      "file": "previews/history-reference-review/sources-06.jpg",
+      "sha256": "32b454b3ff1a90b493e05a131a5c29980edbc7706e600e00c4b54e664846085d",
+      "bytes": 192791
+    },
+    {
+      "file": "previews/index.html",
+      "sha256": "fc4d8952f2189815e4d31312109e43eee4cdac6e54415100c5eaa08191f5d4f2",
+      "bytes": 3048
+    },
+    {
+      "file": "previews/playback.html",
+      "sha256": "342592ec8ca8afc3456e75c92c7189f6f52c2b7494dde31a0d53a43d2f2a75eb",
+      "bytes": 1653
+    },
+    {
+      "file": "previews/review-player.css",
+      "sha256": "e4e87265ec81dda04a8b803138dc87c953d55fe4a0d12eb135c8830b33f6c48b",
+      "bytes": 1341
+    },
+    {
+      "file": "previews/review-player.js",
+      "sha256": "a8dd823dd539c6b73de3dbb8283fd793272553894e453c2a4d5ed03693737fb1",
+      "bytes": 6540
+    },
+    {
+      "file": "previews/review-stage/candidate-comparison.png",
+      "sha256": "f9766d6c8fe941a9ca13cacbdfe8a792fc203e918e3e1a21c56da8013beeabdc",
+      "bytes": 276937
+    },
+    {
+      "file": "previews/review-stage/composite-playback-desktop.png",
+      "sha256": "dc51b743bbe305a20770033740b3d9f5249d43e643695370f128d939d9ed6a25",
+      "bytes": 1071953
+    },
+    {
+      "file": "previews/review-stage/fx-playback-desktop.png",
+      "sha256": "76faa50de2d345a347ccb7c547e4dc54da0ae30a21d7eb90482742adaf135dd4",
+      "bytes": 342978
+    },
+    {
+      "file": "previews/review-stage/gallery-desktop.png",
+      "sha256": "e2248133bde86a5ded6d681d8aedef50020fd02c73cceb14c4754ee607a4e749",
+      "bytes": 336403
+    },
+    {
+      "file": "previews/review-stage/gallery-mobile.png",
+      "sha256": "2cbfc100dca3576542f5d2815ad1fb144d4a8478768fb630211a964d96f1ed71",
+      "bytes": 127096
+    },
+    {
+      "file": "previews/review-stage/playback-desktop.png",
+      "sha256": "744b0d1da69ab9d4ca892942bdac9f6d342bad919daf93c634ffa92727eb7dbc",
+      "bytes": 176574
+    },
+    {
+      "file": "previews/review-stage/unity-actors-landscape.png",
+      "sha256": "e81d6a6f8f3cf8b37f5f5231dc06a6a4125b7f2c3cc107674f8957f9a1502415",
+      "bytes": 1522117
+    },
+    {
+      "file": "previews/review-stage/unity-actors-portrait-half.png",
+      "sha256": "3b7ad974458f1b42e70b2f48a26fff7a2bb16b07af07d9526458aa3c1c64b873",
+      "bytes": 4285493
+    },
+    {
+      "file": "previews/review-stage/unity-menu-landscape.png",
+      "sha256": "0e53c201fc51eaac6f75c50236174660f71c6075fbe5720973de3b739cb80ce3",
+      "bytes": 3830680
+    },
+    {
+      "file": "previews/review-stage/unity-menu-portrait.png",
+      "sha256": "fdae4f993007707e9cd7ba2489a7903e6ce1cfae8981817bf1ddb79b12a95e13",
+      "bytes": 3583225
+    },
+    {
+      "file": "previews/review-stage/unity-movement-far-landscape.png",
+      "sha256": "6703073c3d6099358cd294e2059dfd746098f5e1704dd5452b82a30dae9049c7",
+      "bytes": 1267317
+    },
+    {
+      "file": "records/history-reference-review/audit.json",
+      "sha256": "1d3fdf559d21f261f8616dade8ae112a3602ba27b50992cc98cd8e4e09063340",
+      "bytes": 122702
+    },
+    {
+      "file": "records/history-reference-review/groups.csv",
+      "sha256": "8d1c993777ee7db6ba25c80cedb9b7d917fba0fe91b136a7106387ca8dcc219d",
+      "bytes": 25181
+    },
+    {
+      "file": "records/history-reference-review/REVIEW.md",
+      "sha256": "b5f1a10dfa73cfc87123c0ac883317433df58ae72580815fe6a95773cd0cc849",
+      "bytes": 29832
+    },
+    {
+      "file": "records/review-stage/baseline.json",
+      "sha256": "5fcd0d939e657eb22567b7c501c8476d6393ca6720b3d39a5e1d4336c9b5fadf",
+      "bytes": 209
+    },
+    {
+      "file": "records/review-stage/browser-validation.json",
+      "sha256": "08794d5723b842ccc609615798389c70d3a72e57c1dc61280491c21bf26b601f",
+      "bytes": 4957
+    },
+    {
+      "file": "records/review-stage/gallery-browser.json",
+      "sha256": "9778e2bbbf64e0e3f3b0fd66f73a6e59955e723de0f6f385c72ee040f69db847",
+      "bytes": 1766
+    },
+    {
+      "file": "records/review-stage/status.json",
+      "sha256": "34610b6d6bcb3d37774c4145e5d84df8b312c4d237149049e4a01a411f06358c",
+      "bytes": 4617
+    },
+    {
+      "file": "records/review-stage/unity-editor-import.json",
+      "sha256": "bd98ebca0abcbdefd3b5a1e07830a0ed97ca4652e86b7f438ee61d3b013f78b8",
+      "bytes": 209
+    },
+    {
+      "file": "records/review-stage/unity-guid-stability.json",
+      "sha256": "2342bedb172ba951d1879f2ef65bc3530f15c573ff2a541854033c9779d26bde",
+      "bytes": 185
+    },
+    {
+      "file": "records/review-stage/unity-playmode-review.json",
+      "sha256": "d9bd0a224e8b8eb4db19c7ea509ceb0f8669a43a582cc95c9074cc2575f28f24",
+      "bytes": 2657
+    },
+    {
+      "file": "source/build_review_catalog.py",
+      "sha256": "8b089aacb6b6e1b9883ee0ff38403c26599e90944caaa3b6c09e63fb0725203e",
+      "bytes": 1828
+    },
+    {
+      "file": "source/build_review_players.py",
+      "sha256": "9c5059f3baff4ee3f5e4b4573195019a6a7c04b861e687c6da94a95ca19e0ec4",
+      "bytes": 2456
+    },
+    {
+      "file": "source/finalize_review_stage.py",
+      "sha256": "ef7ad8b1014ab0b424bf23bcc4ea62873dcfc2ad1a148910459b1ecb7bc61817",
+      "bytes": 6805
+    },
+    {
+      "file": "source/qa_review_stage.cjs",
+      "sha256": "a8f6ff766d5723cd2b1ed5c7381ce32b926ae2f2be145c663252a6a7acd61f85",
+      "bytes": 10707
+    }
+  ]
+}

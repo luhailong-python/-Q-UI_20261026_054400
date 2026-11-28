@@ -1,19 +1,21 @@
 {
-  "recordedAtUtc": "2026-10-30T04:44:24.500703+00:00",
+  "recordedAtUtc": "2026-11-28T11:14:05.499013+00:00",
   "method": "Executed dotnet Roslyn CSharpSyntaxTree.ParseText",
   "commandExitCode": 0,
-  "checkedCSharpFiles": 5,
+  "checkedCSharpFiles": 7,
   "syntaxErrors": [],
   "unityCompilationVerified": false,
   "note": "Roslyn syntax only; actual Unity Editor API/type/import/playback validation still required.",
   "unityImportVerified": false,
   "runtimePlaybackVerified": false,
   "sourceSha256": {
-    "Assets/Editor/DaoArtImporter.cs": "17550f679ddfb6805334a3b93d16288b6b86f5f87f6d023c15d11b04208445b9",
-    "Assets/Editor/DaoProjectBuilder.cs": "2683e6757115d83054d98a24bdd433eb50ea4cacef0447a5b09f8c5bcb871772",
+    "Assets/Editor/DaoArtImporter.cs": "32cababc72c6476182489f1a249a98476ae776b3984963b804565d38d9197c79",
+    "Assets/Editor/DaoImportDiagnostics.cs": "525bf3623fb436769cc278bd4cdbfab10b2af5c15eba08bdb178ca45bc3b755f",
+    "Assets/Editor/DaoPlayModeReview.cs": "91e7fd11a49384bb1964487baf1604645120b91048f39053dc8c3fcb610e9760",
+    "Assets/Editor/DaoProjectBuilder.cs": "9675c5b4c5124f2b1d4eb3aab398eeb3e022836f70ff8c4cec409e2bd5e4b121",
     "Assets/Scripts/ArtActor.cs": "be00f659cbbb1ba76074f41cc12c9aed885e2aa3a2eb3cb213d46f51331401b2",
     "Assets/Scripts/ArtCatalog.cs": "657ba96273aeb84fbf8f1dbb9d96df0f16be2da5637dfd0724e08932200a1211",
-    "Assets/Scripts/ArtIntegrationPreview.cs": "ff8d56c4966d61927ff9e87f4915a1b2b08d546e2e61fc939a4d259f4e3f982a"
+    "Assets/Scripts/ArtIntegrationPreview.cs": "5dbd156137fa51e97eff3bfcb1c2ce491b721af1ca354ad409b007f291175fb9"
   },
   "limitation": "No actual Unity Editor available; syntax is not API/type/import/playback verification."
 }

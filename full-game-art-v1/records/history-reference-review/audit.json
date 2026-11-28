@@ -1,0 +1,1988 @@
+{
+  "reviewedAtUtc": "2026-11-28T10:50:50.218506+00:00",
+  "snapshotCommit": "6d77421785971578da8718910bb17163be627ed8",
+  "scope": "22 historical text-only native masters and adopted formal derivatives; no historical input altered",
+  "groupCount": 22,
+  "formalDerivedFileIdCount": 105,
+  "uniqueFormalPixelHashCount": 101,
+  "all22HistoricalRecordsHaveNoAttachedImage": true,
+  "integrityErrors": [],
+  "groups": [
+    {
+      "group": 1,
+      "batch": "abilities",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png.generation.json",
+      "sourceSha256": "3ab5d1dd391cc511a74a77e3f43e43ed4038164a101118bafbc86cdb00b48364",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "actualSubmittedToolArguments": {
+          "prompt": {
+            "savedTextFile": "records/prompts/ability_pack_a.txt",
+            "whitespaceNote": "Saved full prompt; transport may trim surrounding whitespace"
+          },
+          "transparent_background": true,
+          "referenced_image_paths": "omitted",
+          "num_last_images_to_include": "omitted"
+        },
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 6,
+      "formalDerivedAssets": [
+        {
+          "id": "abilities__ability_lifesteal",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_lifesteal.png",
+          "sha256": "0cfddaf3735d19f9b5a2d79a9a57756f7371469bba18c4478d9ac85396cebf36",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_lifesteal.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__ability_bat",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_bat.png",
+          "sha256": "8bbc7172586350f0b80870c82c25dab0d8febbcedbe348da951052755bc274da",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_bat.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__ability_dagger",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_dagger.png",
+          "sha256": "6198ad1b34fc6ea5f50591b753fb242565508f38d584115ac20224a3908afaca",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_dagger.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__ability_shuriken",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_shuriken.png",
+          "sha256": "3107d07902db5904999cee7899d36fd8267129ac7eb53e7bed63a4177df2ca66",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_shuriken.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__ability_grenade",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_grenade.png",
+          "sha256": "8115c606df5e115045c15dc82c88935782ba23283900a7c5630ff26be5e448e1",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_grenade.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__ability_molotov",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_molotov.png",
+          "sha256": "8401f3dabcbaf3689ad3ddede98e46b43e9804eae79cffa52b5ded080e55a555",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_molotov.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\ability-expansion-v1\\records\\root-visual-review.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "六图保持暖金细饰、象牙白与玉绿主体；物件圆润手绘。匕首图标采用象牙缠柄与玉绿云形护手，与weapons母图中的对应实体设计不一致，列为受控新候选比较项。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-01.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.667557+00:00",
+      "newCandidateRecommended": true,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "4f132fcaacb675f31d285a7b47a7d98a1edde45f955e81ad59975c570fbf33bd",
+      "originalGeneratedAt": "2026-10-27T04:19:00.526535+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 2,
+      "batch": "abilities",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_b.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_b.png.generation.json",
+      "sourceSha256": "469d938e53c21eaa33aab341bca78b0cb59e451a16ad63e542e317c13c2b46f5",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "actualSubmittedToolArguments": {
+          "prompt": {
+            "savedTextFile": "records/prompts/ability_pack_b_retry.txt",
+            "whitespaceNote": "Saved full prompt; transport may trim surrounding whitespace"
+          },
+          "transparent_background": true,
+          "referenced_image_paths": "omitted",
+          "num_last_images_to_include": "omitted"
+        },
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 6,
+      "formalDerivedAssets": [
+        {
+          "id": "abilities__ability_machine_gun",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_machine_gun.png",
+          "sha256": "9f021e62a64481874a36052bbea2e2f2914e8c49d7e2f4e7bfc82021df061a0f",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_machine_gun.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__ability_book",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_book.png",
+          "sha256": "d2450f2df24528da8b7387ed487ee1024aa5d661b4226a8bb1650f73b870c805",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_book.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__ability_aoe_upgrade",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_aoe_upgrade.png",
+          "sha256": "63d1c433d9de202468c8d40f72dc71c9a3de14d03d026eab471b05f2e8b447de",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_aoe_upgrade.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__ability_cooldown_upgrade",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_cooldown_upgrade.png",
+          "sha256": "530b087f9fc05674cb2974a23bdd00aa5b6fe9dfdf8af26ed4b02247045b0de8",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_cooldown_upgrade.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__ability_damage_upgrade",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_damage_upgrade.png",
+          "sha256": "21dd3076da90f2835e9f78a3cd824ef53ef96ae7c6fed5706507d72f3eee119c",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_damage_upgrade.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__ability_ice_skate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_ice_skate.png",
+          "sha256": "4478fd1e67885d90297c6fb4f8cbbbbcf55c075d1dfeb9942c74b59640ce1e20",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_ice_skate.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\ability-expansion-v1\\records\\root-visual-review.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "卷轴、玉轮、葫芦、印和靴的金边、青绿玉质及短圆形体连贯；未见需新增原画的明确风格阻断。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-01.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.668557+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "db0c035dbf5f9cf6a9b333e376a7f28eaa482537c4f32f9ff4ac7f8f198d0abf",
+      "originalGeneratedAt": "2026-10-27T04:31:25.126317+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 3,
+      "batch": "abilities",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_c.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_c.png.generation.json",
+      "sourceSha256": "2ddae452c0fd20ffacf4e86bc80555eaedf2080fa2deeef938ead8cd6495f8fd",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "actualSubmittedToolArguments": {
+          "prompt": {
+            "savedTextFile": "records/prompts/ability_pack_c.txt",
+            "whitespaceNote": "Saved full prompt; transport may trim surrounding whitespace"
+          },
+          "transparent_background": true,
+          "referenced_image_paths": "omitted",
+          "num_last_images_to_include": "omitted"
+        },
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 5,
+      "formalDerivedAssets": [
+        {
+          "id": "abilities__ability_lightsaber",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_lightsaber.png",
+          "sha256": "6f37d05caafbe4ac3ca8dec2b89462222d8c7eb345cec451c347f405fb6e52f8",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_lightsaber.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__ability_machete",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_machete.png",
+          "sha256": "ccca6c88e29f51d6a7376536378d108b386740637dd8228c72b92af426f94dd2",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_machete.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__ability_knockback_upgrade",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_knockback_upgrade.png",
+          "sha256": "fe3c7df65bd3683e8e6d79d0a75f1ef218c7f6e1ad93786bfb9032ed44e1eea4",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_knockback_upgrade.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__ability_projectile_count_upgrade",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_projectile_count_upgrade.png",
+          "sha256": "3bbb1aa52773514984da2527d6470f0cf0e4471db64f8a853419af70af786fb5",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_projectile_count_upgrade.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__ability_projectile_speed_upgrade",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_projectile_speed_upgrade.png",
+          "sha256": "38bae1d04db3c3027f7f5a5058056a671087cf95581b09f3c07e9b92657e2f37",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\ability_projectile_speed_upgrade.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\ability-expansion-v1\\records\\root-visual-review.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "铃、符签、飞羽、玉环和弯刃均为同类青绿/象牙/暖金手绘；轮廓可区分，未见明确风格阻断。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-01.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.669557+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "95724a686317ecb8c0270692f3a873447f0295d6e4d78b18f608c643c9071253",
+      "originalGeneratedAt": "2026-10-27T00:19:48.630338-04:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 4,
+      "batch": "combat",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png.generation.json",
+      "sourceSha256": "356a3b324ea126f4b4581a2bba08009ae04170ead1a397addee66db690e593b3",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "actualSubmittedToolArguments": {
+          "prompt": {
+            "savedTextFile": "records/prompts/fx_explosion.txt",
+            "sha256": "f1c79d0a24366d37158e741881c47a45c2af97dd2906c667a62d23396d6e73f6"
+          },
+          "transparent_background": true,
+          "referenced_image_paths": "omitted",
+          "num_last_images_to_include": "omitted"
+        },
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 6,
+      "formalDerivedAssets": [
+        {
+          "id": "combat__fx_explosion_00",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_explosion\\fx_explosion_00.png",
+          "sha256": "bf40c8af6a134bf2fe4d9139c5b9ce74f1fcc689ebc10ae84df00b0939e05458",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_explosion\\fx_explosion_00.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__fx_explosion_01",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_explosion\\fx_explosion_01.png",
+          "sha256": "c8ab6acd8136490ec0a3553b4f0ae5014b467398a5d205002a399ba48d76ca75",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_explosion\\fx_explosion_01.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__fx_explosion_02",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_explosion\\fx_explosion_02.png",
+          "sha256": "ce5063ce4a131ff1b47c31575de4ac82908b2e69c9bef6a97d1f591891d3a4b2",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_explosion\\fx_explosion_02.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__fx_explosion_03",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_explosion\\fx_explosion_03.png",
+          "sha256": "661274f016cc3a000e0e8ee335138f6b4a7119f52788ac3c98421affe6da6e0b",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_explosion\\fx_explosion_03.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__fx_explosion_04",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_explosion\\fx_explosion_04.png",
+          "sha256": "7a84cd4d2312ab13147564f817de994af529a28651abd32a7f74e27ab73a2d2b",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_explosion\\fx_explosion_04.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__fx_explosion_05",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_explosion\\fx_explosion_05.png",
+          "sha256": "79e45111d3aa88d54d85b1fef973d4827b7a9c045f4e66061d2f59855f6a6e49",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_explosion\\fx_explosion_05.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\combat-visual-review.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\fx-playback-review.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "六阶段由小火芯至云团/玉碎片扩张再消散；象牙云与朱橙强调符合既有特效，首帧小并非漏图。静态联系表不替代实际播放验收。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-01.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.670557+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "5490bfdce10cbc9ef65d5f372061272261360521163b0d4855124811efc781b6",
+      "originalGeneratedAt": "2026-10-27T06:25:36.919971+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 5,
+      "batch": "combat",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png.generation.json",
+      "sourceSha256": "b08ad6c9ea2c10e39d459f68bdbd589f4d7a0859a7ae2dd0490c6891fa49c01f",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "actualSubmittedToolArguments": {
+          "promptTextFile": "records/prompts/fx_firefield.txt",
+          "transparent_background": true,
+          "referenced_image_paths": "omitted",
+          "num_last_images_to_include": "omitted"
+        },
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 6,
+      "formalDerivedAssets": [
+        {
+          "id": "combat__fx_firefield_00",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_firefield\\fx_firefield_00.png",
+          "sha256": "1b6cbd5ca5f55e0e7818a3214415d5c36978f3a3f0b513184258da4e6eaa5eea",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_firefield\\fx_firefield_00.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__fx_firefield_01",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_firefield\\fx_firefield_01.png",
+          "sha256": "acfa11a84ffc8e5842a8495c2a90d680f0d48860fc24e7f2b3b2b0f3adc39a4a",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_firefield\\fx_firefield_01.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__fx_firefield_02",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_firefield\\fx_firefield_02.png",
+          "sha256": "0dc5f2653c409fa12d9e44b3cbed0720380dc30eae04b86bd5dcffff81030a6f",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_firefield\\fx_firefield_02.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__fx_firefield_03",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_firefield\\fx_firefield_03.png",
+          "sha256": "2314c1ca96e6235684b019cda0f9b0aa092f77d21c6b8a9b4c6eb3968b0241e8",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_firefield\\fx_firefield_03.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__fx_firefield_04",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_firefield\\fx_firefield_04.png",
+          "sha256": "7622700343fa42e39be7655d509ca828202a5fedaa063bfea14182c98462a0d0",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_firefield\\fx_firefield_04.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__fx_firefield_05",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_firefield\\fx_firefield_05.png",
+          "sha256": "bc1484d4a79895657fe571634e1273e255b04ffe5a7fdebee397e850446ff100",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_firefield\\fx_firefield_05.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\combat-visual-review.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\fx-playback-review.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "六阶段地面云盘和火焰有真实形状变化，玉绿/象牙云盘与暖橙火焰协调；静态联系表不替代接地/播放验收。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-02.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.671557+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "231530608800171d48d3264214a85fc1656f41b9f718c12dc906bfc025a958a3",
+      "originalGeneratedAt": "2026-10-27T06:25:38.522424+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 6,
+      "batch": "combat",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\particles.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\particles.png.generation.json",
+      "sourceSha256": "a98972a2255b6874be0b98c9922ac22ae68e9191badc9e773c26f0f98b9cae1e",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "actualSubmittedToolArguments": {
+          "promptTextFile": "records/prompts/particles.txt",
+          "transparent_background": true,
+          "referenced_image_paths": "omitted",
+          "num_last_images_to_include": "omitted"
+        },
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 6,
+      "formalDerivedAssets": [
+        {
+          "id": "combat__particle_ivory_cloud",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\particles\\particle_ivory_cloud.png",
+          "sha256": "955f0748155dc363e4f7f7f948a26c17bb9a1ee3715edf481ff7f71ec751f393",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\particles\\particle_ivory_cloud.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__particle_gold_spark",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\particles\\particle_gold_spark.png",
+          "sha256": "d2bceab20e0eb647b50261966c05d2c5e0a18ea8c3b9a89e2affa9f786629644",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\particles\\particle_gold_spark.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__particle_jade_leaf",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\particles\\particle_jade_leaf.png",
+          "sha256": "56e3c7fe5a458283fb5224171f3b4dcb3868f3902f47647774c9627c3fea671a",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\particles\\particle_jade_leaf.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__particle_cinnabar_flame",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\particles\\particle_cinnabar_flame.png",
+          "sha256": "c304ce97c0c7547a61b7b68529d2e82258d0ab74bfc56076f53c417c0842d23b",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\particles\\particle_cinnabar_flame.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__particle_jade_glow",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\particles\\particle_jade_glow.png",
+          "sha256": "4620e103b5368a4b64904520f6c630ede9565e2423ab5af1fb556d4aae174f86",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\particles\\particle_jade_glow.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__charge_warning_brush",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\particles\\charge_warning_brush.png",
+          "sha256": "ced4bd4dfb1608a2466b0bffc2a1fd64f2f813ee92b1eb01889cfd556d589534",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\particles\\charge_warning_brush.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\combat-visual-review.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "象牙云、金星、玉叶、火焰、软光与细长风迹为功能各异的辅助粒子，软光模糊属用途；未见明确风格阻断。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-02.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.672557+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "64793eb83a3366ab5b04783ee8662c84198659ab71a5c43cc3ad3e5f5cfead25",
+      "originalGeneratedAt": "2026-10-27T06:28:34.594316+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 7,
+      "batch": "combat",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png.generation.json",
+      "sourceSha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "actualSubmittedToolArguments": {
+          "prompt": {
+            "savedTextFile": "records/prompts/pickups.txt",
+            "sha256": "6dc4b2a3b3cd102c903b77a91dfcb9ff57f2e156e36d905a09449477bbec3784"
+          },
+          "transparent_background": true,
+          "referenced_image_paths": "omitted",
+          "num_last_images_to_include": "omitted"
+        },
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 9,
+      "formalDerivedAssets": [
+        {
+          "id": "combat__xp_white_1",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\xp_white_1.png",
+          "sha256": "a5f6ac88a7e68fe956e70a2a4df9ef8519ff9efc6aacb47455a74339a19f4755",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\xp_white_1.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__xp_blue_2",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\xp_blue_2.png",
+          "sha256": "a68b01c6bbbccde0f413b0ea7efc62eeb30bce0d2bf0a9b21a569c0cb7e6717c",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\xp_blue_2.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__xp_green_10",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\xp_green_10.png",
+          "sha256": "961c72deaee3e7d2c622e7c001ad9c9123451e77962e81d41d9aadd215d164b6",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\xp_green_10.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__xp_red_50",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\xp_red_50.png",
+          "sha256": "e0e2bab3241146df0e54ad16685d5bbf61ea74508efd77f08e3f604da9c943f5",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\xp_red_50.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__money_bronze_1",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\money_bronze_1.png",
+          "sha256": "42fa946344561529cb0b7319d19d9a0f8bf2bb8ffb02213f2c51d559a54e3a6a",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\money_bronze_1.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__money_silver_2",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\money_silver_2.png",
+          "sha256": "2ba5bf6d0df6c2c16fceb3ab5a08179b525e96a9fadecb5f86ea594d960f28dc",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\money_silver_2.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__money_gold_5",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\money_gold_5.png",
+          "sha256": "07143095f7d02acfddbbbe073ea2d63aceababf4e26a58dfd23d17c740a4cef3",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\money_gold_5.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__money_pouch_30",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\money_pouch_30.png",
+          "sha256": "dc47ddbee80c0d247a30043b33e2ad68ce517cc9a68413089f4e103c8c3a1f9c",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\money_pouch_30.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__money_bag_50",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\money_bag_50.png",
+          "sha256": "e3a0e5dd65282c29eb8546395dccae439ecc4c90f1cf33a05dfd66a566c5ed1b",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\money_bag_50.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\combat-visual-review.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "四色经验晶体、三色钱币和两种钱袋区分清楚；轮廓简练并延续暖金/青绿物件语汇，未见明确风格阻断。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-02.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.673557+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "76864a6c31f28bb38f8d303b1980322b78e15fffeb8961aee88204699f249952",
+      "originalGeneratedAt": "2026-10-27T06:28:57.745943+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 8,
+      "batch": "combat",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_a.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_a.png.generation.json",
+      "sourceSha256": "89b3a2e198382c27eb7e87b094a0aea1fc8b1c8983bb1b276ac0b3e4298e108c",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 6,
+      "formalDerivedAssets": [
+        {
+          "id": "combat__proj_wind_blade",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\proj_wind_blade.png",
+          "sha256": "8043087092865d0dfe445a61c1ad1c1ec083e85eaf90cd9605c0b5c72cc1071d",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\proj_wind_blade.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__proj_jade_bolt",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\proj_jade_bolt.png",
+          "sha256": "c40b50c818fd5c62291847ae4426db968cf5adc8f85a87994f2ad5f1596ade54",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\proj_jade_bolt.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__proj_thunder_dart",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\proj_thunder_dart.png",
+          "sha256": "1cd66e4af1d77b2950736e4fc18ad7e925fa3cdcbcf514995ef539cd417b097c",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\proj_thunder_dart.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__throw_grenade",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\throw_grenade.png",
+          "sha256": "a1ae432a3dfecf8d5f3f34d3c4b05cc0ce0640807ad07f82eec47c2b5b3fa6c1",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\throw_grenade.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__proj_jade_fragment",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\proj_jade_fragment.png",
+          "sha256": "512bd57baff1636a54d6605ae3ab08eab11920e1b0a55fb2a2eb23bc1ad4f320",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\proj_jade_fragment.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__throw_fire_flask",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\throw_fire_flask.png",
+          "sha256": "c23a9c52c6f38883e0ad7876904f9516a7e1e9e1d38eb27d7341f6696cb942bf",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\throw_fire_flask.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\combat-visual-review.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "飞刃、玉矢、符弹、火瓶等保留玉/金/象牙物件手绘；无邻格串入，未见明确风格阻断。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-02.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.675557+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "e6ca528016647344d3ac8833a575f66c8f0f2073f49e59825bdc1858b497a609",
+      "originalGeneratedAt": "2026-10-27T06:25:00.988950+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 9,
+      "batch": "combat",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png.generation.json",
+      "sourceSha256": "3c3325a7d474553e231b4ef8ef3853951c2ed8f9348353b852531a2854c80d9b",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 6,
+      "formalDerivedAssets": [
+        {
+          "id": "combat__boom_jade_ring",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\boom_jade_ring.png",
+          "sha256": "46120a2bc276579e129e52993c78583005584e9b010738795ea14e338500fa99",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\boom_jade_ring.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__boom_flying_knife",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\boom_flying_knife.png",
+          "sha256": "d1cf30f89a09dc6c585857687419b6f8b6e2674e003ae3f39117915a99731c1b",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\boom_flying_knife.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__orbit_dao_book",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\orbit_dao_book.png",
+          "sha256": "d28f06925fd7212399d361d0bbc9936b9cd3c25954ce20ebbcd6a2eb26fe962d",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\orbit_dao_book.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__enemy_paper_dart",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\enemy_paper_dart.png",
+          "sha256": "ec72a292d897263b2e050c2198cc85d0e3f6addb9049d650347db0531d78fdfd",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\enemy_paper_dart.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__enemy_return_disc",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\enemy_return_disc.png",
+          "sha256": "c3b63ea6d2a28d6315a89680a6ea4ba84d2df0ab171a079ea77ed0c36548a55f",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\enemy_return_disc.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__enemy_lob_orb_pending",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\enemy_lob_orb_pending.png",
+          "sha256": "c3048216d96c064ac0f4a68605dc88c3fc1eb1d2650580b09f1e6c86f9502200",
+          "status": "art-ready-binding-pending",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\enemy_lob_orb_pending.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\combat-visual-review.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "玉环、飞刀、道书与朱砂敌弹有同类笔触/金边；敌弹红棕配色与玩家玉绿区分属功能用途，未自动判为风格偏离。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-03.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.676557+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "dd28bfb27c3a756cb741b4e336da55c0f76160e1c3852adcaf5aab068e6e3f8f",
+      "originalGeneratedAt": "2026-10-27T06:26:26.694142+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 10,
+      "batch": "combat",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png.generation.json",
+      "sourceSha256": "bdc018345a918c0af8375ae2d23badf7a7c879cf5082684c2f89f37c0773f5b8",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 5,
+      "formalDerivedAssets": [
+        {
+          "id": "combat__weapon_sword",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\weapons\\weapon_sword.png",
+          "sha256": "077a687b95e6c9d7fd759741852a76f2305429818728ab0d2840db6d89e1ee78",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\weapons\\weapon_sword.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__weapon_mace",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\weapons\\weapon_mace.png",
+          "sha256": "1040446925a3c73236c3c42fabd48ce2e71deb28543e6703cc98dece06a5b4a0",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\weapons\\weapon_mace.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__weapon_dagger",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\weapons\\weapon_dagger.png",
+          "sha256": "d640cbad3bda0acc871c36275c43d9545a92a0f0ffdb8f9b7be0d55557634711",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\weapons\\weapon_dagger.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__emitter_talisman_case",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\weapons\\emitter_talisman_case.png",
+          "sha256": "504c8b5c21a037f8f1c87cde8358abbd2e3f41961c20ad113573465222172e0d",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\weapons\\emitter_talisman_case.png.derived.json"
+          ]
+        },
+        {
+          "id": "combat__emitter_thunder_launcher",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\weapons\\emitter_thunder_launcher.png",
+          "sha256": "45ad79659394f9e8d68e2e30e36174a85f3cc5c63a641ee66fd46860a59b144a",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\weapons\\emitter_thunder_launcher.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\combat-visual-review.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "五实体武器/发射器整体材质连贯。但对应匕首是直玉绿柄与纯暖金护手；ability_dagger图标为象牙缠柄与玉绿云护手。建议只制作该身份统一的新候选并维持待用户目验，不直接替换正式图。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-03.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.677557+00:00",
+      "newCandidateRecommended": true,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "e556831df7e01922857092a69e80fc4964579badb50e98ee131f4e65de976f87",
+      "originalGeneratedAt": "2026-10-27T06:45:24.694257+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 11,
+      "batch": "original-base",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss01\\orig_boss01_master_E.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss01\\orig_boss01_master_E.png.generation.json",
+      "sourceSha256": "c50d48f1fcc80eb01b6b7ce0334141dccbbe013c988be5be6b96fab63fdd5ce1",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 3,
+      "formalDerivedAssets": [
+        {
+          "id": "original-base__orig_boss01_runtime_E",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\runtime\\orig_boss01_runtime_E.png",
+          "sha256": "fa41e00123dd9a02b394c26298f347b3f6a3519d8d6535f1a220e99c07a41559",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\runtime\\orig_boss01_runtime_E.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__orig_boss01_portrait",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\portraits\\orig_boss01_portrait.png",
+          "sha256": "42c5495479f4f247e6ff07a6ca2ec99c47c3832cc765ccf26fcafa8cdeea6a96",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\portraits\\orig_boss01_portrait.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__orig_boss01_target",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\targets\\orig_boss01_target.png",
+          "sha256": "073adca34d55aa964a0bbbc3e065c8a1003bb2053ea41c101252557c5802feea",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\targets\\orig_boss01_target.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "石尊为紧凑短体、圆拳脚、玉云肩甲/太极/暖金装饰的Q版石兽；未见明显脱离同批手绘风格。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-03.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.678557+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "f0fba921c5575d3167c9fb6c87f878fdeb967d31830f418682b6572c3e52130e",
+      "originalGeneratedAt": "2026-10-26T15:42:06.891817+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 12,
+      "batch": "original-base",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss_minor\\orig_boss_minor_master_E.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss_minor\\orig_boss_minor_master_E.png.generation.json",
+      "sourceSha256": "8f07673716f4d36e367fa4beb05a3eab2e96fbc91eafb27e1aed825f9d42980c",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "referenceImages": [],
+        "referenceInputParametersOmitted": [
+          "referenced_image_paths",
+          "num_last_images_to_include"
+        ],
+        "externalImageInputUsed": false,
+        "submittedParameters": {
+          "prompt": "Use case: stylized-concept.\nAsset type: original single full-body master for a high-definition 2D Daoist chibi game enemy, true transparent PNG.\nCreate a wholly original elite construct called 铜铃卫, the Bronze Bell Sentinel. Its LARGE ROUND BRONZE BELL SHELL IS ITS ENTIRE TORSO AND FACE: two large stern but cute eyes and a small serious mouth are directly sculpted into the bell's front metal surface. NO human or animal head, no person inside, no separate head above the bell. The ring-shaped bell handle on the top is its crown. Rounded jade-green cloud-pattern shoulder armor connects to two short sturdy arms. One arm carries a SMALL bronze mallet, the other carries a ROUND celadon jade shield with restrained cloud carving and a fine warm-gold rim. Two very short thick legs end in rounded jade-stone feet, both fully visible below the bell rim. A restrained ivory waist binding and a little warm-gold ornament may accent its shell; keep its bell shape unmistakable. It is slightly imposing as an elite enemy, yet plump, charming and chibi. Clear separate silhouette for crown handle, each arm, mallet, circular shield, bell rim and both feet. No extra weapons, no fur, no wings, no creature riding it.\nStyle: finished exquisite 2D high-definition Chinese Daoist Q-version hand-painted fantasy game art. Round full volumes, delicate fine hand-painted light and shade, soft bronze with restrained warm-gold sheen, celadon/jade/teal cloud motifs, subtle ivory details. Crisp graceful contours, high readability and carefully controlled detail. Not a 3D render, plastic toy, photorealism, vector icon, pixel art or distressed junk metal.\nCamera and pose: one subject, elevated three-quarter view facing screen bottom-right (E), calm grounded battle-ready stance, mallet lowered but visible, shield held to the side without covering the eyes. Square composition. Leave AT LEAST 12 percent truly transparent clear space on all FOUR edges around the entire silhouette including crown, mallet, shield and feet. No cropped extremities. Real Alpha transparent background, no floor, scenery, text, letters, numbers, UI, border, card, cast-shadow puddle, watermark, diagram or multiple poses. No external reference image is supplied and no existing character is to be copied. The gpt-image-2.5-sunburst/max configuration is a target only; it must not appear as artwork text.",
+          "transparent_background": true,
+          "model": null,
+          "quality": null
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 3,
+      "formalDerivedAssets": [
+        {
+          "id": "original-base__orig_boss_minor_runtime_E",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\runtime\\orig_boss_minor_runtime_E.png",
+          "sha256": "f718cc687a20f74808e121af3178d330a67466b357854b024e6bc23986de8e09",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\runtime\\orig_boss_minor_runtime_E.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__orig_boss_minor_portrait",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\portraits\\orig_boss_minor_portrait.png",
+          "sha256": "949c0d0bebba0c40b9e5a733ee541190b009b75742cc1305fee0aae5a7a66e82",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\portraits\\orig_boss_minor_portrait.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__orig_boss_minor_target",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\targets\\orig_boss_minor_target.png",
+          "sha256": "ff8da2cf2abfca91e0fdb51a7df935cce1e8c5cc6c42a9de8613ec0595a6b53f",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\targets\\orig_boss_minor_target.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "铜铃卫以大铃形躯体、短肢、大眼与玉绿甲片构成Q版身份；暖金金属与玉纹同系，未见明确风格阻断。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-03.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.679558+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {
+        "visuallyInspected": true
+      },
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "127249eb81b933ea11f2b67aec5c804f7c581f0bb8c768cb2813b5c2657ad604",
+      "originalGeneratedAt": "2026-10-26T15:42:52.067Z",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 13,
+      "batch": "original-base",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob01\\orig_mob01_master_E.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob01\\orig_mob01_master_E.png.generation.json",
+      "sourceSha256": "c8ab25c8440bb50277a48aa188d580a858ce83de65f2ceaba77ca46443642945",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 3,
+      "formalDerivedAssets": [
+        {
+          "id": "original-base__orig_mob01_runtime_E",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\runtime\\orig_mob01_runtime_E.png",
+          "sha256": "1a2e274eb5bb938437310c582d5f4cb27e4b2aaefd7218117f6ce3de033d3e06",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\runtime\\orig_mob01_runtime_E.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__orig_mob01_portrait",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\portraits\\orig_mob01_portrait.png",
+          "sha256": "630edb22e633a4a833da9159476b8c6dad71edd5ad034056a47ec768fd52d6db",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\portraits\\orig_mob01_portrait.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__orig_mob01_target",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\targets\\orig_mob01_target.png",
+          "sha256": "b2be33e512ef745ca4c9e03aa79b9f7cf8d649887446135d220642a17cf75d55",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\targets\\orig_mob01_target.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "大头短体、符纸衣层和青绿帽形清楚；朱砂纹样为装饰而非输入文字，不见明确风格阻断。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-04.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.680557+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "4025f6bda8320b33018134ba9529f13d4452177eb0c5092817e2b67bf0d2bb2f",
+      "originalGeneratedAt": "2026-10-26T15:39:59.724242+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 14,
+      "batch": "original-base",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob02\\orig_mob02_master_E.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob02\\orig_mob02_master_E.png.generation.json",
+      "sourceSha256": "e3ea7f1df28c1defd80065f12a591dc65c341f50d7029aa60d33a7abb36b72d7",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "referenceImages": [],
+        "referenceInputParametersOmitted": [
+          "referenced_image_paths",
+          "num_last_images_to_include"
+        ],
+        "externalImageInputUsed": false,
+        "submittedParameters": {
+          "prompt": "Use case: stylized-concept.\nAsset type: original single-character master for a high-definition 2D Daoist chibi game sprite, true transparent PNG.\nCreate an original creature named 苔玉小魁. It is an independent living stone golem, not a pet, animal, human, costume, or existing franchise character. A very large rounded pale warm gray jade-stone head above a short compact body; chunky short rock arms and legs with smoothly worn natural stone facets. Exactly three small moss-green leaves sprout at the top of the head, beside one curved jade-stone horn. Its recessed eyes glow a gentle clear cyan-green, with thick sculpted celadon eyebrows, an alert slightly stubborn cute expression. An ivory fabric waist sash has a fine warm-gold hem. The golem's anatomical right fist wears a substantial celadon jade bracer. Small subtle cloud carvings and moss patches support its Daoist identity, without clutter. Its stone head, feet, bracer, horn and all three leaves are clear separate readable forms.\nStyle: exquisite full-colour high-definition hand-painted Chinese fantasy game art, Daoist Q-version chibi proportions, plump rounded volumes, delicate controlled brushwork and clean contours, gentle painted light and shading, restrained jade and warm gold material highlights. Main palette jade green and teal, warm ivory, pale gray-beige stone and fine warm gold. It must look like finished 2D painted game art rather than a 3D render, toy, glossy plastic, vector clip-art, pixel art, or photorealism.\nCamera and pose: a single full-body subject at a fixed elevated three-quarter view, facing screen bottom-right (E), neutral grounded ready stance with both stone feet visible and separated, no aggressive attack effects. Square composition, subject centered, keep at least 12 percent genuinely empty transparent margin on ALL four sides including horn, leaves and fists. Entire subject fits comfortably. Isolated transparent background with real Alpha. No floor, environment, border, card, text, letters, numbers, symbols resembling UI text, shadow puddle or watermark. No second character, no alternate poses, no diagram or turnaround sheet. No external reference image is supplied or to be copied. The requested gpt-image-2.5-sunburst/max is a configuration target only; do not place this text in the artwork.",
+          "transparent_background": true,
+          "model": null,
+          "quality": null
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 3,
+      "formalDerivedAssets": [
+        {
+          "id": "original-base__orig_mob02_runtime_E",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\runtime\\orig_mob02_runtime_E.png",
+          "sha256": "67f5b9b97235f3e9f4429db74846340314569dfcc485a4e15948a3308318fd06",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\runtime\\orig_mob02_runtime_E.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__orig_mob02_portrait",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\portraits\\orig_mob02_portrait.png",
+          "sha256": "8927098c8dc7bce6c043a33158da2ce81c4f13af862959833451711d14b1e893",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\portraits\\orig_mob02_portrait.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__orig_mob02_target",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\targets\\orig_mob02_target.png",
+          "sha256": "cdd4f9acd4c738e8cd332899cd606e71b09161b53fd89f4657fac9f7d5dd0266",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\targets\\orig_mob02_target.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "大头短身的苔石小魁，圆块石纹、玉云眉和嫩叶保持Q版比例与同系色材，未见明确风格阻断。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-04.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.681197+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {
+        "visuallyInspected": true
+      },
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "65c7b7c1fa118c1e8d0008bc1928e31a1492bbbc78e329372df5243a5f4763da",
+      "originalGeneratedAt": "2026-10-26T15:39:28.842Z",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 15,
+      "batch": "original-base",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob03\\orig_mob03_master_E.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob03\\orig_mob03_master_E.png.generation.json",
+      "sourceSha256": "286cfd3fcc4e8e8f235521b00e6a95856f73320ab5734151de11ab1a52993926",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 3,
+      "formalDerivedAssets": [
+        {
+          "id": "original-base__orig_mob03_runtime_E",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\runtime\\orig_mob03_runtime_E.png",
+          "sha256": "44d301453f2ce88371aa4c112e9ba5beafe95af4c7b695591f923eb59be9b3ef",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\runtime\\orig_mob03_runtime_E.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__orig_mob03_portrait",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\portraits\\orig_mob03_portrait.png",
+          "sha256": "e6ce6172397a5480e6fcae7f7bb1887ac5d5eab64af4d58142b73edea9c712b8",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\portraits\\orig_mob03_portrait.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__orig_mob03_target",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\targets\\orig_mob03_target.png",
+          "sha256": "fd37b6979b44848455341e385bf478bb10d7b0c99afa99cab9c861991b315939",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\targets\\orig_mob03_target.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "灯芯小魅为圆灯体、大眼、玉绿檐盖与三穗；轮廓独特且与同批比例语言一致，未见明确风格阻断。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-04.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.682233+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "8d7af9d08fb2f3fc691c604cab86e8cade76711ba168d20dba6ad891df43bc73",
+      "originalGeneratedAt": "2026-10-27T02:03:28.698386+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 16,
+      "batch": "original-base",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob04\\orig_mob04_master_E.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob04\\orig_mob04_master_E.png.generation.json",
+      "sourceSha256": "f5d3dc8b8c0f1bf3f0845d346cb32401a7fd469702d838f6710a3be4500caf8d",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 3,
+      "formalDerivedAssets": [
+        {
+          "id": "original-base__orig_mob04_runtime_E",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\runtime\\orig_mob04_runtime_E.png",
+          "sha256": "dbdfd25234153a928d16ec21e4b72dda01b5a85a2656ed7013923e88883e23b6",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\runtime\\orig_mob04_runtime_E.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__orig_mob04_portrait",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\portraits\\orig_mob04_portrait.png",
+          "sha256": "6ce4193df05b3197becde424c6e80052a0b5bed32fbd108e24b65bd66b1d5f3d",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\portraits\\orig_mob04_portrait.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__orig_mob04_target",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\targets\\orig_mob04_target.png",
+          "sha256": "e6165b35fb808d3af4a8fb0c9dbd6a3b13dd0b8b9190f68a5901125fca382482",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\targets\\orig_mob04_target.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "竹甲小妖大头短肢、竹叶冠、藤盾与玉绿衣饰协调；没有明显脱离手绘Q版身份。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-04.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.683271+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "8ffa07217d462c692df0d23846ca206c184e679b2a54f6c49988f2ade91ee74e",
+      "originalGeneratedAt": "2026-10-27T02:05:13.993184+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 17,
+      "batch": "original-base",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ability_icons_atlas.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ability_icons_atlas.png.generation.json",
+      "sourceSha256": "65189866ae6f00df20ba819fb09764363d5e25a33fe80f32314ac808b07b7dec",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 8,
+      "formalDerivedAssets": [
+        {
+          "id": "original-base__icon_sword",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\icons\\icon_sword.png",
+          "sha256": "dbf1fff5f1a25872471adca5ef8397b280001f68731404d1d22bdf5c03020da1",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\icons\\icon_sword.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__icon_protection",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\icons\\icon_protection.png",
+          "sha256": "92ef2a57e07da95e22a39fcfc0de8a15ad93c3b7a6b8fba3cc1c2fa5f99e86fd",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\icons\\icon_protection.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__icon_gourd",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\icons\\icon_gourd.png",
+          "sha256": "0c315e057fa88e5ab14ec7905c214e362784778e2a2e283b49bcbfe043814435",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\icons\\icon_gourd.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__icon_thunder",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\icons\\icon_thunder.png",
+          "sha256": "6eab93c5d8d70022a7864c8fe831ae33515242470a97ac590af84e523cc450c1",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\icons\\icon_thunder.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__icon_gourd",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\icon_gourd.png",
+          "sha256": "0c315e057fa88e5ab14ec7905c214e362784778e2a2e283b49bcbfe043814435",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\icon_gourd.png.derived.json",
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\icons\\icon_gourd.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__icon_sword",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\icon_sword.png",
+          "sha256": "dbf1fff5f1a25872471adca5ef8397b280001f68731404d1d22bdf5c03020da1",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\icon_sword.png.derived.json",
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\icons\\icon_sword.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__icon_thunder",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\icon_thunder.png",
+          "sha256": "6eab93c5d8d70022a7864c8fe831ae33515242470a97ac590af84e523cc450c1",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\icon_thunder.png.derived.json",
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\icons\\icon_thunder.png.derived.json"
+          ]
+        },
+        {
+          "id": "abilities__icon_protection",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\icon_protection.png",
+          "sha256": "92ef2a57e07da95e22a39fcfc0de8a15ad93c3b7a6b8fba3cc1c2fa5f99e86fd",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\abilities\\icons\\icon_protection.png.derived.json",
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\icons\\icon_protection.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\ability-expansion-v1\\records\\root-visual-review.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "四基础图标的玉剑、护盾、葫芦与雷符采用同系青绿/象牙/金边；四图另按字节复用到abilities，属于4个额外文件ID而非新原画。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-05.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.684320+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "b96ccc529dc3972af038c6424c1b98e194aa6ffac49d09f91ae0264a56d9bde0",
+      "originalGeneratedAt": "2026-10-27T01:48:15.265131+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 18,
+      "batch": "original-base",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\chest_states_atlas.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\chest_states_atlas.png.generation.json",
+      "sourceSha256": "23d8f6e1bf34c9f5e21986383de3fb03d1270c4cc2090ba63a3ae04209d12ffe",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 3,
+      "formalDerivedAssets": [
+        {
+          "id": "original-base__chest_closed",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\props\\chest_closed.png",
+          "sha256": "e6ea6057fe8369fc53e19cf7ab70e47b2cb4cd23291545f31339f20fcbe72682",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\props\\chest_closed.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__chest_opening",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\props\\chest_opening.png",
+          "sha256": "f090151c1e26ddda45f12f3c49aa9ad3a6f7bfddfdb267bf83ef1094ae56b5c0",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\props\\chest_opening.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__chest_open",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\props\\chest_open.png",
+          "sha256": "2b9b28e221a0d66d2ba96cddcc3daa450594780176ace27b17812f2d069355f7",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\props\\chest_open.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "共用宝箱三态的青绿面、暖金边与开盖层次一致；未见需补画的状态或明确风格阻断。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-05.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.685883+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "c8e794892acf302264234a3efac6a1b9c0376dc621ead110d0940f2c5c738d4f",
+      "originalGeneratedAt": "2026-10-27T02:24:23.684571+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 19,
+      "batch": "original-base",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\clean_panel_native.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\clean_panel_native.png.generation.json",
+      "sourceSha256": "d45ccd3e77813621d9e50182f119ec1c9b02f52f78ac6e98926852e56ae19182",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 2,
+      "formalDerivedAssets": [
+        {
+          "id": "original-base__panel_surface",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\ui-kit\\panel_surface.png",
+          "sha256": "c8694f59ff5562c71d58b61f7fd1619e662afbc103b7adaecd3d4831193a47cb",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\ui-kit\\panel_surface.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__panel_small",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\ui-kit\\panel_small.png",
+          "sha256": "d98b10756f20121447a5ae9c7fe7129f70ecf9e515b4480e9a98714b74a84cc3",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\ui-kit\\panel_small.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "象牙暖纸面板、窄金边与玉绿卷云角饰连贯；保持既有UI面板来源，不因纯文历史强行重画。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-05.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.686413+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "5a6f349c9defe4c1cc462948d0c09d2a8a580ef3d5322da2669c28e37731786a",
+      "originalGeneratedAt": "2026-10-27T02:40:06.958519+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 20,
+      "batch": "original-base",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\consumable_icons_atlas.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\consumable_icons_atlas.png.generation.json",
+      "sourceSha256": "c19c8a2b34818c1ff510488fc84e20e2f47fd698f75decdce7006ac8b3c9acf7",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 4,
+      "formalDerivedAssets": [
+        {
+          "id": "original-base__item_bomb",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\icons\\item_bomb.png",
+          "sha256": "7c3e236ca46ff50af81d639f0186cdb497a7b07dca4d3ba7435d6658b9171f6e",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\icons\\item_bomb.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__item_magnet",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\icons\\item_magnet.png",
+          "sha256": "a62f3f05ccda0738f2a1d2f15ecd2dde9c0c928b1d95d56eed6008d3d6f2f362",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\icons\\item_magnet.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__item_heal",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\icons\\item_heal.png",
+          "sha256": "9d41a40cfd6eebd110c32b9aad799553fdb5e334f9aa8c762604e148dc37eefe",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\icons\\item_heal.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__item_regen",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\icons\\item_regen.png",
+          "sha256": "5d41b6fc7a1fb601cbe8fad44c905c26c25fd37c9e1f4c5fd7df2029d3e5b9e7",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\icons\\item_regen.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "球形炸弹、金铃、桃和药瓶有同系短圆形体与手绘金饰，功能轮廓可区分；未见明确风格阻断。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-05.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.686938+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "28600512314d765da4a6c68931507eb709acd82a41cd2884031b8c1421521851",
+      "originalGeneratedAt": "2026-10-27T02:22:18.133548+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 21,
+      "batch": "original-base",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\hero_roster_atlas.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\hero_roster_atlas.png.generation.json",
+      "sourceSha256": "a63d5e30490d4bc0917471b96a40030a127d2abb910e08492eb8c88914762404",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "referenceImages": [],
+        "referenceInputParametersOmitted": [
+          "referenced_image_paths",
+          "num_last_images_to_include"
+        ],
+        "externalImageInputUsed": false,
+        "submittedParameters": {
+          "prompt": "Use case: stylized-concept.\nAsset type: one original three-character roster master atlas for a high-definition 2D Daoist chibi game, with genuine Alpha transparency. Create ONE landscape image with a 3:2 aspect ratio, arranged as THREE EQUAL VERTICAL COLUMNS. Each column contains exactly one complete isolated character, no scene or interface.\nLEFT COLUMN: an original young male Daoist apprentice, short brown hair and a warm-gold headband, jade-green short Daoist robe over an ivory inner garment, short boots, a little gourd at his waist, holding a modest small jade sword with a short hilt. A bright confident rounded face, big eyes, large head and short compact body. Keep the entire sword, hands, headband tails and feet within the left column.\nMIDDLE COLUMN: an original young female spirit healer, black hair in two neat braids, a small lotus-jade hairpin, ivory and teal Daoist clothing, very large head, short body, friendly round eyes, holding a jade medicine gourd in both clearly readable hands. Modest layered robes and short shoes, calm gentle pose. Keep both braids, pin, gourd, hands and feet wholly within the middle column.\nRIGHT COLUMN: an original elderly thunder cultivator, white hair and a short white beard, round short body and oversized head, celadon-jade and ivory Daoist robes with delicate warm-gold cloud edging and a small teal crown. He carries a jade staff and one small abstract thunder talisman with NO readable letters. His face is clearly older, with dignified thick eyebrows and subtle age creases, yet warm and charming. No huge beard covering the torso. Keep the entire staff, crown, talisman, hands and both feet within the right column.\nAll three are the same illustrated height, same chibi head-to-body scale and same gently elevated three-quarter game-art camera; all face slightly toward screen bottom-right, E. The elder may be a little rounder. Give distinct identities, hair, faces, clothing and equipment. They belong to one coherent original Daoist fantasy world.\nStyle: exquisite finished Chinese Daoist Q-version HD hand-painted game art, clean rounded silhouettes, fine controlled brushwork, soft painted highlights and shading, restrained jade/gold material character. Palette jade green, teal, warm ivory and fine warm gold. 2D painted illustration, never 3D render, plastic toy, photorealism, vector clip-art or pixel art. All faces and equipment are crisp and carefully finished.\nSpacing is essential: three equal vertical ownership zones; each WHOLE silhouette fits inside its own column with at least 12 percent transparent space on both column sides, and at least 12 percent empty space above and below. Leave clearly transparent vertical gutters between all three figures. Match the characters' feet to the same baseline. No silhouette, weapon, cloth tail, glow or shadow crosses a gutter or touches another figure. No ground plane, cast-shadow puddle, halo, background, checkerboard pattern, panel, selection card, borders, divider lines, text, names, numbers, typography or watermark. No pets, companion animals, extra characters, alternate poses or additional standalone props. This is a text-only original design; no external image input or existing character is supplied to copy.",
+          "transparent_background": true,
+          "model": null,
+          "quality": null
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 3,
+      "formalDerivedAssets": [
+        {
+          "id": "original-base__hero_daotong",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\heroes\\hero_daotong.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__hero_lingyi",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_lingyi.png",
+          "sha256": "10cd58ca8f0c3fc2965ba93efd45af192cc31c6416ca2ce6819082632bc07498",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\heroes\\hero_lingyi.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__hero_leixiu",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_leixiu.png",
+          "sha256": "442ea1aa1cfc11a275b209eeb6e458608609b04f327cf00953341b19205213bd",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\heroes\\hero_leixiu.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "道童、灵医和雷修均大头短身、玉绿/象牙道服与暖金细节；三名身份清楚。同批原画窄分栏留白问题已有技术导出记录，不在此补造新输入。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-06.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.687465+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {
+        "visuallyInspected": true,
+        "visualReviewNote": "Actual alpha compositing on ivory proved the coloured hidden RGB is not an opaque background. Three complete original identities are readable. Native gutters are narrower than requested; derived 1024 canvases restore safety margins without repainting.",
+        "native12PercentGutterTargetAchieved": false
+      },
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "889f3f6084a70edcff29c96bf7f9cba30912b2f4b3d3162c9993fdd29e00ae46",
+      "originalGeneratedAt": "2026-10-27T02:21:01.593Z",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    },
+    {
+      "group": 22,
+      "batch": "original-base",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ui_kit_atlas.png",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ui_kit_atlas.png.generation.json",
+      "sourceSha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+      "sourceHashMatches": true,
+      "historicalInputKind": "text-only-no-attached-image",
+      "actualImageInputs": [],
+      "actualInputEvidence": {
+        "references": [],
+        "externalReferenceImagesUsed": false,
+        "submittedParameters": {
+          "model": null,
+          "quality": null,
+          "transparent_background": true
+        }
+      },
+      "actualReferenceMissing": true,
+      "formalDerivedCount": 6,
+      "formalDerivedAssets": [
+        {
+          "id": "original-base__panel_main",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\ui-kit\\panel_main.png",
+          "sha256": "d97f410d20a07a1e06b43d6890dcf7d98f4b36b06d6e8a6662932c464e13267c",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\ui-kit\\panel_main.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__card_normal",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\ui-kit\\card_normal.png",
+          "sha256": "67142fc5227eedc474c31c5afa05ff61041e970db8f6a85bac05f42496026deb",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\ui-kit\\card_normal.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__card_selected",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\ui-kit\\card_selected.png",
+          "sha256": "8976ed85831ffb503181aef04285409bedfb5a5ae6dfd1c9a6cc0098ab184bd0",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\ui-kit\\card_selected.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__title_plate",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\ui-kit\\title_plate.png",
+          "sha256": "adc27cb8bdb50b39e78413a4b1e9f19d50ec0cff07be80b6b1277bd6385e8a2c",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\ui-kit\\title_plate.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__button_primary",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\ui-kit\\button_primary.png",
+          "sha256": "381d4f6e95e5da37446fe41411160aaa71ae05423abc4e3c548526332bb39ee9",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\ui-kit\\button_primary.png.derived.json"
+          ]
+        },
+        {
+          "id": "original-base__button_secondary",
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\ui-kit\\button_secondary.png",
+          "sha256": "fa30c922cd8194ee30ba14614e2625a68d2a37f24058f142d055218e639a1da2",
+          "status": "art-reviewed",
+          "provenanceChain": [
+            "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\ui-kit\\button_secondary.png.derived.json"
+          ]
+        }
+      ],
+      "existingVisualAcceptance": "existing formal manifest art-reviewed; final-acceptance true; native source visual statement recorded separately",
+      "existingVisualEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\final-acceptance.json",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\complete-art-manifest.json"
+      ],
+      "currentContactReview": "actually-viewed-on-light-alpha-composite-contact-sheet",
+      "styleFinding": "六面板/控件的象牙纸面、玉绿填充和金边同系；无明确风格阻断。九宫格和运行伸缩仍以接入验证为准。",
+      "contactSheet": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\history-reference-review\\sources-06.jpg",
+      "currentContactViewedAtUtc": "2026-11-28T10:52:51.688516+00:00",
+      "newCandidateRecommended": false,
+      "nativeGenerationVisualStatement": {},
+      "currentReviewLimits": [
+        "Contact-sheet static inspection, not source-resolution pixel-by-pixel review",
+        "No new playback or Unity test performed by this audit"
+      ],
+      "generationRecordSha256": "9ddcc1f4db66946b4c1c2028445e7404aa0f14e5c932038f079f82f1a4548c59",
+      "originalGeneratedAt": "2026-10-27T01:44:38.368387+00:00",
+      "recordedActualModel": null,
+      "recordedActualQuality": null
+    }
+  ],
+  "newImagesGenerated": false,
+  "formalImagesChanged": false,
+  "unityVerifiedByThisAudit": false,
+  "contactReviewComplete": true,
+  "currentReviewMethod": "Actual functions.view_image inspection of six alpha-composited sheets covering all22 native sources; compare same-project dagger entity and ability icon with parent agent direct viewing",
+  "historicalRecordsModified": false,
+  "newCandidateRule": "No source rejected solely for old text-only input. Only concrete weapon/icon identity mismatch recommended for a new truly image-referenced candidate; user visual acceptance remains pending.",
+  "countExplanation": "105 separately adopted formal paths/ids comprise101 distinct pixel hashes:4 original-base ability icons are byte-identically reused under abilities ids. The2 preserved courtyard backgrounds are not descendants of these22 sources.",
+  "actualMissingReferenceStatement": "All22 native generation records explicitly have no attached image inputs. Their present Q-style acceptance does not retroactively supply references.",
+  "countBoundary": "This105-file count follows native-master -> deterministic export/crop -> adopted byte-copy/alias provenance in original-base, abilities and combat; it is not a transitive count of all later AI image-reference generations or the entire242-file library."
+}

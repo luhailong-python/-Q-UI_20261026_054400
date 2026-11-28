@@ -1,0 +1,76 @@
+{
+  "recordedAtUtc": "2026-11-28T11:16:19.183778+00:00",
+  "stage": "art-review-and-engine-integration",
+  "stagePackage": true,
+  "formalArtImages": 242,
+  "originalUiDesigns": 131,
+  "adoptedWalkFrames": 44,
+  "browserValidationPassed": true,
+  "historicalTextOnlyMasters": 22,
+  "historicalFormalDerivedFileIds": 105,
+  "historicalUniquePixelHashes": 101,
+  "historicalImageInputsRewritten": false,
+  "candidateCount": 1,
+  "candidateState": "awaiting-user-visual-review",
+  "candidateFormalReplacement": false,
+  "realUnityEditorVersion": "6000.6.0f1",
+  "unityImportPassed": true,
+  "unityPlayModeFunctionalChecksPassed": true,
+  "unityEditorSessionClean": false,
+  "unityPlayModeOverallPassed": false,
+  "unityEditorDiagnostics": [
+    "ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.\r\nParameter name: index\nSystem.Collections.Generic.List`1[T].get_Item (System.Int32 index) (at <c5ae8a4eeb824526b5df2932bc2395e0>:0)\nUnityEditor.Search.SearchDatabase+<EnumerateAll>d__78.MoveNext () (at <f03e16b4b58248838607cefa048bd30a>:0)\nSystem.Linq.Enumerable.TryGetFirst[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Boolean& found) (at <f1b392d8fe224ca2b1f9fab1000b77eb>:0)\nSystem.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source) (at <f1b392d8fe224ca2b1f9fab1000b77eb>:0)\nUnityEditor.Search.SearchDatabase.GetDefaultSearchDatabase () (at <f03e16b4b58248838607cefa048bd30a>:0)\nUnityEditor.Search.SearchInit.IndexationOnStartup () (at <f03e16b4b58248838607cefa048bd30a>:0)\nUnityEditor.EditorApplication.Internal_CallDelayFunctions () (at <2194b77af8ea43e69caba13ba778a69a>:0)\nUnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)\n"
+  ],
+  "wholeGameFinalAccepted": false,
+  "realCombatGameplayVerified": false,
+  "physicalDeviceVerified": false,
+  "motherLibraryReleaseReferenceUpdated": false,
+  "pending": [
+    "User visual review of the referenced dagger candidate",
+    "Clean Editor run without Search indexing exception",
+    "Real combat/skill/UI binding and crowded-game visual validation",
+    "Physical input, device/safe-area/performance verification"
+  ],
+  "engineEvidenceCopies": [
+    {
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\editor-import.json",
+      "file": "records/review-stage/unity-editor-import.json",
+      "sha256": "bd98ebca0abcbdefd3b5a1e07830a0ed97ca4652e86b7f438ee61d3b013f78b8"
+    },
+    {
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\playmode-review.json",
+      "file": "records/review-stage/unity-playmode-review.json",
+      "sha256": "d9bd0a224e8b8eb4db19c7ea509ceb0f8669a43a582cc95c9074cc2575f28f24"
+    },
+    {
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\guid-stability.json",
+      "file": "records/review-stage/unity-guid-stability.json",
+      "sha256": "2342bedb172ba951d1879f2ef65bc3530f15c573ff2a541854033c9779d26bde"
+    },
+    {
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\captures\\menu-landscape.png",
+      "file": "previews/review-stage/unity-menu-landscape.png",
+      "sha256": "0e53c201fc51eaac6f75c50236174660f71c6075fbe5720973de3b739cb80ce3"
+    },
+    {
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\captures\\menu-portrait.png",
+      "file": "previews/review-stage/unity-menu-portrait.png",
+      "sha256": "fdae4f993007707e9cd7ba2489a7903e6ce1cfae8981817bf1ddb79b12a95e13"
+    },
+    {
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\captures\\actors-landscape.png",
+      "file": "previews/review-stage/unity-actors-landscape.png",
+      "sha256": "e81d6a6f8f3cf8b37f5f5231dc06a6a4125b7f2c3cc107674f8957f9a1502415"
+    },
+    {
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\captures\\actors-portrait-half.png",
+      "file": "previews/review-stage/unity-actors-portrait-half.png",
+      "sha256": "3b7ad974458f1b42e70b2f48a26fff7a2bb16b07af07d9526458aa3c1c64b873"
+    },
+    {
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\captures\\movement-far-landscape.png",
+      "file": "previews/review-stage/unity-movement-far-landscape.png",
+      "sha256": "6703073c3d6099358cd294e2059dfd746098f5e1704dd5452b82a30dae9049c7"
+    }
+  ]
+}

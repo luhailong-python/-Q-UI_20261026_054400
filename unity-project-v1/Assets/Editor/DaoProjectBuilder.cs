@@ -13,7 +13,7 @@ namespace YifuArt.Editor
     {
         private const string Output = "Assets/Generated";
         [InitializeOnLoadMethod]
-        private static void FirstOpen() { EditorApplication.delayCall += AutoBuild; }
+        private static void FirstOpen() { if (!Application.isBatchMode) EditorApplication.delayCall += AutoBuild; }
         private static void AutoBuild()
         {
             if (EditorApplication.isCompiling || EditorApplication.isUpdating) { EditorApplication.delayCall += AutoBuild; return; }
@@ -27,7 +27,11 @@ namespace YifuArt.Editor
                 var data = ArtCatalog.Data;
                 foreach (var art in data.assets)
                 {
-                    AssetDatabase.ImportAsset("Assets/Resources/" + art.resource + ".png", ImportAssetOptions.ForceUpdate);
+                    AssetDatabase.ImportAsset("Assets/Resources/" + art.resource + ".png", ImportAssetOptions.ForceUpdate | ImportAssetOptions.ForceSynchronousImport);
+                }
+                AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
+                foreach (var art in data.assets)
+                {
                     if (art.textureOnly)
                     {
                         if (ArtCatalog.Texture(art.id) == null) throw new Exception("Missing texture " + art.id);
@@ -44,9 +48,14 @@ namespace YifuArt.Editor
                 Directory.CreateDirectory("Assets/Resources/DaoActors");
                 Directory.CreateDirectory("Assets/Scenes"); AssetDatabase.Refresh();
                 foreach (var actor in data.actors) BuildActor(actor);
-                var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Additive);
+                bool hasUntitled = Enumerable.Range(0, SceneManager.sceneCount)
+                    .Any(i => string.IsNullOrEmpty(SceneManager.GetSceneAt(i).path));
+                if (hasUntitled && !Application.isBatchMode && Enumerable.Range(0, SceneManager.sceneCount)
+                    .Any(i => SceneManager.GetSceneAt(i).isDirty))
+                    throw new InvalidOperationException("Save the current untitled scene before generating the review scene.");
+                var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, hasUntitled ? NewSceneMode.Single : NewSceneMode.Additive);
                 EditorSceneManager.SaveScene(scene, "Assets/Scenes/ArtIntegration.unity");
-                EditorSceneManager.CloseScene(scene, true);
+                if (!hasUntitled) EditorSceneManager.CloseScene(scene, true);
                 EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene("Assets/Scenes/ArtIntegration.unity", true) };
                 PlayerSettings.productName = "一符镇万妖";
                 PlayerSettings.defaultInterfaceOrientation = UIOrientation.AutoRotation;
@@ -65,10 +74,12 @@ namespace YifuArt.Editor
             var idle = MakeClip(root + "_idle.anim", row, false);
             var walk = MakeClip(root + "_walk.anim", row, true);
             string controllerPath = root + ".controller";
-            if (AssetDatabase.LoadAssetAtPath<AnimatorController>(controllerPath) != null) AssetDatabase.DeleteAsset(controllerPath);
-            var controller = AnimatorController.CreateAnimatorControllerAtPath(controllerPath);
-            controller.AddParameter("Walking", AnimatorControllerParameterType.Bool);
+            var controller = AssetDatabase.LoadAssetAtPath<AnimatorController>(controllerPath);
+            if (controller == null) controller = AnimatorController.CreateAnimatorControllerAtPath(controllerPath);
+            controller.parameters = new AnimatorControllerParameter[0];
             var sm = controller.layers[0].stateMachine;
+            foreach (var state in sm.states) sm.RemoveState(state.state);
+            controller.AddParameter("Walking", AnimatorControllerParameterType.Bool);
             var idleState = sm.AddState("Idle"); idleState.motion = idle;
             var walkState = sm.AddState("Walk"); walkState.motion = walk; sm.defaultState = idleState;
             var toWalk = idleState.AddTransition(walkState); toWalk.hasExitTime = false; toWalk.duration = 0;
@@ -84,7 +95,7 @@ namespace YifuArt.Editor
         }
         private static AnimationClip MakeClip(string path, ActorRow row, bool moving)
         {
-            if (AssetDatabase.LoadAssetAtPath<AnimationClip>(path) != null) AssetDatabase.DeleteAsset(path);
+            var existing = AssetDatabase.LoadAssetAtPath<AnimationClip>(path);
             var clip = new AnimationClip { name = row.id + (moving ? "_walk" : "_idle"), frameRate = 60 };
             int n = moving ? row.frames.Length : 1;
             var keys = new ObjectReferenceKeyframe[n + 1]; float time = 0;
@@ -97,7 +108,8 @@ namespace YifuArt.Editor
             AnimationUtility.SetObjectReferenceCurve(clip, EditorCurveBinding.PPtrCurve("", typeof(SpriteRenderer), "m_Sprite"), keys);
             var settings = AnimationUtility.GetAnimationClipSettings(clip); settings.loopTime = true;
             AnimationUtility.SetAnimationClipSettings(clip, settings);
-            AssetDatabase.CreateAsset(clip, path); return clip;
+            if (existing == null) { AssetDatabase.CreateAsset(clip, path); return clip; }
+            EditorUtility.CopySerialized(clip, existing); UnityEngine.Object.DestroyImmediate(clip); return existing;
         }
         private static void WriteReport(bool passed, string message)
         {

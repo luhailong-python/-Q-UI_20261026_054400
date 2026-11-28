@@ -28,11 +28,20 @@ namespace YifuArt
         private int mode;
         private Text status;
         private Material groundMaterial;
+        private Transform repeatedGround;
+#if UNITY_EDITOR
+        private bool captureOrientationLocked;
+        public void ConfigureEditorCapture(bool vertical)
+        {
+            captureOrientationLocked = true; portrait = vertical; ApplyOrientation();
+            if (mode == 0) ShowMenu(); else if (mode == 1) ShowAllActors(); else ShowMovement();
+        }
+#endif
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
         private static void StartPreview()
         {
             if (SceneManager.GetActiveScene().name != "ArtIntegration") return;
-            if (Object.FindFirstObjectByType<ArtIntegrationPreview>() == null)
+            if (Object.FindAnyObjectByType<ArtIntegrationPreview>() == null)
                 new GameObject("DaoArtIntegrationPreview").AddComponent<ArtIntegrationPreview>();
         }
         private void Awake()
@@ -67,6 +76,9 @@ namespace YifuArt
         private void Update()
         {
             bool p = Screen.height > Screen.width;
+#if UNITY_EDITOR
+            if (captureOrientationLocked) p = portrait;
+#endif
             if (p != portrait)
             {
                 portrait = p; ApplyOrientation();
@@ -79,11 +91,19 @@ namespace YifuArt
                 if (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow)) input.x += 1;
                 if (Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.UpArrow)) input.y += 1;
                 if (Input.GetKey(KeyCode.S) || Input.GetKey(KeyCode.DownArrow)) input.y -= 1;
-                controlled.Move(playing ? Vector2.ClampMagnitude(input, 1) * (2.5f * Time.deltaTime) : Vector2.zero);
-                Vector3 position = controlled.transform.position;
-                cameraView.transform.position = new Vector3(position.x, position.y, -10);
+                ApplyMovement(playing ? Vector2.ClampMagnitude(input, 1) * (2.5f * Time.deltaTime) : Vector2.zero);
             }
             if (Input.GetKeyDown(KeyCode.Escape)) ShowMenu();
+        }
+        public void ApplyMovement(Vector2 displacement)
+        {
+            if (controlled == null) return;
+            controlled.Move(displacement);
+            Vector3 position = controlled.transform.position;
+            cameraView.transform.position = new Vector3(position.x, position.y, -10);
+            // One repeat is four world units: snap by whole repeats to preserve UV phase.
+            if (repeatedGround != null)
+                repeatedGround.position = new Vector3(Mathf.Floor(position.x / 4f) * 4f, Mathf.Floor(position.y / 4f) * 4f, 5);
         }
         private RectTransform Rect(string name, Transform parent, Vector2 anchor, Vector2 position, Vector2 size)
         {
@@ -113,11 +133,12 @@ namespace YifuArt
             image.raycastTarget = true;
             var button = image.gameObject.AddComponent<Button>(); button.targetGraphic = image;
             button.onClick.AddListener(action);
-            Label(label, image.transform, new Vector2(.5f, .5f), Vector2.zero, size - new Vector2(24, 10), 28);
+            var text = Label(label, image.transform, new Vector2(.5f, .5f), Vector2.zero, size - new Vector2(24, 10), 28);
+            text.color = new Color(.99f, .96f, .85f);
         }
         private void NewPage(int newMode)
         {
-            mode = newMode; controlled = null; drag = null; status = null;
+            mode = newMode; controlled = null; drag = null; status = null; repeatedGround = null;
             if (page != null) Destroy(page.gameObject);
             if (world != null) Destroy(world);
             page = Rect("Page", canvas.transform, new Vector2(.5f, .5f), Vector2.zero, Vector2.zero);
@@ -131,13 +152,13 @@ namespace YifuArt
             Picture(portrait ? "original-base__bg_courtyard_portrait" : "original-base__bg_courtyard_landscape", page,
                 new Vector2(.5f, .5f), Vector2.zero, scaler.referenceResolution);
             Picture("branding__yifu-zhen-wanyao-logo-primary", page, new Vector2(.5f, 1), new Vector2(0, -230), new Vector2(660, 440));
-            Label("角色与动作接入预览", page, new Vector2(.5f, 1), new Vector2(0, -445), new Vector2(800, 70), 32);
+            Label("角色与动作接入预览", page, new Vector2(.5f, 1), new Vector2(0, -420), new Vector2(800, 70), 32);
             var heroes = new[] { "hero_daotong", "hero_lingyi", "hero_leixiu" };
             for (int i = 0; i < heroes.Length; i++)
             {
                 string id = heroes[i]; var row = ArtCatalog.Actor(id);
-                Vector2 pos = new Vector2((i - 1) * 330, -60);
-                var card = Picture("original-base__panel_small", page, new Vector2(.5f, .5f), pos, new Vector2(306, 360), true);
+                Vector2 pos = new Vector2((i - 1) * 330, -130);
+                var card = Picture("original-base__panel_small", page, new Vector2(.5f, .5f), pos, new Vector2(306, 340), true);
                 card.raycastTarget = true;
                 var button = card.gameObject.AddComponent<Button>(); button.targetGraphic = card;
                 button.onClick.AddListener(() => { selected = id; ShowMenu(); });
@@ -161,6 +182,7 @@ namespace YifuArt
             var quad = GameObject.CreatePrimitive(PrimitiveType.Quad); quad.name = "RepeatedGround";
             quad.transform.SetParent(world.transform, false); quad.transform.position = new Vector3(0, 0, 5);
             quad.transform.localScale = new Vector3(200, 200, 1);
+            repeatedGround = quad.transform;
             if (groundMaterial == null)
             {
                 groundMaterial = new Material(Shader.Find("Unlit/Texture"));

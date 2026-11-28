@@ -11,11 +11,15 @@
 - `DaoProjectBuilder.cs`：Unity首次编译导入后生成11个Actor Prefab、11个Animator Controller、11个Walk和11个停走首帧Clip，以及1个ArtIntegration场景。
 - `ArtIntegrationPreview.cs`：原风格主标和三名角色选择、全部11动作正常/半速预览、WASD/方向键/触屏拖动移动、停走与左右翻转、相机跟随和重复地面。
 
-**生成器尚未在Unity中执行，所以未声称Prefab/Clip/场景已经生成。** 编辑器输出会写入 `IntegrationReports/editor-import.json`，只有真实运行后才有该报告；磁盘准备记录与C#语法检查不等于Unity编译或播放通过。
+**2026-11-28已在真实Unity 6000.6.0f1执行生成器。** `Assets/Resources/DaoActors/` 已生成11个Prefab，`Assets/Generated/Animations/` 已生成22个Clip和11个Controller，`Assets/Scenes/ArtIntegration.unity` 已生成；实际导入报告为 `IntegrationReports/editor-import.json`。首次实测发现PNG被错误导成Cubemap，现已在导入器明确设置Texture2D，修复后的Sprite读取成功。批处理新场景创建也已修复，避免空白未命名场景阻止Additive生成。
+
+`IntegrationReports/playmode-review.json` 来自真实Editor PlayMode：菜单三角色与Logo、11身份的44帧实际Sprite变化、半速、移动/停走/翻转、超出旧100单位边界后的地面跟随共13项功能检查通过。**整体验证仍为passed=false**：当前编辑器自身 `UnityEditor.Search.SearchDatabase` 在启动索引时抛出异常，重复运行仍保留；日志没有被忽略，`editorDiagnostics`与`runtimeErrors`已分别记录。不能将功能检查通过说成编辑器全程无错。
+
+五张横竖审片截图在 `IntegrationReports/captures/`。这些是实际PlayMode对象和UI经Camera RenderTexture渲染的1920×1080/1080×1920图，字体按目标像素重新布局；不是完整战斗游戏截图。移动通过实际控制器方法测试，尚未证明实体键盘、手柄或触屏设备表现。旧disk/syntax JSON保留各次静态检查事实，不能覆盖后来的真实Editor报告。
 
 ## 本机环境与打开方法
 
-Hub记录的版本为6000.4.5f1（Unity6.4），工程按该兼容基线准备；`E:\u3d\6000.4.5f1` 当前只有安装记录，没有Editor/Unity.exe，Hub可执行程序记录也已失效。需要一个实际可运行的Unity6编辑器才能继续验证。若安装在其他目录，直接用其打开本工程。
+当前工程版本已升级为实际已安装的6000.6.0f1；可执行文件为 `E:\u3d\6000.6.0f1\Editor\Unity.exe`。Packages锁定实际解析版本，并包含2D Sprite；旧6000.4.5f1只在历史准备记录中保留。不要用资源准备脚本覆盖已经被真实编辑器生成的ProjectSettings或包版本。
 
 1. 在Unity Hub中添加本目录 `unity-project-v1`。
 2. 等待Packages与C#完成导入。首次自动执行生成器；也可用菜单“一符镇万妖 → 生成资源接入场景与预制体”。
@@ -30,6 +34,8 @@ Hub记录的版本为6000.4.5f1（Unity6.4），工程按该兼容基线准备�
 
 ## 当前未完成的下一阶段工作
 
-真实Unity编译/导入与播放、场景视觉复核、移动端触控/旋转/设备表现。之后再接入怪物波次与伤害、经验/掉落/升级选卡、能力实现、Boss、任务与原UI业务状态、存档和完整胜负闭环。本批代码只有资源接入审片，不含上述战斗业务。
+编辑器Search索引异常的干净复测、用户横竖画面目验、真实移动端触控/旋转/安全区/设备表现。完整战斗还需怪物波次与伤害、经验/掉落/升级选卡、能力、Boss、任务与原UI业务状态、存档及胜负闭环。本批是资源接入审片阶段，尚不能标记整款游戏终版。
+
+真实PlayMode复测入口为 `YifuArt.Editor.DaoPlayModeReview.Run`，批处理调用时不要加 `-quit`，方法会在完成或失败后主动退出并写报告；`DaoProjectBuilder.BuildAndValidate` 的纯导入批处理可加 `-quit`。
 
 本次C#与工程设置为本项目新写；没有复制上游图片、代码或第三方场景。原美术与131张设计图保持不变。Git仅版本化源文件与美术，Library/Temp/Obj/Logs/本地构建/工具bin、obj必须忽略，LFS缓存可在远端验证后清理。

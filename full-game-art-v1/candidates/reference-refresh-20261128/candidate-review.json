@@ -1,0 +1,65 @@
+{
+  "recordedAtUtc": "2026-11-28T10:49:22.231188+00:00",
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\dagger-horizontal-v2-candidate.png",
+  "sha256": "ac0451ec535852bcf79634668d4ba393761ec0f4d3bd55fc0345f563b50295ea",
+  "size": [
+    1774,
+    887
+  ],
+  "mode": "RGBA",
+  "alphaRange": [
+    0,
+    255
+  ],
+  "alpha16BBox": [
+    163,
+    194,
+    1584,
+    783
+  ],
+  "marginsLTRB": [
+    163,
+    194,
+    190,
+    104
+  ],
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\weapons\\weapon_dagger.png",
+      "sha256": "d640cbad3bda0acc871c36275c43d9545a92a0f0ffdb8f9b7be0d55557634711",
+      "purpose": "Current horizontal world dagger: retain orientation and physical role",
+      "actuallyViewed": true,
+      "actuallyAttached": true
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_dagger.png",
+      "sha256": "6198ad1b34fc6ea5f50591b753fb242565508f38d584115ac20224a3908afaca",
+      "purpose": "Approved ability_dagger icon: ivory wrap, jade cloud guard and tassel design authority",
+      "actuallyViewed": true,
+      "actuallyAttached": true
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "purpose": "Approved hero_daotong: Daoist chibi material/edge/palette consistency",
+      "actuallyViewed": true,
+      "actuallyAttached": true
+    }
+  ],
+  "technicalChecksPassed": true,
+  "visualStatus": "candidate-awaiting-user-visual-review",
+  "formalReplacementPerformed": false,
+  "actualVisualReview": {
+    "performed": true,
+    "comparisonScreenshot": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\previews\\review-stage\\candidate-comparison.png",
+    "sha256": "f9766d6c8fe941a9ca13cacbdfe8a792fc203e918e3e1a21c56da8013beeabdc",
+    "findings": [
+      "Actually inspected old physical dagger, adopted skill icon and candidate together on light/dark panels and128px display.",
+      "Candidate ivory wrapped grip and jade cloud guard are closer to the adopted icon than the previous straight jade grip and all-gold guard.",
+      "Single horizontal blade, ivory tassel and transparent margins remain readable; no opaque matte rectangle visible in shown panels."
+    ],
+    "userVisualApproval": false,
+    "engineCanvasPivotRegistrationVerified": false,
+    "decision": "Retain as pending candidate; no formal replacement."
+  }
+}

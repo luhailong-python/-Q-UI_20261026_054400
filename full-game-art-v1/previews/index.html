@@ -1,1 +1,30 @@
-<!doctype html><meta charset="utf-8"><title>道家Q版美术交付预览</title><style>body{background:#f4e9d1;color:#174437;font:19px sans-serif;max-width:1100px;margin:36px auto}img{max-width:100%}a{color:#246c55}li{margin:12px}</style><h1>道家Q版 · 全游戏美术交付预览</h1><p>131张横竖UI保留原图；11身份各4姿势原创行走。下面的HTML仅播放素材供审片，不是游戏实现。</p><ul><li><a href="playback.html">单身份浅深底：正常、半速、逐帧</a></li><li><a href="composite-playback.html">全身份与弹体/拾取物叠加、移动地面、横竖画幅</a></li><li><a href="fx-playback.html">爆裂、流火、引力井播放</a></li><li><a href="../docs/ACCEPTANCE.md">验收与保留限制</a></li><li><a href="../records/final-resource-manifest.json">逐图规格与来源</a></li></ul><img src="all-actors-walk-contact.jpg"><p>完整横竖设计图保存在 designs/preserved 与 designs/functional。</p><img src="battle-art-landscape.jpg">
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一符镇万妖 · 全量美术审片</title>
+<link rel="stylesheet" href="catalog.css"><script defer src="catalog.js"></script><script defer src="catalog-view.js"></script>
+</head>
+<body>
+<header class="hero"><div><p class="eyebrow">一符镇万妖 · 美术交付</p><h1>全量资源审片</h1>
+<p>242 张正式图 · 131 张界面设计 · 11 组动作 · 两套字体</p>
+<p class="stage-note">本页为素材审片与接入阶段。整款游戏真实画面、设备表现与发布验收仍待确认。</p></div>
+<img class="brand" src="../branding-v1/assets/yifu-zhen-wanyao-logo-primary.png" alt="一符镇万妖正式Logo"></header>
+<nav class="review-links" aria-label="动作审片">
+<a href="playback.html">单角色 · 两底逐帧</a><a href="composite-playback.html">全身份 · 地面叠加</a><a href="fx-playback.html">特效 · 正常与半速</a>
+<a href="../docs/ACCEPTANCE.md">验收说明</a><a href="../records/complete-art-manifest.json">242 图统一清单</a><a href="../candidates/reference-refresh-20261128/index.html">匕首候选 · 待目验</a></nav>
+<main><section class="toolbar" aria-label="资源筛选">
+<div class="tabs" role="group" aria-label="资源分组">
+<button data-group="assets" aria-pressed="true">正式图 <span>242</span></button><button data-group="screens" aria-pressed="false">UI 状态 <span>131</span></button>
+<button data-group="branding" aria-pressed="false">Logo / 徽记 <span>7</span></button><button data-group="fonts" aria-pressed="false">字体 <span>2</span></button></div>
+<div class="filters"><label>查找<input id="search" type="search" placeholder="名称、文件名、状态…"></label>
+<label>类别<select id="kind"><option value="">全部类别</option></select></label>
+<label>审片底色<select id="background"><option value="light">暖纸浅底</option><option value="dark">深玉底</option><option value="checker">透明棋盘</option></select></label></div>
+</section><p id="count" role="status" aria-live="polite">读取全量清单…</p>
+<section id="gallery" class="gallery" aria-label="资源图片"></section><section id="fonts" class="font-gallery" hidden aria-label="字体预览"></section>
+<p id="empty" hidden>没有匹配的资源，请清除搜索或更换类别。</p>
+<p class="footnote">点击任意图片查看大图与文件信息。图片来自当前正式清单；本页浏览和播放不代表完整游戏业务已实现。</p></main>
+<dialog id="detail"><div class="dialog-head"><h2 id="detail-title"></h2><button id="close" aria-label="关闭大图">关闭 ×</button></div>
+<div id="detail-stage" class="detail-stage"><img id="detail-image" alt=""></div><p id="detail-info"></p><a id="original" target="_blank" rel="noopener">打开原尺寸文件 ↗</a>
+<details><summary>路径与 SHA-256</summary><code id="detail-path"></code><br><code id="detail-sha"></code></details></dialog>
+</body></html>

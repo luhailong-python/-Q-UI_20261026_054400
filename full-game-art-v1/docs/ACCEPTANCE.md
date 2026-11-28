@@ -25,6 +25,6 @@
 | native-size-below-prompt-target | [1254,1254] | requested [2048,2048] | assets/native/env_battle_ground_01.png | 保留原生1254²，不放大或宣称2048原生细节 |
 | opposite-edge-not-identical | leftRightMeanAbsRGB 11.144869804382324; topBottomMeanAbsRGB 11.169590950012207 | 0 | assets/native/env_battle_ground_01.png | 实际平铺及移动审片通过；不称数学逐像素无缝 |
 
-Unity下一阶段已准备独立工程、C#导入器、Prefab/动画/场景生成器与操作审片代码；实际编辑器导入、编译、播放、材质及设备运行仍未验证。PPU、Pivot、Border、导入压缩已经写入接入代码，但仍须真实Unity验收。该限制属于工程接入，当前确认范围没有待补美术图片。
+Unity接入已在6000.6.0f1真实编译/导入并生成Prefab、动画与场景。13项PlayMode审片功能检查有实际证据，横竖Camera RenderTexture截图已保存；编辑器Search索引异常导致整体验证仍未通过，真实战斗与设备表现仍待验。技术导入、审片功能、整款终版验收分开记录，最新详情见 `REVIEW_STAGE_20261128.md`。
 
 美术已经Git提交并Push至 `codex/deliver-yifu-zhen-wanyao-lfs`，后续工作在 `codex/unity-art-integration-v1`。旧“未提交”字段保留在原验收JSON及冻结ZIP中，表示当时的历史状态；当前以本说明和已发布分支为准。

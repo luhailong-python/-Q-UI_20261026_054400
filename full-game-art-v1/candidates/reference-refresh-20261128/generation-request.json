@@ -1,0 +1,24 @@
+{
+  "status": "candidate-awaiting-user-visual-review",
+  "formalManifestUpdated": false,
+  "tool": "builtin image_gen",
+  "actualSubmittedParameters": {
+    "prompt": "Use case: precise-object-edit / game sprite consistency candidate. Create one transparent horizontal Daoist chibi hand-painted dagger sprite for the game 一符镇万妖. Image 1 is the CURRENT horizontal in-game dagger: preserve its left-hand grip/right-pointing blade orientation, single isolated weapon composition, readable horizontal silhouette, grip placement near the left fifth of the canvas, generous transparent margins, and general ivory blade with a restrained cinnabar center inlay. Image 2 is the APPROVED skill-icon dagger and is the design authority: match its ivory cloth-wrapped grip, jade-green cloud-shaped guard, warm-gold edge trim, small jade pommel and one ivory tassel with small jade beads. Transfer those exact design cues into the horizontal physical weapon of image 1 so the icon and world sprite describe the same weapon. Image 3 is an approved chibi hero: use only its rounded illustrated form language, jade/ivory/warm-gold palette, soft brush shading and dark-jade edge weight, do NOT include the hero. Keep the overall game-scale look cute, compact and gently hand-painted, not photoreal metallic product rendering. One dagger only. Blade points exactly right and grip is exactly left, approximately a 2:1 horizontal canvas. No icon tile, no circular frame, no background, no lettering, no added character, no multiple variants, no duplicated blades, no added environment, no cast shadow rectangle, no watermark. This is a candidate for user visual comparison, not a final replacement. Output genuine transparent alpha, preserve clear anti-aliased edges without a red fringe.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\weapons\\weapon_dagger.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_dagger.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "referenceRoles": [
+    "Current horizontal world dagger: retain orientation and physical role",
+    "Approved ability_dagger icon: ivory wrap, jade cloud guard and tassel design authority",
+    "Approved hero_daotong: Daoist chibi material/edge/palette consistency"
+  ],
+  "actuallyViewedBeforeCall": true,
+  "actualModel": null,
+  "actualQuality": null,
+  "modelSelectorsExposed": false,
+  "historicalTextOnlyRecordsModified": false
+}

@@ -17,4 +17,4 @@ Sprite(2D and UI)/Single、Pivot(0.5,0.5)、Border(0,0,0,0)、Simple、Preserve 
 
 主Logo为AI绘制的定制字形，无对应字体、矢量或PSD源文件。已逐字核对一/符/镇/万/妖，检查真实Alpha、浅深底与小尺寸。图像入口没有披露真实型号或质量，实际字段记录为未确认。已有131张UI及上一轮501MiB游戏美术包保留原样；本包是后续新增品牌补充，不会批量替换旧设计图。
 
-完整检查见 [records/acceptance.json](records/acceptance.json)。本轮使用内置image_gen，正式补充包位于`delivery/yifu_zhen_wanyao_branding_v1.zip`，同目录附SHA-256；这是PNG美术交付，没有发布或Git上传。
+完整检查见 [records/acceptance.json](records/acceptance.json)。本批使用内置image_gen，原独立补充ZIP为制作时的历史交付。当前正式品牌文件与来源已合入上一层统一美术包并通过Git LFS推送；统一包不嵌套品牌独立ZIP，使用者直接取本目录 `assets/` 即可。新的审片阶段补充包不替换已验收品牌图，也不代表整款游戏已经发布。

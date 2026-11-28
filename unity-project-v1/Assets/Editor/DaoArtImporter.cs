@@ -16,6 +16,7 @@ namespace YifuArt.Editor
                 if (row.id != id) continue;
                 var importer = (TextureImporter)assetImporter;
                 importer.textureType = row.textureOnly ? TextureImporterType.Default : TextureImporterType.Sprite;
+                importer.textureShape = TextureImporterShape.Texture2D;
                 importer.spriteImportMode = SpriteImportMode.Single;
                 importer.spritePixelsPerUnit = 128;
                 importer.mipmapEnabled = false;
@@ -31,6 +32,7 @@ namespace YifuArt.Editor
                 {
                     var settings = new TextureImporterSettings();
                     importer.ReadTextureSettings(settings);
+                    settings.textureShape = TextureImporterShape.Texture2D;
                     settings.spriteAlignment = (int)SpriteAlignment.Custom;
                     settings.spritePivot = new Vector2(row.pivot[0], row.pivot[1]);
                     settings.spriteBorder = new Vector4(row.border[0], row.border[1], row.border[2], row.border[3]);

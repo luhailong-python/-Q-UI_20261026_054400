@@ -1,0 +1,249 @@
+{
+  "checkedAtUtc": "2026-11-28T10:58:15.546Z",
+  "method": "Installed Chrome via Playwright, real HTTP image decode/SHA and rendered controls",
+  "scope": "gallery-and-players",
+  "passed": true,
+  "checks": [
+    {
+      "name": "All 242 formal assets are browseable",
+      "passed": true,
+      "detail": {
+        "cards": 242
+      }
+    },
+    {
+      "name": "21 abilities filter and empty search",
+      "passed": true,
+      "detail": {
+        "abilities": 21,
+        "emptyState": true
+      }
+    },
+    {
+      "name": "All 131 original UI/state pictures are browseable",
+      "passed": true,
+      "detail": {
+        "cards": 131
+      }
+    },
+    {
+      "name": "Seven brand exports and large-image light/dark inspection",
+      "passed": true,
+      "detail": {
+        "cards": 7,
+        "largeImage": true,
+        "darkBackground": "rgb(18, 59, 51)"
+      }
+    },
+    {
+      "name": "Both packaged font files render and have license links",
+      "passed": true,
+      "detail": {
+        "fonts": 2,
+        "fontFaceLoaded": true
+      }
+    },
+    {
+      "name": "390px gallery layout has no horizontal overflow",
+      "passed": true,
+      "detail": {
+        "viewport": 390,
+        "content": 390
+      }
+    },
+    {
+      "name": "Actual browser decodes all 373 final images and verifies response hashes",
+      "passed": true,
+      "detail": {
+        "decoded": 373,
+        "errors": []
+      }
+    },
+    {
+      "name": "New dagger remains a separately reviewable candidate",
+      "passed": true,
+      "detail": {
+        "threeWayComparison": true,
+        "formalReplacement": false,
+        "mobileFits": true
+      }
+    },
+    {
+      "name": "playback.html pause preserves current frame and adjacent stepping",
+      "passed": true,
+      "detail": {
+        "before": [
+          2
+        ],
+        "paused": [
+          2
+        ],
+        "next": [
+          3
+        ],
+        "previous": [
+          2
+        ],
+        "pauseTimeHeld": true
+      }
+    },
+    {
+      "name": "playback.html half speed uses continuous time",
+      "passed": true,
+      "detail": {
+        "observedAdvanceMs": 141.0999999999767,
+        "wallWaitMs": 240
+      }
+    },
+    {
+      "name": "playback.html loads and animates",
+      "passed": true,
+      "detail": {
+        "before": "3",
+        "after": "1"
+      }
+    },
+    {
+      "name": "playback.html mobile fits",
+      "passed": true,
+      "detail": {
+        "viewport": 390,
+        "content": 390
+      }
+    },
+    {
+      "name": "composite-playback.html pause preserves current frame and adjacent stepping",
+      "passed": true,
+      "detail": {
+        "before": [
+          2,
+          2,
+          2,
+          3,
+          3,
+          0,
+          0,
+          3,
+          3,
+          3,
+          3
+        ],
+        "paused": [
+          2,
+          2,
+          2,
+          3,
+          3,
+          0,
+          0,
+          3,
+          3,
+          3,
+          3
+        ],
+        "next": [
+          3,
+          3,
+          3,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "previous": [
+          2,
+          2,
+          2,
+          3,
+          3,
+          0,
+          0,
+          3,
+          3,
+          3,
+          3
+        ],
+        "pauseTimeHeld": true
+      }
+    },
+    {
+      "name": "composite-playback.html half speed uses continuous time",
+      "passed": true,
+      "detail": {
+        "observedAdvanceMs": 141.29999999993012,
+        "wallWaitMs": 240
+      }
+    },
+    {
+      "name": "composite-playback.html loads and animates",
+      "passed": true,
+      "detail": {
+        "before": "3",
+        "after": "1"
+      }
+    },
+    {
+      "name": "composite-playback.html mobile fits",
+      "passed": true,
+      "detail": {
+        "viewport": 390,
+        "content": 390
+      }
+    },
+    {
+      "name": "fx-playback.html pause preserves current frame and adjacent stepping",
+      "passed": true,
+      "detail": {
+        "before": [
+          3,
+          2
+        ],
+        "paused": [
+          3,
+          2
+        ],
+        "next": [
+          4,
+          3
+        ],
+        "previous": [
+          3,
+          2
+        ],
+        "pauseTimeHeld": true
+      }
+    },
+    {
+      "name": "fx-playback.html half speed uses continuous time",
+      "passed": true,
+      "detail": {
+        "observedAdvanceMs": 141.79999999993012,
+        "wallWaitMs": 240
+      }
+    },
+    {
+      "name": "fx-playback.html loads and animates",
+      "passed": true,
+      "detail": {
+        "before": "4",
+        "after": "5"
+      }
+    },
+    {
+      "name": "fx-playback.html mobile fits",
+      "passed": true,
+      "detail": {
+        "viewport": 390,
+        "content": 390
+      }
+    }
+  ],
+  "failures": [],
+  "httpErrors": [],
+  "browserExceptions": [],
+  "realGameplayVerified": false
+}

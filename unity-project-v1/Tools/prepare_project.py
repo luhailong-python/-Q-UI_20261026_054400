@@ -2,7 +2,7 @@
 from pathlib import Path
 from datetime import datetime,timezone
 from PIL import Image
-import json,hashlib,shutil
+import json,hashlib,shutil,os
 R=Path(__file__).resolve().parents[1];ART=R.parent/'full-game-art-v1'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def write(p,v):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(v,ensure_ascii=False,indent=2),encoding='utf-8')
@@ -36,10 +36,12 @@ def main():
         dest=R/'Assets/Resources/DaoFonts'/Path(f['fontFile']).name;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ART/f['fontFile'],dest)
         if sha(dest)!=f['fontSha256']:raise ValueError('Font mismatch')
         license_dest=R/'Assets/ThirdPartyNotices'/f['id']/'OFL.txt';license_dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ART/f['licenseFile'],license_dest)
-    write(R/'Packages/manifest.json',{'dependencies':{'com.unity.ugui':'2.0.0','com.unity.modules.animation':'1.0.0','com.unity.modules.audio':'1.0.0','com.unity.modules.imageconversion':'1.0.0','com.unity.modules.imgui':'1.0.0','com.unity.modules.jsonserialize':'1.0.0','com.unity.modules.physics':'1.0.0','com.unity.modules.physics2d':'1.0.0','com.unity.modules.ui':'1.0.0'}})
+    if not (R/'Packages/manifest.json').exists():
+        write(R/'Packages/manifest.json',{'dependencies':{'com.unity.2d.sprite':'1.0.0','com.unity.ugui':'2.6.0','com.unity.modules.animation':'1.0.0','com.unity.modules.audio':'1.0.0','com.unity.modules.imageconversion':'1.0.0','com.unity.modules.imgui':'1.0.0','com.unity.modules.jsonserialize':'1.0.0','com.unity.modules.physics':'1.0.0','com.unity.modules.physics2d':'1.0.0','com.unity.modules.ui':'1.0.0'}})
     settings=R/'ProjectSettings';settings.mkdir(exist_ok=True)
-    (settings/'ProjectVersion.txt').write_text('m_EditorVersion: 6000.4.5f1\nm_EditorVersionWithRevision: 6000.4.5f1 (cc83ebd631f8)\n',encoding='utf-8')
-    (settings/'ProjectSettings.asset').write_text('''%YAML 1.1
+    if not (settings/'ProjectVersion.txt').exists():
+        (settings/'ProjectVersion.txt').write_text('m_EditorVersion: 6000.6.0f1\nm_EditorVersionWithRevision: 6000.6.0f1 (f7f8ed4d1e24)\n',encoding='utf-8')
+    if not (settings/'ProjectSettings.asset').exists(): (settings/'ProjectSettings.asset').write_text('''%YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
 --- !u!129 &1
 PlayerSettings:
@@ -65,6 +67,7 @@ PlayerSettings:
         if p.is_dir():content+='folderAsset: yes\nDefaultImporter:\n  externalObjects: {}\n'
         elif p.suffix=='.cs':content+='MonoImporter:\n  externalObjects: {}\n  serializedVersion: 2\n  defaultReferences: []\n  executionOrder: 0\n  icon: {instanceID: 0}\n  userData:\n  assetBundleName:\n  assetBundleVariant:\n'
         meta.write_text(content,encoding='utf-8')
-    write(R/'IntegrationReports/disk-preparation.json',{'completedAtUtc':datetime.now(timezone.utc).isoformat(),'diskPreparationPassed':True,'sourcePNGCount':len(rows),'actorCount':len(actors),'walkFrameCount':sum(len(a['frames']) for a in actors),'fontCount':len(fonts['fontFiles']),'allCopiesByteIdentical':True,'unityEditorDetected':False,'unityCompilationVerified':False,'unityImportVerified':False,'runtimePlaybackVerified':False,'expectedGeneratedAfterUnityRun':{'actorPrefabs':11,'animationClips':22,'animatorControllers':11,'reviewScenes':1},'copies':proof})
-    print(json.dumps({'copiedPNGs':len(rows),'actorContracts':len(actors),'fontFiles':len(fonts['fontFiles']),'UnityActualValidation':'pending-editor'},ensure_ascii=False))
+    editor=Path(os.environ.get('UNITY_EDITOR_PATH','E:/u3d/6000.6.0f1/Editor/Unity.exe'))
+    write(R/'IntegrationReports/disk-preparation.json',{'completedAtUtc':datetime.now(timezone.utc).isoformat(),'diskPreparationPassed':True,'sourcePNGCount':len(rows),'actorCount':len(actors),'walkFrameCount':sum(len(a['frames']) for a in actors),'fontCount':len(fonts['fontFiles']),'allCopiesByteIdentical':True,'unityEditorDetected':editor.is_file(),'editorExecutableProbe':str(editor),'unityCompilationVerified':False,'unityImportVerified':False,'runtimePlaybackVerified':False,'scopeNote':'Disk preparation only; actual Editor/PlayMode evidence is recorded separately.','expectedGeneratedAfterUnityRun':{'actorPrefabs':11,'animationClips':22,'animatorControllers':11,'reviewScenes':1},'copies':proof})
+    print(json.dumps({'copiedPNGs':len(rows),'actorContracts':len(actors),'fontFiles':len(fonts['fontFiles']),'UnityActualValidation':'See separate real Editor and PlayMode reports'},ensure_ascii=False))
 if __name__=='__main__':main()

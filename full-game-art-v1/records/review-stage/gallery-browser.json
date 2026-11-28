@@ -1,0 +1,76 @@
+{
+  "checkedAtUtc": "2026-11-28T10:51:09.142Z",
+  "method": "Installed Chrome via Playwright, real HTTP image decode/SHA and rendered controls",
+  "scope": "gallery",
+  "passed": true,
+  "checks": [
+    {
+      "name": "All 242 formal assets are browseable",
+      "passed": true,
+      "detail": {
+        "cards": 242
+      }
+    },
+    {
+      "name": "21 abilities filter and empty search",
+      "passed": true,
+      "detail": {
+        "abilities": 21,
+        "emptyState": true
+      }
+    },
+    {
+      "name": "All 131 original UI/state pictures are browseable",
+      "passed": true,
+      "detail": {
+        "cards": 131
+      }
+    },
+    {
+      "name": "Seven brand exports and large-image light/dark inspection",
+      "passed": true,
+      "detail": {
+        "cards": 7,
+        "largeImage": true,
+        "darkBackground": "rgb(18, 59, 51)"
+      }
+    },
+    {
+      "name": "Both packaged font files render and have license links",
+      "passed": true,
+      "detail": {
+        "fonts": 2,
+        "fontFaceLoaded": true
+      }
+    },
+    {
+      "name": "390px gallery layout has no horizontal overflow",
+      "passed": true,
+      "detail": {
+        "viewport": 390,
+        "content": 390
+      }
+    },
+    {
+      "name": "Actual browser decodes all 373 final images and verifies response hashes",
+      "passed": true,
+      "detail": {
+        "decoded": 373,
+        "errors": []
+      }
+    },
+    {
+      "name": "New dagger remains a separately reviewable candidate",
+      "passed": true,
+      "detail": {
+        "threeWayComparison": true,
+        "formalReplacement": false,
+        "mobileFits": true
+      }
+    }
+  ],
+  "failures": [],
+  "httpErrors": [],
+  "browserExceptions": [],
+  "realGameplayVerified": false
+}
