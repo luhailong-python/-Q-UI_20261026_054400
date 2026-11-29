@@ -2,6 +2,8 @@
 
 当前为[实际附参考美术正式接入v3](full-game-art-v1/docs/REFERENCE_RUNTIME_V3_20261128.md)：已按用户确认方向将26组新母图归一为115个运行替换ID，并在Unity实际导入和审片通过。当前242运行ID、131张原UI、11身份44帧和正常/半速预览可用；真实完整战斗、实体设备和整款发布验收仍待确认。
 
+当前远端 `codex/reference-runtime-v3-sources` 保存全部正式运行图、原生新图、脚本和验收证据。114MB的v3增量ZIP因大文件传输超时只保留本地；该压缩包可用 `full-game-art-v1/source/package_reference_runtime_v3.py` 从本分支完整源文件重建。
+
 Unity下一阶段已启动：[接入工程与实际验证状态](unity-project-v1/README.md)。本地旧Git已清理，仅从当前交付快照继续；缓存/Library等不纳入版本。
 
 已完成并验收的本地美术交付，对应固定功能基线与已确认演示扩展。正式名称与Logo已纳入本仓库。
