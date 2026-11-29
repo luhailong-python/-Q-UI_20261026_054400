@@ -1,0 +1,169 @@
+{
+  "purpose": "QA-only composite, no generation or repaint",
+  "contacts": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\ui-icons-contact-light.jpg",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\ui-icons-contact-dark.jpg"
+  ],
+  "originals": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_molotov.png",
+      "sha256": "3beb7b33f3665bb89c5015b7f2f0e097fcc581c7240251b48efd6c926d56612c"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_grenade.png",
+      "sha256": "f8feb4a8d16f76070b1924b7ae684405bb3686bb7a7d43a1fdbde1940235c1eb"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_lifesteal.png",
+      "sha256": "d6c90c1ea619f50a92b71cd29b2f81bf2bbd727b306cba2f607dbb9a5a763857"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_bat.png",
+      "sha256": "771c430fb76f7f4b7eb401a6162081b3d23282f0b9d3bbda3a735d81326c40b4"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_dagger.png",
+      "sha256": "e6e547c3da0f6a1249afde318c8f4add48932c984c9b510e1678589d1ebf38fb"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_shuriken.png",
+      "sha256": "9a4c744f1cd9263e04b8aa996a3a4ae2f67edaefb9a8e7c4c3eb23289fd3ee0c"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_machine_gun.png",
+      "sha256": "702b815c98ddd5e1bf773d67e3c58b1d99015dca3e6d54235eea71c2119808fd"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_book.png",
+      "sha256": "aeb7345e4adb8ade0193cdc2e80978ace9bae3456887ad676ff3d6607c26f950"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_aoe_upgrade.png",
+      "sha256": "eff7440aa766aa7427d91ef58a326c3328cb35f5c6193b1453def9d2705b515e"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_cooldown_upgrade.png",
+      "sha256": "89cde335aba0c4fe8d1289e4b864556d5f5c344c825674ad830882ce1e574ce1"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_damage_upgrade.png",
+      "sha256": "61b777b3dee8f0cd9a1cc09c09d73de897f72f2c3142f0d46a059dc5d7cd9974"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_ice_skate.png",
+      "sha256": "d20f34ecb3afbc4854638ad1c30c85626e389ad7fbe8faff503ecd0ae73d9ed7"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_knockback_upgrade.png",
+      "sha256": "921fe85f803f8ca4e6ea0431149334e750f332049b855d3e801058e84de03460"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_projectile_count_upgrade.png",
+      "sha256": "c27582967c36ea279520ff95daf28630272160ccbce20e963976d136174c2503"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_projectile_speed_upgrade.png",
+      "sha256": "67eebec8fa078693c36f8fcdf2a07fb4f83f4d000706fb69dca40d03cd7e8d80"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_lightsaber.png",
+      "sha256": "1bde4a42aefdc7a0c603eb93536c8731e827426b34507389007eebe1f17a75ce"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_machete.png",
+      "sha256": "5a694f12195292e6c3b9ebd97a9e68c1e78b93e3d8781cb249803a1a25b4d864"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__icon_sword.png",
+      "sha256": "fa68ba9179e4af7a6d352066d59dd3c5a2199b49be8f5fede189fd7dac4bc259"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__icon_protection.png",
+      "sha256": "b8f388cd374ddd300c81b398173a244b492809cb2728526e879502dbf66bdaa0"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__icon_gourd.png",
+      "sha256": "9f07b73fea559fdb3e24b267296bc11ef698f6c3f828e63f4bf7c130539db013"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__icon_thunder.png",
+      "sha256": "dd528f0a2e6cefc43ea48598ac6a32d2a840b77269e822da25ba0348d6cb0ef9"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__icon_sword.png",
+      "sha256": "fa68ba9179e4af7a6d352066d59dd3c5a2199b49be8f5fede189fd7dac4bc259"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__icon_protection.png",
+      "sha256": "b8f388cd374ddd300c81b398173a244b492809cb2728526e879502dbf66bdaa0"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__icon_gourd.png",
+      "sha256": "9f07b73fea559fdb3e24b267296bc11ef698f6c3f828e63f4bf7c130539db013"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__icon_thunder.png",
+      "sha256": "dd528f0a2e6cefc43ea48598ac6a32d2a840b77269e822da25ba0348d6cb0ef9"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__chest_closed.png",
+      "sha256": "9c3c3983516ea59a6e7736e03be262c2c77703185b172898ceb8506a05169578"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__chest_opening.png",
+      "sha256": "0621c76cbdbbcdd34655cd6565459d578206982d4369a08e3d1a69ffb5fbd025"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__chest_open.png",
+      "sha256": "47fd7afad0c33164abcf48eb907e15e45213849a1ec691b3a4b143c1877da6c4"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__panel_surface.png",
+      "sha256": "ff4dda33e949e1170f80447a8f947b5a990ae0b0a16d4d650a3bedeb340d3f0e"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__panel_small.png",
+      "sha256": "b6aa26d80fdb6db1f41b70a5d0b4b04c59796af341bba9e8c957b6b496f471c8"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__item_bomb.png",
+      "sha256": "d411ba692b069ecf96b2a2c9378027570460eaecdee278db22a9d3ab9f744198"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__item_magnet.png",
+      "sha256": "6cf46fac81785b013b4cc097e34e3fc3f5c21f37f27ad103b38634484f5c8050"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__item_heal.png",
+      "sha256": "790fdb3c0ca1673622ff258d2a7a47454b974531a2343470d54fa1313a8ecb34"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__item_regen.png",
+      "sha256": "7b7c8382aede7344dafeb34b70944dca9eec55d05ce224ebf615505a9ec73644"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__panel_main.png",
+      "sha256": "5bdf33f8830b357e6ecb9ffeb87d28a7e52ca8112413915c7ff082a7150f2b01"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__card_normal.png",
+      "sha256": "e3c0ec2e8f646bd428b18d82852b631735e3c3a9e88414643dde63d196f7ea7e"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__card_selected.png",
+      "sha256": "e138133f12c1c36d47cb0e689e586aba8ee281ccf286539d2395f958bfc03418"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__title_plate.png",
+      "sha256": "f0b3d97f50fb53c5e78a672d21d641477bdcbf652f472c694cf0a8129cc66d6a"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__button_primary.png",
+      "sha256": "9cddbf330552234ebac1a325f61f4155c2108456d3aeded227846d7bc336feb4"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__button_secondary.png",
+      "sha256": "23bc9d41ae43ae9242efc95966d69671eb8e44a538cbc689a86c1e388a815bc2"
+    }
+  ]
+}

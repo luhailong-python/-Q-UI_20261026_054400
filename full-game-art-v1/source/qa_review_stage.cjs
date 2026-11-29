@@ -68,7 +68,7 @@ fs.mkdirSync(out,{recursive:true}); fs.mkdirSync(images,{recursive:true});
           assert.ok(advanced>85&&advanced<180,'half-speed advance '+advanced+' ms');
           await page.selectOption('#speed','1');await page.click('#toggle');return {observedAdvanceMs:advanced,wallWaitMs:240};
         });
-        await check(file+' loads and animates',async()=>{const before=await page.evaluate(()=>document.body.dataset.frame || document.body.dataset.frames || document.querySelector('#info,#state')?.textContent);await page.waitForTimeout(240);const after=await page.evaluate(()=>document.body.dataset.frame || document.body.dataset.frames || document.querySelector('#info,#state')?.textContent);assert.notEqual(before,after);return {before,after};});
+        await check(file+' loads and animates',async()=>{const seen=new Set(); const start=await page.evaluate(()=>DAO_REVIEW_PLAYER.getState().elapsedMs); for(let n=0;n<8;n++){seen.add(await page.evaluate(()=>JSON.stringify(DAO_REVIEW_PLAYER.getState().frames))); await page.waitForTimeout(90);} const end=await page.evaluate(()=>DAO_REVIEW_PLAYER.getState().elapsedMs); assert.ok(seen.size>=2,'At least two actual frame states across the longest470ms hold'); assert.ok(end-start>500,'Playback clock advances'); return {sampledFrameStates:[...seen],observedAdvanceMs:end-start};});
         await page.screenshot({path:path.join(images,file.replace('.html','')+'-desktop.png'),fullPage:false});
         await page.setViewportSize({width:390,height:844});
         await check(file+' mobile fits',async()=>{const x=await page.evaluate(()=>({viewport:innerWidth,content:document.documentElement.scrollWidth}));assert.ok(x.content<=x.viewport);return x;});

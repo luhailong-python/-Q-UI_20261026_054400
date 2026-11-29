@@ -1,0 +1,298 @@
+{
+  "recordedAtUtc": "2026-11-28T16:07:51.617469+00:00",
+  "sourceAtlas": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects.png",
+  "sourceSha256": "a29297ec2df1e57085b73c10c1da0262d0ba50bb5e226f92e4d1fc7b6c780465",
+  "records": [
+    {
+      "id": "fx_gravity_well",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects.png",
+      "sourceSha256": "a29297ec2df1e57085b73c10c1da0262d0ba50bb5e226f92e4d1fc7b6c780465",
+      "ownershipRectTopLeftXYXY": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "nonzeroAlphaBBoxAfterExplicitTailTrimInQuadrant": [
+        165,
+        194,
+        537,
+        562
+      ],
+      "sourceOwnershipSize": [
+        627,
+        627
+      ],
+      "uniformScale": 1.2338709677419355,
+      "resizedSize": [
+        459,
+        454
+      ],
+      "outputOffsetTopLeft": [
+        29,
+        6
+      ],
+      "outputPivotBottomLeft": [
+        0.5,
+        0.5
+      ],
+      "sourceAnchorInQuadrantXY": [
+        348.96412680756396,
+        396.2639043381535
+      ],
+      "anchorMethod": "Centroid of independently enclosed exact-alpha0hole after documented <=1tail trim; keeps gameplay center in the ring hole, not arrow-extended bbox center.",
+      "enclosedTransparentHolePixelCount": 7192,
+      "registeredAnchorOutputXY": [
+        255.98799517384907,
+        255.53209937370025
+      ],
+      "alphaTailTrim": {
+        "operation": "Set pixels withalpha<=1toRGBA(0,0,0,0) before cropping; explicit technical trim, not rawAIoutput.",
+        "rawAtlasNonzeroPixelsRemoved": 23886,
+        "thresholdInclusive": 1
+      },
+      "measurements": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          34,
+          12,
+          482,
+          455
+        ],
+        "edgeMaxAlphaLTRB": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "outputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\environment-utility\\fx_gravity_well.png",
+      "outputSha256": "ba5f03c93a7c81129ca4d1290572410ad3176875ae7b127ba1b319bb3241c865",
+      "nativeDetailIncreased": false,
+      "upscaleApplied": true,
+      "artScaleComparedToBaseline": "Measured finalalpha16visible width matches frozen baseline448px for gravity/shadow and192px for direction. Isotropic Lanczos technical upsampling, when needed, does not add native painted detail.",
+      "targetSemanticVisibleWidthAlpha16": 448,
+      "semanticVisibleWidthMatchesBaseline": true,
+      "opacityNormalization": {
+        "applied": false,
+        "nativeCandidatePeakAlpha": 255,
+        "targetBaselinePeakAlpha": 254,
+        "alphaMultiplier": 1.0,
+        "operation": "None"
+      },
+      "sourceGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-retry-tight.generation.json",
+      "visualReviewComplete": true,
+      "actualUnityVerified": false,
+      "visualReviewedAtUtc": "2026-11-28T16:09:47.986818+00:00",
+      "centerAlpha": 0,
+      "visualFinding": "Viewed final technical upscale in installedChrome moving/light/dark context.448px visible semantic extent restored; holes remain open and registered, right-arrow maintained; shadow peak133restored and reads softly on ground.",
+      "actualRasterScaleXY": [
+        1.2338709677419355,
+        1.233695652173913
+      ],
+      "runtimeEffectRadiusVerified": false
+    },
+    {
+      "id": "look_indicator",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects.png",
+      "sourceSha256": "a29297ec2df1e57085b73c10c1da0262d0ba50bb5e226f92e4d1fc7b6c780465",
+      "ownershipRectTopLeftXYXY": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "nonzeroAlphaBBoxAfterExplicitTailTrimInQuadrant": [
+        111,
+        232,
+        462,
+        534
+      ],
+      "sourceOwnershipSize": [
+        627,
+        627
+      ],
+      "uniformScale": 0.5584045584045584,
+      "resizedSize": [
+        196,
+        169
+      ],
+      "outputOffsetTopLeft": [
+        43,
+        41
+      ],
+      "outputPivotBottomLeft": [
+        0.5,
+        0.5
+      ],
+      "sourceAnchorInQuadrantXY": [
+        263.0270199619772,
+        386.72502376425854
+      ],
+      "anchorMethod": "Centroid of independently enclosed exact-alpha0hole after documented <=1tail trim; keeps gameplay center in the ring hole, not arrow-extended bbox center.",
+      "enclosedTransparentHolePixelCount": 42080,
+      "registeredAnchorOutputXY": [
+        127.89258094742887,
+        127.5845331660917
+      ],
+      "alphaTailTrim": {
+        "operation": "Set pixels withalpha<=1toRGBA(0,0,0,0) before cropping; explicit technical trim, not rawAIoutput.",
+        "rawAtlasNonzeroPixelsRemoved": 23886,
+        "thresholdInclusive": 1
+      },
+      "measurements": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          46,
+          44,
+          238,
+          209
+        ],
+        "edgeMaxAlphaLTRB": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "outputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\environment-utility\\look_indicator.png",
+      "outputSha256": "5d6bd9f7ddaf658bf986099c29d2a74de1dc4c6475e7a0f2686a28b469fed164",
+      "nativeDetailIncreased": false,
+      "upscaleApplied": false,
+      "artScaleComparedToBaseline": "Measured finalalpha16visible width matches frozen baseline448px for gravity/shadow and192px for direction. Isotropic Lanczos technical upsampling, when needed, does not add native painted detail.",
+      "targetSemanticVisibleWidthAlpha16": 192,
+      "semanticVisibleWidthMatchesBaseline": true,
+      "opacityNormalization": {
+        "applied": false,
+        "nativeCandidatePeakAlpha": 255,
+        "targetBaselinePeakAlpha": 255,
+        "alphaMultiplier": 1.0,
+        "operation": "None"
+      },
+      "sourceGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-retry-tight.generation.json",
+      "visualReviewComplete": true,
+      "actualUnityVerified": false,
+      "visualReviewedAtUtc": "2026-11-28T16:09:47.986818+00:00",
+      "centerAlpha": 0,
+      "visualFinding": "Viewed final technical upscale in installedChrome moving/light/dark context.448px visible semantic extent restored; holes remain open and registered, right-arrow maintained; shadow peak133restored and reads softly on ground.",
+      "actualRasterScaleXY": [
+        0.5584045584045584,
+        0.5596026490066225
+      ],
+      "runtimeEffectRadiusVerified": false
+    },
+    {
+      "id": "soft_shadow",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects.png",
+      "sourceSha256": "a29297ec2df1e57085b73c10c1da0262d0ba50bb5e226f92e4d1fc7b6c780465",
+      "ownershipRectTopLeftXYXY": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "nonzeroAlphaBBoxAfterExplicitTailTrimInQuadrant": [
+        200,
+        270,
+        519,
+        356
+      ],
+      "sourceOwnershipSize": [
+        627,
+        627
+      ],
+      "uniformScale": 1.5172413793103448,
+      "resizedSize": [
+        484,
+        130
+      ],
+      "outputOffsetTopLeft": [
+        14,
+        63
+      ],
+      "outputPivotBottomLeft": [
+        0.5,
+        0.5
+      ],
+      "sourceAnchorInQuadrantXY": [
+        359.5,
+        313.0
+      ],
+      "anchorMethod": "Center of full nonzero-alpha shadow bounds after documented tail trim.",
+      "enclosedTransparentHolePixelCount": null,
+      "registeredAnchorOutputXY": [
+        256.0,
+        128.0
+      ],
+      "alphaTailTrim": {
+        "operation": "Set pixels withalpha<=1toRGBA(0,0,0,0) before cropping; explicit technical trim, not rawAIoutput.",
+        "rawAtlasNonzeroPixelsRemoved": 23886,
+        "thresholdInclusive": 1
+      },
+      "measurements": {
+        "size": [
+          512,
+          256
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          133
+        ],
+        "visibleBBoxAlpha16": [
+          32,
+          75,
+          480,
+          181
+        ],
+        "edgeMaxAlphaLTRB": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "outputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\environment-utility\\soft_shadow.png",
+      "outputSha256": "1069810ad4935eea9a3054400e08428304bae3f3d9e853b86d160e2d98add435",
+      "nativeDetailIncreased": false,
+      "upscaleApplied": true,
+      "artScaleComparedToBaseline": "Measured finalalpha16visible width matches frozen baseline448px for gravity/shadow and192px for direction. Isotropic Lanczos technical upsampling, when needed, does not add native painted detail.",
+      "targetSemanticVisibleWidthAlpha16": 448,
+      "semanticVisibleWidthMatchesBaseline": true,
+      "opacityNormalization": {
+        "applied": true,
+        "nativeCandidatePeakAlpha": 253,
+        "targetBaselinePeakAlpha": 133,
+        "alphaMultiplier": 0.525691699604743,
+        "operation": "After premultiplied-alpha Lanczos resampling, round eachalpha times133/nativePeak253and clamp to133to guard interpolation overshoot; preserves RGB. Not unmodified rawAIalpha."
+      },
+      "sourceGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-retry-tight.generation.json",
+      "visualReviewComplete": true,
+      "actualUnityVerified": false,
+      "visualReviewedAtUtc": "2026-11-28T16:09:47.986818+00:00",
+      "centerAlpha": 132,
+      "visualFinding": "Viewed final technical upscale in installedChrome moving/light/dark context.448px visible semantic extent restored; holes remain open and registered, right-arrow maintained; shadow peak133restored and reads softly on ground.",
+      "actualRasterScaleXY": [
+        1.5172413793103448,
+        1.5116279069767442
+      ],
+      "runtimeEffectRadiusVerified": false
+    }
+  ]
+}

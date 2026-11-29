@@ -1,11 +1,29 @@
 {
-  "checkedAtUtc": "2026-11-28T13:49:12.431695+00:00",
+  "checkedAtUtc": "2026-11-28T17:55:49.617986+00:00",
   "passed": true,
   "errors": [],
   "PNGCount": 242,
+  "sourceLayerCounts": {
+    "baseline": 127,
+    "v3": 115
+  },
+  "validatedManifestLayers": [
+    {
+      "layer": "v2",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v2\\manifest.json",
+      "sha256": "dad5c0c079b4a1c8b90ce5cc6921cd10d0f91dd4876c9df1e55f657b0d0aa13e",
+      "assetCount": 1
+    },
+    {
+      "layer": "v3",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\manifest.json",
+      "sha256": "5f6d59290c239e3de2815ce8a03a49b911f8b83ed6ffa0ec3c7d8b8a4d822107",
+      "assetCount": 115
+    }
+  ],
   "actorCount": 11,
   "walkFrameCount": 44,
-  "uniqueMetaGuidCount": 312,
+  "uniqueMetaGuidCount": 313,
   "literalResourceReferencesResolved": true,
   "unityCompilationVerified": false,
   "unityImportVerified": false,
