@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "boundAtUtc": "2026-11-29T02:20:32.836418+00:00",
+  "passed": true,
+  "integrityErrors": [],
+  "method": "Hash/PNG binding of actualEditorPlayMode result to115approved source records and sixactualCamera captures; this does not create runtime evidence by itself.",
+  "editorReport": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\playmode-review.json",
+    "sha256": "fcd7f2f8c34ceaea0df20a4647b845959e76b28a86b82abda56c8da37e98439d"
+  },
+  "manifest": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\manifest.json",
+    "sha256": "b0eef979b62594e9525b59bc4933a562469cc2d820ad95014c55a8ea8ef682f6",
+    "entries": 115
+  },
+  "catalog": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\Assets\\Resources\\DaoArtCatalog.json",
+    "sha256": "7b0f429cfcea35509afa8df8bbb59e9049c8f9dd15176469515a1ae01130883a",
+    "sourceLayerCounts": {
+      "baseline": 127,
+      "v3": 115
+    }
+  },
+  "validatedSourceLayers": [
+    {
+      "layer": "v2",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v2\\manifest.json",
+      "sha256": "dad5c0c079b4a1c8b90ce5cc6921cd10d0f91dd4876c9df1e55f657b0d0aa13e",
+      "assetCount": 1
+    },
+    {
+      "layer": "v3",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\manifest.json",
+      "sha256": "b0eef979b62594e9525b59bc4933a562469cc2d820ad95014c55a8ea8ef682f6",
+      "assetCount": 115
+    }
+  ],
+  "sourceCSharpSha256": {
+    "Assets/Editor/DaoArtImporter.cs": "32cababc72c6476182489f1a249a98476ae776b3984963b804565d38d9197c79",
+    "Assets/Editor/DaoDaggerOverrideReview.cs": "630a94ec90f4e72b5f60c035a4169c0c66b2ed50d90bc0130ef9866de3c6ffdc",
+    "Assets/Editor/DaoImportDiagnostics.cs": "525bf3623fb436769cc278bd4cdbfab10b2af5c15eba08bdb178ca45bc3b755f",
+    "Assets/Editor/DaoPlayModeReview.cs": "dceda6e9d69f921e94fb35dc7f960bbce31ff7128ea1a1719e48cc8b40439a8a",
+    "Assets/Editor/DaoProjectBuilder.cs": "9675c5b4c5124f2b1d4eb3aab398eeb3e022836f70ff8c4cec409e2bd5e4b121",
+    "Assets/Editor/DaoReferenceRefreshReview.cs": "710c9a5b7f278ed8a48ac7cc4004092c56bf1181f35e085c9fa9f8bf136c0937",
+    "Assets/Scripts/ArtActor.cs": "be00f659cbbb1ba76074f41cc12c9aed885e2aa3a2eb3cb213d46f51331401b2",
+    "Assets/Scripts/ArtCatalog.cs": "cd287c0d63966777a35e1b876e1a2324b5cb657e031116011cfc8a03d87dc31e",
+    "Assets/Scripts/ArtIntegrationPreview.cs": "5dbd156137fa51e97eff3bfcb1c2ce491b721af1ca354ad409b007f291175fb9"
+  },
+  "captures": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\captures\\v3-character-statics-landscape.png",
+      "sha256": "cb335925748c9893ce7fe0edf9ce6ed7a07ac74cc6b82fb48c182b8c361c8fba",
+      "size": [
+        1920,
+        1080
+      ],
+      "actuallyRenderedByUnityPlayMode": true,
+      "actualVisualInspection": "actually-opened-with-view_image-by-integration-agent",
+      "visualReviewedAtUtc": "2026-11-28T17:54:59.866068+00:00",
+      "visualFinding": "27项新静态/头像/target完整显示，三英雄与八怪身份齐；不同导出尺寸放大后锐度差异属审片示例，不声明新增原生细节。无明显缺武器/缺脚或透明矩形。"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\captures\\v3-character-statics-portrait.png",
+      "sha256": "f31326b96f13b5f83613854a127027853ad852b54852510eb905ea6fd67a0410",
+      "size": [
+        1080,
+        1920
+      ],
+      "actuallyRenderedByUnityPlayMode": true,
+      "actualVisualInspection": "actually-opened-with-view_image-by-integration-agent",
+      "visualReviewedAtUtc": "2026-11-28T17:54:59.866068+00:00",
+      "visualFinding": "竖屏5列6行显示全部27项，末行2项可见，文字与卡片未互相遮挡；该布局是资源审片，不是最终UI业务。"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\captures\\v3-controls-fx-landscape.png",
+      "sha256": "dfa67f7dea66ea707bd73d22a738ec824201d878242e7a1b66883e6b0fdd8e56",
+      "size": [
+        1920,
+        1080
+      ],
+      "actuallyRenderedByUnityPlayMode": true,
+      "actualVisualInspection": "pending-review-of-these-exact-hashes"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\captures\\v3-controls-fx-portrait.png",
+      "sha256": "078cbd264a0d3d1b6601dd9ef6bcc381141da95b36dceb57787ce980e0750804",
+      "size": [
+        1080,
+        1920
+      ],
+      "actuallyRenderedByUnityPlayMode": true,
+      "actualVisualInspection": "pending-review-of-these-exact-hashes"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\captures\\v3-walk-ground-landscape.png",
+      "sha256": "1071f01d66daecbe3656e7308f93c632f57393a263369938d82e60eddbc40bc9",
+      "size": [
+        1920,
+        1080
+      ],
+      "actuallyRenderedByUnityPlayMode": true,
+      "actualVisualInspection": "pending-review-of-these-exact-hashes"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\captures\\v3-walk-ground-portrait.png",
+      "sha256": "56c21bfb0779ad624380f14201519a885dc714705914d628e2921731230c67cf",
+      "size": [
+        1080,
+        1920
+      ],
+      "actuallyRenderedByUnityPlayMode": true,
+      "actualVisualInspection": "pending-review-of-these-exact-hashes"
+    }
+  ],
+  "actualStaticCharacters": 27,
+  "actualAnimatedActors": 11,
+  "actualWalkSprites": 44,
+  "actualExplosionSprites": 6,
+  "actualFirefieldSprites": 6,
+  "realCombatGameplayVerified": false,
+  "physicalInputDevicesVerified": false,
+  "wholeGameFinalAccepted": false,
+  "limitations": [
+    "Resource and art-scene review only; full gameplay/business flow remains unverified.",
+    "CameraRenderTexture captures are not physical-display/device safe-area tests.",
+    "Minimum startup wait is not a general Search-ready synchronization guarantee."
+  ],
+  "visualCaptureReview": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\visual-capture-review.json",
+    "sha256": "5bae8a8aa3060ddd15016a7088c57d95f70f4f2d98a47e889a36c952e3868ccd",
+    "sixActuallyOpened": false,
+    "userFinalApproval": false
+  },
+  "originalThirteenCheckReview": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\original-thirteen-check-review.json",
+    "sha256": "60c1d8090b92e9363df91d3fced4cad000ad3e64db0f4d54a24b24a9ffb7da48",
+    "passed": true,
+    "checkCount": 13,
+    "runtimeErrors": [],
+    "editorDiagnostics": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checkedAtUtc": "2026-11-28T16:08:48.425Z",
+  "method": "ActualChrome file://Canvas moving texture andalpha composition; notUnity/gameplay.",
+  "checks": [
+    "ActualCanvas playback time advances",
+    "Pause holds exactground offset",
+    "Dark utility/background context works",
+    "Light utility/background context works",
+    "Allthree utility PNGsdecode",
+    "NoChrome page errors"
+  ],
+  "errors": [],
+  "actualUnityVerified": false,
+  "realCombatGameplayVerified": false
+}

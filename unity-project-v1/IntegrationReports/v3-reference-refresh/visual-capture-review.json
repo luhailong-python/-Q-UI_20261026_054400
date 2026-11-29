@@ -1,0 +1,82 @@
+{
+  "reviewedAtUtc": "2026-11-28T17:54:59.866068+00:00",
+  "method": "Every one of thesixactualUnityCameraRenderTexturePNGfiles was independently opened withview_image after its successfulEditorrun.",
+  "captures": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\captures\\v3-character-statics-landscape.png",
+      "sha256": "cb335925748c9893ce7fe0edf9ce6ed7a07ac74cc6b82fb48c182b8c361c8fba",
+      "size": [
+        1920,
+        1080
+      ],
+      "actuallyRenderedByUnityPlayMode": true,
+      "actualVisualInspection": "actually-opened-with-view_image-by-integration-agent",
+      "visualReviewedAtUtc": "2026-11-28T17:54:59.866068+00:00",
+      "visualFinding": "27项新静态/头像/target完整显示，三英雄与八怪身份齐；不同导出尺寸放大后锐度差异属审片示例，不声明新增原生细节。无明显缺武器/缺脚或透明矩形。"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\captures\\v3-character-statics-portrait.png",
+      "sha256": "f31326b96f13b5f83613854a127027853ad852b54852510eb905ea6fd67a0410",
+      "size": [
+        1080,
+        1920
+      ],
+      "actuallyRenderedByUnityPlayMode": true,
+      "actualVisualInspection": "actually-opened-with-view_image-by-integration-agent",
+      "visualReviewedAtUtc": "2026-11-28T17:54:59.866068+00:00",
+      "visualFinding": "竖屏5列6行显示全部27项，末行2项可见，文字与卡片未互相遮挡；该布局是资源审片，不是最终UI业务。"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\captures\\v3-controls-fx-landscape.png",
+      "sha256": "caa6746a8f26e10c5a69af4c0bfa1b47cab2c8e4f3898ad9d811034ef9f1653b",
+      "size": [
+        1920,
+        1080
+      ],
+      "actuallyRenderedByUnityPlayMode": true,
+      "actualVisualInspection": "actually-opened-with-view_image-by-integration-agent",
+      "visualReviewedAtUtc": "2026-11-28T17:54:59.866068+00:00",
+      "visualFinding": "3面板/2按钮的真实Sliced渲染、爆炸六静帧与火场六静帧及额外两连播窗口可见，辅助三件无透明底板；测试标签仅作识别，非产品UX/按钮业务验收。"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\captures\\v3-controls-fx-portrait.png",
+      "sha256": "16b40dc96f4f94cf18213e204b138438298943c346dc6b0f9278c1c82f31da80",
+      "size": [
+        1080,
+        1920
+      ],
+      "actuallyRenderedByUnityPlayMode": true,
+      "actualVisualInspection": "actually-opened-with-view_image-by-integration-agent",
+      "visualReviewedAtUtc": "2026-11-28T17:54:59.866068+00:00",
+      "visualFinding": "竖屏三面板、两按钮、十二静态FX及三辅助图完整，未截去末排。九宫格实际可渲染，具体业务布局/所有拉伸比例仍须场景验收。"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\captures\\v3-walk-ground-landscape.png",
+      "sha256": "cbbfdd6d8d073f08bf31ac15c6941861f5590659cf6ab1988eec2deb3eabcbc8",
+      "size": [
+        1920,
+        1080
+      ],
+      "actuallyRenderedByUnityPlayMode": true,
+      "actualVisualInspection": "actually-opened-with-view_image-by-integration-agent",
+      "visualReviewedAtUtc": "2026-11-28T17:54:59.866068+00:00",
+      "visualFinding": "真实11个Actor显示于GPU Repeat地面，英雄、六小怪、两Boss同系；源石纹重复节律仍存在，当前尺度不见硬接缝条纹。实际4帧变化另由115专项报告观测。"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\captures\\v3-walk-ground-portrait.png",
+      "sha256": "566fc76180b7f12a51d6361d13cc2bd06e091eede1be4d444129fb56b0da40e9",
+      "size": [
+        1080,
+        1920
+      ],
+      "actuallyRenderedByUnityPlayMode": true,
+      "actualVisualInspection": "actually-opened-with-view_image-by-integration-agent",
+      "visualReviewedAtUtc": "2026-11-28T17:54:59.866068+00:00",
+      "visualFinding": "竖屏3列4行完整11Actor，底排两Boss完整；重复地面填满画幅，非完整战斗截图，也不是物理设备SafeArea验证。"
+    }
+  ],
+  "userFinalVisualApproval": false,
+  "wholeGameFinalAccepted": false,
+  "realCombatGameplayVerified": false,
+  "physicalInputDevicesVerified": false
+}

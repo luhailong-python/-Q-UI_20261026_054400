@@ -1,0 +1,4538 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-11-28T17:48:17.389068+00:00",
+  "scope": "43 new referenced combat outputs plus retained independently approved v2 dagger; immutable baseline unchanged.",
+  "assets": [
+    {
+      "id": "combat__fx_explosion_00",
+      "file": "runtime-overrides-v3/assets/combat/fx_explosion_00.png",
+      "sha256": "e3b70d68deb7b5d000bb991f84ba4543a29ac1f1ea61038e99754feb3beb6980",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/effects/fx_explosion/fx_explosion_00.png",
+      "baselineSha256": "bf40c8af6a134bf2fe4d9139c5b9ce74f1fcc689ebc10ae84df00b0939e05458",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion-candidate.png",
+      "nativeCandidateSha256": "ca374b2ef45f3230a1fb06ea968def95c6663a9f5b07b3dc61904d9370efbe1a",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json",
+      "nativeGenerationRecordSha256": "e1a636a2345485c537e743165657e7b8fc4b18e4b6a5c11593ba317734bce9a5",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "356a3b324ea126f4b4581a2bba08009ae04170ead1a397addee66db690e593b3",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json"
+        }
+      ],
+      "sourceGroup": 4,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "fringeCropInRegion": [
+          241,
+          206,
+          349,
+          346
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          249,
+          214,
+          341,
+          338
+        ],
+        "uniformScale": 0.9452054794520548,
+        "sharedAnimationScale": 0.9452054794520548,
+        "resizedSize": [
+          102,
+          132
+        ],
+        "sourceAnchorXY": [
+          295.0,
+          276.0
+        ],
+        "outputAnchorTopLeftXY": [
+          256,
+          256
+        ],
+        "offsetTopLeft": [
+          205,
+          190
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          252
+        ],
+        "visibleBBoxAlpha16": [
+          212,
+          197,
+          299,
+          314
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__fx_explosion_01",
+      "file": "runtime-overrides-v3/assets/combat/fx_explosion_01.png",
+      "sha256": "3c836236a3830f804b5d1921843cfdfd0c024ba7f0570158f67ca7cbfbf57801",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/effects/fx_explosion/fx_explosion_01.png",
+      "baselineSha256": "c8ab6acd8136490ec0a3553b4f0ae5014b467398a5d205002a399ba48d76ca75",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion-candidate.png",
+      "nativeCandidateSha256": "ca374b2ef45f3230a1fb06ea968def95c6663a9f5b07b3dc61904d9370efbe1a",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json",
+      "nativeGenerationRecordSha256": "e1a636a2345485c537e743165657e7b8fc4b18e4b6a5c11593ba317734bce9a5",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "356a3b324ea126f4b4581a2bba08009ae04170ead1a397addee66db690e593b3",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json"
+        }
+      ],
+      "sourceGroup": 4,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "fringeCropInRegion": [
+          118,
+          133,
+          391,
+          389
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          126,
+          141,
+          383,
+          381
+        ],
+        "uniformScale": 0.9452054794520548,
+        "sharedAnimationScale": 0.9452054794520548,
+        "resizedSize": [
+          258,
+          242
+        ],
+        "sourceAnchorXY": [
+          254.5,
+          261.0
+        ],
+        "outputAnchorTopLeftXY": [
+          256,
+          256
+        ],
+        "offsetTopLeft": [
+          127,
+          135
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          134,
+          143,
+          378,
+          370
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__fx_explosion_02",
+      "file": "runtime-overrides-v3/assets/combat/fx_explosion_02.png",
+      "sha256": "cf6e066a3919a03fa141fc29f06bf2c7f23ec332639c3b0c626163d26095a927",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/effects/fx_explosion/fx_explosion_02.png",
+      "baselineSha256": "ce5063ce4a131ff1b47c31575de4ac82908b2e69c9bef6a97d1f591891d3a4b2",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion-candidate.png",
+      "nativeCandidateSha256": "ca374b2ef45f3230a1fb06ea968def95c6663a9f5b07b3dc61904d9370efbe1a",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json",
+      "nativeGenerationRecordSha256": "e1a636a2345485c537e743165657e7b8fc4b18e4b6a5c11593ba317734bce9a5",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "356a3b324ea126f4b4581a2bba08009ae04170ead1a397addee66db690e593b3",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json"
+        }
+      ],
+      "sourceGroup": 4,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "fringeCropInRegion": [
+          20,
+          46,
+          455,
+          480
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          28,
+          54,
+          447,
+          472
+        ],
+        "uniformScale": 0.9452054794520548,
+        "sharedAnimationScale": 0.9452054794520548,
+        "resizedSize": [
+          411,
+          410
+        ],
+        "sourceAnchorXY": [
+          237.5,
+          263.0
+        ],
+        "outputAnchorTopLeftXY": [
+          256,
+          256
+        ],
+        "offsetTopLeft": [
+          50,
+          51
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          254
+        ],
+        "visibleBBoxAlpha16": [
+          57,
+          59,
+          453,
+          453
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__fx_explosion_03",
+      "file": "runtime-overrides-v3/assets/combat/fx_explosion_03.png",
+      "sha256": "c29fb67d4b6cb3c324019b4c65b3583bd89825142c10986f785c805326f3128d",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/effects/fx_explosion/fx_explosion_03.png",
+      "baselineSha256": "661274f016cc3a000e0e8ee335138f6b4a7119f52788ac3c98421affe6da6e0b",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion-candidate.png",
+      "nativeCandidateSha256": "ca374b2ef45f3230a1fb06ea968def95c6663a9f5b07b3dc61904d9370efbe1a",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json",
+      "nativeGenerationRecordSha256": "e1a636a2345485c537e743165657e7b8fc4b18e4b6a5c11593ba317734bce9a5",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "356a3b324ea126f4b4581a2bba08009ae04170ead1a397addee66db690e593b3",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json"
+        }
+      ],
+      "sourceGroup": 4,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "fringeCropInRegion": [
+          61,
+          33,
+          512,
+          454
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          69,
+          41,
+          507,
+          446
+        ],
+        "uniformScale": 0.9452054794520548,
+        "sharedAnimationScale": 0.9452054794520548,
+        "resizedSize": [
+          426,
+          398
+        ],
+        "sourceAnchorXY": [
+          288.0,
+          243.5
+        ],
+        "outputAnchorTopLeftXY": [
+          256,
+          256
+        ],
+        "offsetTopLeft": [
+          41,
+          57
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          48,
+          64,
+          462,
+          448
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__fx_explosion_04",
+      "file": "runtime-overrides-v3/assets/combat/fx_explosion_04.png",
+      "sha256": "f1c2c7bd3c51e6e52677d3e7c813211d60eb0f77945aa24b59ad06ab84fe614b",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/effects/fx_explosion/fx_explosion_04.png",
+      "baselineSha256": "7a84cd4d2312ab13147564f817de994af529a28651abd32a7f74e27ab73a2d2b",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion-candidate.png",
+      "nativeCandidateSha256": "ca374b2ef45f3230a1fb06ea968def95c6663a9f5b07b3dc61904d9370efbe1a",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json",
+      "nativeGenerationRecordSha256": "e1a636a2345485c537e743165657e7b8fc4b18e4b6a5c11593ba317734bce9a5",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "356a3b324ea126f4b4581a2bba08009ae04170ead1a397addee66db690e593b3",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json"
+        }
+      ],
+      "sourceGroup": 4,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "fringeCropInRegion": [
+          93,
+          105,
+          422,
+          396
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          101,
+          113,
+          414,
+          388
+        ],
+        "uniformScale": 0.9452054794520548,
+        "sharedAnimationScale": 0.9452054794520548,
+        "resizedSize": [
+          311,
+          275
+        ],
+        "sourceAnchorXY": [
+          257.5,
+          250.5
+        ],
+        "outputAnchorTopLeftXY": [
+          256,
+          256
+        ],
+        "offsetTopLeft": [
+          101,
+          118
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          252
+        ],
+        "visibleBBoxAlpha16": [
+          109,
+          126,
+          404,
+          386
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__fx_explosion_05",
+      "file": "runtime-overrides-v3/assets/combat/fx_explosion_05.png",
+      "sha256": "8a192c965a7454bb27c0c25ab1872d1605007a3432f69da93eebe457c39de142",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/effects/fx_explosion/fx_explosion_05.png",
+      "baselineSha256": "79e45111d3aa88d54d85b1fef973d4827b7a9c045f4e66061d2f59855f6a6e49",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion-candidate.png",
+      "nativeCandidateSha256": "ca374b2ef45f3230a1fb06ea968def95c6663a9f5b07b3dc61904d9370efbe1a",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json",
+      "nativeGenerationRecordSha256": "e1a636a2345485c537e743165657e7b8fc4b18e4b6a5c11593ba317734bce9a5",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "356a3b324ea126f4b4581a2bba08009ae04170ead1a397addee66db690e593b3",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion.generation.json"
+        }
+      ],
+      "sourceGroup": 4,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "fringeCropInRegion": [
+          207,
+          199,
+          298,
+          308
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          215,
+          207,
+          290,
+          300
+        ],
+        "uniformScale": 0.9452054794520548,
+        "sharedAnimationScale": 0.9452054794520548,
+        "resizedSize": [
+          86,
+          103
+        ],
+        "sourceAnchorXY": [
+          252.5,
+          253.5
+        ],
+        "outputAnchorTopLeftXY": [
+          256,
+          256
+        ],
+        "offsetTopLeft": [
+          213,
+          204
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          245
+        ],
+        "visibleBBoxAlpha16": [
+          220,
+          212,
+          291,
+          300
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__fx_firefield_00",
+      "file": "runtime-overrides-v3/assets/combat/fx_firefield_00.png",
+      "sha256": "50e3ca521a37ea38d8d092902eda0bd0831cbfae35d293dd41a739234185101d",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.3125
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/effects/fx_firefield/fx_firefield_00.png",
+      "baselineSha256": "1b6cbd5ca5f55e0e7818a3214415d5c36978f3a3f0b513184258da4e6eaa5eea",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield-candidate.png",
+      "nativeCandidateSha256": "e4bf43f80d4232261f58852e3779ca224cd4ded70cacff2b9dc5cdfc9128309d",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json",
+      "nativeGenerationRecordSha256": "c5c5da3994274942bb589f9afbff0a729e11d43ced55ba668503a8214bdea523",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "b08ad6c9ea2c10e39d459f68bdbd589f4d7a0859a7ae2dd0490c6891fa49c01f",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+        }
+      ],
+      "sourceGroup": 5,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "fringeCropInRegion": [
+          19,
+          118,
+          509,
+          433
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          27,
+          126,
+          501,
+          425
+        ],
+        "uniformScale": 0.9326315789473684,
+        "sharedAnimationScale": 0.9326315789473684,
+        "resizedSize": [
+          457,
+          294
+        ],
+        "sourceAnchorXY": [
+          264.0,
+          425
+        ],
+        "outputAnchorTopLeftXY": [
+          256,
+          434
+        ],
+        "offsetTopLeft": [
+          28,
+          148
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          35,
+          156,
+          477,
+          435
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__fx_firefield_01",
+      "file": "runtime-overrides-v3/assets/combat/fx_firefield_01.png",
+      "sha256": "9fbe159b54228c16ccaae9b0de66e0a67ead3dcf6a9b7bb356fc102f3395beaa",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.3125
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/effects/fx_firefield/fx_firefield_01.png",
+      "baselineSha256": "acfa11a84ffc8e5842a8495c2a90d680f0d48860fc24e7f2b3b2b0f3adc39a4a",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield-candidate.png",
+      "nativeCandidateSha256": "e4bf43f80d4232261f58852e3779ca224cd4ded70cacff2b9dc5cdfc9128309d",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json",
+      "nativeGenerationRecordSha256": "c5c5da3994274942bb589f9afbff0a729e11d43ced55ba668503a8214bdea523",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "b08ad6c9ea2c10e39d459f68bdbd589f4d7a0859a7ae2dd0490c6891fa49c01f",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+        }
+      ],
+      "sourceGroup": 5,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "fringeCropInRegion": [
+          13,
+          156,
+          501,
+          434
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          21,
+          164,
+          493,
+          426
+        ],
+        "uniformScale": 0.9326315789473684,
+        "sharedAnimationScale": 0.9326315789473684,
+        "resizedSize": [
+          455,
+          259
+        ],
+        "sourceAnchorXY": [
+          257.0,
+          426
+        ],
+        "outputAnchorTopLeftXY": [
+          256,
+          434
+        ],
+        "offsetTopLeft": [
+          28,
+          182
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          36,
+          190,
+          476,
+          433
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__fx_firefield_02",
+      "file": "runtime-overrides-v3/assets/combat/fx_firefield_02.png",
+      "sha256": "38c261fce2577998e52ced6ea725aa2abd784844ad4eebd2b61f3416019e5acb",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.3125
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/effects/fx_firefield/fx_firefield_02.png",
+      "baselineSha256": "0dc5f2653c409fa12d9e44b3cbed0720380dc30eae04b86bd5dcffff81030a6f",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield-candidate.png",
+      "nativeCandidateSha256": "e4bf43f80d4232261f58852e3779ca224cd4ded70cacff2b9dc5cdfc9128309d",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json",
+      "nativeGenerationRecordSha256": "c5c5da3994274942bb589f9afbff0a729e11d43ced55ba668503a8214bdea523",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "b08ad6c9ea2c10e39d459f68bdbd589f4d7a0859a7ae2dd0490c6891fa49c01f",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+        }
+      ],
+      "sourceGroup": 5,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "fringeCropInRegion": [
+          6,
+          104,
+          495,
+          435
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          14,
+          112,
+          487,
+          427
+        ],
+        "uniformScale": 0.9326315789473684,
+        "sharedAnimationScale": 0.9326315789473684,
+        "resizedSize": [
+          456,
+          309
+        ],
+        "sourceAnchorXY": [
+          250.5,
+          427
+        ],
+        "outputAnchorTopLeftXY": [
+          256,
+          434
+        ],
+        "offsetTopLeft": [
+          28,
+          133
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          35,
+          141,
+          477,
+          434
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__fx_firefield_03",
+      "file": "runtime-overrides-v3/assets/combat/fx_firefield_03.png",
+      "sha256": "c1e9b66b1dcc76308aae871d80ff91825385b7b3691e47730ac691ff8cff980e",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.3125
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/effects/fx_firefield/fx_firefield_03.png",
+      "baselineSha256": "2314c1ca96e6235684b019cda0f9b0aa092f77d21c6b8a9b4c6eb3968b0241e8",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield-candidate.png",
+      "nativeCandidateSha256": "e4bf43f80d4232261f58852e3779ca224cd4ded70cacff2b9dc5cdfc9128309d",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json",
+      "nativeGenerationRecordSha256": "c5c5da3994274942bb589f9afbff0a729e11d43ced55ba668503a8214bdea523",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "b08ad6c9ea2c10e39d459f68bdbd589f4d7a0859a7ae2dd0490c6891fa49c01f",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+        }
+      ],
+      "sourceGroup": 5,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "fringeCropInRegion": [
+          18,
+          102,
+          509,
+          373
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          26,
+          110,
+          501,
+          365
+        ],
+        "uniformScale": 0.9326315789473684,
+        "sharedAnimationScale": 0.9326315789473684,
+        "resizedSize": [
+          458,
+          253
+        ],
+        "sourceAnchorXY": [
+          263.5,
+          365
+        ],
+        "outputAnchorTopLeftXY": [
+          256,
+          434
+        ],
+        "offsetTopLeft": [
+          27,
+          189
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          34,
+          196,
+          478,
+          434
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__fx_firefield_04",
+      "file": "runtime-overrides-v3/assets/combat/fx_firefield_04.png",
+      "sha256": "18f11cd8c0519a0468687deffdd761ea3eab2f2a52a0768bd87ee147de155e58",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.3125
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/effects/fx_firefield/fx_firefield_04.png",
+      "baselineSha256": "7622700343fa42e39be7655d509ca828202a5fedaa063bfea14182c98462a0d0",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield-candidate.png",
+      "nativeCandidateSha256": "e4bf43f80d4232261f58852e3779ca224cd4ded70cacff2b9dc5cdfc9128309d",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json",
+      "nativeGenerationRecordSha256": "c5c5da3994274942bb589f9afbff0a729e11d43ced55ba668503a8214bdea523",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "b08ad6c9ea2c10e39d459f68bdbd589f4d7a0859a7ae2dd0490c6891fa49c01f",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+        }
+      ],
+      "sourceGroup": 5,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "fringeCropInRegion": [
+          13,
+          55,
+          502,
+          375
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          21,
+          63,
+          494,
+          367
+        ],
+        "uniformScale": 0.9326315789473684,
+        "sharedAnimationScale": 0.9326315789473684,
+        "resizedSize": [
+          456,
+          298
+        ],
+        "sourceAnchorXY": [
+          257.5,
+          367
+        ],
+        "outputAnchorTopLeftXY": [
+          256,
+          434
+        ],
+        "offsetTopLeft": [
+          28,
+          143
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          35,
+          150,
+          477,
+          433
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__fx_firefield_05",
+      "file": "runtime-overrides-v3/assets/combat/fx_firefield_05.png",
+      "sha256": "26add6e64b6115c0361f4c8598167a23a8645713b7cb9e94517bd545190c700e",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.3125
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/effects/fx_firefield/fx_firefield_05.png",
+      "baselineSha256": "bc1484d4a79895657fe571634e1273e255b04ffe5a7fdebee397e850446ff100",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield-candidate.png",
+      "nativeCandidateSha256": "e4bf43f80d4232261f58852e3779ca224cd4ded70cacff2b9dc5cdfc9128309d",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json",
+      "nativeGenerationRecordSha256": "c5c5da3994274942bb589f9afbff0a729e11d43ced55ba668503a8214bdea523",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "b08ad6c9ea2c10e39d459f68bdbd589f4d7a0859a7ae2dd0490c6891fa49c01f",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+        }
+      ],
+      "sourceGroup": 5,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "fringeCropInRegion": [
+          5,
+          62,
+          496,
+          376
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          13,
+          70,
+          488,
+          368
+        ],
+        "uniformScale": 0.9326315789473684,
+        "sharedAnimationScale": 0.9326315789473684,
+        "resizedSize": [
+          458,
+          293
+        ],
+        "sourceAnchorXY": [
+          250.5,
+          368
+        ],
+        "outputAnchorTopLeftXY": [
+          256,
+          434
+        ],
+        "offsetTopLeft": [
+          27,
+          149
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          35,
+          156,
+          477,
+          435
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__particle_ivory_cloud",
+      "file": "runtime-overrides-v3/assets/combat/particle_ivory_cloud.png",
+      "sha256": "15b242989095b5c825c90b4d3757477717e54e2789fbfffd94ce6f54c1aaee12",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/particles/particle_ivory_cloud.png",
+      "baselineSha256": "955f0748155dc363e4f7f7f948a26c17bb9a1ee3715edf481ff7f71ec751f393",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2-candidate.png",
+      "nativeCandidateSha256": "fe16d992b20e986d046aec8f05921bd88e0e0b3d19901c98eb08afa8c09e6200",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json",
+      "nativeGenerationRecordSha256": "9d16d729366086de33c25563341c8bd6dedf7cdafb7b802eae4174045081d080",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-candidate.png",
+          "purpose": "实际打开的初版候选作为精确编辑目标，保留六粒子和布局、收紧光雾。初版有旧粒子母图及道童的真实输入链。",
+          "sha256": "0c1e7c22d3c17b9d9da43833463ab86c451bf572fb868b8d8301a14f4dc380ec",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json"
+        }
+      ],
+      "sourceGroup": 6,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "fringeCropInRegion": [
+          89,
+          122,
+          473,
+          403
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          97,
+          130,
+          465,
+          395
+        ],
+        "uniformScale": 0.49433962264150944,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          190,
+          139
+        ],
+        "sourceAnchorXY": [
+          281.0,
+          262.5
+        ],
+        "outputAnchorTopLeftXY": [
+          128.0,
+          128.5
+        ],
+        "offsetTopLeft": [
+          33,
+          59
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          37,
+          63,
+          219,
+          194
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__particle_gold_spark",
+      "file": "runtime-overrides-v3/assets/combat/particle_gold_spark.png",
+      "sha256": "00d0cd390cbf7b5fb672c8cafcbf78fd38f4623a88f2acbc27a5a55d77a1ae2c",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/particles/particle_gold_spark.png",
+      "baselineSha256": "d2bceab20e0eb647b50261966c05d2c5e0a18ea8c3b9a89e2affa9f786629644",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2-candidate.png",
+      "nativeCandidateSha256": "fe16d992b20e986d046aec8f05921bd88e0e0b3d19901c98eb08afa8c09e6200",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json",
+      "nativeGenerationRecordSha256": "9d16d729366086de33c25563341c8bd6dedf7cdafb7b802eae4174045081d080",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-candidate.png",
+          "purpose": "实际打开的初版候选作为精确编辑目标，保留六粒子和布局、收紧光雾。初版有旧粒子母图及道童的真实输入链。",
+          "sha256": "0c1e7c22d3c17b9d9da43833463ab86c451bf572fb868b8d8301a14f4dc380ec",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json"
+        }
+      ],
+      "sourceGroup": 6,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "fringeCropInRegion": [
+          106,
+          101,
+          406,
+          423
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          114,
+          109,
+          398,
+          415
+        ],
+        "uniformScale": 0.6209150326797386,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          186,
+          200
+        ],
+        "sourceAnchorXY": [
+          256.0,
+          262.0
+        ],
+        "outputAnchorTopLeftXY": [
+          128.0,
+          128.0
+        ],
+        "offsetTopLeft": [
+          35,
+          28
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          40,
+          33,
+          216,
+          223
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__particle_jade_leaf",
+      "file": "runtime-overrides-v3/assets/combat/particle_jade_leaf.png",
+      "sha256": "c81def7f987900d0e96de2dd9484aa90e03d2cc362784470d96af0af181864b4",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/particles/particle_jade_leaf.png",
+      "baselineSha256": "56e3c7fe5a458283fb5224171f3b4dcb3868f3902f47647774c9627c3fea671a",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2-candidate.png",
+      "nativeCandidateSha256": "fe16d992b20e986d046aec8f05921bd88e0e0b3d19901c98eb08afa8c09e6200",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json",
+      "nativeGenerationRecordSha256": "9d16d729366086de33c25563341c8bd6dedf7cdafb7b802eae4174045081d080",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-candidate.png",
+          "purpose": "实际打开的初版候选作为精确编辑目标，保留六粒子和布局、收紧光雾。初版有旧粒子母图及道童的真实输入链。",
+          "sha256": "0c1e7c22d3c17b9d9da43833463ab86c451bf572fb868b8d8301a14f4dc380ec",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json"
+        }
+      ],
+      "sourceGroup": 6,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "fringeCropInRegion": [
+          135,
+          104,
+          372,
+          422
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          143,
+          112,
+          364,
+          414
+        ],
+        "uniformScale": 0.6324503311258278,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          150,
+          201
+        ],
+        "sourceAnchorXY": [
+          253.5,
+          263.0
+        ],
+        "outputAnchorTopLeftXY": [
+          128.0,
+          128.5
+        ],
+        "offsetTopLeft": [
+          53,
+          28
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          58,
+          33,
+          198,
+          224
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__particle_cinnabar_flame",
+      "file": "runtime-overrides-v3/assets/combat/particle_cinnabar_flame.png",
+      "sha256": "33298ecebab84718b3ab862ab087d844dabff056c8941cb598125256f58db11b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/particles/particle_cinnabar_flame.png",
+      "baselineSha256": "c304ce97c0c7547a61b7b68529d2e82258d0ab74bfc56076f53c417c0842d23b",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2-candidate.png",
+      "nativeCandidateSha256": "fe16d992b20e986d046aec8f05921bd88e0e0b3d19901c98eb08afa8c09e6200",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json",
+      "nativeGenerationRecordSha256": "9d16d729366086de33c25563341c8bd6dedf7cdafb7b802eae4174045081d080",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-candidate.png",
+          "purpose": "实际打开的初版候选作为精确编辑目标，保留六粒子和布局、收紧光雾。初版有旧粒子母图及道童的真实输入链。",
+          "sha256": "0c1e7c22d3c17b9d9da43833463ab86c451bf572fb868b8d8301a14f4dc380ec",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json"
+        }
+      ],
+      "sourceGroup": 6,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "fringeCropInRegion": [
+          156,
+          69,
+          371,
+          384
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          164,
+          77,
+          363,
+          376
+        ],
+        "uniformScale": 0.628140703517588,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          135,
+          198
+        ],
+        "sourceAnchorXY": [
+          263.5,
+          226.5
+        ],
+        "outputAnchorTopLeftXY": [
+          127.5,
+          128.5
+        ],
+        "offsetTopLeft": [
+          60,
+          30
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          65,
+          35,
+          190,
+          223
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__particle_jade_glow",
+      "file": "runtime-overrides-v3/assets/combat/particle_jade_glow.png",
+      "sha256": "ffa169b769fc14039f8eeba6a82d20a355f9cf12d2db1a16c524b0359d8375d5",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/particles/particle_jade_glow.png",
+      "baselineSha256": "4620e103b5368a4b64904520f6c630ede9565e2423ab5af1fb556d4aae174f86",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2-candidate.png",
+      "nativeCandidateSha256": "fe16d992b20e986d046aec8f05921bd88e0e0b3d19901c98eb08afa8c09e6200",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json",
+      "nativeGenerationRecordSha256": "9d16d729366086de33c25563341c8bd6dedf7cdafb7b802eae4174045081d080",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-candidate.png",
+          "purpose": "实际打开的初版候选作为精确编辑目标，保留六粒子和布局、收紧光雾。初版有旧粒子母图及道童的真实输入链。",
+          "sha256": "0c1e7c22d3c17b9d9da43833463ab86c451bf572fb868b8d8301a14f4dc380ec",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json"
+        }
+      ],
+      "sourceGroup": 6,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "fringeCropInRegion": [
+          176,
+          155,
+          335,
+          314
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          184,
+          163,
+          327,
+          306
+        ],
+        "uniformScale": 1.3146853146853146,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          209,
+          209
+        ],
+        "sourceAnchorXY": [
+          255.5,
+          234.5
+        ],
+        "outputAnchorTopLeftXY": [
+          128.0,
+          127.5
+        ],
+        "offsetTopLeft": [
+          23,
+          23
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          253
+        ],
+        "visibleBBoxAlpha16": [
+          33,
+          34,
+          222,
+          222
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__charge_warning_brush",
+      "file": "runtime-overrides-v3/assets/combat/charge_warning_brush.png",
+      "sha256": "b80b3c5abe148ede2c8c1e53acb66f915861368dae5e3a42f385f80975853747",
+      "size": [
+        512,
+        128
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/particles/charge_warning_brush.png",
+      "baselineSha256": "ced4bd4dfb1608a2466b0bffc2a1fd64f2f813ee92b1eb01889cfd556d589534",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2-candidate.png",
+      "nativeCandidateSha256": "fe16d992b20e986d046aec8f05921bd88e0e0b3d19901c98eb08afa8c09e6200",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json",
+      "nativeGenerationRecordSha256": "9d16d729366086de33c25563341c8bd6dedf7cdafb7b802eae4174045081d080",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-candidate.png",
+          "purpose": "实际打开的初版候选作为精确编辑目标，保留六粒子和布局、收紧光雾。初版有旧粒子母图及道童的真实输入链。",
+          "sha256": "0c1e7c22d3c17b9d9da43833463ab86c451bf572fb868b8d8301a14f4dc380ec",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2.generation.json"
+        }
+      ],
+      "sourceGroup": 6,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "fringeCropInRegion": [
+          29,
+          196,
+          447,
+          275
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          37,
+          204,
+          439,
+          267
+        ],
+        "uniformScale": 1.0158730158730158,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          425,
+          80
+        ],
+        "sourceAnchorXY": [
+          238.0,
+          235.5
+        ],
+        "outputAnchorTopLeftXY": [
+          255.5,
+          64.0
+        ],
+        "offsetTopLeft": [
+          43,
+          24
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          51,
+          33,
+          460,
+          96
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__xp_white_1",
+      "file": "runtime-overrides-v3/assets/combat/xp_white_1.png",
+      "sha256": "40d89292d6a2bbaf155e9cb2c2f211ea4df124216731359ffc8eca35263fc980",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/pickups/xp_white_1.png",
+      "baselineSha256": "a5f6ac88a7e68fe956e70a2a4df9ef8519ff9efc6aacb47455a74339a19f4755",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups-candidate.png",
+      "nativeCandidateSha256": "6af3368b420556e8cffe957011d780109b5d27d0a3b6ce349dee735ba5067d8f",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json",
+      "nativeGenerationRecordSha256": "ffcde4a08f236e676e2524e9d0e78e5f39685a4429a320831a1f47e674b62e35",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        }
+      ],
+      "sourceGroup": 7,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          0,
+          0,
+          418,
+          418
+        ],
+        "fringeCropInRegion": [
+          122,
+          95,
+          319,
+          383
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          130,
+          103,
+          311,
+          375
+        ],
+        "uniformScale": 0.6850828729281768,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          135,
+          197
+        ],
+        "sourceAnchorXY": [
+          220.5,
+          239.0
+        ],
+        "outputAnchorTopLeftXY": [
+          128.0,
+          128.0
+        ],
+        "offsetTopLeft": [
+          61,
+          29
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          66,
+          34,
+          191,
+          221
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__xp_blue_2",
+      "file": "runtime-overrides-v3/assets/combat/xp_blue_2.png",
+      "sha256": "3f771e6ef84295299b6e0c0b556140b710bf6fdb0009f37682712841683f3628",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/pickups/xp_blue_2.png",
+      "baselineSha256": "a68b01c6bbbccde0f413b0ea7efc62eeb30bce0d2bf0a9b21a569c0cb7e6717c",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups-candidate.png",
+      "nativeCandidateSha256": "6af3368b420556e8cffe957011d780109b5d27d0a3b6ce349dee735ba5067d8f",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json",
+      "nativeGenerationRecordSha256": "ffcde4a08f236e676e2524e9d0e78e5f39685a4429a320831a1f47e674b62e35",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        }
+      ],
+      "sourceGroup": 7,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          418,
+          0,
+          836,
+          418
+        ],
+        "fringeCropInRegion": [
+          101,
+          97,
+          295,
+          384
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          109,
+          105,
+          287,
+          376
+        ],
+        "uniformScale": 0.702247191011236,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          136,
+          202
+        ],
+        "sourceAnchorXY": [
+          198.0,
+          240.5
+        ],
+        "outputAnchorTopLeftXY": [
+          128.5,
+          128.5
+        ],
+        "offsetTopLeft": [
+          60,
+          28
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          65,
+          33,
+          190,
+          225
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__xp_green_10",
+      "file": "runtime-overrides-v3/assets/combat/xp_green_10.png",
+      "sha256": "dd724ae5e771175ebea916e8cee67cf2216b2e92f1c912dbc805b5ca006887a1",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/pickups/xp_green_10.png",
+      "baselineSha256": "961c72deaee3e7d2c622e7c001ad9c9123451e77962e81d41d9aadd215d164b6",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups-candidate.png",
+      "nativeCandidateSha256": "6af3368b420556e8cffe957011d780109b5d27d0a3b6ce349dee735ba5067d8f",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json",
+      "nativeGenerationRecordSha256": "ffcde4a08f236e676e2524e9d0e78e5f39685a4429a320831a1f47e674b62e35",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        }
+      ],
+      "sourceGroup": 7,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          836,
+          0,
+          1254,
+          418
+        ],
+        "fringeCropInRegion": [
+          37,
+          92,
+          345,
+          386
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          45,
+          100,
+          337,
+          378
+        ],
+        "uniformScale": 0.6541095890410958,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          201,
+          192
+        ],
+        "sourceAnchorXY": [
+          191.0,
+          239.0
+        ],
+        "outputAnchorTopLeftXY": [
+          127.5,
+          128.5
+        ],
+        "offsetTopLeft": [
+          27,
+          32
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          32,
+          37,
+          223,
+          219
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__xp_red_50",
+      "file": "runtime-overrides-v3/assets/combat/xp_red_50.png",
+      "sha256": "6464841699d7e61811dfa57d827e218966667aa00f1438182dfa937520014b55",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/pickups/xp_red_50.png",
+      "baselineSha256": "e0e2bab3241146df0e54ad16685d5bbf61ea74508efd77f08e3f604da9c943f5",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups-candidate.png",
+      "nativeCandidateSha256": "6af3368b420556e8cffe957011d780109b5d27d0a3b6ce349dee735ba5067d8f",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json",
+      "nativeGenerationRecordSha256": "ffcde4a08f236e676e2524e9d0e78e5f39685a4429a320831a1f47e674b62e35",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        }
+      ],
+      "sourceGroup": 7,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          0,
+          418,
+          418,
+          833
+        ],
+        "fringeCropInRegion": [
+          79,
+          58,
+          388,
+          365
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          87,
+          66,
+          380,
+          357
+        ],
+        "uniformScale": 0.6484641638225256,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          200,
+          199
+        ],
+        "sourceAnchorXY": [
+          233.5,
+          211.5
+        ],
+        "outputAnchorTopLeftXY": [
+          128.0,
+          128.0
+        ],
+        "offsetTopLeft": [
+          28,
+          28
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          33,
+          33,
+          223,
+          222
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__money_bronze_1",
+      "file": "runtime-overrides-v3/assets/combat/money_bronze_1.png",
+      "sha256": "3feb0070da7fdc526dfa17dfa3f30d537bb735984403313f19ed8e153f9af619",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/pickups/money_bronze_1.png",
+      "baselineSha256": "42fa946344561529cb0b7319d19d9a0f8bf2bb8ffb02213f2c51d559a54e3a6a",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups-candidate.png",
+      "nativeCandidateSha256": "6af3368b420556e8cffe957011d780109b5d27d0a3b6ce349dee735ba5067d8f",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json",
+      "nativeGenerationRecordSha256": "ffcde4a08f236e676e2524e9d0e78e5f39685a4429a320831a1f47e674b62e35",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        }
+      ],
+      "sourceGroup": 7,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          418,
+          418,
+          836,
+          833
+        ],
+        "fringeCropInRegion": [
+          54,
+          66,
+          347,
+          365
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          62,
+          74,
+          339,
+          357
+        ],
+        "uniformScale": 0.6749116607773852,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          198,
+          202
+        ],
+        "sourceAnchorXY": [
+          200.5,
+          215.5
+        ],
+        "outputAnchorTopLeftXY": [
+          127.5,
+          128.5
+        ],
+        "offsetTopLeft": [
+          29,
+          28
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          34,
+          33,
+          222,
+          225
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__money_silver_2",
+      "file": "runtime-overrides-v3/assets/combat/money_silver_2.png",
+      "sha256": "c7aa67081472d89cb660c37a133d5cda80090c21d47a94f1a963c13b42fbe5f9",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/pickups/money_silver_2.png",
+      "baselineSha256": "2ba5bf6d0df6c2c16fceb3ab5a08179b525e96a9fadecb5f86ea594d960f28dc",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups-candidate.png",
+      "nativeCandidateSha256": "6af3368b420556e8cffe957011d780109b5d27d0a3b6ce349dee735ba5067d8f",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json",
+      "nativeGenerationRecordSha256": "ffcde4a08f236e676e2524e9d0e78e5f39685a4429a320831a1f47e674b62e35",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        }
+      ],
+      "sourceGroup": 7,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          836,
+          418,
+          1254,
+          833
+        ],
+        "fringeCropInRegion": [
+          36,
+          66,
+          332,
+          365
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          44,
+          74,
+          324,
+          357
+        ],
+        "uniformScale": 0.6749116607773852,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          200,
+          202
+        ],
+        "sourceAnchorXY": [
+          184.0,
+          215.5
+        ],
+        "outputAnchorTopLeftXY": [
+          128.0,
+          127.5
+        ],
+        "offsetTopLeft": [
+          28,
+          27
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          33,
+          32,
+          223,
+          224
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__money_gold_5",
+      "file": "runtime-overrides-v3/assets/combat/money_gold_5.png",
+      "sha256": "7f4647f75da599dbdd7d6375bec7169fa029510d70580f0d95a38600b531b18b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/pickups/money_gold_5.png",
+      "baselineSha256": "07143095f7d02acfddbbbe073ea2d63aceababf4e26a58dfd23d17c740a4cef3",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups-candidate.png",
+      "nativeCandidateSha256": "6af3368b420556e8cffe957011d780109b5d27d0a3b6ce349dee735ba5067d8f",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json",
+      "nativeGenerationRecordSha256": "ffcde4a08f236e676e2524e9d0e78e5f39685a4429a320831a1f47e674b62e35",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        }
+      ],
+      "sourceGroup": 7,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          0,
+          833,
+          418,
+          1254
+        ],
+        "fringeCropInRegion": [
+          69,
+          33,
+          373,
+          341
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          77,
+          41,
+          365,
+          333
+        ],
+        "uniformScale": 0.6541095890410958,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          199,
+          201
+        ],
+        "sourceAnchorXY": [
+          221.0,
+          187.0
+        ],
+        "outputAnchorTopLeftXY": [
+          127.5,
+          127.5
+        ],
+        "offsetTopLeft": [
+          28,
+          27
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          33,
+          32,
+          222,
+          223
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__money_pouch_30",
+      "file": "runtime-overrides-v3/assets/combat/money_pouch_30.png",
+      "sha256": "f24ad99c24da9d8f4c5375e576604b794bca236fddb626d17588843415a844a4",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/pickups/money_pouch_30.png",
+      "baselineSha256": "dc47ddbee80c0d247a30043b33e2ad68ce517cc9a68413089f4e103c8c3a1f9c",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups-candidate.png",
+      "nativeCandidateSha256": "6af3368b420556e8cffe957011d780109b5d27d0a3b6ce349dee735ba5067d8f",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json",
+      "nativeGenerationRecordSha256": "ffcde4a08f236e676e2524e9d0e78e5f39685a4429a320831a1f47e674b62e35",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        }
+      ],
+      "sourceGroup": 7,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          418,
+          833,
+          827,
+          1254
+        ],
+        "fringeCropInRegion": [
+          52,
+          33,
+          340,
+          340
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          60,
+          41,
+          332,
+          332
+        ],
+        "uniformScale": 0.6529209621993127,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          188,
+          200
+        ],
+        "sourceAnchorXY": [
+          196.0,
+          186.5
+        ],
+        "outputAnchorTopLeftXY": [
+          128.0,
+          128.0
+        ],
+        "offsetTopLeft": [
+          34,
+          28
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          39,
+          33,
+          217,
+          223
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__money_bag_50",
+      "file": "runtime-overrides-v3/assets/combat/money_bag_50.png",
+      "sha256": "83c6063a05f03d9f536574fda218faf6efa8fd2e7939000e4dfd7bda02796264",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/pickups/money_bag_50.png",
+      "baselineSha256": "e3a0e5dd65282c29eb8546395dccae439ecc4c90f1cf33a05dfd66a566c5ed1b",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups-candidate.png",
+      "nativeCandidateSha256": "6af3368b420556e8cffe957011d780109b5d27d0a3b6ce349dee735ba5067d8f",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json",
+      "nativeGenerationRecordSha256": "ffcde4a08f236e676e2524e9d0e78e5f39685a4429a320831a1f47e674b62e35",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups.generation.json"
+        }
+      ],
+      "sourceGroup": 7,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          827,
+          833,
+          1254,
+          1254
+        ],
+        "fringeCropInRegion": [
+          0,
+          0,
+          377,
+          362
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          1,
+          1,
+          369,
+          354
+        ],
+        "uniformScale": 0.5190217391304348,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          196,
+          188
+        ],
+        "sourceAnchorXY": [
+          185.0,
+          177.5
+        ],
+        "outputAnchorTopLeftXY": [
+          128.5,
+          128.5
+        ],
+        "offsetTopLeft": [
+          32,
+          36
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          32,
+          36,
+          224,
+          220
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__proj_wind_blade",
+      "file": "runtime-overrides-v3/assets/combat/proj_wind_blade.png",
+      "sha256": "e8f27a256bd39fc1db2d93675c714a834e5d2cbdb59bc827ed1205b7ed74ebfd",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/projectiles/proj_wind_blade.png",
+      "baselineSha256": "8043087092865d0dfe445a61c1ad1c1ec083e85eaf90cd9605c0b5c72cc1071d",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a-candidate.png",
+      "nativeCandidateSha256": "885a4baab5526b07dff3b25adf0134f46d4adbedee1f75bbf5665cb88ce2583b",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json",
+      "nativeGenerationRecordSha256": "0913f945c7f349d9e40c97e10fccc1efff42ff5afd493f5f9933d31a02ea8f0d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_a.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "89b3a2e198382c27eb7e87b094a0aea1fc8b1c8983bb1b276ac0b3e4298e108c",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+        }
+      ],
+      "sourceGroup": 8,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          0,
+          0,
+          512,
+          494
+        ],
+        "fringeCropInRegion": [
+          87,
+          89,
+          483,
+          494
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          95,
+          97,
+          475,
+          494
+        ],
+        "uniformScale": 0.4760705289672544,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          189,
+          193
+        ],
+        "sourceAnchorXY": [
+          285.0,
+          295.5
+        ],
+        "outputAnchorTopLeftXY": [
+          128.0,
+          127.5
+        ],
+        "offsetTopLeft": [
+          34,
+          29
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          38,
+          33,
+          219,
+          220
+        ],
+        "sourceVisibleEdgeCount": 1,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__proj_jade_bolt",
+      "file": "runtime-overrides-v3/assets/combat/proj_jade_bolt.png",
+      "sha256": "b05fb016f089843331afd3305f4f497789dbdba7ab8638bb9a8c35daa79fae81",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/projectiles/proj_jade_bolt.png",
+      "baselineSha256": "c40b50c818fd5c62291847ae4426db968cf5adc8f85a87994f2ad5f1596ade54",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a-candidate.png",
+      "nativeCandidateSha256": "885a4baab5526b07dff3b25adf0134f46d4adbedee1f75bbf5665cb88ce2583b",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json",
+      "nativeGenerationRecordSha256": "0913f945c7f349d9e40c97e10fccc1efff42ff5afd493f5f9933d31a02ea8f0d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_a.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "89b3a2e198382c27eb7e87b094a0aea1fc8b1c8983bb1b276ac0b3e4298e108c",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+        }
+      ],
+      "sourceGroup": 8,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          512,
+          0,
+          1024,
+          494
+        ],
+        "fringeCropInRegion": [
+          11,
+          213,
+          454,
+          372
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          19,
+          221,
+          446,
+          364
+        ],
+        "uniformScale": 0.4125874125874126,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          183,
+          66
+        ],
+        "sourceAnchorXY": [
+          232.5,
+          292.5
+        ],
+        "outputAnchorTopLeftXY": [
+          128.5,
+          128.5
+        ],
+        "offsetTopLeft": [
+          37,
+          96
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          41,
+          99,
+          217,
+          159
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__proj_thunder_dart",
+      "file": "runtime-overrides-v3/assets/combat/proj_thunder_dart.png",
+      "sha256": "289b95935b918d69d297a2d78ab352394dec30ae455cf3a8df9e424cdf7b9ded",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/projectiles/proj_thunder_dart.png",
+      "baselineSha256": "1cd66e4af1d77b2950736e4fc18ad7e925fa3cdcbcf514995ef539cd417b097c",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a-candidate.png",
+      "nativeCandidateSha256": "885a4baab5526b07dff3b25adf0134f46d4adbedee1f75bbf5665cb88ce2583b",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json",
+      "nativeGenerationRecordSha256": "0913f945c7f349d9e40c97e10fccc1efff42ff5afd493f5f9933d31a02ea8f0d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_a.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "89b3a2e198382c27eb7e87b094a0aea1fc8b1c8983bb1b276ac0b3e4298e108c",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+        }
+      ],
+      "sourceGroup": 8,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          1024,
+          0,
+          1536,
+          494
+        ],
+        "fringeCropInRegion": [
+          9,
+          175,
+          474,
+          421
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          17,
+          183,
+          466,
+          413
+        ],
+        "uniformScale": 0.3739130434782609,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          174,
+          92
+        ],
+        "sourceAnchorXY": [
+          241.5,
+          298.0
+        ],
+        "outputAnchorTopLeftXY": [
+          127.5,
+          128.0
+        ],
+        "offsetTopLeft": [
+          41,
+          82
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          44,
+          85,
+          212,
+          171
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__throw_grenade",
+      "file": "runtime-overrides-v3/assets/combat/throw_grenade.png",
+      "sha256": "c3b3f3aef0bd8f27ddcc69655f9b2a72a211d52a38b0800a2f6100b181a2f52b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/projectiles/throw_grenade.png",
+      "baselineSha256": "a1ae432a3dfecf8d5f3f34d3c4b05cc0ce0640807ad07f82eec47c2b5b3fa6c1",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a-candidate.png",
+      "nativeCandidateSha256": "885a4baab5526b07dff3b25adf0134f46d4adbedee1f75bbf5665cb88ce2583b",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json",
+      "nativeGenerationRecordSha256": "0913f945c7f349d9e40c97e10fccc1efff42ff5afd493f5f9933d31a02ea8f0d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_a.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "89b3a2e198382c27eb7e87b094a0aea1fc8b1c8983bb1b276ac0b3e4298e108c",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+        }
+      ],
+      "sourceGroup": 8,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          0,
+          494,
+          512,
+          1024
+        ],
+        "fringeCropInRegion": [
+          119,
+          0,
+          425,
+          421
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          127,
+          0,
+          417,
+          413
+        ],
+        "uniformScale": 0.46246973365617433,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          142,
+          195
+        ],
+        "sourceAnchorXY": [
+          272.0,
+          206.5
+        ],
+        "outputAnchorTopLeftXY": [
+          128.0,
+          128.5
+        ],
+        "offsetTopLeft": [
+          57,
+          33
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          60,
+          33,
+          195,
+          225
+        ],
+        "sourceVisibleEdgeCount": 1,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__proj_jade_fragment",
+      "file": "runtime-overrides-v3/assets/combat/proj_jade_fragment.png",
+      "sha256": "9889e361d99fa445d57ef4b9c4d8d3b54ae2e0cfbdc57889f9801209ee185bb6",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/projectiles/proj_jade_fragment.png",
+      "baselineSha256": "512bd57baff1636a54d6605ae3ab08eab11920e1b0a55fb2a2eb23bc1ad4f320",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a-candidate.png",
+      "nativeCandidateSha256": "885a4baab5526b07dff3b25adf0134f46d4adbedee1f75bbf5665cb88ce2583b",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json",
+      "nativeGenerationRecordSha256": "0913f945c7f349d9e40c97e10fccc1efff42ff5afd493f5f9933d31a02ea8f0d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_a.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "89b3a2e198382c27eb7e87b094a0aea1fc8b1c8983bb1b276ac0b3e4298e108c",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+        }
+      ],
+      "sourceGroup": 8,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          512,
+          494,
+          1024,
+          1024
+        ],
+        "fringeCropInRegion": [
+          114,
+          133,
+          394,
+          371
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          122,
+          141,
+          386,
+          363
+        ],
+        "uniformScale": 0.6756756756756757,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          189,
+          161
+        ],
+        "sourceAnchorXY": [
+          254.0,
+          252.0
+        ],
+        "outputAnchorTopLeftXY": [
+          128.5,
+          128.0
+        ],
+        "offsetTopLeft": [
+          34,
+          48
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          39,
+          53,
+          218,
+          204
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__throw_fire_flask",
+      "file": "runtime-overrides-v3/assets/combat/throw_fire_flask.png",
+      "sha256": "a667be23aacb0d5d55c48825c3b7e0ded7281244c6ee47ad3ac831377e3dc182",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/projectiles/throw_fire_flask.png",
+      "baselineSha256": "c23a9c52c6f38883e0ad7876904f9516a7e1e9e1d38eb27d7341f6696cb942bf",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a-candidate.png",
+      "nativeCandidateSha256": "885a4baab5526b07dff3b25adf0134f46d4adbedee1f75bbf5665cb88ce2583b",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json",
+      "nativeGenerationRecordSha256": "0913f945c7f349d9e40c97e10fccc1efff42ff5afd493f5f9933d31a02ea8f0d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_a.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "89b3a2e198382c27eb7e87b094a0aea1fc8b1c8983bb1b276ac0b3e4298e108c",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+        }
+      ],
+      "sourceGroup": 8,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          1024,
+          494,
+          1536,
+          1024
+        ],
+        "fringeCropInRegion": [
+          67,
+          27,
+          426,
+          421
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          75,
+          35,
+          418,
+          413
+        ],
+        "uniformScale": 0.5026455026455027,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          180,
+          198
+        ],
+        "sourceAnchorXY": [
+          246.5,
+          224.0
+        ],
+        "outputAnchorTopLeftXY": [
+          128.0,
+          128.0
+        ],
+        "offsetTopLeft": [
+          38,
+          29
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          43,
+          33,
+          214,
+          223
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__boom_jade_ring",
+      "file": "runtime-overrides-v3/assets/combat/boom_jade_ring.png",
+      "sha256": "a164f1259b5f88cd6d11e9b9989f8a3f8b873d7a2cf9ec697aea5b76dc569b5b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/projectiles/boom_jade_ring.png",
+      "baselineSha256": "46120a2bc276579e129e52993c78583005584e9b010738795ea14e338500fa99",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b-candidate.png",
+      "nativeCandidateSha256": "4e87b1ca7c32b659ab1ab8a74381031eb581bf44847a9cb9475f1260b86f25d2",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json",
+      "nativeGenerationRecordSha256": "3e18e4260920dd1cdb34a00d6a3c25d2f3ce4b98545490a59c5d0d9cd84faae9",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "3c3325a7d474553e231b4ef8ef3853951c2ed8f9348353b852531a2854c80d9b",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json"
+        }
+      ],
+      "sourceGroup": 9,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "fringeCropInRegion": [
+          50,
+          49,
+          475,
+          456
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          58,
+          57,
+          467,
+          448
+        ],
+        "uniformScale": 0.46454767726161367,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          197,
+          189
+        ],
+        "sourceAnchorXY": [
+          262.5,
+          252.5
+        ],
+        "outputAnchorTopLeftXY": [
+          128.0,
+          128.5
+        ],
+        "offsetTopLeft": [
+          29,
+          34
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          33,
+          37,
+          222,
+          220
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__boom_flying_knife",
+      "file": "runtime-overrides-v3/assets/combat/boom_flying_knife.png",
+      "sha256": "52a8916219e3d285f515bc5db1f850a9ea5987b47350b237f24a59b11829308e",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/projectiles/boom_flying_knife.png",
+      "baselineSha256": "d1cf30f89a09dc6c585857687419b6f8b6e2674e003ae3f39117915a99731c1b",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b-candidate.png",
+      "nativeCandidateSha256": "4e87b1ca7c32b659ab1ab8a74381031eb581bf44847a9cb9475f1260b86f25d2",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json",
+      "nativeGenerationRecordSha256": "3e18e4260920dd1cdb34a00d6a3c25d2f3ce4b98545490a59c5d0d9cd84faae9",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "3c3325a7d474553e231b4ef8ef3853951c2ed8f9348353b852531a2854c80d9b",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json"
+        }
+      ],
+      "sourceGroup": 9,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "fringeCropInRegion": [
+          28,
+          181,
+          496,
+          424
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          36,
+          189,
+          488,
+          416
+        ],
+        "uniformScale": 0.3876651982378855,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          181,
+          94
+        ],
+        "sourceAnchorXY": [
+          262.0,
+          302.5
+        ],
+        "outputAnchorTopLeftXY": [
+          127.5,
+          129.0
+        ],
+        "offsetTopLeft": [
+          37,
+          82
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          40,
+          85,
+          215,
+          173
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__orbit_dao_book",
+      "file": "runtime-overrides-v3/assets/combat/orbit_dao_book.png",
+      "sha256": "da726d55af1189b10f422e83a9a336b7152cc2f10f43e92b22724a4bf61f916b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/projectiles/orbit_dao_book.png",
+      "baselineSha256": "d28f06925fd7212399d361d0bbc9936b9cd3c25954ce20ebbcd6a2eb26fe962d",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b-candidate.png",
+      "nativeCandidateSha256": "4e87b1ca7c32b659ab1ab8a74381031eb581bf44847a9cb9475f1260b86f25d2",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json",
+      "nativeGenerationRecordSha256": "3e18e4260920dd1cdb34a00d6a3c25d2f3ce4b98545490a59c5d0d9cd84faae9",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "3c3325a7d474553e231b4ef8ef3853951c2ed8f9348353b852531a2854c80d9b",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json"
+        }
+      ],
+      "sourceGroup": 9,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "fringeCropInRegion": [
+          39,
+          78,
+          470,
+          470
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          47,
+          86,
+          462,
+          462
+        ],
+        "uniformScale": 0.4602409638554217,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          198,
+          180
+        ],
+        "sourceAnchorXY": [
+          254.5,
+          274.0
+        ],
+        "outputAnchorTopLeftXY": [
+          127.5,
+          128.0
+        ],
+        "offsetTopLeft": [
+          28,
+          38
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          31,
+          42,
+          223,
+          215
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__enemy_paper_dart",
+      "file": "runtime-overrides-v3/assets/combat/enemy_paper_dart.png",
+      "sha256": "550f34024a9ce3873484aae4b0f663b2367e9d086d7205ac827e3b37b60b351b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/projectiles/enemy_paper_dart.png",
+      "baselineSha256": "ec72a292d897263b2e050c2198cc85d0e3f6addb9049d650347db0531d78fdfd",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b-candidate.png",
+      "nativeCandidateSha256": "4e87b1ca7c32b659ab1ab8a74381031eb581bf44847a9cb9475f1260b86f25d2",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json",
+      "nativeGenerationRecordSha256": "3e18e4260920dd1cdb34a00d6a3c25d2f3ce4b98545490a59c5d0d9cd84faae9",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "3c3325a7d474553e231b4ef8ef3853951c2ed8f9348353b852531a2854c80d9b",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json"
+        }
+      ],
+      "sourceGroup": 9,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "fringeCropInRegion": [
+          25,
+          117,
+          491,
+          341
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          33,
+          125,
+          483,
+          333
+        ],
+        "uniformScale": 0.42444444444444446,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          198,
+          95
+        ],
+        "sourceAnchorXY": [
+          258.0,
+          229.0
+        ],
+        "outputAnchorTopLeftXY": [
+          127.5,
+          127.5
+        ],
+        "offsetTopLeft": [
+          29,
+          80
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          32,
+          83,
+          224,
+          172
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__enemy_return_disc",
+      "file": "runtime-overrides-v3/assets/combat/enemy_return_disc.png",
+      "sha256": "943195371e3ac198482c9c53163f7193dca61bca60b6e124b648985ef8c0bbd7",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/projectiles/enemy_return_disc.png",
+      "baselineSha256": "c3b63ea6d2a28d6315a89680a6ea4ba84d2df0ab171a079ea77ed0c36548a55f",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b-candidate.png",
+      "nativeCandidateSha256": "4e87b1ca7c32b659ab1ab8a74381031eb581bf44847a9cb9475f1260b86f25d2",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json",
+      "nativeGenerationRecordSha256": "3e18e4260920dd1cdb34a00d6a3c25d2f3ce4b98545490a59c5d0d9cd84faae9",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "3c3325a7d474553e231b4ef8ef3853951c2ed8f9348353b852531a2854c80d9b",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json"
+        }
+      ],
+      "sourceGroup": 9,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "fringeCropInRegion": [
+          39,
+          19,
+          465,
+          397
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          47,
+          27,
+          457,
+          389
+        ],
+        "uniformScale": 0.4658536585365854,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          198,
+          176
+        ],
+        "sourceAnchorXY": [
+          252.0,
+          208.0
+        ],
+        "outputAnchorTopLeftXY": [
+          127.5,
+          127.5
+        ],
+        "offsetTopLeft": [
+          28,
+          39
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          31,
+          42,
+          223,
+          211
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__enemy_lob_orb_pending",
+      "file": "runtime-overrides-v3/assets/combat/enemy_lob_orb_pending.png",
+      "sha256": "2d50548d5e054efafa471b72f2bfc128926345f5b1fc075e6e851e73d97381e4",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/projectiles/enemy_lob_orb_pending.png",
+      "baselineSha256": "c3048216d96c064ac0f4a68605dc88c3fc1eb1d2650580b09f1e6c86f9502200",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b-candidate.png",
+      "nativeCandidateSha256": "4e87b1ca7c32b659ab1ab8a74381031eb581bf44847a9cb9475f1260b86f25d2",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json",
+      "nativeGenerationRecordSha256": "3e18e4260920dd1cdb34a00d6a3c25d2f3ce4b98545490a59c5d0d9cd84faae9",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "3c3325a7d474553e231b4ef8ef3853951c2ed8f9348353b852531a2854c80d9b",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b.generation.json"
+        }
+      ],
+      "sourceGroup": 9,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "fringeCropInRegion": [
+          24,
+          90,
+          474,
+          382
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          32,
+          98,
+          466,
+          374
+        ],
+        "uniformScale": 0.4400921658986175,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          198,
+          129
+        ],
+        "sourceAnchorXY": [
+          249.0,
+          236.0
+        ],
+        "outputAnchorTopLeftXY": [
+          128.5,
+          127.5
+        ],
+        "offsetTopLeft": [
+          29,
+          63
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          32,
+          66,
+          224,
+          189
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__weapon_sword",
+      "file": "runtime-overrides-v3/assets/combat/weapon_sword.png",
+      "sha256": "4487ad45cd121f9380ff689ff3ceed8b4f12fc7de6fd4312ba52fb67764497c4",
+      "size": [
+        512,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.203125,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/weapons/weapon_sword.png",
+      "baselineSha256": "077a687b95e6c9d7fd759741852a76f2305429818728ab0d2840db6d89e1ee78",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons-candidate.png",
+      "nativeCandidateSha256": "734fc8eaeea7588c1fa2adf2739272827d51f735cfc2ea77823b28b4bbb621fa",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json",
+      "nativeGenerationRecordSha256": "c1dd3e5b5f214167a66d30a65a16c884f90abc257c3a1f8983c35209c20c321c",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "bdc018345a918c0af8375ae2d23badf7a7c879cf5082684c2f89f37c0773f5b8",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\dagger-horizontal-v2-candidate.png",
+          "purpose": "用户已确认的象牙缠柄、玉绿云护手、朱砂刃槽匕首设计；覆盖旧母图匕首身份。",
+          "sha256": "ac0451ec535852bcf79634668d4ba393761ec0f4d3bd55fc0345f563b50295ea",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+        }
+      ],
+      "sourceGroup": 10,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          0,
+          0,
+          514,
+          512
+        ],
+        "fringeCropInRegion": [
+          22,
+          172,
+          514,
+          375
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          30,
+          180,
+          514,
+          367
+        ],
+        "uniformScale": 0.7967914438502673,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          392,
+          162
+        ],
+        "sourceAnchorXY": [
+          97.76,
+          273.5
+        ],
+        "outputAnchorTopLeftXY": [
+          104.0,
+          128.0
+        ],
+        "offsetTopLeft": [
+          44,
+          47
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          50,
+          53,
+          436,
+          203
+        ],
+        "sourceVisibleEdgeCount": 2,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__weapon_mace",
+      "file": "runtime-overrides-v3/assets/combat/weapon_mace.png",
+      "sha256": "607670e893d5f626f97270f7b6b04bf39a838ccb7e2c309b82a880390352f7dc",
+      "size": [
+        512,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.203125,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/weapons/weapon_mace.png",
+      "baselineSha256": "1040446925a3c73236c3c42fabd48ce2e71deb28543e6703cc98dece06a5b4a0",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons-candidate.png",
+      "nativeCandidateSha256": "734fc8eaeea7588c1fa2adf2739272827d51f735cfc2ea77823b28b4bbb621fa",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json",
+      "nativeGenerationRecordSha256": "c1dd3e5b5f214167a66d30a65a16c884f90abc257c3a1f8983c35209c20c321c",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "bdc018345a918c0af8375ae2d23badf7a7c879cf5082684c2f89f37c0773f5b8",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\dagger-horizontal-v2-candidate.png",
+          "purpose": "用户已确认的象牙缠柄、玉绿云护手、朱砂刃槽匕首设计；覆盖旧母图匕首身份。",
+          "sha256": "ac0451ec535852bcf79634668d4ba393761ec0f4d3bd55fc0345f563b50295ea",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+        }
+      ],
+      "sourceGroup": 10,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          514,
+          0,
+          1024,
+          512
+        ],
+        "fringeCropInRegion": [
+          48,
+          163,
+          474,
+          372
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          56,
+          171,
+          466,
+          364
+        ],
+        "uniformScale": 0.8439024390243902,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          360,
+          176
+        ],
+        "sourceAnchorXY": [
+          113.4,
+          267.5
+        ],
+        "outputAnchorTopLeftXY": [
+          104.0,
+          128.0
+        ],
+        "offsetTopLeft": [
+          49,
+          40
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          55,
+          47,
+          403,
+          209
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__weapon_dagger",
+      "file": "runtime-overrides-v2/assets/combat/weapons/weapon_dagger.png",
+      "sha256": "827d2692a18187dbe324d637b9e04dcc2d40f2ed2ce51bd385c440b5d9bdb11a",
+      "size": [
+        512,
+        256
+      ],
+      "pivot": [
+        0.203125,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/weapons/weapon_dagger.png",
+      "baselineSha256": "d640cbad3bda0acc871c36275c43d9545a92a0f0ffdb8f9b7be0d55557634711",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\dagger-horizontal-v2-candidate.png",
+      "nativeCandidateSha256": "ac0451ec535852bcf79634668d4ba393761ec0f4d3bd55fc0345f563b50295ea",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\generation-request.json",
+      "nativeGenerationRecordSha256": "2f0157705bef0ed7a4d38408ae65e22380c0237b930c0df4e7c54a273408a4b8",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\weapons\\weapon_dagger.png",
+          "purpose": "Current horizontal world dagger: retain orientation and physical role",
+          "sha256": "d640cbad3bda0acc871c36275c43d9545a92a0f0ffdb8f9b7be0d55557634711",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\generation-request.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\abilities\\icons\\ability_dagger.png",
+          "purpose": "Approved ability_dagger icon: ivory wrap, jade cloud guard and tassel design authority",
+          "sha256": "6198ad1b34fc6ea5f50591b753fb242565508f38d584115ac20224a3908afaca",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\generation-request.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "Approved hero_daotong: Daoist chibi material/edge/palette consistency",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\generation-request.json"
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply: 采用新候选替换旧实体（推荐）",
+      "operation": "Retain separately user-approved v2 dagger and its exact registered grip; do not substitute the new atlas dagger.",
+      "sourceAnchorXY": [
+        360,
+        440
+      ],
+      "sourceAnchorMeaning": "Manually viewed ivory wrap near grip start, corresponding to prior left-hand attachment point.",
+      "outputAnchorTopLeftXY": [
+        104,
+        128
+      ],
+      "actualTransformedAnchorXY": [
+        103.90078917700113,
+        127.98985343855693
+      ],
+      "transform": {
+        "scale": 0.28861330326944756,
+        "resizedSize": [
+          512,
+          256
+        ],
+        "offsetTopLeft": [
+          0,
+          1
+        ],
+        "croppedNonzeroAlphaPixels": 0,
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          47,
+          57,
+          457,
+          227
+        ]
+      },
+      "runtimeSourceStatus": "adopted-user-approved-runtime-override",
+      "unityImportVerified": true,
+      "realCombatGameplayVerified": false,
+      "unityPlayModeResourceVerified": true,
+      "unityEditorSessionClean": true,
+      "unityReport": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\dagger-override-review.json",
+      "unityReportSha256": "bd997a29d50b0776fee92f2b5d1eccf69e5a43ba6e7b85cae312d9a1568e6d8e",
+      "unityEvidenceLimit": "Real PlayMode import/resource/pivot/art-capture verification; combat and physical devices remain unverified.",
+      "sourceGroup": 10
+    },
+    {
+      "id": "combat__emitter_talisman_case",
+      "file": "runtime-overrides-v3/assets/combat/emitter_talisman_case.png",
+      "sha256": "f7b3d5e78d55e40cc05751ae983f2db876ea642e12e9d889f98fa19e8d06fd2f",
+      "size": [
+        512,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.203125,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/weapons/emitter_talisman_case.png",
+      "baselineSha256": "504c8b5c21a037f8f1c87cde8358abbd2e3f41961c20ad113573465222172e0d",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons-candidate.png",
+      "nativeCandidateSha256": "734fc8eaeea7588c1fa2adf2739272827d51f735cfc2ea77823b28b4bbb621fa",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json",
+      "nativeGenerationRecordSha256": "c1dd3e5b5f214167a66d30a65a16c884f90abc257c3a1f8983c35209c20c321c",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "bdc018345a918c0af8375ae2d23badf7a7c879cf5082684c2f89f37c0773f5b8",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\dagger-horizontal-v2-candidate.png",
+          "purpose": "用户已确认的象牙缠柄、玉绿云护手、朱砂刃槽匕首设计；覆盖旧母图匕首身份。",
+          "sha256": "ac0451ec535852bcf79634668d4ba393761ec0f4d3bd55fc0345f563b50295ea",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+        }
+      ],
+      "sourceGroup": 10,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "fringeCropInRegion": [
+          33,
+          128,
+          480,
+          333
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          41,
+          136,
+          472,
+          325
+        ],
+        "uniformScale": 0.9259259259259259,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          414,
+          190
+        ],
+        "sourceAnchorXY": [
+          256.5,
+          230.5
+        ],
+        "outputAnchorTopLeftXY": [
+          253.0,
+          120.5
+        ],
+        "offsetTopLeft": [
+          46,
+          26
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          53,
+          33,
+          452,
+          208
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "combat__emitter_thunder_launcher",
+      "file": "runtime-overrides-v3/assets/combat/emitter_thunder_launcher.png",
+      "sha256": "4af8f57f8265645242adda2e4429f75eaf6e690e3624665e1fc7dbbaea4f13f2",
+      "size": [
+        512,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.203125,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/weapons/emitter_thunder_launcher.png",
+      "baselineSha256": "45ad79659394f9e8d68e2e30e36174a85f3cc5c63a641ee66fd46860a59b144a",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons-candidate.png",
+      "nativeCandidateSha256": "734fc8eaeea7588c1fa2adf2739272827d51f735cfc2ea77823b28b4bbb621fa",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json",
+      "nativeGenerationRecordSha256": "c1dd3e5b5f214167a66d30a65a16c884f90abc257c3a1f8983c35209c20c321c",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "bdc018345a918c0af8375ae2d23badf7a7c879cf5082684c2f89f37c0773f5b8",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\dagger-horizontal-v2-candidate.png",
+          "purpose": "用户已确认的象牙缠柄、玉绿云护手、朱砂刃槽匕首设计；覆盖旧母图匕首身份。",
+          "sha256": "ac0451ec535852bcf79634668d4ba393761ec0f4d3bd55fc0345f563b50295ea",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+        }
+      ],
+      "sourceGroup": 10,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "fringeCropInRegion": [
+          62,
+          130,
+          480,
+          338
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          70,
+          138,
+          472,
+          330
+        ],
+        "uniformScale": 0.7885572139303483,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          330,
+          164
+        ],
+        "sourceAnchorXY": [
+          271.0,
+          234.0
+        ],
+        "outputAnchorTopLeftXY": [
+          226.5,
+          108.5
+        ],
+        "offsetTopLeft": [
+          62,
+          26
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          68,
+          32,
+          386,
+          184
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false
+    }
+  ],
+  "sourceVisibleCropEdgeWarnings": [
+    {
+      "id": "combat__proj_wind_blade",
+      "sourceVisibleEdgeCount": 1
+    },
+    {
+      "id": "combat__throw_grenade",
+      "sourceVisibleEdgeCount": 1
+    },
+    {
+      "id": "combat__weapon_sword",
+      "sourceVisibleEdgeCount": 2
+    }
+  ],
+  "nativeGenerationCallsInThisNormalization": 0,
+  "unityVerified": false,
+  "visualContactReviewComplete": true,
+  "sourceCropBoundaryReview": "Root viewed all44 runtime IDs on light and dark sheets. Three source gutter warnings contain only1–2 low-alpha16..32 tail pixels, not opaque silhouette cuts; retained transparently in record. Full sword tip, grip, grenade fuse and blades read complete. FX scales shared within each six-frame set."
+}

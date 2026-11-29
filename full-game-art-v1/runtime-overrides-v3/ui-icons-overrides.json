@@ -1,0 +1,3743 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-11-28T17:20:57.930145+00:00",
+  "scope": "40 approved referenced ability/UI/consumable/chest runtime outputs; frozen baseline preserved.",
+  "assets": [
+    {
+      "id": "abilities__ability_molotov",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_molotov.png",
+      "sha256": "3beb7b33f3665bb89c5015b7f2f0e097fcc581c7240251b48efd6c926d56612c",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_molotov.png",
+      "baselineSha256": "8401f3dabcbaf3689ad3ddede98e46b43e9804eae79cffa52b5ded080e55a555",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.png",
+      "nativeCandidateSha256": "e8f3826866233ac027e2a5b23f78a96c8dd69db6e0db9f2f9d33a76114d57d5c",
+      "sourceGroup": 1,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.generation.json",
+      "nativeGenerationRecordSha256": "20ffd3995bf9819016d951dbf95c9384c488de4ce05cca0759f89ee463f34c0a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+          "purpose": "原六物件身份、顺序与构图",
+          "sha256": "3ab5d1dd391cc511a74a77e3f43e43ed4038164a101118bafbc86cdb00b48364",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金材质与手绘笔触",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          103,
+          30,
+          501,
+          479
+        ],
+        "fringeCropInRegion": [
+          95,
+          22,
+          509,
+          487
+        ],
+        "scale": 0.7082405345211581,
+        "resizedSize": [
+          293,
+          329
+        ],
+        "offsetTopLeft": [
+          45,
+          27
+        ],
+        "clearedAlpha1PixelCount": 7936,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          51,
+          33,
+          332,
+          350
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_grenade",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_grenade.png",
+      "sha256": "f8feb4a8d16f76070b1924b7ae684405bb3686bb7a7d43a1fdbde1940235c1eb",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_grenade.png",
+      "baselineSha256": "8115c606df5e115045c15dc82c88935782ba23283900a7c5630ff26be5e448e1",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.png",
+      "nativeCandidateSha256": "e8f3826866233ac027e2a5b23f78a96c8dd69db6e0db9f2f9d33a76114d57d5c",
+      "sourceGroup": 1,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.generation.json",
+      "nativeGenerationRecordSha256": "20ffd3995bf9819016d951dbf95c9384c488de4ce05cca0759f89ee463f34c0a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+          "purpose": "原六物件身份、顺序与构图",
+          "sha256": "3ab5d1dd391cc511a74a77e3f43e43ed4038164a101118bafbc86cdb00b48364",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金材质与手绘笔触",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          55,
+          20,
+          504,
+          474
+        ],
+        "fringeCropInRegion": [
+          47,
+          12,
+          512,
+          482
+        ],
+        "scale": 0.6993318485523385,
+        "resizedSize": [
+          325,
+          329
+        ],
+        "offsetTopLeft": [
+          29,
+          28
+        ],
+        "clearedAlpha1PixelCount": 10745,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          35,
+          34,
+          349,
+          352
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_lifesteal",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_lifesteal.png",
+      "sha256": "d6c90c1ea619f50a92b71cd29b2f81bf2bbd727b306cba2f607dbb9a5a763857",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_lifesteal.png",
+      "baselineSha256": "0cfddaf3735d19f9b5a2d79a9a57756f7371469bba18c4478d9ac85396cebf36",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.png",
+      "nativeCandidateSha256": "e8f3826866233ac027e2a5b23f78a96c8dd69db6e0db9f2f9d33a76114d57d5c",
+      "sourceGroup": 1,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.generation.json",
+      "nativeGenerationRecordSha256": "20ffd3995bf9819016d951dbf95c9384c488de4ce05cca0759f89ee463f34c0a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+          "purpose": "原六物件身份、顺序与构图",
+          "sha256": "3ab5d1dd391cc511a74a77e3f43e43ed4038164a101118bafbc86cdb00b48364",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金材质与手绘笔触",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          43,
+          67,
+          458,
+          485
+        ],
+        "fringeCropInRegion": [
+          35,
+          59,
+          466,
+          493
+        ],
+        "scale": 0.7542168674698795,
+        "resizedSize": [
+          325,
+          327
+        ],
+        "offsetTopLeft": [
+          30,
+          28
+        ],
+        "clearedAlpha1PixelCount": 9084,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          36,
+          34,
+          349,
+          349
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_bat",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_bat.png",
+      "sha256": "771c430fb76f7f4b7eb401a6162081b3d23282f0b9d3bbda3a735d81326c40b4",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_bat.png",
+      "baselineSha256": "8bbc7172586350f0b80870c82c25dab0d8febbcedbe348da951052755bc274da",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.png",
+      "nativeCandidateSha256": "e8f3826866233ac027e2a5b23f78a96c8dd69db6e0db9f2f9d33a76114d57d5c",
+      "sourceGroup": 1,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.generation.json",
+      "nativeGenerationRecordSha256": "20ffd3995bf9819016d951dbf95c9384c488de4ce05cca0759f89ee463f34c0a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+          "purpose": "原六物件身份、顺序与构图",
+          "sha256": "3ab5d1dd391cc511a74a77e3f43e43ed4038164a101118bafbc86cdb00b48364",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金材质与手绘笔触",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          54,
+          27,
+          490,
+          477
+        ],
+        "fringeCropInRegion": [
+          46,
+          19,
+          498,
+          485
+        ],
+        "scale": 0.694954128440367,
+        "resizedSize": [
+          314,
+          324
+        ],
+        "offsetTopLeft": [
+          34,
+          31
+        ],
+        "clearedAlpha1PixelCount": 6594,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          40,
+          36,
+          343,
+          350
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_dagger",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_dagger.png",
+      "sha256": "e6e547c3da0f6a1249afde318c8f4add48932c984c9b510e1678589d1ebf38fb",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_dagger.png",
+      "baselineSha256": "6198ad1b34fc6ea5f50591b753fb242565508f38d584115ac20224a3908afaca",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.png",
+      "nativeCandidateSha256": "e8f3826866233ac027e2a5b23f78a96c8dd69db6e0db9f2f9d33a76114d57d5c",
+      "sourceGroup": 1,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.generation.json",
+      "nativeGenerationRecordSha256": "20ffd3995bf9819016d951dbf95c9384c488de4ce05cca0759f89ee463f34c0a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+          "purpose": "原六物件身份、顺序与构图",
+          "sha256": "3ab5d1dd391cc511a74a77e3f43e43ed4038164a101118bafbc86cdb00b48364",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金材质与手绘笔触",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          40,
+          40,
+          485,
+          446
+        ],
+        "fringeCropInRegion": [
+          32,
+          32,
+          493,
+          454
+        ],
+        "scale": 0.7168539325842697,
+        "resizedSize": [
+          330,
+          303
+        ],
+        "offsetTopLeft": [
+          26,
+          41
+        ],
+        "clearedAlpha1PixelCount": 6865,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          32,
+          47,
+          351,
+          339
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_shuriken",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_shuriken.png",
+      "sha256": "9a4c744f1cd9263e04b8aa996a3a4ae2f67edaefb9a8e7c4c3eb23289fd3ee0c",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_shuriken.png",
+      "baselineSha256": "3107d07902db5904999cee7899d36fd8267129ac7eb53e7bed63a4177df2ca66",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.png",
+      "nativeCandidateSha256": "e8f3826866233ac027e2a5b23f78a96c8dd69db6e0db9f2f9d33a76114d57d5c",
+      "sourceGroup": 1,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.generation.json",
+      "nativeGenerationRecordSha256": "20ffd3995bf9819016d951dbf95c9384c488de4ce05cca0759f89ee463f34c0a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+          "purpose": "原六物件身份、顺序与构图",
+          "sha256": "3ab5d1dd391cc511a74a77e3f43e43ed4038164a101118bafbc86cdb00b48364",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金材质与手绘笔触",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          72,
+          27,
+          479,
+          442
+        ],
+        "fringeCropInRegion": [
+          64,
+          19,
+          487,
+          450
+        ],
+        "scale": 0.7542997542997543,
+        "resizedSize": [
+          319,
+          325
+        ],
+        "offsetTopLeft": [
+          33,
+          29
+        ],
+        "clearedAlpha1PixelCount": 16497,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          39,
+          35,
+          346,
+          348
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_machine_gun",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_machine_gun.png",
+      "sha256": "702b815c98ddd5e1bf773d67e3c58b1d99015dca3e6d54235eea71c2119808fd",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_machine_gun.png",
+      "baselineSha256": "9f021e62a64481874a36052bbea2e2f2914e8c49d7e2f4e7bfc82021df061a0f",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.png",
+      "nativeCandidateSha256": "857def692df8c3b68696883db14c50e9d42969dfb17bfdf4d46bf2883df9cee2",
+      "sourceGroup": 2,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.generation.json",
+      "nativeGenerationRecordSha256": "1ca67477f14e011cd78ca0713d9d59a5d2b0fb6df5131e4c75bfd57aed34221a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_b.png",
+          "purpose": "原六图标身份、顺序和道具结构",
+          "sha256": "469d938e53c21eaa33aab341bca78b0cb59e451a16ad63e542e317c13c2b46f5",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的材质、色彩与手绘轮廓",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          33,
+          76,
+          502,
+          452
+        ],
+        "fringeCropInRegion": [
+          25,
+          68,
+          510,
+          460
+        ],
+        "scale": 0.6780383795309168,
+        "resizedSize": [
+          329,
+          266
+        ],
+        "offsetTopLeft": [
+          28,
+          59
+        ],
+        "clearedAlpha1PixelCount": 7246,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          33,
+          65,
+          351,
+          320
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_book",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_book.png",
+      "sha256": "aeb7345e4adb8ade0193cdc2e80978ace9bae3456887ad676ff3d6607c26f950",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_book.png",
+      "baselineSha256": "d2450f2df24528da8b7387ed487ee1024aa5d661b4226a8bb1650f73b870c805",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.png",
+      "nativeCandidateSha256": "857def692df8c3b68696883db14c50e9d42969dfb17bfdf4d46bf2883df9cee2",
+      "sourceGroup": 2,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.generation.json",
+      "nativeGenerationRecordSha256": "1ca67477f14e011cd78ca0713d9d59a5d2b0fb6df5131e4c75bfd57aed34221a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_b.png",
+          "purpose": "原六图标身份、顺序和道具结构",
+          "sha256": "469d938e53c21eaa33aab341bca78b0cb59e451a16ad63e542e317c13c2b46f5",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的材质、色彩与手绘轮廓",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          33,
+          80,
+          486,
+          470
+        ],
+        "fringeCropInRegion": [
+          25,
+          72,
+          494,
+          478
+        ],
+        "scale": 0.7,
+        "resizedSize": [
+          328,
+          284
+        ],
+        "offsetTopLeft": [
+          28,
+          50
+        ],
+        "clearedAlpha1PixelCount": 6066,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          33,
+          56,
+          350,
+          329
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_aoe_upgrade",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_aoe_upgrade.png",
+      "sha256": "eff7440aa766aa7427d91ef58a326c3328cb35f5c6193b1453def9d2705b515e",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_aoe_upgrade.png",
+      "baselineSha256": "63d1c433d9de202468c8d40f72dc71c9a3de14d03d026eab471b05f2e8b447de",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.png",
+      "nativeCandidateSha256": "857def692df8c3b68696883db14c50e9d42969dfb17bfdf4d46bf2883df9cee2",
+      "sourceGroup": 2,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.generation.json",
+      "nativeGenerationRecordSha256": "1ca67477f14e011cd78ca0713d9d59a5d2b0fb6df5131e4c75bfd57aed34221a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_b.png",
+          "purpose": "原六图标身份、顺序和道具结构",
+          "sha256": "469d938e53c21eaa33aab341bca78b0cb59e451a16ad63e542e317c13c2b46f5",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的材质、色彩与手绘轮廓",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          37,
+          55,
+          481,
+          465
+        ],
+        "fringeCropInRegion": [
+          29,
+          47,
+          489,
+          473
+        ],
+        "scale": 0.713963963963964,
+        "resizedSize": [
+          328,
+          304
+        ],
+        "offsetTopLeft": [
+          27,
+          40
+        ],
+        "clearedAlpha1PixelCount": 6853,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          32,
+          45,
+          349,
+          338
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_cooldown_upgrade",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_cooldown_upgrade.png",
+      "sha256": "89cde335aba0c4fe8d1289e4b864556d5f5c344c825674ad830882ce1e574ce1",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_cooldown_upgrade.png",
+      "baselineSha256": "530b087f9fc05674cb2974a23bdd00aa5b6fe9dfdf8af26ed4b02247045b0de8",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.png",
+      "nativeCandidateSha256": "857def692df8c3b68696883db14c50e9d42969dfb17bfdf4d46bf2883df9cee2",
+      "sourceGroup": 2,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.generation.json",
+      "nativeGenerationRecordSha256": "1ca67477f14e011cd78ca0713d9d59a5d2b0fb6df5131e4c75bfd57aed34221a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_b.png",
+          "purpose": "原六图标身份、顺序和道具结构",
+          "sha256": "469d938e53c21eaa33aab341bca78b0cb59e451a16ad63e542e317c13c2b46f5",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的材质、色彩与手绘轮廓",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          41,
+          35,
+          476,
+          439
+        ],
+        "fringeCropInRegion": [
+          33,
+          27,
+          484,
+          447
+        ],
+        "scale": 0.7310344827586207,
+        "resizedSize": [
+          330,
+          307
+        ],
+        "offsetTopLeft": [
+          27,
+          38
+        ],
+        "clearedAlpha1PixelCount": 6359,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          33,
+          43,
+          351,
+          339
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_damage_upgrade",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_damage_upgrade.png",
+      "sha256": "61b777b3dee8f0cd9a1cc09c09d73de897f72f2c3142f0d46a059dc5d7cd9974",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_damage_upgrade.png",
+      "baselineSha256": "21dd3076da90f2835e9f78a3cd824ef53ef96ae7c6fed5706507d72f3eee119c",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.png",
+      "nativeCandidateSha256": "857def692df8c3b68696883db14c50e9d42969dfb17bfdf4d46bf2883df9cee2",
+      "sourceGroup": 2,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.generation.json",
+      "nativeGenerationRecordSha256": "1ca67477f14e011cd78ca0713d9d59a5d2b0fb6df5131e4c75bfd57aed34221a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_b.png",
+          "purpose": "原六图标身份、顺序和道具结构",
+          "sha256": "469d938e53c21eaa33aab341bca78b0cb59e451a16ad63e542e317c13c2b46f5",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的材质、色彩与手绘轮廓",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          39,
+          32,
+          446,
+          438
+        ],
+        "fringeCropInRegion": [
+          31,
+          24,
+          454,
+          446
+        ],
+        "scale": 0.7315270935960592,
+        "resizedSize": [
+          309,
+          309
+        ],
+        "offsetTopLeft": [
+          37,
+          37
+        ],
+        "clearedAlpha1PixelCount": 6436,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          42,
+          43,
+          341,
+          340
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_ice_skate",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_ice_skate.png",
+      "sha256": "d20f34ecb3afbc4854638ad1c30c85626e389ad7fbe8faff503ecd0ae73d9ed7",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_ice_skate.png",
+      "baselineSha256": "4478fd1e67885d90297c6fb4f8cbbbbcf55c075d1dfeb9942c74b59640ce1e20",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.png",
+      "nativeCandidateSha256": "857def692df8c3b68696883db14c50e9d42969dfb17bfdf4d46bf2883df9cee2",
+      "sourceGroup": 2,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.generation.json",
+      "nativeGenerationRecordSha256": "1ca67477f14e011cd78ca0713d9d59a5d2b0fb6df5131e4c75bfd57aed34221a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_b.png",
+          "purpose": "原六图标身份、顺序和道具结构",
+          "sha256": "469d938e53c21eaa33aab341bca78b0cb59e451a16ad63e542e317c13c2b46f5",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的材质、色彩与手绘轮廓",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          38,
+          48,
+          480,
+          443
+        ],
+        "fringeCropInRegion": [
+          30,
+          40,
+          488,
+          451
+        ],
+        "scale": 0.7194570135746606,
+        "resizedSize": [
+          330,
+          296
+        ],
+        "offsetTopLeft": [
+          27,
+          45
+        ],
+        "clearedAlpha1PixelCount": 6022,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          33,
+          50,
+          352,
+          335
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_knockback_upgrade",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_knockback_upgrade.png",
+      "sha256": "921fe85f803f8ca4e6ea0431149334e750f332049b855d3e801058e84de03460",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_knockback_upgrade.png",
+      "baselineSha256": "fe3c7df65bd3683e8e6d79d0a75f1ef218c7f6e1ad93786bfb9032ed44e1eea4",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.png",
+      "nativeCandidateSha256": "fe64c5b4b2c7a15b814374cc345d32fbb418e0ac4d2a953c97d84ffe60452d8b",
+      "sourceGroup": 3,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.generation.json",
+      "nativeGenerationRecordSha256": "f65021fd0f1bb583e5defa210047331ea3543a0461bc8da6a4e163a77bee2b6d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_c.png",
+          "purpose": "五图标身份顺序与空第六格",
+          "sha256": "2ddae452c0fd20ffacf4e86bc80555eaedf2080fa2deeef938ead8cd6495f8fd",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的材质色彩和手绘细节",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          49,
+          99,
+          497,
+          464
+        ],
+        "fringeCropInRegion": [
+          41,
+          91,
+          505,
+          472
+        ],
+        "scale": 0.6986301369863014,
+        "resizedSize": [
+          324,
+          266
+        ],
+        "offsetTopLeft": [
+          29,
+          58
+        ],
+        "clearedAlpha1PixelCount": 38814,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          34,
+          63,
+          347,
+          318
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_projectile_count_upgrade",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_projectile_count_upgrade.png",
+      "sha256": "c27582967c36ea279520ff95daf28630272160ccbce20e963976d136174c2503",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_projectile_count_upgrade.png",
+      "baselineSha256": "3bbb1aa52773514984da2527d6470f0cf0e4471db64f8a853419af70af786fb5",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.png",
+      "nativeCandidateSha256": "fe64c5b4b2c7a15b814374cc345d32fbb418e0ac4d2a953c97d84ffe60452d8b",
+      "sourceGroup": 3,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.generation.json",
+      "nativeGenerationRecordSha256": "f65021fd0f1bb583e5defa210047331ea3543a0461bc8da6a4e163a77bee2b6d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_c.png",
+          "purpose": "五图标身份顺序与空第六格",
+          "sha256": "2ddae452c0fd20ffacf4e86bc80555eaedf2080fa2deeef938ead8cd6495f8fd",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的材质色彩和手绘细节",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          512,
+          0,
+          1000,
+          512
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          45,
+          71,
+          444,
+          444
+        ],
+        "fringeCropInRegion": [
+          37,
+          63,
+          452,
+          452
+        ],
+        "scale": 0.7819548872180451,
+        "resizedSize": [
+          325,
+          304
+        ],
+        "offsetTopLeft": [
+          30,
+          40
+        ],
+        "clearedAlpha1PixelCount": 61565,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          36,
+          47,
+          348,
+          338
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_projectile_speed_upgrade",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_projectile_speed_upgrade.png",
+      "sha256": "67eebec8fa078693c36f8fcdf2a07fb4f83f4d000706fb69dca40d03cd7e8d80",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_projectile_speed_upgrade.png",
+      "baselineSha256": "38bae1d04db3c3027f7f5a5058056a671087cf95581b09f3c07e9b92657e2f37",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.png",
+      "nativeCandidateSha256": "fe64c5b4b2c7a15b814374cc345d32fbb418e0ac4d2a953c97d84ffe60452d8b",
+      "sourceGroup": 3,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.generation.json",
+      "nativeGenerationRecordSha256": "f65021fd0f1bb583e5defa210047331ea3543a0461bc8da6a4e163a77bee2b6d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_c.png",
+          "purpose": "五图标身份顺序与空第六格",
+          "sha256": "2ddae452c0fd20ffacf4e86bc80555eaedf2080fa2deeef938ead8cd6495f8fd",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的材质色彩和手绘细节",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          1000,
+          0,
+          1536,
+          512
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          21,
+          168,
+          491,
+          400
+        ],
+        "fringeCropInRegion": [
+          13,
+          160,
+          499,
+          408
+        ],
+        "scale": 0.6120689655172413,
+        "resizedSize": [
+          297,
+          152
+        ],
+        "offsetTopLeft": [
+          43,
+          116
+        ],
+        "clearedAlpha1PixelCount": 54547,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          48,
+          121,
+          335,
+          263
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_lightsaber",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_lightsaber.png",
+      "sha256": "1bde4a42aefdc7a0c603eb93536c8731e827426b34507389007eebe1f17a75ce",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_lightsaber.png",
+      "baselineSha256": "6f37d05caafbe4ac3ca8dec2b89462222d8c7eb345cec451c347f405fb6e52f8",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.png",
+      "nativeCandidateSha256": "fe64c5b4b2c7a15b814374cc345d32fbb418e0ac4d2a953c97d84ffe60452d8b",
+      "sourceGroup": 3,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.generation.json",
+      "nativeGenerationRecordSha256": "f65021fd0f1bb583e5defa210047331ea3543a0461bc8da6a4e163a77bee2b6d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_c.png",
+          "purpose": "五图标身份顺序与空第六格",
+          "sha256": "2ddae452c0fd20ffacf4e86bc80555eaedf2080fa2deeef938ead8cd6495f8fd",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的材质色彩和手绘细节",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          35,
+          46,
+          464,
+          432
+        ],
+        "fringeCropInRegion": [
+          27,
+          38,
+          472,
+          440
+        ],
+        "scale": 0.7305699481865285,
+        "resizedSize": [
+          325,
+          294
+        ],
+        "offsetTopLeft": [
+          29,
+          45
+        ],
+        "clearedAlpha1PixelCount": 47607,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          35,
+          51,
+          348,
+          333
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__ability_machete",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_machete.png",
+      "sha256": "5a694f12195292e6c3b9ebd97a9e68c1e78b93e3d8781cb249803a1a25b4d864",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_machete.png",
+      "baselineSha256": "ccca6c88e29f51d6a7376536378d108b386740637dd8228c72b92af426f94dd2",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.png",
+      "nativeCandidateSha256": "fe64c5b4b2c7a15b814374cc345d32fbb418e0ac4d2a953c97d84ffe60452d8b",
+      "sourceGroup": 3,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.generation.json",
+      "nativeGenerationRecordSha256": "f65021fd0f1bb583e5defa210047331ea3543a0461bc8da6a4e163a77bee2b6d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_c.png",
+          "purpose": "五图标身份顺序与空第六格",
+          "sha256": "2ddae452c0fd20ffacf4e86bc80555eaedf2080fa2deeef938ead8cd6495f8fd",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的材质色彩和手绘细节",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          45,
+          62,
+          491,
+          432
+        ],
+        "fringeCropInRegion": [
+          37,
+          54,
+          499,
+          440
+        ],
+        "scale": 0.6918918918918919,
+        "resizedSize": [
+          320,
+          267
+        ],
+        "offsetTopLeft": [
+          32,
+          58
+        ],
+        "clearedAlpha1PixelCount": 70375,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          37,
+          63,
+          346,
+          320
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__icon_sword",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__icon_sword.png",
+      "sha256": "fa68ba9179e4af7a6d352066d59dd3c5a2199b49be8f5fede189fd7dac4bc259",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/icons/icon_sword.png",
+      "baselineSha256": "dbf1fff5f1a25872471adca5ef8397b280001f68731404d1d22bdf5c03020da1",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.png",
+      "nativeCandidateSha256": "c975e0f8cdb808e7b3eb85c3b681db41af23e007f0b4eb3931dfbede81e5a98f",
+      "sourceGroup": 17,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.generation.json",
+      "nativeGenerationRecordSha256": "9cb8afa6ce5e15546682e256ed7b56a3b8c487140f8d60dc9c32d70808e237c5",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ability_icons_atlas.png",
+          "purpose": "四基础图标身份、位置与材质细节",
+          "sha256": "65189866ae6f00df20ba819fb09764363d5e25a33fe80f32314ac808b07b7dec",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的色材与细腻Q版手绘风格",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          0,
+          627,
+          627
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          93,
+          54,
+          600,
+          602
+        ],
+        "fringeCropInRegion": [
+          85,
+          46,
+          608,
+          610
+        ],
+        "scale": 0.5680473372781065,
+        "resizedSize": [
+          297,
+          320
+        ],
+        "offsetTopLeft": [
+          43,
+          32
+        ],
+        "clearedAlpha1PixelCount": 7424,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          47,
+          37,
+          336,
+          347
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__icon_protection",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__icon_protection.png",
+      "sha256": "b8f388cd374ddd300c81b398173a244b492809cb2728526e879502dbf66bdaa0",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/icons/icon_protection.png",
+      "baselineSha256": "92ef2a57e07da95e22a39fcfc0de8a15ad93c3b7a6b8fba3cc1c2fa5f99e86fd",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.png",
+      "nativeCandidateSha256": "c975e0f8cdb808e7b3eb85c3b681db41af23e007f0b4eb3931dfbede81e5a98f",
+      "sourceGroup": 17,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.generation.json",
+      "nativeGenerationRecordSha256": "9cb8afa6ce5e15546682e256ed7b56a3b8c487140f8d60dc9c32d70808e237c5",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ability_icons_atlas.png",
+          "purpose": "四基础图标身份、位置与材质细节",
+          "sha256": "65189866ae6f00df20ba819fb09764363d5e25a33fe80f32314ac808b07b7dec",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的色材与细腻Q版手绘风格",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          627,
+          0,
+          1254,
+          627
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          40,
+          83,
+          566,
+          573
+        ],
+        "fringeCropInRegion": [
+          32,
+          75,
+          574,
+          581
+        ],
+        "scale": 0.6064638783269962,
+        "resizedSize": [
+          329,
+          307
+        ],
+        "offsetTopLeft": [
+          28,
+          39
+        ],
+        "clearedAlpha1PixelCount": 5973,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          33,
+          44,
+          352,
+          341
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__icon_gourd",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__icon_gourd.png",
+      "sha256": "9f07b73fea559fdb3e24b267296bc11ef698f6c3f828e63f4bf7c130539db013",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/icons/icon_gourd.png",
+      "baselineSha256": "0c315e057fa88e5ab14ec7905c214e362784778e2a2e283b49bcbfe043814435",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.png",
+      "nativeCandidateSha256": "c975e0f8cdb808e7b3eb85c3b681db41af23e007f0b4eb3931dfbede81e5a98f",
+      "sourceGroup": 17,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.generation.json",
+      "nativeGenerationRecordSha256": "9cb8afa6ce5e15546682e256ed7b56a3b8c487140f8d60dc9c32d70808e237c5",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ability_icons_atlas.png",
+          "purpose": "四基础图标身份、位置与材质细节",
+          "sha256": "65189866ae6f00df20ba819fb09764363d5e25a33fe80f32314ac808b07b7dec",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的色材与细腻Q版手绘风格",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          627,
+          627,
+          1254
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          90,
+          51,
+          601,
+          557
+        ],
+        "fringeCropInRegion": [
+          82,
+          43,
+          609,
+          565
+        ],
+        "scale": 0.5790513833992095,
+        "resizedSize": [
+          305,
+          302
+        ],
+        "offsetTopLeft": [
+          39,
+          40
+        ],
+        "clearedAlpha1PixelCount": 10774,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          44,
+          45,
+          339,
+          338
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__icon_thunder",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__icon_thunder.png",
+      "sha256": "dd528f0a2e6cefc43ea48598ac6a32d2a840b77269e822da25ba0348d6cb0ef9",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/icons/icon_thunder.png",
+      "baselineSha256": "6eab93c5d8d70022a7864c8fe831ae33515242470a97ac590af84e523cc450c1",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.png",
+      "nativeCandidateSha256": "c975e0f8cdb808e7b3eb85c3b681db41af23e007f0b4eb3931dfbede81e5a98f",
+      "sourceGroup": 17,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.generation.json",
+      "nativeGenerationRecordSha256": "9cb8afa6ce5e15546682e256ed7b56a3b8c487140f8d60dc9c32d70808e237c5",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ability_icons_atlas.png",
+          "purpose": "四基础图标身份、位置与材质细节",
+          "sha256": "65189866ae6f00df20ba819fb09764363d5e25a33fe80f32314ac808b07b7dec",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的色材与细腻Q版手绘风格",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          627,
+          627,
+          1254,
+          1254
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          84,
+          30,
+          504,
+          603
+        ],
+        "fringeCropInRegion": [
+          76,
+          22,
+          512,
+          611
+        ],
+        "scale": 0.5190476190476191,
+        "resizedSize": [
+          226,
+          306
+        ],
+        "offsetTopLeft": [
+          79,
+          39
+        ],
+        "clearedAlpha1PixelCount": 15330,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          83,
+          43,
+          301,
+          341
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__icon_sword",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__icon_sword.png",
+      "sha256": "fa68ba9179e4af7a6d352066d59dd3c5a2199b49be8f5fede189fd7dac4bc259",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/icon_sword.png",
+      "baselineSha256": "dbf1fff5f1a25872471adca5ef8397b280001f68731404d1d22bdf5c03020da1",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.png",
+      "nativeCandidateSha256": "c975e0f8cdb808e7b3eb85c3b681db41af23e007f0b4eb3931dfbede81e5a98f",
+      "sourceGroup": 17,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.generation.json",
+      "nativeGenerationRecordSha256": "9cb8afa6ce5e15546682e256ed7b56a3b8c487140f8d60dc9c32d70808e237c5",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ability_icons_atlas.png",
+          "purpose": "四基础图标身份、位置与材质细节",
+          "sha256": "65189866ae6f00df20ba819fb09764363d5e25a33fe80f32314ac808b07b7dec",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的色材与细腻Q版手绘风格",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Byte-identical reuse of the new referenced original-base icon; no second generation.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          0,
+          627,
+          627
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          93,
+          54,
+          600,
+          602
+        ],
+        "fringeCropInRegion": [
+          85,
+          46,
+          608,
+          610
+        ],
+        "scale": 0.5680473372781065,
+        "resizedSize": [
+          297,
+          320
+        ],
+        "offsetTopLeft": [
+          43,
+          32
+        ],
+        "clearedAlpha1PixelCount": 7424,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          47,
+          37,
+          336,
+          347
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__icon_protection",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__icon_protection.png",
+      "sha256": "b8f388cd374ddd300c81b398173a244b492809cb2728526e879502dbf66bdaa0",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/icon_protection.png",
+      "baselineSha256": "92ef2a57e07da95e22a39fcfc0de8a15ad93c3b7a6b8fba3cc1c2fa5f99e86fd",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.png",
+      "nativeCandidateSha256": "c975e0f8cdb808e7b3eb85c3b681db41af23e007f0b4eb3931dfbede81e5a98f",
+      "sourceGroup": 17,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.generation.json",
+      "nativeGenerationRecordSha256": "9cb8afa6ce5e15546682e256ed7b56a3b8c487140f8d60dc9c32d70808e237c5",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ability_icons_atlas.png",
+          "purpose": "四基础图标身份、位置与材质细节",
+          "sha256": "65189866ae6f00df20ba819fb09764363d5e25a33fe80f32314ac808b07b7dec",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的色材与细腻Q版手绘风格",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Byte-identical reuse of the new referenced original-base icon; no second generation.",
+      "transform": {
+        "atlasRegion": [
+          627,
+          0,
+          1254,
+          627
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          40,
+          83,
+          566,
+          573
+        ],
+        "fringeCropInRegion": [
+          32,
+          75,
+          574,
+          581
+        ],
+        "scale": 0.6064638783269962,
+        "resizedSize": [
+          329,
+          307
+        ],
+        "offsetTopLeft": [
+          28,
+          39
+        ],
+        "clearedAlpha1PixelCount": 5973,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          33,
+          44,
+          352,
+          341
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__icon_gourd",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__icon_gourd.png",
+      "sha256": "9f07b73fea559fdb3e24b267296bc11ef698f6c3f828e63f4bf7c130539db013",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/icon_gourd.png",
+      "baselineSha256": "0c315e057fa88e5ab14ec7905c214e362784778e2a2e283b49bcbfe043814435",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.png",
+      "nativeCandidateSha256": "c975e0f8cdb808e7b3eb85c3b681db41af23e007f0b4eb3931dfbede81e5a98f",
+      "sourceGroup": 17,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.generation.json",
+      "nativeGenerationRecordSha256": "9cb8afa6ce5e15546682e256ed7b56a3b8c487140f8d60dc9c32d70808e237c5",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ability_icons_atlas.png",
+          "purpose": "四基础图标身份、位置与材质细节",
+          "sha256": "65189866ae6f00df20ba819fb09764363d5e25a33fe80f32314ac808b07b7dec",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的色材与细腻Q版手绘风格",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Byte-identical reuse of the new referenced original-base icon; no second generation.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          627,
+          627,
+          1254
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          90,
+          51,
+          601,
+          557
+        ],
+        "fringeCropInRegion": [
+          82,
+          43,
+          609,
+          565
+        ],
+        "scale": 0.5790513833992095,
+        "resizedSize": [
+          305,
+          302
+        ],
+        "offsetTopLeft": [
+          39,
+          40
+        ],
+        "clearedAlpha1PixelCount": 10774,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          44,
+          45,
+          339,
+          338
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "abilities__icon_thunder",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__icon_thunder.png",
+      "sha256": "dd528f0a2e6cefc43ea48598ac6a32d2a840b77269e822da25ba0348d6cb0ef9",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/icon_thunder.png",
+      "baselineSha256": "6eab93c5d8d70022a7864c8fe831ae33515242470a97ac590af84e523cc450c1",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.png",
+      "nativeCandidateSha256": "c975e0f8cdb808e7b3eb85c3b681db41af23e007f0b4eb3931dfbede81e5a98f",
+      "sourceGroup": 17,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.generation.json",
+      "nativeGenerationRecordSha256": "9cb8afa6ce5e15546682e256ed7b56a3b8c487140f8d60dc9c32d70808e237c5",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ability_icons_atlas.png",
+          "purpose": "四基础图标身份、位置与材质细节",
+          "sha256": "65189866ae6f00df20ba819fb09764363d5e25a33fe80f32314ac808b07b7dec",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的色材与细腻Q版手绘风格",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Byte-identical reuse of the new referenced original-base icon; no second generation.",
+      "transform": {
+        "atlasRegion": [
+          627,
+          627,
+          1254,
+          1254
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          84,
+          30,
+          504,
+          603
+        ],
+        "fringeCropInRegion": [
+          76,
+          22,
+          512,
+          611
+        ],
+        "scale": 0.5190476190476191,
+        "resizedSize": [
+          226,
+          306
+        ],
+        "offsetTopLeft": [
+          79,
+          39
+        ],
+        "clearedAlpha1PixelCount": 15330,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          83,
+          43,
+          301,
+          341
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__chest_closed",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__chest_closed.png",
+      "sha256": "9c3c3983516ea59a6e7736e03be262c2c77703185b172898ceb8506a05169578",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.125
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/props/chest_closed.png",
+      "baselineSha256": "e6ea6057fe8369fc53e19cf7ab70e47b2cb4cd23291545f31339f20fcbe72682",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\18-chest-states.png",
+      "nativeCandidateSha256": "cbd458db7b6333de60d92e21c21d171eb48ecfad97c8eff6b43f5e5d45c2ca6a",
+      "sourceGroup": 18,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\18-chest-states.generation.json",
+      "nativeGenerationRecordSha256": "2c2db231e809842b85a3222c4c83aa9e84faa7e1ac0790119a16f27e89c5f11d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\chest_states_atlas.png",
+          "purpose": "宝箱三态身份、铰链与状态顺序",
+          "sha256": "23d8f6e1bf34c9f5e21986383de3fb03d1270c4cc2090ba63a3ae04209d12ffe",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用Q版道童的配色与手绘材质",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          83,
+          156,
+          650,
+          659
+        ],
+        "fringeCropInRegion": [
+          75,
+          148,
+          658,
+          667
+        ],
+        "scale": 0.6278659611992945,
+        "resizedSize": [
+          366,
+          326
+        ],
+        "offsetTopLeft": [
+          73,
+          127
+        ],
+        "clearedAlpha1PixelCount": 2819,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          78,
+          132,
+          434,
+          448
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__chest_opening",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__chest_opening.png",
+      "sha256": "0621c76cbdbbcdd34655cd6565459d578206982d4369a08e3d1a69ffb5fbd025",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.125
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/props/chest_opening.png",
+      "baselineSha256": "f090151c1e26ddda45f12f3c49aa9ad3a6f7bfddfdb267bf83ef1094ae56b5c0",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\18-chest-states.png",
+      "nativeCandidateSha256": "cbd458db7b6333de60d92e21c21d171eb48ecfad97c8eff6b43f5e5d45c2ca6a",
+      "sourceGroup": 18,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\18-chest-states.generation.json",
+      "nativeGenerationRecordSha256": "2c2db231e809842b85a3222c4c83aa9e84faa7e1ac0790119a16f27e89c5f11d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\chest_states_atlas.png",
+          "purpose": "宝箱三态身份、铰链与状态顺序",
+          "sha256": "23d8f6e1bf34c9f5e21986383de3fb03d1270c4cc2090ba63a3ae04209d12ffe",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用Q版道童的配色与手绘材质",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          724,
+          0,
+          1448,
+          724
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          83,
+          99,
+          649,
+          659
+        ],
+        "fringeCropInRegion": [
+          75,
+          91,
+          657,
+          667
+        ],
+        "scale": 0.6278659611992945,
+        "resizedSize": [
+          365,
+          362
+        ],
+        "offsetTopLeft": [
+          73,
+          91
+        ],
+        "clearedAlpha1PixelCount": 3671,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          78,
+          96,
+          433,
+          448
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__chest_open",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__chest_open.png",
+      "sha256": "47fd7afad0c33164abcf48eb907e15e45213849a1ec691b3a4b143c1877da6c4",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.125
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/props/chest_open.png",
+      "baselineSha256": "2b9b28e221a0d66d2ba96cddcc3daa450594780176ace27b17812f2d069355f7",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\18-chest-states.png",
+      "nativeCandidateSha256": "cbd458db7b6333de60d92e21c21d171eb48ecfad97c8eff6b43f5e5d45c2ca6a",
+      "sourceGroup": 18,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\18-chest-states.generation.json",
+      "nativeGenerationRecordSha256": "2c2db231e809842b85a3222c4c83aa9e84faa7e1ac0790119a16f27e89c5f11d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\chest_states_atlas.png",
+          "purpose": "宝箱三态身份、铰链与状态顺序",
+          "sha256": "23d8f6e1bf34c9f5e21986383de3fb03d1270c4cc2090ba63a3ae04209d12ffe",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用Q版道童的配色与手绘材质",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          1448,
+          0,
+          2172,
+          724
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          79,
+          29,
+          649,
+          659
+        ],
+        "fringeCropInRegion": [
+          71,
+          21,
+          657,
+          667
+        ],
+        "scale": 0.6278659611992945,
+        "resizedSize": [
+          368,
+          406
+        ],
+        "offsetTopLeft": [
+          73,
+          47
+        ],
+        "clearedAlpha1PixelCount": 3358,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          78,
+          52,
+          436,
+          448
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__panel_surface",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__panel_surface.png",
+      "sha256": "ff4dda33e949e1170f80447a8f947b5a990ae0b0a16d4d650a3bedeb340d3f0e",
+      "size": [
+        718,
+        376
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        90,
+        90,
+        90,
+        90
+      ],
+      "baselineFile": "assets/final/original-base/ui-kit/panel_surface.png",
+      "baselineSha256": "c8694f59ff5562c71d58b61f7fd1619e662afbc103b7adaecd3d4831193a47cb",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\19-clean-panel.png",
+      "nativeCandidateSha256": "60fb1107cb7888a7174eda84f5310743a6ddec97cc269c1f7b470a0ffe401d84",
+      "sourceGroup": 19,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\19-clean-panel.generation.json",
+      "nativeGenerationRecordSha256": "9860f7fdb3b29343744663f3af6e6f9dafb0f890595614c5551b7d0768922f0b",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\clean_panel_native.png",
+          "purpose": "已采用空面板的尺寸布局、细边和四角造型",
+          "sha256": "d45ccd3e77813621d9e50182f119ec1c9b02f52f78ac6e98926852e56ae19182",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+          "purpose": "用户指定面板与控件的玉绿/暖金层次与边缘处理",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "F:\\work\\image\\designs\\equipment-ui-20261009\\tooltip-paper-source.png",
+          "purpose": "用户指定提示框的暖纸纤维材质，不引入标题章",
+          "sha256": "745cad83be9a594a6cb939dabaea7c56aa67e52642e2fb77b3774c7b0f84d644",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          0,
+          1536,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          56,
+          126,
+          1480,
+          866
+        ],
+        "fringeCropInRegion": [
+          48,
+          118,
+          1488,
+          874
+        ],
+        "scale": 0.5,
+        "resizedSize": [
+          720,
+          378
+        ],
+        "offsetTopLeft": [
+          -1,
+          -1
+        ],
+        "clearedAlpha1PixelCount": 7858,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          3,
+          3,
+          715,
+          373
+        ],
+        "outerEdgeAlphaMax": 1
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__panel_small",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__panel_small.png",
+      "sha256": "b6aa26d80fdb6db1f41b70a5d0b4b04c59796af341bba9e8c957b6b496f471c8",
+      "size": [
+        359,
+        188
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "baselineFile": "assets/final/original-base/ui-kit/panel_small.png",
+      "baselineSha256": "d98b10756f20121447a5ae9c7fe7129f70ecf9e515b4480e9a98714b74a84cc3",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\19-clean-panel.png",
+      "nativeCandidateSha256": "60fb1107cb7888a7174eda84f5310743a6ddec97cc269c1f7b470a0ffe401d84",
+      "sourceGroup": 19,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\19-clean-panel.generation.json",
+      "nativeGenerationRecordSha256": "9860f7fdb3b29343744663f3af6e6f9dafb0f890595614c5551b7d0768922f0b",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\clean_panel_native.png",
+          "purpose": "已采用空面板的尺寸布局、细边和四角造型",
+          "sha256": "d45ccd3e77813621d9e50182f119ec1c9b02f52f78ac6e98926852e56ae19182",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+          "purpose": "用户指定面板与控件的玉绿/暖金层次与边缘处理",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "F:\\work\\image\\designs\\equipment-ui-20261009\\tooltip-paper-source.png",
+          "purpose": "用户指定提示框的暖纸纤维材质，不引入标题章",
+          "sha256": "745cad83be9a594a6cb939dabaea7c56aa67e52642e2fb77b3774c7b0f84d644",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          0,
+          1536,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          56,
+          126,
+          1480,
+          866
+        ],
+        "fringeCropInRegion": [
+          48,
+          118,
+          1488,
+          874
+        ],
+        "scale": 0.25070224719101125,
+        "resizedSize": [
+          361,
+          190
+        ],
+        "offsetTopLeft": [
+          -1,
+          -1
+        ],
+        "clearedAlpha1PixelCount": 7858,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          1,
+          1,
+          358,
+          187
+        ],
+        "outerEdgeAlphaMax": 11
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__item_bomb",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__item_bomb.png",
+      "sha256": "d411ba692b069ecf96b2a2c9378027570460eaecdee278db22a9d3ab9f744198",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/icons/item_bomb.png",
+      "baselineSha256": "7c3e236ca46ff50af81d639f0186cdb497a7b07dca4d3ba7435d6658b9171f6e",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\20-consumable-icons.png",
+      "nativeCandidateSha256": "ab0e2036e98c6fabd125bd072ea2785797ad21fa93beffa6e242b04a917de242",
+      "sourceGroup": 20,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\20-consumable-icons.generation.json",
+      "nativeGenerationRecordSha256": "4182c34b97c5cdde482fe938245258ecc319cb777a39ac3d013cd28931b923fe",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\consumable_icons_atlas.png",
+          "purpose": "四种消耗品身份、顺序及道具造型",
+          "sha256": "c19c8a2b34818c1ff510488fc84e20e2f47fd698f75decdce7006ac8b3c9acf7",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童配色材质与Q版手绘风格",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          0,
+          627,
+          627
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          127,
+          76,
+          570,
+          551
+        ],
+        "fringeCropInRegion": [
+          119,
+          68,
+          578,
+          559
+        ],
+        "scale": 0.5936842105263158,
+        "resizedSize": [
+          273,
+          291
+        ],
+        "offsetTopLeft": [
+          56,
+          46
+        ],
+        "clearedAlpha1PixelCount": 5831,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          61,
+          51,
+          324,
+          333
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__item_magnet",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__item_magnet.png",
+      "sha256": "6cf46fac81785b013b4cc097e34e3fc3f5c21f37f27ad103b38634484f5c8050",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/icons/item_magnet.png",
+      "baselineSha256": "a62f3f05ccda0738f2a1d2f15ecd2dde9c0c928b1d95d56eed6008d3d6f2f362",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\20-consumable-icons.png",
+      "nativeCandidateSha256": "ab0e2036e98c6fabd125bd072ea2785797ad21fa93beffa6e242b04a917de242",
+      "sourceGroup": 20,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\20-consumable-icons.generation.json",
+      "nativeGenerationRecordSha256": "4182c34b97c5cdde482fe938245258ecc319cb777a39ac3d013cd28931b923fe",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\consumable_icons_atlas.png",
+          "purpose": "四种消耗品身份、顺序及道具造型",
+          "sha256": "c19c8a2b34818c1ff510488fc84e20e2f47fd698f75decdce7006ac8b3c9acf7",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童配色材质与Q版手绘风格",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          627,
+          0,
+          1254,
+          627
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          78,
+          80,
+          514,
+          564
+        ],
+        "fringeCropInRegion": [
+          70,
+          72,
+          522,
+          572
+        ],
+        "scale": 0.6590909090909091,
+        "resizedSize": [
+          298,
+          330
+        ],
+        "offsetTopLeft": [
+          43,
+          28
+        ],
+        "clearedAlpha1PixelCount": 6778,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          48,
+          33,
+          336,
+          353
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__item_heal",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__item_heal.png",
+      "sha256": "790fdb3c0ca1673622ff258d2a7a47454b974531a2343470d54fa1313a8ecb34",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/icons/item_heal.png",
+      "baselineSha256": "9d41a40cfd6eebd110c32b9aad799553fdb5e334f9aa8c762604e148dc37eefe",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\20-consumable-icons.png",
+      "nativeCandidateSha256": "ab0e2036e98c6fabd125bd072ea2785797ad21fa93beffa6e242b04a917de242",
+      "sourceGroup": 20,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\20-consumable-icons.generation.json",
+      "nativeGenerationRecordSha256": "4182c34b97c5cdde482fe938245258ecc319cb777a39ac3d013cd28931b923fe",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\consumable_icons_atlas.png",
+          "purpose": "四种消耗品身份、顺序及道具造型",
+          "sha256": "c19c8a2b34818c1ff510488fc84e20e2f47fd698f75decdce7006ac8b3c9acf7",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童配色材质与Q版手绘风格",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          627,
+          627,
+          1254
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          95,
+          57,
+          562,
+          537
+        ],
+        "fringeCropInRegion": [
+          87,
+          49,
+          570,
+          545
+        ],
+        "scale": 0.64375,
+        "resizedSize": [
+          311,
+          319
+        ],
+        "offsetTopLeft": [
+          37,
+          33
+        ],
+        "clearedAlpha1PixelCount": 3680,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          42,
+          38,
+          343,
+          347
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__item_regen",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__item_regen.png",
+      "sha256": "7b7c8382aede7344dafeb34b70944dca9eec55d05ce224ebf615505a9ec73644",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/icons/item_regen.png",
+      "baselineSha256": "5d41b6fc7a1fb601cbe8fad44c905c26c25fd37c9e1f4c5fd7df2029d3e5b9e7",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\20-consumable-icons.png",
+      "nativeCandidateSha256": "ab0e2036e98c6fabd125bd072ea2785797ad21fa93beffa6e242b04a917de242",
+      "sourceGroup": 20,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\20-consumable-icons.generation.json",
+      "nativeGenerationRecordSha256": "4182c34b97c5cdde482fe938245258ecc319cb777a39ac3d013cd28931b923fe",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\consumable_icons_atlas.png",
+          "purpose": "四种消耗品身份、顺序及道具造型",
+          "sha256": "c19c8a2b34818c1ff510488fc84e20e2f47fd698f75decdce7006ac8b3c9acf7",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童配色材质与Q版手绘风格",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          627,
+          627,
+          1254,
+          1254
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          115,
+          51,
+          535,
+          534
+        ],
+        "fringeCropInRegion": [
+          107,
+          43,
+          543,
+          542
+        ],
+        "scale": 0.6619047619047619,
+        "resizedSize": [
+          289,
+          330
+        ],
+        "offsetTopLeft": [
+          48,
+          26
+        ],
+        "clearedAlpha1PixelCount": 3504,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          53,
+          31,
+          332,
+          351
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__panel_main",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__panel_main.png",
+      "sha256": "5bdf33f8830b357e6ecb9ffeb87d28a7e52ca8112413915c7ff082a7150f2b01",
+      "size": [
+        604,
+        627
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "baselineFile": "assets/final/original-base/ui-kit/panel_main.png",
+      "baselineSha256": "d97f410d20a07a1e06b43d6890dcf7d98f4b36b06d6e8a6662932c464e13267c",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.png",
+      "nativeCandidateSha256": "6b6da251fdbf1ee58e6d619e83697d157d9fc69bfaf832428ffd54b087a63e17",
+      "sourceGroup": 22,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.generation.json",
+      "nativeGenerationRecordSha256": "24e28a544ebf42bac918a6f67ee8ab41813e764be900818cb9f8ac1ba850eb4a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ui_kit_atlas.png",
+          "purpose": "六控件身份、顺序、空白区与选中状态",
+          "sha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+          "purpose": "用户指定面板和控件的色材与细边处理，不复制其文字",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          0,
+          610,
+          754
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          22,
+          90,
+          599,
+          691
+        ],
+        "fringeCropInRegion": [
+          14,
+          82,
+          607,
+          699
+        ],
+        "scale": 1.0,
+        "resizedSize": [
+          593,
+          617
+        ],
+        "offsetTopLeft": [
+          6,
+          5
+        ],
+        "clearedAlpha1PixelCount": 3416,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          254
+        ],
+        "visibleBBoxAlpha16": [
+          14,
+          13,
+          591,
+          614
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__card_normal",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__card_normal.png",
+      "sha256": "e3c0ec2e8f646bd428b18d82852b631735e3c3a9e88414643dde63d196f7ea7e",
+      "size": [
+        475,
+        704
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/ui-kit/card_normal.png",
+      "baselineSha256": "67142fc5227eedc474c31c5afa05ff61041e970db8f6a85bac05f42496026deb",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.png",
+      "nativeCandidateSha256": "6b6da251fdbf1ee58e6d619e83697d157d9fc69bfaf832428ffd54b087a63e17",
+      "sourceGroup": 22,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.generation.json",
+      "nativeGenerationRecordSha256": "24e28a544ebf42bac918a6f67ee8ab41813e764be900818cb9f8ac1ba850eb4a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ui_kit_atlas.png",
+          "purpose": "六控件身份、顺序、空白区与选中状态",
+          "sha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+          "purpose": "用户指定面板和控件的色材与细边处理，不复制其文字",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          610,
+          0,
+          1055,
+          754
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          5,
+          57,
+          430,
+          717
+        ],
+        "fringeCropInRegion": [
+          0,
+          49,
+          438,
+          725
+        ],
+        "scale": 1.0023529411764707,
+        "resizedSize": [
+          439,
+          678
+        ],
+        "offsetTopLeft": [
+          19,
+          5
+        ],
+        "clearedAlpha1PixelCount": 4897,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          24,
+          13,
+          450,
+          675
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__card_selected",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__card_selected.png",
+      "sha256": "e138133f12c1c36d47cb0e689e586aba8ee281ccf286539d2395f958bfc03418",
+      "size": [
+        475,
+        704
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/ui-kit/card_selected.png",
+      "baselineSha256": "8976ed85831ffb503181aef04285409bedfb5a5ae6dfd1c9a6cc0098ab184bd0",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.png",
+      "nativeCandidateSha256": "6b6da251fdbf1ee58e6d619e83697d157d9fc69bfaf832428ffd54b087a63e17",
+      "sourceGroup": 22,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.generation.json",
+      "nativeGenerationRecordSha256": "24e28a544ebf42bac918a6f67ee8ab41813e764be900818cb9f8ac1ba850eb4a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ui_kit_atlas.png",
+          "purpose": "六控件身份、顺序、空白区与选中状态",
+          "sha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+          "purpose": "用户指定面板和控件的色材与细边处理，不复制其文字",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          1055,
+          0,
+          1536,
+          754
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          12,
+          52,
+          460,
+          726
+        ],
+        "fringeCropInRegion": [
+          4,
+          44,
+          468,
+          734
+        ],
+        "scale": 1.0022321428571428,
+        "resizedSize": [
+          465,
+          692
+        ],
+        "offsetTopLeft": [
+          5,
+          6
+        ],
+        "clearedAlpha1PixelCount": 4238,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          13,
+          14,
+          462,
+          690
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__title_plate",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__title_plate.png",
+      "sha256": "f0b3d97f50fb53c5e78a672d21d641477bdcbf652f472c694cf0a8129cc66d6a",
+      "size": [
+        562,
+        152
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/ui-kit/title_plate.png",
+      "baselineSha256": "adc27cb8bdb50b39e78413a4b1e9f19d50ec0cff07be80b6b1277bd6385e8a2c",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.png",
+      "nativeCandidateSha256": "6b6da251fdbf1ee58e6d619e83697d157d9fc69bfaf832428ffd54b087a63e17",
+      "sourceGroup": 22,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.generation.json",
+      "nativeGenerationRecordSha256": "24e28a544ebf42bac918a6f67ee8ab41813e764be900818cb9f8ac1ba850eb4a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ui_kit_atlas.png",
+          "purpose": "六控件身份、顺序、空白区与选中状态",
+          "sha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+          "purpose": "用户指定面板和控件的色材与细边处理，不复制其文字",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          754,
+          610,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          38,
+          43,
+          570,
+          165
+        ],
+        "fringeCropInRegion": [
+          30,
+          35,
+          578,
+          173
+        ],
+        "scale": 1.0075187969924813,
+        "resizedSize": [
+          552,
+          139
+        ],
+        "offsetTopLeft": [
+          5,
+          6
+        ],
+        "clearedAlpha1PixelCount": 3782,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          13,
+          14,
+          549,
+          137
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__button_primary",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__button_primary.png",
+      "sha256": "9cddbf330552234ebac1a325f61f4155c2108456d3aeded227846d7bc336feb4",
+      "size": [
+        435,
+        142
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        50,
+        34,
+        50,
+        34
+      ],
+      "baselineFile": "assets/final/original-base/ui-kit/button_primary.png",
+      "baselineSha256": "381d4f6e95e5da37446fe41411160aaa71ae05423abc4e3c548526332bb39ee9",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.png",
+      "nativeCandidateSha256": "6b6da251fdbf1ee58e6d619e83697d157d9fc69bfaf832428ffd54b087a63e17",
+      "sourceGroup": 22,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.generation.json",
+      "nativeGenerationRecordSha256": "24e28a544ebf42bac918a6f67ee8ab41813e764be900818cb9f8ac1ba850eb4a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ui_kit_atlas.png",
+          "purpose": "六控件身份、顺序、空白区与选中状态",
+          "sha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+          "purpose": "用户指定面板和控件的色材与细边处理，不复制其文字",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          610,
+          754,
+          1055,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          13,
+          52,
+          420,
+          165
+        ],
+        "fringeCropInRegion": [
+          5,
+          44,
+          428,
+          173
+        ],
+        "scale": 1.0049140049140048,
+        "resizedSize": [
+          425,
+          130
+        ],
+        "offsetTopLeft": [
+          5,
+          6
+        ],
+        "clearedAlpha1PixelCount": 2685,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          13,
+          14,
+          422,
+          128
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    },
+    {
+      "id": "original-base__button_secondary",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__button_secondary.png",
+      "sha256": "23bc9d41ae43ae9242efc95966d69671eb8e44a538cbc689a86c1e388a815bc2",
+      "size": [
+        446,
+        141
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        50,
+        34,
+        50,
+        34
+      ],
+      "baselineFile": "assets/final/original-base/ui-kit/button_secondary.png",
+      "baselineSha256": "fa30c922cd8194ee30ba14614e2625a68d2a37f24058f142d055218e639a1da2",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.png",
+      "nativeCandidateSha256": "6b6da251fdbf1ee58e6d619e83697d157d9fc69bfaf832428ffd54b087a63e17",
+      "sourceGroup": 22,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.generation.json",
+      "nativeGenerationRecordSha256": "24e28a544ebf42bac918a6f67ee8ab41813e764be900818cb9f8ac1ba850eb4a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ui_kit_atlas.png",
+          "purpose": "六控件身份、顺序、空白区与选中状态",
+          "sha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+          "purpose": "用户指定面板和控件的色材与细边处理，不复制其文字",
+          "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          1055,
+          754,
+          1536,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          27,
+          52,
+          445,
+          165
+        ],
+        "fringeCropInRegion": [
+          19,
+          44,
+          453,
+          173
+        ],
+        "scale": 1.0047846889952152,
+        "resizedSize": [
+          436,
+          130
+        ],
+        "offsetTopLeft": [
+          5,
+          6
+        ],
+        "clearedAlpha1PixelCount": 3578,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          13,
+          14,
+          433,
+          127
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "unityImportVerified": false,
+      "realCombatGameplayVerified": false
+    }
+  ],
+  "sourceCropBoundaryWarnings": [],
+  "visualContactReviewComplete": true,
+  "unityVerified": false,
+  "visualReviewMethod": "Root actually viewed40 runtime outputs on both light and dark contact sheets; semantic labels checked against old named icons. AtlasC gap changed to x1000 to exclude neighbour glow; all source visible cut-edge counts are0."
+}

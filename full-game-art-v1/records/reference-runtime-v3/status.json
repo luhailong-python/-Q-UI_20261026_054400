@@ -1,0 +1,27 @@
+{
+  "recordedAtUtc": "2026-11-29T02:22:10.020835+00:00",
+  "runtimeIds": 242,
+  "referenceRefreshAdoptedIds": 115,
+  "originalUIDesignsPreserved": 131,
+  "retainedReferencedWalkFrames": 44,
+  "unityReferenceRefreshReviewPassed": true,
+  "unityCheckedReplacementIds": 115,
+  "unitySixActualArtSceneCaptures": true,
+  "browserRuntimeGalleryAndPlaybackPassed": true,
+  "currentActualReferenceBackedRuntimeIds": 166,
+  "oldPreservedPerCallInputUnverifiedIds": 74,
+  "proceduralTextureIds": 2,
+  "wholeGameFinalAccepted": false,
+  "realCombatGameplayVerified": false,
+  "physicalInputDevicesVerified": false,
+  "dependencies": [
+    {
+      "file": "yifu_zhen_wanyao_complete_art_20261029.zip",
+      "sha256": "0d3508919e88fa2eb56a8dab9be6f02b006df41f5955e3988e5f90d5e0d7d9a4",
+      "purpose": "127 retained runtime images,131 frozenUI and original source art. Extract both ZIPs into the same yifu_zhen_wanyao_art root."
+    }
+  ],
+  "candidateStageV2RequiredForRestoration": false,
+  "externalSharedReferencesRequiredAtRuntime": false,
+  "sourceInputs": "Each adopted PNG lists actual absolute reference paths, purposes and hashes; external shared reference images are recorded, not republished as runtime assets."
+}

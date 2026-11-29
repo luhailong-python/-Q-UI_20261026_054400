@@ -1,5 +1,5 @@
 {
-  "checkedAtUtc": "2026-11-28T14:42:09.634Z",
+  "checkedAtUtc": "2026-11-28T17:51:42.670Z",
   "method": "Installed Chrome via Playwright, real HTTP image decode/SHA and rendered controls",
   "scope": "gallery-and-players",
   "passed": true,
@@ -93,7 +93,7 @@
       "name": "playback.html half speed uses continuous time",
       "passed": true,
       "detail": {
-        "observedAdvanceMs": 141.55000000004654,
+        "observedAdvanceMs": 140.80000000004654,
         "wallWaitMs": 240
       }
     },
@@ -101,8 +101,13 @@
       "name": "playback.html loads and animates",
       "passed": true,
       "detail": {
-        "before": "3",
-        "after": "1"
+        "sampledFrameStates": [
+          "[3]",
+          "[0]",
+          "[1]",
+          "[2]"
+        ],
+        "observedAdvanceMs": 793.4000000000933
       }
     },
     {
@@ -121,53 +126,53 @@
           2,
           2,
           2,
-          3,
-          3,
-          0,
-          0,
-          3,
-          3,
-          3,
-          3
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
         ],
         "paused": [
           2,
           2,
           2,
-          3,
-          3,
-          0,
-          0,
-          3,
-          3,
-          3,
-          3
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
         ],
         "next": [
           3,
           3,
           3,
-          0,
-          0,
-          1,
-          1,
-          0,
-          0,
-          0,
-          0
+          2,
+          2,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2
         ],
         "previous": [
           2,
           2,
           2,
-          3,
-          3,
-          0,
-          0,
-          3,
-          3,
-          3,
-          3
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1
         ],
         "pauseTimeHeld": true
       }
@@ -176,7 +181,7 @@
       "name": "composite-playback.html half speed uses continuous time",
       "passed": true,
       "detail": {
-        "observedAdvanceMs": 142.99999999999997,
+        "observedAdvanceMs": 142.3500000000931,
         "wallWaitMs": 240
       }
     },
@@ -184,8 +189,17 @@
       "name": "composite-playback.html loads and animates",
       "passed": true,
       "detail": {
-        "before": "3",
-        "after": "1"
+        "sampledFrameStates": [
+          "[3,3,3,1,1,2,2,1,1,1,1]",
+          "[0,0,0,2,2,3,3,2,2,2,2]",
+          "[1,1,1,2,2,0,0,2,2,2,2]",
+          "[2,2,2,3,3,0,0,3,3,3,3]",
+          "[3,3,3,3,3,1,1,3,3,3,3]",
+          "[0,0,0,0,0,2,2,0,0,0,0]",
+          "[1,1,1,0,0,2,2,0,0,0,0]",
+          "[2,2,2,1,1,3,3,1,1,1,1]"
+        ],
+        "observedAdvanceMs": 816.7
       }
     },
     {
@@ -223,7 +237,7 @@
       "name": "fx-playback.html half speed uses continuous time",
       "passed": true,
       "detail": {
-        "observedAdvanceMs": 141.9499999999534,
+        "observedAdvanceMs": 142.25000000000003,
         "wallWaitMs": 240
       }
     },
@@ -231,8 +245,16 @@
       "name": "fx-playback.html loads and animates",
       "passed": true,
       "detail": {
-        "before": "4",
-        "after": "5"
+        "sampledFrameStates": [
+          "[4,3]",
+          "[5,4]",
+          "[5,5]",
+          "[5,0]",
+          "[5,1]",
+          "[0,2]",
+          "[2,3]"
+        ],
+        "observedAdvanceMs": 778.6000000000465
       }
     },
     {

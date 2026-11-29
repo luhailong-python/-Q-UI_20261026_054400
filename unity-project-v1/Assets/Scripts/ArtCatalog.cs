@@ -6,7 +6,7 @@ namespace YifuArt
 {
     [Serializable] public sealed class ArtRow
     {
-        public string id, resource, sourceSha256, kind;
+        public string id, resource, sourceSha256, kind, sourceLayer, sourceFile, baselineSha256;
         public float[] pivot, border;
         public bool textureOnly;
         public int width, height;

@@ -5,7 +5,7 @@
   const cache=new Map();
   function load(file){if(!cache.has(file)){const im=new Image();const promise=new Promise((resolve,reject)=>{im.onload=()=>resolve(im);im.onerror=()=>reject(Error('缺图 '+file));});im.src='../'+file;cache.set(file,{im,promise});}return cache.get(file).promise;}
   const image=file=>cache.get(file).im;
-  const assetFile=suffix=>{const a=data.assets.find(a=>a.file.endsWith(suffix));if(!a)throw Error('清单缺项 '+suffix);return a.file;};
+  const assetFile=suffix=>{const a=data.assets.find(a=>a.file.endsWith(suffix)||a.baselineFile?.endsWith(suffix));if(!a)throw Error('清单缺项 '+suffix);return a.file;};
   function total(s){return s.durations.reduce((a,b)=>a+b,0);}
   function at(s,t){let q=t%total(s);for(let i=0;i<s.durations.length;i++){q-=s.durations[i];if(q<0)return i;}return s.durations.length-1;}
   function advance(now=performance.now()){const dt=Math.max(0,now-last);if(ready&&running)clocks=clocks.map(t=>t+dt*speed);last=now;}

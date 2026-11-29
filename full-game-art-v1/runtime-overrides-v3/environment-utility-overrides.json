@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-11-28T16:07:51.618504+00:00",
+  "scope": "Four approved utility/environment runtime replacements. Source candidates and frozen baseline preserved.",
+  "assets": [
+    {
+      "id": "env_battle_ground_01",
+      "file": "runtime-overrides-v3/assets/environment-utility/env_battle_ground_01.png",
+      "sha256": "f65dc74881217b8eed8448759a28aed77a48d7eedfedad8230cba415842283eb",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "textureOnly": true,
+      "wrap": "Repeat U/V",
+      "baselineFile": "assets/environment/env_battle_ground_01.png",
+      "baselineSha256": "1ed2d2eae867411ecf1a6688554392e4794c416ad8e002b689f382d4c8b88c5b",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\26-battle-ground.png",
+      "nativeCandidateSha256": "718f3c428fe14e125ef6e75cdeb888a757df9a54e9fb83c5de14fa46f9dd6dfc",
+      "sourceGroup": 26,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "Root relayed explicit user approval of26candidate visual direction and technical seam normalization before formal integration.",
+      "normalizationEvidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\environment-utility-qa\\ground-normalization.json",
+      "normalizationComplete": true,
+      "realCombatGameplayVerified": false,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\26-battle-ground.generation.json",
+      "nativeGenerationRecordSha256": "54553cd75f7049a27c3e572e32a6dc10af9673dc4a1610d04232d9aa3e8b55c0",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\env_battle_ground_01.png",
+          "purpose": "已采用战斗地面的小石块尺度、俯视角度、低对比环境基调",
+          "recordedSha256": "1ed2d2eae867411ecf1a6688554392e4794c416ad8e002b689f382d4c8b88c5b",
+          "currentSha256": "1ed2d2eae867411ecf1a6688554392e4794c416ad8e002b689f382d4c8b88c5b",
+          "hashMatches": true,
+          "viewingEvidenceInNativeCall": "2026-11-28T14:27:19.631Z"
+        },
+        {
+          "file": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png",
+          "purpose": "用户指定道家Q地图的自然环境画法与环境色，不复制地图建筑/UI",
+          "recordedSha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "currentSha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "hashMatches": true,
+          "viewingEvidenceInNativeCall": "2026-11-28T14:27:19.631Z"
+        }
+      ],
+      "normalizationIntroducesNewAICall": false,
+      "normalizationScript": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\environment-utility-normalize.py",
+      "normalizationScriptSha256": "c2e4e9dd2f6859b57ecfb0495984d4c89956df485e588eefafffb2bf601f675a",
+      "technicalImageChecksPassed": true,
+      "visualContextReviewComplete": true,
+      "visualReviewedAtUtc": "2026-11-28T16:09:47.986818+00:00",
+      "actualUnityVerified": false
+    },
+    {
+      "id": "fx_gravity_well",
+      "file": "runtime-overrides-v3/assets/environment-utility/fx_gravity_well.png",
+      "sha256": "ba5f03c93a7c81129ca4d1290572410ad3176875ae7b127ba1b319bb3241c865",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/effects/fx_gravity_well.png",
+      "baselineSha256": "96a3c08991e1e2edf65064cbd00f477de73a7f5fab09efd793117ffba95dcc58",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects.png",
+      "nativeCandidateSha256": "a29297ec2df1e57085b73c10c1da0262d0ba50bb5e226f92e4d1fc7b6c780465",
+      "sourceGroup": 25,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "Root relayed explicit user approval of26candidate visual direction and utility technical normalization.",
+      "normalizationEvidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\environment-utility-qa\\utility-normalization.json",
+      "normalizationComplete": true,
+      "realCombatGameplayVerified": false,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-retry-tight.generation.json",
+      "nativeGenerationRecordSha256": "eb090c042aa544b639c39561ff51e708675acc8360507478475b659011855cff",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects-rejected-haze.png",
+          "purpose": "编辑目标：原三件道家Q版效果与色材，收紧占格和透明边缘",
+          "recordedSha256": "37ba9f4cb9defd6621e011738d2eb12c7a332cd89cd496956a622306ca508095",
+          "currentSha256": "37ba9f4cb9defd6621e011738d2eb12c7a332cd89cd496956a622306ca508095",
+          "hashMatches": true,
+          "viewingEvidenceInNativeCall": "2026-11-28T14:31:55.079594+00:00"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\utility_effects.png",
+          "purpose": "原始同类母图：中空引力圈、右箭头方向圈、软影身份与2x2三件布局",
+          "recordedSha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e",
+          "currentSha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e",
+          "hashMatches": true,
+          "viewingEvidenceInNativeCall": "2026-11-28T14:31:55.079594+00:00"
+        }
+      ],
+      "normalizationIntroducesNewAICall": false,
+      "normalizationScript": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\environment-utility-normalize.py",
+      "normalizationScriptSha256": "c2e4e9dd2f6859b57ecfb0495984d4c89956df485e588eefafffb2bf601f675a",
+      "technicalImageChecksPassed": true,
+      "visualContextReviewComplete": true,
+      "visualReviewedAtUtc": "2026-11-28T16:09:47.986818+00:00",
+      "actualUnityVerified": false,
+      "measurements": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          34,
+          12,
+          482,
+          455
+        ],
+        "edgeMaxAlphaLTRB": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "centerAlpha": 0,
+      "nativeDetailIncreased": false,
+      "upscaleApplied": true,
+      "semanticVisibleWidthMatchesBaseline": true,
+      "targetSemanticVisibleWidthAlpha16": 448,
+      "opacityNormalization": {
+        "applied": false,
+        "nativeCandidatePeakAlpha": 255,
+        "targetBaselinePeakAlpha": 254,
+        "alphaMultiplier": 1.0,
+        "operation": "None"
+      },
+      "runtimeEffectRadiusVerifiedInGameplay": false
+    },
+    {
+      "id": "look_indicator",
+      "file": "runtime-overrides-v3/assets/environment-utility/look_indicator.png",
+      "sha256": "5d6bd9f7ddaf658bf986099c29d2a74de1dc4c6475e7a0f2686a28b469fed164",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/utility/look_indicator.png",
+      "baselineSha256": "81bf7e7bbe598932ec05e90e3fe52f8d341218145b065fc6f603693f64ccfe41",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects.png",
+      "nativeCandidateSha256": "a29297ec2df1e57085b73c10c1da0262d0ba50bb5e226f92e4d1fc7b6c780465",
+      "sourceGroup": 25,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "Root relayed explicit user approval of26candidate visual direction and utility technical normalization.",
+      "normalizationEvidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\environment-utility-qa\\utility-normalization.json",
+      "normalizationComplete": true,
+      "realCombatGameplayVerified": false,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-retry-tight.generation.json",
+      "nativeGenerationRecordSha256": "eb090c042aa544b639c39561ff51e708675acc8360507478475b659011855cff",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects-rejected-haze.png",
+          "purpose": "编辑目标：原三件道家Q版效果与色材，收紧占格和透明边缘",
+          "recordedSha256": "37ba9f4cb9defd6621e011738d2eb12c7a332cd89cd496956a622306ca508095",
+          "currentSha256": "37ba9f4cb9defd6621e011738d2eb12c7a332cd89cd496956a622306ca508095",
+          "hashMatches": true,
+          "viewingEvidenceInNativeCall": "2026-11-28T14:31:55.079594+00:00"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\utility_effects.png",
+          "purpose": "原始同类母图：中空引力圈、右箭头方向圈、软影身份与2x2三件布局",
+          "recordedSha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e",
+          "currentSha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e",
+          "hashMatches": true,
+          "viewingEvidenceInNativeCall": "2026-11-28T14:31:55.079594+00:00"
+        }
+      ],
+      "normalizationIntroducesNewAICall": false,
+      "normalizationScript": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\environment-utility-normalize.py",
+      "normalizationScriptSha256": "c2e4e9dd2f6859b57ecfb0495984d4c89956df485e588eefafffb2bf601f675a",
+      "technicalImageChecksPassed": true,
+      "visualContextReviewComplete": true,
+      "visualReviewedAtUtc": "2026-11-28T16:09:47.986818+00:00",
+      "actualUnityVerified": false,
+      "measurements": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          46,
+          44,
+          238,
+          209
+        ],
+        "edgeMaxAlphaLTRB": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "centerAlpha": 0,
+      "nativeDetailIncreased": false,
+      "upscaleApplied": false,
+      "semanticVisibleWidthMatchesBaseline": true,
+      "targetSemanticVisibleWidthAlpha16": 192,
+      "opacityNormalization": {
+        "applied": false,
+        "nativeCandidatePeakAlpha": 255,
+        "targetBaselinePeakAlpha": 255,
+        "alphaMultiplier": 1.0,
+        "operation": "None"
+      },
+      "runtimeEffectRadiusVerifiedInGameplay": false
+    },
+    {
+      "id": "soft_shadow",
+      "file": "runtime-overrides-v3/assets/environment-utility/soft_shadow.png",
+      "sha256": "1069810ad4935eea9a3054400e08428304bae3f3d9e853b86d160e2d98add435",
+      "size": [
+        512,
+        256
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        133
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/utility/soft_shadow.png",
+      "baselineSha256": "d01216ac22db74fde4d0c72d6e4d60711a9d5a9f7e7775bc5ce62cf107fcfdd0",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects.png",
+      "nativeCandidateSha256": "a29297ec2df1e57085b73c10c1da0262d0ba50bb5e226f92e4d1fc7b6c780465",
+      "sourceGroup": 25,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "Root relayed explicit user approval of26candidate visual direction and utility technical normalization.",
+      "normalizationEvidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\environment-utility-qa\\utility-normalization.json",
+      "normalizationComplete": true,
+      "realCombatGameplayVerified": false,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-retry-tight.generation.json",
+      "nativeGenerationRecordSha256": "eb090c042aa544b639c39561ff51e708675acc8360507478475b659011855cff",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects-rejected-haze.png",
+          "purpose": "编辑目标：原三件道家Q版效果与色材，收紧占格和透明边缘",
+          "recordedSha256": "37ba9f4cb9defd6621e011738d2eb12c7a332cd89cd496956a622306ca508095",
+          "currentSha256": "37ba9f4cb9defd6621e011738d2eb12c7a332cd89cd496956a622306ca508095",
+          "hashMatches": true,
+          "viewingEvidenceInNativeCall": "2026-11-28T14:31:55.079594+00:00"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\utility_effects.png",
+          "purpose": "原始同类母图：中空引力圈、右箭头方向圈、软影身份与2x2三件布局",
+          "recordedSha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e",
+          "currentSha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e",
+          "hashMatches": true,
+          "viewingEvidenceInNativeCall": "2026-11-28T14:31:55.079594+00:00"
+        }
+      ],
+      "normalizationIntroducesNewAICall": false,
+      "normalizationScript": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\environment-utility-normalize.py",
+      "normalizationScriptSha256": "c2e4e9dd2f6859b57ecfb0495984d4c89956df485e588eefafffb2bf601f675a",
+      "technicalImageChecksPassed": true,
+      "visualContextReviewComplete": true,
+      "visualReviewedAtUtc": "2026-11-28T16:09:47.986818+00:00",
+      "actualUnityVerified": false,
+      "measurements": {
+        "size": [
+          512,
+          256
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          133
+        ],
+        "visibleBBoxAlpha16": [
+          32,
+          75,
+          480,
+          181
+        ],
+        "edgeMaxAlphaLTRB": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "centerAlpha": 132,
+      "nativeDetailIncreased": false,
+      "upscaleApplied": true,
+      "semanticVisibleWidthMatchesBaseline": true,
+      "targetSemanticVisibleWidthAlpha16": 448,
+      "opacityNormalization": {
+        "applied": true,
+        "nativeCandidatePeakAlpha": 253,
+        "targetBaselinePeakAlpha": 133,
+        "alphaMultiplier": 0.525691699604743,
+        "operation": "After premultiplied-alpha Lanczos resampling, round eachalpha times133/nativePeak253and clamp to133to guard interpolation overshoot; preserves RGB. Not unmodified rawAIalpha."
+      },
+      "runtimeEffectRadiusVerifiedInGameplay": false
+    }
+  ],
+  "wholeGameFinalAccepted": false
+}

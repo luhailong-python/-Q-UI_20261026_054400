@@ -9,6 +9,9 @@
 /full-game-art-v1/source/verify_complete_delivery.py text eol=lf
 /full-game-art-v1/records/complete-art-verification.json text eol=lf
 unity-project-v1/** text eol=lf
+# These generated JSON/evidence files carry exact byte hashes; preserve them.
+unity-project-v1/Assets/Resources/DaoArtCatalog.json -text
+unity-project-v1/IntegrationReports/** -text
 *.jpeg filter=lfs diff=lfs merge=lfs -text
 *.jpg filter=lfs diff=lfs merge=lfs -text
 *.otf filter=lfs diff=lfs merge=lfs -text
