@@ -14,6 +14,7 @@ unity-project-v1/Assets/Resources/DaoArtCatalog.json -text
 unity-project-v1/IntegrationReports/** -text
 full-game-art-v1/records/reference-evidence-recheck-20261129/** -text
 full-game-art-v1/candidates/classic-heroes-v1-20261129/*.json -text
+full-game-art-v1/candidates/classic-heroes-expansion-20261130/**/*.json -text
 *.jpeg filter=lfs diff=lfs merge=lfs -text
 *.jpg filter=lfs diff=lfs merge=lfs -text
 *.otf filter=lfs diff=lfs merge=lfs -text

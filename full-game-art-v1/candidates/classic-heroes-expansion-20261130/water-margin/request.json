@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared-before-image-call",
+  "group": "water-margin",
+  "characters": [
+    [
+      "lin-chong",
+      "林冲"
+    ],
+    [
+      "lu-zhishen",
+      "鲁智深"
+    ],
+    [
+      "hu-sanniang",
+      "扈三娘"
+    ]
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "referenceViewEvidence": "已在本轮实际打开并完整显示原21-hero-roster.png；调用前再次打开相同参考，真实图像输入为原PNG。",
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+      "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+      "actuallyViewed": true
+    }
+  ],
+  "actualSubmittedToolArguments": {
+    "prompt": "为《一符镇万妖》制作一张三人全身角色原画母图，极宽横版约3:1，建议3072×1024。附图是本项目已确认的道家Q版英雄，仅参考2.5头身大头短肢、清楚大眼、玉绿/象牙/暖金色材、细腻手绘衣纹和柔和描边，不复制附图三位旧英雄身份。三个人从左到右各占一个独立方形列，同一站姿脚底线、同一三分之四正侧角度，角色身体/头饰/衣带/兵器必须完整留在自己列内。人物整体控制在本列中央60%宽内；两列交界各留至少100像素从顶部贯穿到底部的完全透明竖带，四边至少40像素透明留白，便于两条竖切线无损分成三张单人PNG。真实透明背景，绝无地面、阴影、光晕、云雾、场景、卡框、格线、文字、姓名、标签、水印或额外人物坐骑。武器竖持或贴近身体，不能横跨别人的列。全新原创古典人物设计，不使用三国志11或任何现成游戏、影视版角色造型。人物都是可爱庄重的道家Q版游戏画法，保留各自古典身份和道具，不把僧人身份改成道士。以下是本图必须准确画出的三人：左林冲：英武青年教头，束发青玉头巾与小胡须，象牙劲装、深青玉短披衣、简洁护臂，竖持红缨长枪，脸型修长但Q版、目光沉静。中鲁智深：圆壮的光头僧人，粗眉短黑须、宽大木念珠、象牙/玉绿僧衣，简洁云纹刺青只露在一小段前臂，竖持完整金铜禅杖，豪迈善意笑容；不画酒肉、血或额外人物。右扈三娘：英气成年女将，乌黑双髻或高束发，玉金小发冠，象牙白与玉绿合身但宽松得体的战袍和小甲片，腰带只用少量暗朱红点缀，两手各持一把短弯刀贴近身体、双刀不可越格，神情自信，保留短肢大头、不是写实成年比例。",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png"
+    ],
+    "transparent_background": true
+  }
+}

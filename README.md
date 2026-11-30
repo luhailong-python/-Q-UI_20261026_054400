@@ -6,7 +6,7 @@
 
 [最新逐图参考追溯](full-game-art-v1/records/reference-evidence-recheck-20261129/README.md)：242项中188项有明确参数或回执，8项有当时会话附图说明但绝对身份未全证，41项是已验复用、母图调用未确认，5项为程序资源。131张UI均为有实际图片依赖的技术排版，不能冒称131次独立AI调用，也不把未确认历史补记成曾附图。
 
-新增[关羽、武松、孙悟空三名独立透明候选](full-game-art-v1/candidates/classic-heroes-v1-20261129/README.md)已制作并通过浅深底及透明切片检查，尚待用户目验；未并入原11身份或既有242个ID，不使用三国志11造型或图片。
+新增名著人物系列现有[12人离线预览](full-game-art-v1/candidates/classic-heroes-expansion-20261130/index.html)：三国关羽/诸葛亮/赵云/张飞，水浒武松/林冲/鲁智深/扈三娘，西游孙悟空/唐僧/猪八戒/沙悟净。本轮9张新图加上一批3张按字节复用，均为独立透明静态候选；未并入原11身份或既有242个ID，不使用三国志11造型或图片。[12人透明PNG轻量包](full-game-art-v1/delivery/yifu_zhen_wanyao_classic_heroes_12_candidates_20261130.zip) · [本批逐图参考与检查](full-game-art-v1/candidates/classic-heroes-expansion-20261130/README.md)
 
 Unity下一阶段已启动：[接入工程与实际验证状态](unity-project-v1/README.md)。本地旧Git已清理，仅从当前交付快照继续；缓存/Library等不纳入版本。
 

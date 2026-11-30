@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>一符镇万妖 · 十二位名著人物候选</title>
+  <link rel="stylesheet" href="preview.css">
+</head>
+<body>
+  <header class="page-header">
+    <p class="eyebrow">一符镇万妖 · 原创道家 Q 版</p>
+    <h1>三部名著，十二位人物</h1>
+    <p class="intro">关羽、武松、孙悟空与本批九名新增人物的独立静态候选。尚待用户视觉采用；未并入既有 242 个运行资源，也不是人物动作套组。</p>
+    <p class="scope-note">沿用本项目玉绿、象牙、暖金的绘制方向；不使用《三国志11》角色图或造型。这里只展示实际能读取的 PNG，缺图会明确显示未就绪。</p>
+  </header>
+
+  <main>
+    <div class="toolbar" aria-label="预览控制">
+      <p id="availability" role="status" aria-live="polite">正在检查 12 张候选图…</p>
+      <div class="toolbar-actions">
+        <button type="button" data-all-background="light">全部浅底</button>
+        <button type="button" data-all-background="dark">全部深底</button>
+        <button type="button" data-all-background="checker">全部棋盘底</button>
+        <button type="button" id="reload-images">刷新图片</button>
+      </div>
+    </div>
+    <nav class="book-links" aria-label="按名著浏览">
+      <a href="#three-kingdoms">三国演义</a>
+      <a href="#water-margin">水浒传</a>
+      <a href="#journey-west">西游记</a>
+    </nav>
+    <div id="roster"></div>
+    <noscript><p class="no-script">请启用浏览器 JavaScript 以检查本地图片是否已生成，并切换浅深背景。该页面不连接外网。</p></noscript>
+  </main>
+
+  <footer class="page-footer">
+    <p>本页可离线打开；“可显示”只表示本地图片读取和解码成功，不替代透明边缘、身份和风格验收。</p>
+    <p>已有首组三人的逐图来源：<a href="../classic-heroes-v1-20261129/README.md">关羽、武松、孙悟空参考记录</a>。本批新增人物的实际参考与检查，以各自生成记录和本批交付清单为准。</p>
+  </footer>
+
+  <script>
+  'use strict';
+  const books = [
+    {id:'three-kingdoms', title:'三国演义', subtitle:'武将与谋士', people:[
+      ['guan-yu','关羽','../classic-heroes-v1-20261129/guan-yu-candidate.png','已有候选'],
+      ['zhuge-liang','诸葛亮','three-kingdoms/zhuge-liang-candidate.png','本批新增'],
+      ['zhao-yun','赵云','three-kingdoms/zhao-yun-candidate.png','本批新增'],
+      ['zhang-fei','张飞','three-kingdoms/zhang-fei-candidate.png','本批新增']
+    ]},
+    {id:'water-margin', title:'水浒传', subtitle:'江湖豪杰', people:[
+      ['wu-song','武松','../classic-heroes-v1-20261129/wu-song-candidate.png','已有候选'],
+      ['lin-chong','林冲','water-margin/lin-chong-candidate.png','本批新增'],
+      ['lu-zhishen','鲁智深','water-margin/lu-zhishen-candidate.png','本批新增'],
+      ['hu-sanniang','扈三娘','water-margin/hu-sanniang-candidate.png','本批新增']
+    ]},
+    {id:'journey-west', title:'西游记', subtitle:'取经同行', people:[
+      ['sun-wukong','孙悟空','../classic-heroes-v1-20261129/sun-wukong-candidate.png','已有候选'],
+      ['tang-sanzang','唐僧','journey-west/tang-sanzang-candidate.png','本批新增'],
+      ['zhu-bajie','猪八戒','journey-west/zhu-bajie-candidate.png','本批新增'],
+      ['sha-wujing','沙悟净','journey-west/sha-wujing-candidate.png','本批新增']
+    ]}
+  ];
+  const roster = document.getElementById('roster');
+  const cards = [];
+  let refreshVersion = 0;
+
+  function element(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function setBackground(card, background) {
+    card.stage.dataset.background = background;
+    for (const button of card.backgroundButtons) {
+      button.setAttribute('aria-pressed', String(button.dataset.background === background));
+    }
+  }
+
+  function updateAvailability() {
+    const ready = cards.filter(card => card.state === 'ready').length;
+    const checking = cards.filter(card => card.state === 'checking').length;
+    document.getElementById('availability').textContent = checking
+      ? `可显示 ${ready} / 12 张 · 正在检查 ${checking} 张`
+      : `可显示 ${ready} / 12 张${ready < 12 ? ' · 其余图片尚未就绪' : ' · 全部读取成功'}`;
+  }
+
+  function loadPicture(card, version) {
+    card.state = 'checking';
+    card.article.dataset.state = 'checking';
+    card.status.textContent = '正在检查文件…';
+    card.stage.replaceChildren(element('p','empty-message','正在检查本地图片…'));
+    card.openLink.hidden = true;
+    const image = new Image();
+    image.alt = `${card.name} · 原创道家Q版静态候选`;
+    image.decoding = 'async';
+    image.onload = () => {
+      if (version !== refreshVersion) return;
+      if (!image.naturalWidth || !image.naturalHeight) {
+        image.onerror();
+        return;
+      }
+      card.state = 'ready';
+      card.article.dataset.state = 'ready';
+      card.stage.replaceChildren(image);
+      card.status.textContent = `已生成 · ${image.naturalWidth} × ${image.naturalHeight} PNG`;
+      card.openLink.href = card.path;
+      card.openLink.hidden = false;
+      updateAvailability();
+    };
+    image.onerror = () => {
+      if (version !== refreshVersion) return;
+      card.state = 'missing';
+      card.article.dataset.state = 'missing';
+      card.stage.replaceChildren(element('p','empty-message','未生成 / 文件尚未就绪'));
+      card.status.textContent = '未读取到可显示的 PNG';
+      updateAvailability();
+    };
+    const source = new URL(card.path, document.baseURI);
+    if (version > 0) source.searchParams.set('preview-refresh',String(version));
+    image.src = source.href;
+  }
+
+  for (const book of books) {
+    const section = element('section','book-section');
+    section.id = book.id;
+    const heading = element('div','book-heading');
+    heading.append(element('h2','',book.title), element('p','',book.subtitle));
+    const grid = element('div','character-grid');
+    for (const [id,name,path,origin] of book.people) {
+      const article = element('article','character-card');
+      article.setAttribute('aria-labelledby',`${id}-title`);
+      const head = element('div','character-heading');
+      const title = element('h3','',name);
+      title.id = `${id}-title`;
+      head.append(title,element('span','origin-label',origin));
+      const stage = element('div','picture-stage');
+      stage.dataset.background = 'light';
+      const status = element('p','file-status','等待检查');
+      const backgroundControls = element('div','background-controls');
+      backgroundControls.setAttribute('role','group');
+      backgroundControls.setAttribute('aria-label',`${name}预览背景`);
+      const backgroundButtons = [];
+      const openLink = element('a','open-picture','打开原PNG');
+      openLink.hidden = true;
+      openLink.target = '_blank';
+      openLink.rel = 'noopener';
+      const card = {name,path,article,stage,status,openLink,backgroundButtons,state:'checking'};
+      for (const [background,label] of [['light','浅底'],['dark','深底'],['checker','棋盘']]) {
+        const button = element('button','',label);
+        button.type = 'button';
+        button.dataset.background = background;
+        button.setAttribute('aria-pressed',String(background === 'light'));
+        button.addEventListener('click',() => setBackground(card,background));
+        backgroundButtons.push(button);
+        backgroundControls.append(button);
+      }
+      const controls = element('div','card-controls');
+      controls.append(backgroundControls,openLink);
+      article.append(head,stage,status,controls);
+      grid.append(article);
+      cards.push(card);
+    }
+    section.append(heading,grid);
+    roster.append(section);
+  }
+
+  function refreshAll() {
+    refreshVersion += 1;
+    for (const card of cards) loadPicture(card,refreshVersion);
+    updateAvailability();
+  }
+  for (const button of document.querySelectorAll('[data-all-background]')) {
+    button.addEventListener('click',() => {
+      for (const card of cards) setBackground(card,button.dataset.allBackground);
+    });
+  }
+  document.getElementById('reload-images').addEventListener('click',refreshAll);
+  for (const card of cards) loadPicture(card,refreshVersion);
+  updateAvailability();
+  </script>
+</body>
+</html>
