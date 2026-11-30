@@ -1,5 +1,5 @@
 {
-  "checkedAtUtc": "2026-11-30T12:35:48.272931+00:00",
+  "checkedAtUtc": "2026-11-30T13:00:45.518558+00:00",
   "userScope": "只要做完图；本项目道家Q版春节UI及三国/水浒/西游原创角色；排除三国志11。",
   "configuredPictureDeliverablesComplete": true,
   "missingConfiguredPictures": [],
@@ -27,7 +27,7 @@
     "all131ActualTextDecorationInkOverlapZero": true,
     "all131BusinessTextStateAndAssetRectPreserved": true,
     "frozenFilesUnchanged": true,
-    "userVisualAccepted": false,
+    "userVisualAccepted": true,
     "renderReport": {
       "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\render-report-spring.json",
       "sha256": "a9ee41f53317bf6281c9310e6aa9693e4f073c910017e6c11dca87ce8846b45e"
@@ -46,7 +46,7 @@
     }
   },
   "classicCharacters": {
-    "scope": "30 selected principal literary characters, ten per novel; independent picture candidates.",
+    "scope": "30 user-adopted literary-character picture-library identities,10 per novel; fullbody/portrait/gallery-card outputs.",
     "fullBody": 30,
     "portraits": 30,
     "galleryCards": 30,
@@ -54,7 +54,7 @@
     "existingConfiguredActorsReplaced": false,
     "newPlayableCharactersConfigured": false,
     "newBattleAnimationSetsClaimed": false,
-    "userVisualAccepted": false,
+    "userVisualAccepted": true,
     "fullBodyManifest": {
       "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\main-cast-manifest.json",
       "sha256": "edbcf4d70ad5d38667d874f2628a782659b8b9ff64e1aaa28660ac5da923f77e"
@@ -96,14 +96,22 @@
     "themeSelectedLogicalInputs": 50,
     "historicalOriginalInputsUsed": 28
   },
-  "pendingVisualAdoption": [
-    "Spring Festival UI new version",
-    "Thirty literary-character full bodies, portraits and gallery cards"
-  ],
+  "pendingVisualAdoption": [],
   "conditionalFutureArt": "Only if the new candidates are formally configured as playable roles, determine needed facings, actions and special FX from their actual gameplay/skills. Current source does not define thirty new battle sets.",
   "canNormalStageCommitAndPush": true,
   "wholeGameFinalAccepted": false,
   "pictureProductionCompleteDoesNotGrantUserVisualApproval": true,
   "oldHistoricalInputFactsNotRewritten": true,
-  "recovery": "All131 lossless UI PNG/layout/reference JSON in the single stage ZIP; extract into full-game-art-v1. Native inputs/source snapshots and new character pictures also normally tracked. Shadow/baseline PNG are regenerated caches; Windows fonts not redistributed."
+  "recovery": "All131 lossless UI PNG/layout/reference JSON in the single stage ZIP; extract into full-game-art-v1. Native inputs/source snapshots and new character pictures also normally tracked. Shadow/baseline PNG are regenerated caches; Windows fonts not redistributed.",
+  "configuredPictureFinalAccepted": true,
+  "userVisualAdoption": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\visual-adoption-20261130.json",
+    "sha256": "804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04"
+  },
+  "latestApprovedPictureSelection": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json",
+    "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49"
+  },
+  "userExplicitVisualApprovalNowRecorded": true,
+  "previouslyPendingFlagsAreProductionTimeSnapshots": true
 }

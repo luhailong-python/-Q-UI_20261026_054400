@@ -1,0 +1,857 @@
+{
+  "checkedAtUtc": "2026-11-30T13:16:32.064Z",
+  "passed": true,
+  "failures": [],
+  "runs": [
+    {
+      "name": "source-ui",
+      "kind": "ui",
+      "index": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\index.html",
+      "checks": [
+        {
+          "name": "Current page states user-confirmed adoption and links exact adoption receipt",
+          "passed": true,
+          "detail": {
+            "userConfirmedAdoptionVisible": true,
+            "adoptionRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\visual-adoption-20261130.json",
+            "productionSnapshotsRetained": true
+          }
+        },
+        {
+          "name": "All local href/src targets and package SHA values are valid",
+          "passed": true,
+          "detail": {
+            "hrefAndSrcOccurrences": 398,
+            "uniqueFilesHashChecked": 399,
+            "inPageAnchorsChecked": 0
+          }
+        },
+        {
+          "name": "Every displayed PNG decodes offline with expected count and dimensions",
+          "passed": true,
+          "detail": {
+            "decoded": 131,
+            "batchSize": 4,
+            "dimensionsChecked": true
+          }
+        },
+        {
+          "name": "UI orientation/group/search filters and counter remain correct",
+          "passed": true,
+          "detail": {
+            "all": 131,
+            "landscape": 65,
+            "portrait": 66,
+            "functional": 22,
+            "preserved": 109,
+            "combinedFilters": true,
+            "caseInsensitiveSearch": true,
+            "noMatch": 0,
+            "reset": 131
+          }
+        },
+        {
+          "name": "Desktop 1440px and mobile 390px layouts have no horizontal overflow",
+          "passed": true,
+          "detail": [
+            {
+              "width": 1440,
+              "normal": {
+                "viewport": 1440,
+                "document": 1440,
+                "body": 1440
+              },
+              "expanded": {
+                "viewport": 1440,
+                "document": 1440,
+                "body": 1440
+              }
+            },
+            {
+              "width": 390,
+              "normal": {
+                "viewport": 390,
+                "document": 390,
+                "body": 390
+              },
+              "expanded": {
+                "viewport": 390,
+                "document": 390,
+                "body": 390
+              }
+            }
+          ]
+        },
+        {
+          "name": "Accepted desktop/mobile screenshots render",
+          "passed": true,
+          "detail": {
+            "screenshots": 2
+          }
+        },
+        {
+          "name": "No JavaScript, console, failed-file or network errors",
+          "passed": true,
+          "detail": {
+            "pageErrors": 0,
+            "consoleErrors": 0,
+            "failedRequests": 0,
+            "networkRequests": 0
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "networkRequests": [],
+      "passed": true
+    },
+    {
+      "name": "source-fullbodies",
+      "kind": "fullbodies",
+      "index": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\index.html",
+      "checks": [
+        {
+          "name": "Current page states user-confirmed adoption and links exact adoption receipt",
+          "passed": true,
+          "detail": {
+            "userConfirmedAdoptionVisible": true,
+            "adoptionRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\visual-adoption-20261130.json",
+            "productionSnapshotsRetained": true
+          }
+        },
+        {
+          "name": "All local href/src targets and package SHA values are valid",
+          "passed": true,
+          "detail": {
+            "hrefAndSrcOccurrences": 66,
+            "uniqueFilesHashChecked": 34,
+            "inPageAnchorsChecked": 3
+          }
+        },
+        {
+          "name": "Every displayed PNG decodes offline with expected count and dimensions",
+          "passed": true,
+          "detail": {
+            "decoded": 30,
+            "batchSize": 4,
+            "dimensionsChecked": true
+          }
+        },
+        {
+          "name": "All 30 character backgrounds switch light/dark/checker and reload succeeds",
+          "passed": true,
+          "detail": {
+            "backgrounds": [
+              "light",
+              "dark",
+              "checker"
+            ],
+            "cards": 30,
+            "reloadSucceeded": true
+          }
+        },
+        {
+          "name": "30 adopted portrait PNGs also decode from the selected package paths",
+          "passed": true,
+          "detail": {
+            "decoded": 30,
+            "batchSize": 4,
+            "dimensionsChecked": true
+          }
+        },
+        {
+          "name": "Desktop 1440px and mobile 390px layouts have no horizontal overflow",
+          "passed": true,
+          "detail": [
+            {
+              "width": 1440,
+              "normal": {
+                "viewport": 1440,
+                "document": 1440,
+                "body": 1440
+              }
+            },
+            {
+              "width": 390,
+              "normal": {
+                "viewport": 390,
+                "document": 390,
+                "body": 390
+              }
+            }
+          ]
+        },
+        {
+          "name": "Accepted desktop/mobile screenshots render",
+          "passed": true,
+          "detail": {
+            "screenshots": 2
+          }
+        },
+        {
+          "name": "No JavaScript, console, failed-file or network errors",
+          "passed": true,
+          "detail": {
+            "pageErrors": 0,
+            "consoleErrors": 0,
+            "failedRequests": 0,
+            "networkRequests": 0
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "networkRequests": [],
+      "passed": true
+    },
+    {
+      "name": "source-cards",
+      "kind": "cards",
+      "index": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\index.html",
+      "checks": [
+        {
+          "name": "Current page states user-confirmed adoption and links exact adoption receipt",
+          "passed": true,
+          "detail": {
+            "userConfirmedAdoptionVisible": true,
+            "adoptionRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\visual-adoption-20261130.json",
+            "productionSnapshotsRetained": true
+          }
+        },
+        {
+          "name": "All local href/src targets and package SHA values are valid",
+          "passed": true,
+          "detail": {
+            "hrefAndSrcOccurrences": 62,
+            "uniqueFilesHashChecked": 33,
+            "inPageAnchorsChecked": 0
+          }
+        },
+        {
+          "name": "Every displayed PNG decodes offline with expected count and dimensions",
+          "passed": true,
+          "detail": {
+            "decoded": 30,
+            "batchSize": 4,
+            "dimensionsChecked": true
+          }
+        },
+        {
+          "name": "Card gallery light/dark button remains functional",
+          "passed": true,
+          "detail": {
+            "toggleWorks": true
+          }
+        },
+        {
+          "name": "Desktop 1440px and mobile 390px layouts have no horizontal overflow",
+          "passed": true,
+          "detail": [
+            {
+              "width": 1440,
+              "normal": {
+                "viewport": 1440,
+                "document": 1440,
+                "body": 1440
+              }
+            },
+            {
+              "width": 390,
+              "normal": {
+                "viewport": 390,
+                "document": 390,
+                "body": 390
+              }
+            }
+          ]
+        },
+        {
+          "name": "Accepted desktop/mobile screenshots render",
+          "passed": true,
+          "detail": {
+            "screenshots": 2
+          }
+        },
+        {
+          "name": "No JavaScript, console, failed-file or network errors",
+          "passed": true,
+          "detail": {
+            "pageErrors": 0,
+            "consoleErrors": 0,
+            "failedRequests": 0,
+            "networkRequests": 0
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "networkRequests": [],
+      "passed": true
+    },
+    {
+      "name": "restored-stage-plus-overlay-ui",
+      "kind": "ui",
+      "index": "E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-approved-2yRSSn\\full-game-art-v1\\spring-ui-v1-20261130\\index.html",
+      "checks": [
+        {
+          "name": "Current page states user-confirmed adoption and links exact adoption receipt",
+          "passed": true,
+          "detail": {
+            "userConfirmedAdoptionVisible": true,
+            "adoptionRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-approved-2yRSSn\\full-game-art-v1\\records\\visual-adoption-20261130.json",
+            "productionSnapshotsRetained": true
+          }
+        },
+        {
+          "name": "All local href/src targets and package SHA values are valid",
+          "passed": true,
+          "detail": {
+            "hrefAndSrcOccurrences": 398,
+            "uniqueFilesHashChecked": 399,
+            "inPageAnchorsChecked": 0
+          }
+        },
+        {
+          "name": "Every displayed PNG decodes offline with expected count and dimensions",
+          "passed": true,
+          "detail": {
+            "decoded": 131,
+            "batchSize": 4,
+            "dimensionsChecked": true
+          }
+        },
+        {
+          "name": "UI orientation/group/search filters and counter remain correct",
+          "passed": true,
+          "detail": {
+            "all": 131,
+            "landscape": 65,
+            "portrait": 66,
+            "functional": 22,
+            "preserved": 109,
+            "combinedFilters": true,
+            "caseInsensitiveSearch": true,
+            "noMatch": 0,
+            "reset": 131
+          }
+        },
+        {
+          "name": "Desktop 1440px and mobile 390px layouts have no horizontal overflow",
+          "passed": true,
+          "detail": [
+            {
+              "width": 1440,
+              "normal": {
+                "viewport": 1440,
+                "document": 1440,
+                "body": 1440
+              },
+              "expanded": {
+                "viewport": 1440,
+                "document": 1440,
+                "body": 1440
+              }
+            },
+            {
+              "width": 390,
+              "normal": {
+                "viewport": 390,
+                "document": 390,
+                "body": 390
+              },
+              "expanded": {
+                "viewport": 390,
+                "document": 390,
+                "body": 390
+              }
+            }
+          ]
+        },
+        {
+          "name": "Accepted desktop/mobile screenshots render",
+          "passed": true,
+          "detail": {
+            "screenshots": 2
+          }
+        },
+        {
+          "name": "No JavaScript, console, failed-file or network errors",
+          "passed": true,
+          "detail": {
+            "pageErrors": 0,
+            "consoleErrors": 0,
+            "failedRequests": 0,
+            "networkRequests": 0
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "networkRequests": [],
+      "passed": true
+    },
+    {
+      "name": "restored-stage-plus-overlay-fullbodies",
+      "kind": "fullbodies",
+      "index": "E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-approved-2yRSSn\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\index.html",
+      "checks": [
+        {
+          "name": "Current page states user-confirmed adoption and links exact adoption receipt",
+          "passed": true,
+          "detail": {
+            "userConfirmedAdoptionVisible": true,
+            "adoptionRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-approved-2yRSSn\\full-game-art-v1\\records\\visual-adoption-20261130.json",
+            "productionSnapshotsRetained": true
+          }
+        },
+        {
+          "name": "All local href/src targets and package SHA values are valid",
+          "passed": true,
+          "detail": {
+            "hrefAndSrcOccurrences": 66,
+            "uniqueFilesHashChecked": 34,
+            "inPageAnchorsChecked": 3
+          }
+        },
+        {
+          "name": "Every displayed PNG decodes offline with expected count and dimensions",
+          "passed": true,
+          "detail": {
+            "decoded": 30,
+            "batchSize": 4,
+            "dimensionsChecked": true
+          }
+        },
+        {
+          "name": "All 30 character backgrounds switch light/dark/checker and reload succeeds",
+          "passed": true,
+          "detail": {
+            "backgrounds": [
+              "light",
+              "dark",
+              "checker"
+            ],
+            "cards": 30,
+            "reloadSucceeded": true
+          }
+        },
+        {
+          "name": "30 adopted portrait PNGs also decode from the selected package paths",
+          "passed": true,
+          "detail": {
+            "decoded": 30,
+            "batchSize": 4,
+            "dimensionsChecked": true
+          }
+        },
+        {
+          "name": "Desktop 1440px and mobile 390px layouts have no horizontal overflow",
+          "passed": true,
+          "detail": [
+            {
+              "width": 1440,
+              "normal": {
+                "viewport": 1440,
+                "document": 1440,
+                "body": 1440
+              }
+            },
+            {
+              "width": 390,
+              "normal": {
+                "viewport": 390,
+                "document": 390,
+                "body": 390
+              }
+            }
+          ]
+        },
+        {
+          "name": "Accepted desktop/mobile screenshots render",
+          "passed": true,
+          "detail": {
+            "screenshots": 2
+          }
+        },
+        {
+          "name": "No JavaScript, console, failed-file or network errors",
+          "passed": true,
+          "detail": {
+            "pageErrors": 0,
+            "consoleErrors": 0,
+            "failedRequests": 0,
+            "networkRequests": 0
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "networkRequests": [],
+      "passed": true
+    },
+    {
+      "name": "restored-stage-plus-overlay-cards",
+      "kind": "cards",
+      "index": "E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-approved-2yRSSn\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\index.html",
+      "checks": [
+        {
+          "name": "Current page states user-confirmed adoption and links exact adoption receipt",
+          "passed": true,
+          "detail": {
+            "userConfirmedAdoptionVisible": true,
+            "adoptionRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-approved-2yRSSn\\full-game-art-v1\\records\\visual-adoption-20261130.json",
+            "productionSnapshotsRetained": true
+          }
+        },
+        {
+          "name": "All local href/src targets and package SHA values are valid",
+          "passed": true,
+          "detail": {
+            "hrefAndSrcOccurrences": 62,
+            "uniqueFilesHashChecked": 33,
+            "inPageAnchorsChecked": 0
+          }
+        },
+        {
+          "name": "Every displayed PNG decodes offline with expected count and dimensions",
+          "passed": true,
+          "detail": {
+            "decoded": 30,
+            "batchSize": 4,
+            "dimensionsChecked": true
+          }
+        },
+        {
+          "name": "Card gallery light/dark button remains functional",
+          "passed": true,
+          "detail": {
+            "toggleWorks": true
+          }
+        },
+        {
+          "name": "Desktop 1440px and mobile 390px layouts have no horizontal overflow",
+          "passed": true,
+          "detail": [
+            {
+              "width": 1440,
+              "normal": {
+                "viewport": 1440,
+                "document": 1440,
+                "body": 1440
+              }
+            },
+            {
+              "width": 390,
+              "normal": {
+                "viewport": 390,
+                "document": 390,
+                "body": 390
+              }
+            }
+          ]
+        },
+        {
+          "name": "Accepted desktop/mobile screenshots render",
+          "passed": true,
+          "detail": {
+            "screenshots": 2
+          }
+        },
+        {
+          "name": "No JavaScript, console, failed-file or network errors",
+          "passed": true,
+          "detail": {
+            "pageErrors": 0,
+            "consoleErrors": 0,
+            "failedRequests": 0,
+            "networkRequests": 0
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "networkRequests": [],
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    {
+      "run": "source-ui",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\source-ui-1440.png",
+      "sha256": "fcff4fc92081855be2970b1cf17b0dc32bac243b8074df268e4651f28567a7bf",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "openedForInspection": true
+    },
+    {
+      "run": "source-ui",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\source-ui-390.png",
+      "sha256": "1237933b2f1f149dd230b83200b609cea0261c38fc30a6a5a35eba849105cdf1",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "openedForInspection": true
+    },
+    {
+      "run": "source-fullbodies",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\source-fullbodies-1440.png",
+      "sha256": "275a93124a1eb78a1aed0b44527e9cbac94a19ffd8e4a140bf4328900c82359a",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "openedForInspection": true
+    },
+    {
+      "run": "source-fullbodies",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\source-fullbodies-390.png",
+      "sha256": "72a2ec69eec99d324030841589de60d6b62ef3f9bcc4b91accb4b4cea5f73850",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "openedForInspection": true
+    },
+    {
+      "run": "source-cards",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\source-cards-1440.png",
+      "sha256": "270b17bd9d4acaa1088cb8374bbbe14a5525e9772bc3a5459594dac78cd416df",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "openedForInspection": true
+    },
+    {
+      "run": "source-cards",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\source-cards-390.png",
+      "sha256": "a5090bcdd8b609c6efd08f0c6dec145a02f812db385d6829a5cb3e2b5c274f7d",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "openedForInspection": true
+    },
+    {
+      "run": "restored-stage-plus-overlay-ui",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\restored-stage-plus-overlay-ui-1440.png",
+      "sha256": "fcff4fc92081855be2970b1cf17b0dc32bac243b8074df268e4651f28567a7bf",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "openedForInspection": true
+    },
+    {
+      "run": "restored-stage-plus-overlay-ui",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\restored-stage-plus-overlay-ui-390.png",
+      "sha256": "1237933b2f1f149dd230b83200b609cea0261c38fc30a6a5a35eba849105cdf1",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "openedForInspection": true
+    },
+    {
+      "run": "restored-stage-plus-overlay-fullbodies",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\restored-stage-plus-overlay-fullbodies-1440.png",
+      "sha256": "275a93124a1eb78a1aed0b44527e9cbac94a19ffd8e4a140bf4328900c82359a",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "openedForInspection": true
+    },
+    {
+      "run": "restored-stage-plus-overlay-fullbodies",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\restored-stage-plus-overlay-fullbodies-390.png",
+      "sha256": "72a2ec69eec99d324030841589de60d6b62ef3f9bcc4b91accb4b4cea5f73850",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "openedForInspection": true
+    },
+    {
+      "run": "restored-stage-plus-overlay-cards",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\restored-stage-plus-overlay-cards-1440.png",
+      "sha256": "270b17bd9d4acaa1088cb8374bbbe14a5525e9772bc3a5459594dac78cd416df",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "openedForInspection": true
+    },
+    {
+      "run": "restored-stage-plus-overlay-cards",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\restored-stage-plus-overlay-cards-390.png",
+      "sha256": "a5090bcdd8b609c6efd08f0c6dec145a02f812db385d6829a5cb3e2b5c274f7d",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "openedForInspection": true
+    }
+  ],
+  "adoptionChecks": [
+    {
+      "name": "source",
+      "record": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\visual-adoption-20261130.json",
+      "recordSha256": "804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04",
+      "selectionFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json",
+      "selectionSha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "adoptedUiImagesHashChecked": 131,
+      "adoptedCharacterImagesHashChecked": 90,
+      "historicalProductionManifestUnmodified": true,
+      "configuredRuntimeSelectionRecorded": 242,
+      "runtimeImagesNotBrowserTestedHere": true,
+      "runtimeOverridesRecorded": 35,
+      "userVisualAdoptionRecorded": true,
+      "softwareReleaseNotClaimed": true
+    },
+    {
+      "name": "restored-stage-plus-overlay",
+      "record": "E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-approved-2yRSSn\\full-game-art-v1\\records\\visual-adoption-20261130.json",
+      "recordSha256": "804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04",
+      "selectionFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-approved-2yRSSn\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json",
+      "selectionSha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "adoptedUiImagesHashChecked": 131,
+      "adoptedCharacterImagesHashChecked": 90,
+      "historicalProductionManifestUnmodified": true,
+      "configuredRuntimeSelectionRecorded": 242,
+      "runtimeImagesNotBrowserTestedHere": true,
+      "runtimeOverridesRecorded": 35,
+      "userVisualAdoptionRecorded": true,
+      "softwareReleaseNotClaimed": true
+    }
+  ],
+  "method": "Installed Chrome via Playwright; file:// source and a new project-local directory restored using the shipped PowerShell two-layer restoration script.",
+  "restoreEngine": "powershell.exe (Windows PowerShell; .NET SHA256 restores without PowerShell module dependencies)",
+  "priorAttempts": [
+    {
+      "engine": "powershell.exe (Windows PowerShell)",
+      "failedBeforeBrowserChecks": true,
+      "error": "Get-FileHash cmdlet unavailable in inherited legacy PowerShell environment.",
+      "temporaryDirectoryCleaned": true,
+      "frozenRestoreScriptChanged": false
+    },
+    {
+      "checkedAtUtc": "2026-11-30T13:08:33.567Z",
+      "completedAtUtc": "2026-11-30T13:08:56.942Z",
+      "engine": "pwsh.exe (PowerShell 7)",
+      "overlaySha256": "8b545f414acdd2940b42d6387fdce58f8ed87bf24580a50a9712b1597ea880cc",
+      "passed": false,
+      "failures": [
+        "source-fullbodies: All local href/src targets and package SHA values are valid: Not in package payload: candidates/classic-main-cast-30-v1-20261130/preview.css",
+        "restored-stage-plus-overlay-fullbodies: All local href/src targets and package SHA values are valid: ENOENT: no such file or directory, stat 'E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-approved-pzJ2jV\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\preview.css'",
+        "restored-stage-plus-overlay-fullbodies: Desktop 1440px and mobile 390px layouts have no horizontal overflow: {\"viewport\":390,\"document\":796,\"body\":788}",
+        "restored-stage-plus-overlay-fullbodies: No JavaScript, console, failed-file or network errors: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ [\n+   'Failed to load resource: net::ERR_FILE_NOT_FOUND'\n+ ]\n- []\n"
+      ],
+      "restorationCompleted": true,
+      "temporaryDirectoryCleaned": true,
+      "rootFix": "Repacked overlay with unchanged preview.css and module-independent .NET restore hashing. No picture pixels changed."
+    },
+    {
+      "checkedAtUtc": "2026-11-30T13:14:00.408Z",
+      "completedAtUtc": "2026-11-30T13:14:19.951Z",
+      "engine": "powershell.exe (Windows PowerShell; .NET SHA256 restores without PowerShell module dependencies)",
+      "overlaySha256": "dc40e0092a957acc7416979a76a0a180392160bd58e09d8793dffc4283d1ae78",
+      "passed": false,
+      "failures": [
+        "source-fullbodies: All local href/src targets and package SHA values are valid: Not in package payload: candidates/classic-main-cast-30-v1-20261130/README.md",
+        "restored-stage-plus-overlay-fullbodies: All local href/src targets and package SHA values are valid: ENOENT: no such file or directory, stat 'E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-approved-CLLffm\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\README.md'"
+      ],
+      "restorationCompleted": true,
+      "temporaryDirectoryCleaned": true,
+      "rootFix": "Added unchanged main-cast README after complete scan of all 463 static href/src targets. No picture pixels changed."
+    }
+  ],
+  "scope": "Accepted pictures and offline galleries. This does not verify gameplay, Unity playback or software release.",
+  "expected": {
+    "ui": 131,
+    "landscape": 65,
+    "portrait": 66,
+    "functional": 22,
+    "preserved": 109,
+    "fullbodies": 30,
+    "portraits": 30,
+    "cards": 30
+  },
+  "actualGameplayVerified": false,
+  "wholeGameSoftwareReleaseAccepted": false,
+  "verifier": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\verify_approved_review_browser.cjs",
+    "sha256": "99a3a91b8ddb915b51924aafc4b2413aa8d4759a8275f106c5f742a9a64d9303"
+  },
+  "historicalReviewEvidence": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\spring-ui-browser-qa-20261130.json",
+    "sha256": "23d70abfed11232ede05f1e2acc3d531d72b8111f284d6175c5512f04dee42ec",
+    "unchanged": true
+  },
+  "archives": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\delivery\\yifu_zhen_wanyao_spring_ui_and_portraits_stage_20261130.zip",
+      "sha256": "373b862eabe63e6d0e34eef85e17d7fa11060e43985869f7c23965f8f1fb18b1",
+      "bytes": 493182349,
+      "entryCount": 842
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\delivery\\yifu_zhen_wanyao_spring_ui_adopted_metadata_20261130.zip",
+      "sha256": "b52c0c326ef2b68c9f39a2bbb0fd72feb941b2affc0455e632d0c2a9c242c4d8",
+      "bytes": 77505,
+      "entryCount": 13
+    }
+  ],
+  "restoration": {
+    "script": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\restore_approved_delivery.ps1",
+    "scriptSha256": "42239f764ad36b14e92d5bf81e3c2e345c03f0e61ffa67b3ae6302082cd36cf0",
+    "destination": "E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-approved-2yRSSn\\full-game-art-v1",
+    "temporaryDirectory": "E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-approved-2yRSSn",
+    "explicitFreshDestination": true,
+    "exitCode": 0,
+    "stdout": "Restored 842 picture-package entries and 13 adopted-metadata entries into E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-approved-2yRSSn\\full-game-art-v1",
+    "stderr": "",
+    "layers": [
+      842,
+      13
+    ],
+    "cleanedAfterCheck": true
+  },
+  "browser": {
+    "executable": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "version": "158.0.8127.37"
+  },
+  "userVisualAcceptedFromExplicitReceipt": true,
+  "completedAtUtc": "2026-11-30T13:16:57.161Z",
+  "screenshotInspection": {
+    "checkedAtUtc": "2026-11-30T13:18:49.049111+00:00",
+    "method": "All twelve saved screenshots were opened individually with view_image after the final successful 842+13 restoration/browser run.",
+    "filesOpened": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\source-ui-1440.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\source-ui-390.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\source-fullbodies-1440.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\source-fullbodies-390.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\source-cards-1440.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\source-cards-390.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\restored-stage-plus-overlay-ui-1440.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\restored-stage-plus-overlay-ui-390.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\restored-stage-plus-overlay-fullbodies-1440.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\restored-stage-plus-overlay-fullbodies-390.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\restored-stage-plus-overlay-cards-1440.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser-approved\\restored-stage-plus-overlay-cards-390.png"
+    ],
+    "restoredFullbody390ActuallyOpened": true,
+    "findings": "Source and restored desktop/mobile pages show the explicit user-adopted status, receipt link, controls and loaded picture grids. Restored fullbody 390px view has styled two-column flow and no horizontal clipping. UI and card viewports show the expected Taoist chibi Spring Festival artwork.",
+    "issues": [],
+    "scope": "Technical display inspection; visual adoption itself comes from the explicit user receipt, with no gameplay or software-release claim."
+  }
+}

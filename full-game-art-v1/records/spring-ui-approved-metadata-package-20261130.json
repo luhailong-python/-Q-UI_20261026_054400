@@ -1,0 +1,88 @@
+{
+  "createdAtUtc": "2026-11-30T13:15:29.433384+00:00",
+  "status": "user-adopted-metadata-overlay",
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\delivery\\yifu_zhen_wanyao_spring_ui_adopted_metadata_20261130.zip",
+  "sha256": "b52c0c326ef2b68c9f39a2bbb0fd72feb941b2affc0455e632d0c2a9c242c4d8",
+  "bytes": 77505,
+  "entryCount": 13,
+  "payload": [
+    {
+      "file": "candidates/classic-main-cast-30-v1-20261130/cards-v1/index.html",
+      "sha256": "3345636bd7cd471abc960ea53e1401ae01a7b5c25ed15e6ac077f9d7905552f6",
+      "bytes": 6561
+    },
+    {
+      "file": "candidates/classic-main-cast-30-v1-20261130/index.html",
+      "sha256": "7d0462dbdae9bf46bc3e52b7d41a8943d581292f1c40c8327ac48301c7f4b32a",
+      "bytes": 12151
+    },
+    {
+      "file": "candidates/classic-main-cast-30-v1-20261130/preview.css",
+      "sha256": "c9b2ec2a19ddccd3daf932410f43321378153f6bfb675dfce79a3d97394d12c4",
+      "bytes": 5156
+    },
+    {
+      "file": "candidates/classic-main-cast-30-v1-20261130/README.md",
+      "sha256": "a985ea7c70bc61c9c76328499fc518b4f3687bf2058efe918fb15711aa92d5c6",
+      "bytes": 42878
+    },
+    {
+      "file": "docs/ART_PICTURE_STATUS_20261130.md",
+      "sha256": "19354d76721401fc37b4a1f93848293ea7d1ad13c2b1b92195737183d51a99cb",
+      "bytes": 4790
+    },
+    {
+      "file": "records/art-picture-status-20261130.json",
+      "sha256": "ea3df29489cf72ee3a86ee711ee636c1a2c5a6104d55fadad68c75a1f37ae73c",
+      "bytes": 6072
+    },
+    {
+      "file": "records/picture-art-selection-v4-20261130.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "bytes": 238769
+    },
+    {
+      "file": "records/visual-adoption-20261130.json",
+      "sha256": "804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04",
+      "bytes": 2019
+    },
+    {
+      "file": "spring-ui-v1-20261130/index.html",
+      "sha256": "3cd3bd802c220532eeb51527a59d959f37b8426b51fa04c0bf98f046529768ed",
+      "bytes": 423281
+    },
+    {
+      "file": "spring-ui-v1-20261130/README.md",
+      "sha256": "e68acf7485036f9da2fdefc9252606314226c30f4f52a3fcbcaa93dda1ebd286",
+      "bytes": 1656
+    },
+    {
+      "file": "spring-ui-v1-20261130/source/build_approved_metadata_overlay.py",
+      "sha256": "5b4866e46d967de6a14dfabc29a8b3139b046290b6a328df9ea1b4c96c1f18db",
+      "bytes": 2822
+    },
+    {
+      "file": "spring-ui-v1-20261130/source/record_visual_adoption.py",
+      "sha256": "81bad0e9ba1b75fbdbb33768f0d3810631cc4926875b88b289561868a9d18a5b",
+      "bytes": 8490
+    },
+    {
+      "file": "spring-ui-v1-20261130/source/restore_approved_delivery.ps1",
+      "sha256": "42239f764ad36b14e92d5bf81e3c2e345c03f0e61ffa67b3ae6302082cd36cf0",
+      "bytes": 3699
+    }
+  ],
+  "crcPassed": true,
+  "allEntryHashesVerified": true,
+  "pictureArchiveUnchanged": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\delivery\\yifu_zhen_wanyao_spring_ui_and_portraits_stage_20261130.zip",
+    "sha256": "373b862eabe63e6d0e34eef85e17d7fa11060e43985869f7c23965f8f1fb18b1",
+    "bytes": 493182349
+  },
+  "newImagePixels": 0,
+  "newAICalls": 0,
+  "restoreOrder": [
+    "spring-ui-and-portraits-package-20261130.json",
+    "spring-ui-approved-metadata-package-20261130.json"
+  ]
+}

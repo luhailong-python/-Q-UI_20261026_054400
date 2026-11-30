@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-11-30T13:00:45.518558+00:00",
+  "status": "explicit-user-visual-adoption-recorded",
+  "userApprovalEvidence": {
+    "source": "Direct user reply to asynchronous visual-adoption question",
+    "questionItemId": "[\"request_user_input_async\",\"call_2ac0b35f13204ce6bd9e7ec644fe2cbf\",0]",
+    "questionScope": "131张春节UI和30名人物的原画、头像、图鉴卡面是否采用这批视觉",
+    "answer": "确认采用这批视觉（推荐）",
+    "clientDate": "2026-11-30",
+    "clientTimezone": "America/New_York",
+    "granularity": "batch visual-direction and picture adoption; not a claim that the user read every pixel",
+    "newGameplayRolesOrSkillsSpecifiedByThisReply": false
+  },
+  "adoptedUiPictures": 131,
+  "adoptedCharacterFullBodies": 30,
+  "adoptedCharacterPortraits": 30,
+  "adoptedCharacterGalleryCards": 30,
+  "currentSelection": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json",
+    "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49"
+  },
+  "approvedPictureArchive": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\delivery\\yifu_zhen_wanyao_spring_ui_and_portraits_stage_20261130.zip",
+    "sha256": "373b862eabe63e6d0e34eef85e17d7fa11060e43985869f7c23965f8f1fb18b1",
+    "bytes": 493182349
+  },
+  "imagePixelsChangedAfterApproval": false,
+  "newAICallsAfterApproval": 0,
+  "sourceGenerationRecordsChanged": false,
+  "olderPendingFlagsMeaning": "Historical production-time snapshots before this user reply; this adoption record applies by exact image SHA.",
+  "picturesFinalAcceptedForCurrentConfiguredScope": true,
+  "wholeGameSoftwareReleaseAccepted": false,
+  "newPlayableRoleConfigurationImplied": false,
+  "historicalReferenceCaveat": "Prior runtime242 audit retains188 explicit,8 conversation-only,41 unverified mother calls,5 procedural. This receipt does not retroactively prove old inputs."
+}

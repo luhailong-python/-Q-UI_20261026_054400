@@ -4,20 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light">
-  <title>一符镇万妖 · 三十位名著主要人物候选</title>
+  <title>一符镇万妖 · 三十位名著主要人物（已确认采用）</title>
   <link rel="stylesheet" href="preview.css">
 </head>
 <body>
   <header class="page-header">
     <p class="eyebrow">一符镇万妖 · 原创道家 Q 版</p>
     <h1>三部名著，三十位主要人物</h1>
-    <p class="intro">每部10名，共30名主要人物的独立静态候选：本轮18张新图加12张原样复用。尚待用户视觉采用；未自动并入原242个运行资源，不是新增动作套组。</p>
+    <p class="intro">每部10名，共30名主要人物的静态原画：本轮18张新图加12张原样复用，原画、头像及卡面视觉已由用户确认采用；未自动并入原242个运行资源，不是新增动作套组。</p>
     <p class="scope-note">沿用本项目玉绿、象牙、暖金的绘制方向；不使用《三国志11》角色图或造型。这里只展示实际能读取的 PNG，缺图会明确显示未就绪。</p>
+    <p><a href="../../records/visual-adoption-20261130.json">用户确认采用记录</a></p>
   </header>
 
   <main>
     <div class="toolbar" aria-label="预览控制">
-      <p id="availability" role="status" aria-live="polite">正在检查 30 张候选图…</p>
+      <p id="availability" role="status" aria-live="polite">正在检查 30 张已采用原画…</p>
       <div class="toolbar-actions">
         <button type="button" data-all-background="light">全部浅底</button>
         <button type="button" data-all-background="dark">全部深底</button>
@@ -45,7 +46,7 @@
   {
     "id": "three-kingdoms",
     "title": "三国演义",
-    "subtitle": "10名主要人物静态候选",
+    "subtitle": "10名主要人物静态原画（已采用）",
     "people": [
       [
         "liu-bei",
@@ -112,7 +113,7 @@
   {
     "id": "water-margin",
     "title": "水浒传",
-    "subtitle": "10名主要人物静态候选",
+    "subtitle": "10名主要人物静态原画（已采用）",
     "people": [
       [
         "song-jiang",
@@ -179,7 +180,7 @@
   {
     "id": "journey-west",
     "title": "西游记",
-    "subtitle": "10名主要人物静态候选",
+    "subtitle": "10名主要人物静态原画（已采用）",
     "people": [
       [
         "sun-wukong",
@@ -277,7 +278,7 @@
     card.stage.replaceChildren(element('p','empty-message','正在检查本地图片…'));
     card.openLink.hidden = true;
     const image = new Image();
-    image.alt = `${card.name} · 原创道家Q版静态候选`;
+    image.alt = `${card.name} · 原创道家Q版静态原画（已采用）`;
     image.decoding = 'async';
     image.onload = () => {
       if (version !== refreshVersion) return;
