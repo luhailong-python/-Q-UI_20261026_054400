@@ -1,0 +1,2059 @@
+{
+  "createdAtUtc": "2026-11-30T08:35:37.674414+00:00",
+  "scope": "Thirty selected principal-character static picture candidates;10 per novel;18new+12byte-identical previous exports.",
+  "combinedCount": 30,
+  "newCount": 18,
+  "reusedCount": 12,
+  "actualNewAICallsCompleted": 8,
+  "actualModel": null,
+  "actualQuality": null,
+  "assets": [
+    {
+      "id": "liu-bei",
+      "name": "刘备",
+      "novel": "三国演义",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\liu-bei-candidate.png",
+      "sha256": "24a29fc429c72fee3af5650434e203e5194d3800097008927313f31976cbc68f",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        137,
+        32,
+        675,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\native.png",
+      "nativeSha256": "f02de64c11e3ab2ecbab5a179a3f211398d9db295b62f322c31cde55c051c813",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\generation.json",
+      "generationRecordSha256": "e9db4e27e1aa8af2afd7c69c4222e320f7f4c1d518fc5867fb3a8927e533b4a3",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+          "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+          "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b"
+        }
+      ],
+      "normalization": {
+        "type": "native-pixel rectangular extraction,32px transparent padding; no resampling/repaint",
+        "cropBox": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 15852,
+        "strongSourceSilhouetteClipped": false
+      },
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "novelGroup": "three-kingdoms",
+      "relativeFile": "three-kingdoms/liu-bei-candidate.png",
+      "newInThisBatch": true
+    },
+    {
+      "name": "关羽",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\guan-yu-candidate.png",
+      "sha256": "3eb24dcc969eab783ad17afc05aaddb99a27f74291d6561d564e545421e9bd15",
+      "size": [
+        648,
+        809
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        143,
+        98,
+        546,
+        713
+      ],
+      "cropBox": [
+        0,
+        0,
+        648,
+        809
+      ],
+      "alphaOneTailPixelsCleared": 11196,
+      "operation": "Native-pixel rectangular extraction; alpha<=1 tails set to0; no resampling or repaint.",
+      "generationEvidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\spacing-generation.json",
+      "actualInputForLastAICall": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png",
+      "ancestralStyleInputForFirstAICall": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "id": "guan-yu",
+      "byteIdenticalReuse": true,
+      "relativeFile": "../classic-heroes-v1-20261129/guan-yu-candidate.png",
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-spaced-native.png",
+      "nativeSha256": "5ad935d6c5a09741d81ec9b838f49b49538b044034e9957a38d145ef4dfd954e",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\spacing-generation.json",
+      "generationRecordSha256": "f535cb0dba17c894498497f9fe5cca4abaf8f1374da3b446b59f1276cf67b108",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png",
+          "purpose": "本轮原创关羽/武松/孙悟空的准确身份与道家Q版画法；仅调整空间布局",
+          "sha256": "c942b527bf569e4b0bcdecf0ea3bbc81aaaf2025455a6630dd67a74f81fbddff"
+        }
+      ],
+      "novelGroup": "three-kingdoms",
+      "novel": "三国演义",
+      "newInThisBatch": false,
+      "technicalChecksPassed": true
+    },
+    {
+      "id": "zhang-fei",
+      "name": "张飞",
+      "novelGroup": "three-kingdoms",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\zhang-fei-candidate.png",
+      "relativeFile": "../classic-heroes-expansion-20261130/three-kingdoms/zhang-fei-candidate.png",
+      "sha256": "31980702a3eda0a9a62ca4715caa142ba65a32da8179979a9e4cc948c94b7553",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        143,
+        32,
+        676,
+        732
+      ],
+      "alphaOneTailPixelsCleared": 22773,
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+      "nativeSha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\generation.json",
+      "nativeGenerationRecordSha256": "690c2a76f7869b5add10483fae93676fb25f9ec1edd95e0439c046b23a9bdc7b",
+      "actualReferenceImagesForLastNativeAICall": [
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "type": "Native-pixel rectangular extraction, 32px transparent padding; no resampling or repaint",
+        "cropBox": [
+          1448,
+          0,
+          2172,
+          724
+        ]
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\generation.json",
+      "generationRecordSha256": "690c2a76f7869b5add10483fae93676fb25f9ec1edd95e0439c046b23a9bdc7b",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        }
+      ],
+      "novel": "三国演义",
+      "newInThisBatch": false
+    },
+    {
+      "id": "zhao-yun",
+      "name": "赵云",
+      "novelGroup": "three-kingdoms",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\zhao-yun-candidate.png",
+      "relativeFile": "../classic-heroes-expansion-20261130/three-kingdoms/zhao-yun-candidate.png",
+      "sha256": "e9ead53f09d771b495a26728b3e6fddb52edb41b7afff7ed62de30eecf182e20",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        131,
+        32,
+        644,
+        738
+      ],
+      "alphaOneTailPixelsCleared": 29630,
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+      "nativeSha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\generation.json",
+      "nativeGenerationRecordSha256": "690c2a76f7869b5add10483fae93676fb25f9ec1edd95e0439c046b23a9bdc7b",
+      "actualReferenceImagesForLastNativeAICall": [
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "type": "Native-pixel rectangular extraction, 32px transparent padding; no resampling or repaint",
+        "cropBox": [
+          724,
+          0,
+          1448,
+          724
+        ]
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\generation.json",
+      "generationRecordSha256": "690c2a76f7869b5add10483fae93676fb25f9ec1edd95e0439c046b23a9bdc7b",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        }
+      ],
+      "novel": "三国演义",
+      "newInThisBatch": false
+    },
+    {
+      "id": "zhuge-liang",
+      "name": "诸葛亮",
+      "novelGroup": "three-kingdoms",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\zhuge-liang-candidate.png",
+      "relativeFile": "../classic-heroes-expansion-20261130/three-kingdoms/zhuge-liang-candidate.png",
+      "sha256": "521817678c85cec183e65206ac137638a86d040b0d70e411c341662ce9237139",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        163,
+        50,
+        621,
+        736
+      ],
+      "alphaOneTailPixelsCleared": 24323,
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+      "nativeSha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\generation.json",
+      "nativeGenerationRecordSha256": "690c2a76f7869b5add10483fae93676fb25f9ec1edd95e0439c046b23a9bdc7b",
+      "actualReferenceImagesForLastNativeAICall": [
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "type": "Native-pixel rectangular extraction, 32px transparent padding; no resampling or repaint",
+        "cropBox": [
+          0,
+          0,
+          724,
+          724
+        ]
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\generation.json",
+      "generationRecordSha256": "690c2a76f7869b5add10483fae93676fb25f9ec1edd95e0439c046b23a9bdc7b",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        }
+      ],
+      "novel": "三国演义",
+      "newInThisBatch": false
+    },
+    {
+      "id": "cao-cao",
+      "name": "曹操",
+      "novel": "三国演义",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\cao-cao-candidate.png",
+      "sha256": "0235d27713b3e49888f0d89ac207faefaa17251392e03ee1dc7b7e1f6eef3e49",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        86,
+        32,
+        683,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\native.png",
+      "nativeSha256": "f02de64c11e3ab2ecbab5a179a3f211398d9db295b62f322c31cde55c051c813",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\generation.json",
+      "generationRecordSha256": "e9db4e27e1aa8af2afd7c69c4222e320f7f4c1d518fc5867fb3a8927e533b4a3",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+          "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+          "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b"
+        }
+      ],
+      "normalization": {
+        "type": "native-pixel rectangular extraction,32px transparent padding; no resampling/repaint",
+        "cropBox": [
+          724,
+          0,
+          1448,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 10939,
+        "strongSourceSilhouetteClipped": false
+      },
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "novelGroup": "three-kingdoms",
+      "relativeFile": "three-kingdoms/cao-cao-candidate.png",
+      "newInThisBatch": true
+    },
+    {
+      "id": "sun-quan",
+      "name": "孙权",
+      "novel": "三国演义",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\sun-quan-candidate.png",
+      "sha256": "339f75a424ddcfb11dbec4ea02d63ee89a17a70fe3c314da1f5ca01619ad815a",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        97,
+        32,
+        671,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\native.png",
+      "nativeSha256": "f02de64c11e3ab2ecbab5a179a3f211398d9db295b62f322c31cde55c051c813",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\generation.json",
+      "generationRecordSha256": "e9db4e27e1aa8af2afd7c69c4222e320f7f4c1d518fc5867fb3a8927e533b4a3",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+          "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+          "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b"
+        }
+      ],
+      "normalization": {
+        "type": "native-pixel rectangular extraction,32px transparent padding; no resampling/repaint",
+        "cropBox": [
+          1448,
+          0,
+          2172,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 18122,
+        "strongSourceSilhouetteClipped": false
+      },
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "novelGroup": "three-kingdoms",
+      "relativeFile": "three-kingdoms/sun-quan-candidate.png",
+      "newInThisBatch": true
+    },
+    {
+      "id": "lu-bu",
+      "name": "吕布",
+      "novel": "三国演义",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\lu-bu-candidate.png",
+      "sha256": "f4006b861a477af714709ac966132700b7c42bd221f9ba01ae47def08da5c237",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        156,
+        32,
+        678,
+        742
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\native.png",
+      "nativeSha256": "b403300440d525f3de270f407151061b8a567dc9168e8db44e18156a499a3fa1",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\generation.json",
+      "generationRecordSha256": "a0897d21d5d8dd46a15a0f9f0e78ac0644717680515a6aa72a34847bf688aca5",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+          "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+          "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b"
+        }
+      ],
+      "normalization": {
+        "type": "native-pixel rectangular extraction,32px transparent padding; no resampling/repaint",
+        "cropBox": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 30259,
+        "strongSourceSilhouetteClipped": false
+      },
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "novelGroup": "three-kingdoms",
+      "relativeFile": "three-kingdoms/lu-bu-candidate.png",
+      "newInThisBatch": true
+    },
+    {
+      "id": "zhou-yu",
+      "name": "周瑜",
+      "novel": "三国演义",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\zhou-yu-candidate.png",
+      "sha256": "e496fa49fc4ba8cd2d920c9abb17089a560b94cefefcbe32a7b094c04fed26bc",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        134,
+        40,
+        597,
+        744
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\native.png",
+      "nativeSha256": "b403300440d525f3de270f407151061b8a567dc9168e8db44e18156a499a3fa1",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\generation.json",
+      "generationRecordSha256": "a0897d21d5d8dd46a15a0f9f0e78ac0644717680515a6aa72a34847bf688aca5",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+          "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+          "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b"
+        }
+      ],
+      "normalization": {
+        "type": "native-pixel rectangular extraction,32px transparent padding; no resampling/repaint",
+        "cropBox": [
+          724,
+          0,
+          1448,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 23245,
+        "strongSourceSilhouetteClipped": false
+      },
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "novelGroup": "three-kingdoms",
+      "relativeFile": "three-kingdoms/zhou-yu-candidate.png",
+      "newInThisBatch": true
+    },
+    {
+      "id": "diao-chan",
+      "name": "貂蝉",
+      "novel": "三国演义",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\diao-chan-candidate.png",
+      "sha256": "bf5ea2f85400d4c0b5c88b0fef4066d29b4b033e9f4862dd9a7f6b6e65a713df",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        111,
+        32,
+        606,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\native.png",
+      "nativeSha256": "b403300440d525f3de270f407151061b8a567dc9168e8db44e18156a499a3fa1",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\generation.json",
+      "generationRecordSha256": "a0897d21d5d8dd46a15a0f9f0e78ac0644717680515a6aa72a34847bf688aca5",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+          "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+          "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b"
+        }
+      ],
+      "normalization": {
+        "type": "native-pixel rectangular extraction,32px transparent padding; no resampling/repaint",
+        "cropBox": [
+          1448,
+          0,
+          2172,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 25628,
+        "strongSourceSilhouetteClipped": false
+      },
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "novelGroup": "three-kingdoms",
+      "relativeFile": "three-kingdoms/diao-chan-candidate.png",
+      "newInThisBatch": true
+    },
+    {
+      "id": "song-jiang",
+      "name": "宋江",
+      "novelGroup": "water-margin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\song-jiang-candidate.png",
+      "relativeFile": "water-margin/song-jiang-candidate.png",
+      "sha256": "1fc4dda8ee7f829feab12eabbf27c8d96f9ec525bb5672fca9ca1baef519ae66",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "edgeAlphaMax": 0,
+      "visibleBounds": [
+        113,
+        47,
+        649,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repaired-native.png",
+      "nativeSha256": "6dddd249a21766fd2afcbe9fbaf547f4feb6d2b54482213aa82e974248ae13fa",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repair-generation.json",
+      "generationRecordSha256": "9307e623a7c6e49f045c1bf730efe69a1c4376323750c48a0a57fd5a1e329bc4",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+          "purpose": "本轮宋江/吴用/李逵原生原画的精确身份与服装武器，仅修复错误纸底/雾化背景为真实透明",
+          "sha256": "189cef0421f533cf3581568b747680f3198b5d385f669f4ef05f146accfd8df1"
+        }
+      ],
+      "normalization": {
+        "operation": "native-pixel rectangular extraction, transparent32px padding; no resampling or repaint",
+        "cropBox": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "paddingLeftTop": [
+          32,
+          32
+        ],
+        "alphaAtMostOneTailPixelsCleared": 16166
+      },
+      "technicalChecksPassed": true,
+      "visualReviewActuallyOpened": true,
+      "userVisualAccepted": false,
+      "inOriginal242RuntimeAssets": false,
+      "notAnAnimationSet": true,
+      "ancestralStyleReferencesNotSimultaneousLastInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认英雄母图：2.5头身、大头短肢、玉绿象牙暖金色材与手绘衣纹",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+          "sha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+          "purpose": "本项目原创林冲/鲁智深/扈三娘：水浒人物衣料、武器材质、可爱体型与传统服饰",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        }
+      ],
+      "originalGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\generation.json",
+      "originalNativeFailedAlpha": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+        "alphaRange": [
+          20,
+          252
+        ],
+        "status": "preserved rejected native background, not selected export source"
+      },
+      "novel": "水浒传",
+      "newInThisBatch": true,
+      "inExistingRuntime242": false
+    },
+    {
+      "id": "wu-yong",
+      "name": "吴用",
+      "novelGroup": "water-margin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\wu-yong-candidate.png",
+      "relativeFile": "water-margin/wu-yong-candidate.png",
+      "sha256": "e4b9b3994ce811f7e2b700eb02dfd5ced20e16047a585f1375e6cf8f06652978",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "edgeAlphaMax": 0,
+      "visibleBounds": [
+        111,
+        45,
+        640,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repaired-native.png",
+      "nativeSha256": "6dddd249a21766fd2afcbe9fbaf547f4feb6d2b54482213aa82e974248ae13fa",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repair-generation.json",
+      "generationRecordSha256": "9307e623a7c6e49f045c1bf730efe69a1c4376323750c48a0a57fd5a1e329bc4",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+          "purpose": "本轮宋江/吴用/李逵原生原画的精确身份与服装武器，仅修复错误纸底/雾化背景为真实透明",
+          "sha256": "189cef0421f533cf3581568b747680f3198b5d385f669f4ef05f146accfd8df1"
+        }
+      ],
+      "normalization": {
+        "operation": "native-pixel rectangular extraction, transparent32px padding; no resampling or repaint",
+        "cropBox": [
+          724,
+          0,
+          1448,
+          724
+        ],
+        "paddingLeftTop": [
+          32,
+          32
+        ],
+        "alphaAtMostOneTailPixelsCleared": 17568
+      },
+      "technicalChecksPassed": true,
+      "visualReviewActuallyOpened": true,
+      "userVisualAccepted": false,
+      "inOriginal242RuntimeAssets": false,
+      "notAnAnimationSet": true,
+      "ancestralStyleReferencesNotSimultaneousLastInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认英雄母图：2.5头身、大头短肢、玉绿象牙暖金色材与手绘衣纹",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+          "sha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+          "purpose": "本项目原创林冲/鲁智深/扈三娘：水浒人物衣料、武器材质、可爱体型与传统服饰",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        }
+      ],
+      "originalGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\generation.json",
+      "originalNativeFailedAlpha": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+        "alphaRange": [
+          20,
+          252
+        ],
+        "status": "preserved rejected native background, not selected export source"
+      },
+      "novel": "水浒传",
+      "newInThisBatch": true,
+      "inExistingRuntime242": false
+    },
+    {
+      "id": "chao-gai",
+      "name": "晁盖",
+      "novelGroup": "water-margin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\chao-gai-candidate.png",
+      "relativeFile": "water-margin/chao-gai-candidate.png",
+      "sha256": "a2ce9f63112f30388dc727222b01536ab6b52667ad1d8dba6ce09b24b965c76d",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "edgeAlphaMax": 0,
+      "visibleBounds": [
+        127,
+        32,
+        690,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\native.png",
+      "nativeSha256": "37c00bce34834367ac326ef13ee4f6b19b44d1528722a7df4d0e301c58ac613c",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\generation.json",
+      "generationRecordSha256": "1e3f95cb0dd3570ee3bfa74dc11715e330842b9339787bf6f2f5c0c2ecc08f1b",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认英雄母图：2.5头身、大头短肢、玉绿象牙暖金色材与手绘衣纹",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+          "purpose": "本项目原创林冲/鲁智深/扈三娘：水浒人物衣料、武器材质、可爱体型与传统服饰",
+          "sha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc"
+        }
+      ],
+      "normalization": {
+        "operation": "native-pixel rectangular extraction, transparent32px padding; no resampling or repaint",
+        "cropBox": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "paddingLeftTop": [
+          32,
+          32
+        ],
+        "alphaAtMostOneTailPixelsCleared": 23285
+      },
+      "technicalChecksPassed": true,
+      "visualReviewActuallyOpened": true,
+      "userVisualAccepted": false,
+      "inOriginal242RuntimeAssets": false,
+      "notAnAnimationSet": true,
+      "novel": "水浒传",
+      "newInThisBatch": true,
+      "inExistingRuntime242": false
+    },
+    {
+      "id": "li-kui",
+      "name": "李逵",
+      "novelGroup": "water-margin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\li-kui-candidate.png",
+      "relativeFile": "water-margin/li-kui-candidate.png",
+      "sha256": "656b7d954ee40e8c6f2866c477bd55636e51df8a3d351b38070fddc7e6fdce58",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "edgeAlphaMax": 0,
+      "visibleBounds": [
+        51,
+        43,
+        693,
+        752
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repaired-native.png",
+      "nativeSha256": "6dddd249a21766fd2afcbe9fbaf547f4feb6d2b54482213aa82e974248ae13fa",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repair-generation.json",
+      "generationRecordSha256": "9307e623a7c6e49f045c1bf730efe69a1c4376323750c48a0a57fd5a1e329bc4",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+          "purpose": "本轮宋江/吴用/李逵原生原画的精确身份与服装武器，仅修复错误纸底/雾化背景为真实透明",
+          "sha256": "189cef0421f533cf3581568b747680f3198b5d385f669f4ef05f146accfd8df1"
+        }
+      ],
+      "normalization": {
+        "operation": "native-pixel rectangular extraction, transparent32px padding; no resampling or repaint",
+        "cropBox": [
+          1448,
+          0,
+          2172,
+          724
+        ],
+        "paddingLeftTop": [
+          32,
+          32
+        ],
+        "alphaAtMostOneTailPixelsCleared": 21129
+      },
+      "technicalChecksPassed": true,
+      "visualReviewActuallyOpened": true,
+      "userVisualAccepted": false,
+      "inOriginal242RuntimeAssets": false,
+      "notAnAnimationSet": true,
+      "ancestralStyleReferencesNotSimultaneousLastInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认英雄母图：2.5头身、大头短肢、玉绿象牙暖金色材与手绘衣纹",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+          "sha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+          "purpose": "本项目原创林冲/鲁智深/扈三娘：水浒人物衣料、武器材质、可爱体型与传统服饰",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        }
+      ],
+      "originalGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\generation.json",
+      "originalNativeFailedAlpha": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+        "alphaRange": [
+          20,
+          252
+        ],
+        "status": "preserved rejected native background, not selected export source"
+      },
+      "novel": "水浒传",
+      "newInThisBatch": true,
+      "inExistingRuntime242": false
+    },
+    {
+      "name": "武松",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\wu-song-candidate.png",
+      "sha256": "5ea0c89699ea931c9474d95b5987fe2c866596f74d57b956fb53b9459789a57d",
+      "size": [
+        647,
+        809
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        122,
+        125,
+        499,
+        717
+      ],
+      "cropBox": [
+        648,
+        0,
+        1295,
+        809
+      ],
+      "alphaOneTailPixelsCleared": 10477,
+      "operation": "Native-pixel rectangular extraction; alpha<=1 tails set to0; no resampling or repaint.",
+      "generationEvidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\spacing-generation.json",
+      "actualInputForLastAICall": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png",
+      "ancestralStyleInputForFirstAICall": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "id": "wu-song",
+      "byteIdenticalReuse": true,
+      "relativeFile": "../classic-heroes-v1-20261129/wu-song-candidate.png",
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-spaced-native.png",
+      "nativeSha256": "5ad935d6c5a09741d81ec9b838f49b49538b044034e9957a38d145ef4dfd954e",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\spacing-generation.json",
+      "generationRecordSha256": "f535cb0dba17c894498497f9fe5cca4abaf8f1374da3b446b59f1276cf67b108",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png",
+          "purpose": "本轮原创关羽/武松/孙悟空的准确身份与道家Q版画法；仅调整空间布局",
+          "sha256": "c942b527bf569e4b0bcdecf0ea3bbc81aaaf2025455a6630dd67a74f81fbddff"
+        }
+      ],
+      "novelGroup": "water-margin",
+      "novel": "水浒传",
+      "newInThisBatch": false,
+      "technicalChecksPassed": true
+    },
+    {
+      "id": "lin-chong",
+      "name": "林冲",
+      "novelGroup": "water-margin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\lin-chong-candidate.png",
+      "relativeFile": "../classic-heroes-expansion-20261130/water-margin/lin-chong-candidate.png",
+      "sha256": "8dfe59ad5e4f2cabb7c70bf05e55c8b588650f510a8faf717bfbfe8894ac92e2",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        130,
+        39,
+        645,
+        756
+      ],
+      "alphaOneTailPixelsCleared": 26723,
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+      "nativeSha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\generation.json",
+      "nativeGenerationRecordSha256": "8ab4e1c31e7544c2095637f7057cd531f7641f5e2ec92d74b6d403b2df172ab0",
+      "actualReferenceImagesForLastNativeAICall": [
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "type": "Native-pixel rectangular extraction, 32px transparent padding; no resampling or repaint",
+        "cropBox": [
+          0,
+          0,
+          724,
+          724
+        ]
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\generation.json",
+      "generationRecordSha256": "8ab4e1c31e7544c2095637f7057cd531f7641f5e2ec92d74b6d403b2df172ab0",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        }
+      ],
+      "novel": "水浒传",
+      "newInThisBatch": false
+    },
+    {
+      "id": "lu-zhishen",
+      "name": "鲁智深",
+      "novelGroup": "water-margin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\lu-zhishen-candidate.png",
+      "relativeFile": "../classic-heroes-expansion-20261130/water-margin/lu-zhishen-candidate.png",
+      "sha256": "622d29dad6bd045e5bc65d1206105cf76da7610916c3ac8642f4e224957ee72e",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        111,
+        32,
+        660,
+        756
+      ],
+      "alphaOneTailPixelsCleared": 47774,
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+      "nativeSha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\generation.json",
+      "nativeGenerationRecordSha256": "8ab4e1c31e7544c2095637f7057cd531f7641f5e2ec92d74b6d403b2df172ab0",
+      "actualReferenceImagesForLastNativeAICall": [
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "type": "Native-pixel rectangular extraction, 32px transparent padding; no resampling or repaint",
+        "cropBox": [
+          724,
+          0,
+          1448,
+          724
+        ]
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\generation.json",
+      "generationRecordSha256": "8ab4e1c31e7544c2095637f7057cd531f7641f5e2ec92d74b6d403b2df172ab0",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        }
+      ],
+      "novel": "水浒传",
+      "newInThisBatch": false
+    },
+    {
+      "id": "yan-qing",
+      "name": "燕青",
+      "novelGroup": "water-margin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\yan-qing-candidate.png",
+      "relativeFile": "water-margin/yan-qing-candidate.png",
+      "sha256": "7d2be2dddbfb9e3ac6321fdb7319eb8f07dca0826021025385f8ffda694a0948",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "edgeAlphaMax": 0,
+      "visibleBounds": [
+        147,
+        32,
+        595,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\native.png",
+      "nativeSha256": "37c00bce34834367ac326ef13ee4f6b19b44d1528722a7df4d0e301c58ac613c",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\generation.json",
+      "generationRecordSha256": "1e3f95cb0dd3570ee3bfa74dc11715e330842b9339787bf6f2f5c0c2ecc08f1b",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认英雄母图：2.5头身、大头短肢、玉绿象牙暖金色材与手绘衣纹",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+          "purpose": "本项目原创林冲/鲁智深/扈三娘：水浒人物衣料、武器材质、可爱体型与传统服饰",
+          "sha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc"
+        }
+      ],
+      "normalization": {
+        "operation": "native-pixel rectangular extraction, transparent32px padding; no resampling or repaint",
+        "cropBox": [
+          724,
+          0,
+          1448,
+          724
+        ],
+        "paddingLeftTop": [
+          32,
+          32
+        ],
+        "alphaAtMostOneTailPixelsCleared": 18918
+      },
+      "technicalChecksPassed": true,
+      "visualReviewActuallyOpened": true,
+      "userVisualAccepted": false,
+      "inOriginal242RuntimeAssets": false,
+      "notAnAnimationSet": true,
+      "novel": "水浒传",
+      "newInThisBatch": true,
+      "inExistingRuntime242": false
+    },
+    {
+      "id": "gong-sun-sheng",
+      "name": "公孙胜",
+      "novelGroup": "water-margin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\gong-sun-sheng-candidate.png",
+      "relativeFile": "water-margin/gong-sun-sheng-candidate.png",
+      "sha256": "5d9e46f6854c692e05f50e0bdd2371bb7bdebce8d0a5c1bddf56155a7795c2a6",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "edgeAlphaMax": 0,
+      "visibleBounds": [
+        83,
+        32,
+        660,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\native.png",
+      "nativeSha256": "37c00bce34834367ac326ef13ee4f6b19b44d1528722a7df4d0e301c58ac613c",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\generation.json",
+      "generationRecordSha256": "1e3f95cb0dd3570ee3bfa74dc11715e330842b9339787bf6f2f5c0c2ecc08f1b",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认英雄母图：2.5头身、大头短肢、玉绿象牙暖金色材与手绘衣纹",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+          "purpose": "本项目原创林冲/鲁智深/扈三娘：水浒人物衣料、武器材质、可爱体型与传统服饰",
+          "sha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc"
+        }
+      ],
+      "normalization": {
+        "operation": "native-pixel rectangular extraction, transparent32px padding; no resampling or repaint",
+        "cropBox": [
+          1448,
+          0,
+          2172,
+          724
+        ],
+        "paddingLeftTop": [
+          32,
+          32
+        ],
+        "alphaAtMostOneTailPixelsCleared": 21573
+      },
+      "technicalChecksPassed": true,
+      "visualReviewActuallyOpened": true,
+      "userVisualAccepted": false,
+      "inOriginal242RuntimeAssets": false,
+      "notAnAnimationSet": true,
+      "novel": "水浒传",
+      "newInThisBatch": true,
+      "inExistingRuntime242": false
+    },
+    {
+      "id": "hu-sanniang",
+      "name": "扈三娘",
+      "novelGroup": "water-margin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\hu-sanniang-candidate.png",
+      "relativeFile": "../classic-heroes-expansion-20261130/water-margin/hu-sanniang-candidate.png",
+      "sha256": "2757126be76c44349148e734ff0a154eb869cf96e10c1ffe3a3c5ee778cd0763",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        121,
+        53,
+        680,
+        756
+      ],
+      "alphaOneTailPixelsCleared": 20115,
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+      "nativeSha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\generation.json",
+      "nativeGenerationRecordSha256": "8ab4e1c31e7544c2095637f7057cd531f7641f5e2ec92d74b6d403b2df172ab0",
+      "actualReferenceImagesForLastNativeAICall": [
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "type": "Native-pixel rectangular extraction, 32px transparent padding; no resampling or repaint",
+        "cropBox": [
+          1448,
+          0,
+          2172,
+          724
+        ]
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\generation.json",
+      "generationRecordSha256": "8ab4e1c31e7544c2095637f7057cd531f7641f5e2ec92d74b6d403b2df172ab0",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        }
+      ],
+      "novel": "水浒传",
+      "newInThisBatch": false
+    },
+    {
+      "name": "孙悟空",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+      "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+      "size": [
+        647,
+        809
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        93,
+        139,
+        502,
+        714
+      ],
+      "cropBox": [
+        1295,
+        0,
+        1942,
+        809
+      ],
+      "alphaOneTailPixelsCleared": 11700,
+      "operation": "Native-pixel rectangular extraction; alpha<=1 tails set to0; no resampling or repaint.",
+      "generationEvidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\spacing-generation.json",
+      "actualInputForLastAICall": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png",
+      "ancestralStyleInputForFirstAICall": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "id": "sun-wukong",
+      "byteIdenticalReuse": true,
+      "relativeFile": "../classic-heroes-v1-20261129/sun-wukong-candidate.png",
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-spaced-native.png",
+      "nativeSha256": "5ad935d6c5a09741d81ec9b838f49b49538b044034e9957a38d145ef4dfd954e",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\spacing-generation.json",
+      "generationRecordSha256": "f535cb0dba17c894498497f9fe5cca4abaf8f1374da3b446b59f1276cf67b108",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png",
+          "purpose": "本轮原创关羽/武松/孙悟空的准确身份与道家Q版画法；仅调整空间布局",
+          "sha256": "c942b527bf569e4b0bcdecf0ea3bbc81aaaf2025455a6630dd67a74f81fbddff"
+        }
+      ],
+      "novelGroup": "journey-west",
+      "novel": "西游记",
+      "newInThisBatch": false,
+      "technicalChecksPassed": true
+    },
+    {
+      "id": "tang-sanzang",
+      "name": "唐僧",
+      "novelGroup": "journey-west",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\tang-sanzang-candidate.png",
+      "relativeFile": "../classic-heroes-expansion-20261130/journey-west/tang-sanzang-candidate.png",
+      "sha256": "c9d9e1497f493be65451f5266cefa28fa1de1373fc43a6f1c231543cc3ccf090",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        187,
+        49,
+        593,
+        756
+      ],
+      "alphaOneTailPixelsCleared": 27515,
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\native.png",
+      "nativeSha256": "a960ac29a35688d42256ed4a68d98cb30d265d3161d646dc24d6bcd2386b51f0",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\generation.json",
+      "nativeGenerationRecordSha256": "720707b893e2c5a06709b37496a6bd749f8d44f06012092d594278e1bda41dfd",
+      "actualReferenceImagesForLastNativeAICall": [
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "type": "Native-pixel rectangular extraction, 32px transparent padding; no resampling or repaint",
+        "cropBox": [
+          0,
+          0,
+          724,
+          724
+        ]
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\generation.json",
+      "generationRecordSha256": "720707b893e2c5a06709b37496a6bd749f8d44f06012092d594278e1bda41dfd",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        }
+      ],
+      "novel": "西游记",
+      "newInThisBatch": false
+    },
+    {
+      "id": "zhu-bajie",
+      "name": "猪八戒",
+      "novelGroup": "journey-west",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\zhu-bajie-candidate.png",
+      "relativeFile": "../classic-heroes-expansion-20261130/journey-west/zhu-bajie-candidate.png",
+      "sha256": "e76fd867b6242df5021b467026ad7bd5d009a87e2b77745c431ca6eee75224e4",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        121,
+        50,
+        666,
+        750
+      ],
+      "alphaOneTailPixelsCleared": 12230,
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\zhu-bajie-nine-teeth-native.png",
+      "nativeSha256": "a3c6796e4ce0eae92df0d0fca66459f56f747014984a94f99a00fa6c92d40060",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\rake-repair-generation.json",
+      "nativeGenerationRecordSha256": "6801f0d15d65bd43e6e43d18f458adb579eef775abe4195b11f34bdd92d302bb",
+      "actualReferenceImagesForLastNativeAICall": [
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\zhu-bajie-before-rake-repair.png",
+          "sha256": "745833da65e7c0ad28ff5b4d1027fde74b10826304bfbe9e308739d547681dbb",
+          "purpose": "本轮猪八戒实际原画的独立透明切片；锁定身份、服饰、站姿和持耙位置，仅把错误八齿修成九齿",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "type": "Corrected native tight crop, premultiplied-alpha Lanczos downsample and transparent registration",
+        "nativeVisibleBox": [
+          205,
+          76,
+          1060,
+          1174
+        ],
+        "scale": 0.6375227686703097,
+        "paste": [
+          121,
+          50
+        ],
+        "oldEightToothAtlasVersionNotSelected": true,
+        "nineToothCountActuallyReviewed": true
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\rake-repair-generation.json",
+      "generationRecordSha256": "6801f0d15d65bd43e6e43d18f458adb579eef775abe4195b11f34bdd92d302bb",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\zhu-bajie-before-rake-repair.png",
+          "purpose": "本轮猪八戒实际原画的独立透明切片；锁定身份、服饰、站姿和持耙位置，仅把错误八齿修成九齿",
+          "sha256": "745833da65e7c0ad28ff5b4d1027fde74b10826304bfbe9e308739d547681dbb"
+        }
+      ],
+      "novel": "西游记",
+      "newInThisBatch": false
+    },
+    {
+      "id": "sha-wujing",
+      "name": "沙悟净",
+      "novelGroup": "journey-west",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\sha-wujing-candidate.png",
+      "relativeFile": "../classic-heroes-expansion-20261130/journey-west/sha-wujing-candidate.png",
+      "sha256": "0912c4bfa3dc56aafae0cea20c64c14b6e641b3ba6cce8a762f6b359668dddc9",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        148,
+        46,
+        627,
+        742
+      ],
+      "alphaOneTailPixelsCleared": 26158,
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\native.png",
+      "nativeSha256": "a960ac29a35688d42256ed4a68d98cb30d265d3161d646dc24d6bcd2386b51f0",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\generation.json",
+      "nativeGenerationRecordSha256": "720707b893e2c5a06709b37496a6bd749f8d44f06012092d594278e1bda41dfd",
+      "actualReferenceImagesForLastNativeAICall": [
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "type": "Native-pixel rectangular extraction, 32px transparent padding; no resampling or repaint",
+        "cropBox": [
+          1448,
+          0,
+          2172,
+          724
+        ]
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\generation.json",
+      "generationRecordSha256": "720707b893e2c5a06709b37496a6bd749f8d44f06012092d594278e1bda41dfd",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        }
+      ],
+      "novel": "西游记",
+      "newInThisBatch": false
+    },
+    {
+      "id": "xiao-bai-long",
+      "name": "小白龙",
+      "group": "journey-west",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\xiao-bai-long-candidate.png",
+      "sha256": "b19fd4ef6c68063f79c13f912d7d149f4f5a84518b330120bca318a90cfd1b44",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        135,
+        33,
+        619,
+        740
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-a-native.png",
+      "nativeSha256": "ea75d1de9d272f7592c7bfcd7c4f9da3197203494a61978d77a95f0bb9e8536e",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-a-generation.json",
+      "generationRecordSha256": "0112b0f120ea3ebb022da8002457891cf3e01bd0e8c7006052be26e942a814a5",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "本项目已确认同类人物：2.5头身大头短肢、玉绿象牙暖金衣料与精细手绘材质",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+          "purpose": "本项目原创神怪人物的可爱脸型、毛发、冠饰和完整竖持器物处理，不复制孙悟空身份",
+          "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7"
+        }
+      ],
+      "normalization": {
+        "operation": "Native pixel rectangular crop;32px transparent padding;onlyalpha<=1 numerical tails cleared",
+        "cropBox": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 26371,
+        "resampling": false,
+        "semanticBackgroundRemovalByCode": false,
+        "sourceStrongEdgeClippingDetected": false
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "novelGroup": "journey-west",
+      "novel": "西游记",
+      "relativeFile": "journey-west/xiao-bai-long-candidate.png",
+      "newInThisBatch": true
+    },
+    {
+      "id": "guan-yin",
+      "name": "观音",
+      "group": "journey-west",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\guan-yin-candidate.png",
+      "sha256": "89b31065a7693885204ac3157b339019b52a67f24c8c5d68e8cd968bf9002bc0",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        156,
+        37,
+        607,
+        740
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-a-native.png",
+      "nativeSha256": "ea75d1de9d272f7592c7bfcd7c4f9da3197203494a61978d77a95f0bb9e8536e",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-a-generation.json",
+      "generationRecordSha256": "0112b0f120ea3ebb022da8002457891cf3e01bd0e8c7006052be26e942a814a5",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "本项目已确认同类人物：2.5头身大头短肢、玉绿象牙暖金衣料与精细手绘材质",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+          "purpose": "本项目原创神怪人物的可爱脸型、毛发、冠饰和完整竖持器物处理，不复制孙悟空身份",
+          "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7"
+        }
+      ],
+      "normalization": {
+        "operation": "Native pixel rectangular crop;32px transparent padding;onlyalpha<=1 numerical tails cleared",
+        "cropBox": [
+          724,
+          0,
+          1448,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 13863,
+        "resampling": false,
+        "semanticBackgroundRemovalByCode": false,
+        "sourceStrongEdgeClippingDetected": false
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "novelGroup": "journey-west",
+      "novel": "西游记",
+      "relativeFile": "journey-west/guan-yin-candidate.png",
+      "newInThisBatch": true
+    },
+    {
+      "id": "niu-mo-wang",
+      "name": "牛魔王",
+      "group": "journey-west",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\niu-mo-wang-candidate.png",
+      "sha256": "fd9e9b32ec5c93a6c479930b97346cce687d04550fcdfc719551606c7e8ca03f",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        139,
+        45,
+        696,
+        740
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-a-native.png",
+      "nativeSha256": "ea75d1de9d272f7592c7bfcd7c4f9da3197203494a61978d77a95f0bb9e8536e",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-a-generation.json",
+      "generationRecordSha256": "0112b0f120ea3ebb022da8002457891cf3e01bd0e8c7006052be26e942a814a5",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "本项目已确认同类人物：2.5头身大头短肢、玉绿象牙暖金衣料与精细手绘材质",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+          "purpose": "本项目原创神怪人物的可爱脸型、毛发、冠饰和完整竖持器物处理，不复制孙悟空身份",
+          "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7"
+        }
+      ],
+      "normalization": {
+        "operation": "Native pixel rectangular crop;32px transparent padding;onlyalpha<=1 numerical tails cleared",
+        "cropBox": [
+          1448,
+          0,
+          2172,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 14188,
+        "resampling": false,
+        "semanticBackgroundRemovalByCode": false,
+        "sourceStrongEdgeClippingDetected": false
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "novelGroup": "journey-west",
+      "novel": "西游记",
+      "relativeFile": "journey-west/niu-mo-wang-candidate.png",
+      "newInThisBatch": true
+    },
+    {
+      "id": "tie-shan-gong-zhu",
+      "name": "铁扇公主",
+      "group": "journey-west",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\tie-shan-gong-zhu-candidate.png",
+      "sha256": "de96d8f9548dcb73a40cd43069fd13003f6aac926fa467b047411b3579837052",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        182,
+        69,
+        664,
+        724
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-native.png",
+      "nativeSha256": "d768cbd88eb83cf84c5dfaad81d3b54e0cc35e614ccc5f70e145456783937ce3",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-generation.json",
+      "generationRecordSha256": "40e5c49ca9a02857eed57e96673a92f344bb1756b6c5598d026b89320651a999",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png",
+          "purpose": "精确保持本轮铁扇公主/红孩儿/白骨精身份、服装、持物；仅去外围白色柔晕并增加透明留白",
+          "sha256": "cb4339d7ff49ab41de05cb7403d9a41356bf3b8c763cc5faf55396763ee02dc3"
+        }
+      ],
+      "normalization": {
+        "operation": "Native pixel rectangular crop;32px transparent padding;onlyalpha<=1 numerical tails cleared",
+        "cropBox": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 49297,
+        "resampling": false,
+        "semanticBackgroundRemovalByCode": false,
+        "sourceStrongEdgeClippingDetected": false
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "ancestralReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "本项目已确认同类人物：2.5头身大头短肢、玉绿象牙暖金衣料与精细手绘材质",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "actuallyViewed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+          "purpose": "本项目原创神怪人物的可爱脸型、毛发、冠饰和完整竖持器物处理，不复制孙悟空身份",
+          "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+          "actuallyViewed": true
+        }
+      ],
+      "previousNativeNotSelected": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png",
+      "novelGroup": "journey-west",
+      "novel": "西游记",
+      "relativeFile": "journey-west/tie-shan-gong-zhu-candidate.png",
+      "newInThisBatch": true
+    },
+    {
+      "id": "hong-hai-er",
+      "name": "红孩儿",
+      "group": "journey-west",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\hong-hai-er-candidate.png",
+      "sha256": "53962cb6b4a0ab10a48772625359ea08448736ae557bd21eea00df1a488bfda0",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        174,
+        91,
+        613,
+        719
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-native.png",
+      "nativeSha256": "d768cbd88eb83cf84c5dfaad81d3b54e0cc35e614ccc5f70e145456783937ce3",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-generation.json",
+      "generationRecordSha256": "40e5c49ca9a02857eed57e96673a92f344bb1756b6c5598d026b89320651a999",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png",
+          "purpose": "精确保持本轮铁扇公主/红孩儿/白骨精身份、服装、持物；仅去外围白色柔晕并增加透明留白",
+          "sha256": "cb4339d7ff49ab41de05cb7403d9a41356bf3b8c763cc5faf55396763ee02dc3"
+        }
+      ],
+      "normalization": {
+        "operation": "Native pixel rectangular crop;32px transparent padding;onlyalpha<=1 numerical tails cleared",
+        "cropBox": [
+          724,
+          0,
+          1448,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 50225,
+        "resampling": false,
+        "semanticBackgroundRemovalByCode": false,
+        "sourceStrongEdgeClippingDetected": false
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "ancestralReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "本项目已确认同类人物：2.5头身大头短肢、玉绿象牙暖金衣料与精细手绘材质",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "actuallyViewed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+          "purpose": "本项目原创神怪人物的可爱脸型、毛发、冠饰和完整竖持器物处理，不复制孙悟空身份",
+          "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+          "actuallyViewed": true
+        }
+      ],
+      "previousNativeNotSelected": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png",
+      "novelGroup": "journey-west",
+      "novel": "西游记",
+      "relativeFile": "journey-west/hong-hai-er-candidate.png",
+      "newInThisBatch": true
+    },
+    {
+      "id": "bai-gu-jing",
+      "name": "白骨精",
+      "group": "journey-west",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\bai-gu-jing-candidate.png",
+      "sha256": "d521851660233e9372919042830c95488a48602967648fd88239412deaa2faa2",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        119,
+        47,
+        615,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-native.png",
+      "nativeSha256": "d768cbd88eb83cf84c5dfaad81d3b54e0cc35e614ccc5f70e145456783937ce3",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-generation.json",
+      "generationRecordSha256": "40e5c49ca9a02857eed57e96673a92f344bb1756b6c5598d026b89320651a999",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png",
+          "purpose": "精确保持本轮铁扇公主/红孩儿/白骨精身份、服装、持物；仅去外围白色柔晕并增加透明留白",
+          "sha256": "cb4339d7ff49ab41de05cb7403d9a41356bf3b8c763cc5faf55396763ee02dc3"
+        }
+      ],
+      "normalization": {
+        "operation": "Native pixel rectangular crop;32px transparent padding;onlyalpha<=1 numerical tails cleared",
+        "cropBox": [
+          1448,
+          0,
+          2172,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 86670,
+        "resampling": false,
+        "semanticBackgroundRemovalByCode": false,
+        "sourceStrongEdgeClippingDetected": false
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "ancestralReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "本项目已确认同类人物：2.5头身大头短肢、玉绿象牙暖金衣料与精细手绘材质",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "actuallyViewed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+          "purpose": "本项目原创神怪人物的可爱脸型、毛发、冠饰和完整竖持器物处理，不复制孙悟空身份",
+          "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+          "actuallyViewed": true
+        }
+      ],
+      "previousNativeNotSelected": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png",
+      "novelGroup": "journey-west",
+      "novel": "西游记",
+      "relativeFile": "journey-west/bai-gu-jing-candidate.png",
+      "newInThisBatch": true
+    }
+  ],
+  "groupReports": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\assets.json",
+      "sha256": "c021099f7902bad3e636e6921fe0e28be7b00f23a9fccc7ef0e23d2cfedbcf64",
+      "count": 6,
+      "originalDataPreserved": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\assets.json",
+      "sha256": "982c10c188891ec33afe11ad45a9d2832bc069a26f66bfe99a8c56f7f2f8e2a9",
+      "count": 6,
+      "originalDataPreserved": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\assets.json",
+      "sha256": "2f1075d1884552ff4d1ce8398b855f24a857a06fffc103cc2cd75836b4163f72",
+      "count": 6,
+      "originalDataPreserved": true
+    }
+  ],
+  "actualNewCallRecords": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\generation.json",
+      "sha256": "e9db4e27e1aa8af2afd7c69c4222e320f7f4c1d518fc5867fb3a8927e533b4a3",
+      "startedAtUtc": "2026-11-30T07:52:57.506Z",
+      "completedAtUtc": "2026-11-30T07:53:45.225Z",
+      "actualSubmittedToolArguments": {
+        "prompt": "为《一符镇万妖》制作一张三国主要人物原创道家Q版三人全身立绘母图。极宽横版3:1，建议3072×1024，三位各占一个等宽方形列。参考图1是本项目已确认英雄画法；参考图2是本项目原创军师/武将同类材质。只参考2.5头身、大头短肢、清楚大眼、玉绿/象牙/暖金配色、高清细腻手绘衣纹和柔软描边，不复制任何参考人物的身份。三人同一三分之四站姿视角、同一脚底线，每人所有头饰/衣带/武器必须完整在自己列的中央60%宽内；列界各留至少100像素从顶到底贯穿的完全透明竖带，四周至少40像素透明留白。所有脚和头饰完整，绝不裁切或互相遮挡。真正透明背景；绝无地面、阴影、辉光、雾、场景、坐骑、文字、名字、标签、格线、边框、水印或额外人物。兵器竖持或贴近身体，不越到别人的列。原创古典通用人物元素，不使用三国志11或任何现成游戏、影视角色造型。以下三位从左到右必须明显区分：左刘备：成年仁厚君主，大耳朵明显、温和长眉、细黑八字须和小下须，玉金小冠，象牙与玉绿宽袖战袍，双手各持一把短直剑即两把双股剑（恰好两把，不额外增加剑鞘或第三把），剑尖向下收在本列内。中曹操：成年枭雄，较方的圆脸、沉着锐利眼神、修整的短黑须，深玉黑军袍和暖金细甲片，简洁黑玉冠，一手握一柄竖直下垂的佩剑，另一手持收起的竹简，身形结实但仍短肢Q版。右孙权：成年江东君主，赤棕色眉毛和短胡须、明亮眼睛，暖金玉绿小盔甲与象牙披衣，小冠，一手持青玉兵符，另一手扶腰带，赤棕眉须与另外两位的黑须形成区别。三人都不画真实肖像，不画大头以外的写实成年比例。",
+        "referenced_image_paths": [
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png"
+        ],
+        "transparent_background": true
+      }
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\generation.json",
+      "sha256": "a0897d21d5d8dd46a15a0f9f0e78ac0644717680515a6aa72a34847bf688aca5",
+      "startedAtUtc": "2026-11-30T07:53:46.835Z",
+      "completedAtUtc": "2026-11-30T07:54:37.015Z",
+      "actualSubmittedToolArguments": {
+        "prompt": "为《一符镇万妖》制作一张三国主要人物原创道家Q版三人全身立绘母图。极宽横版3:1，建议3072×1024，三位各占一个等宽方形列。参考图1是本项目已确认英雄画法；参考图2是本项目原创军师/武将同类材质。只参考2.5头身、大头短肢、清楚大眼、玉绿/象牙/暖金配色、高清细腻手绘衣纹和柔软描边，不复制任何参考人物的身份。三人同一三分之四站姿视角、同一脚底线，每人所有头饰/衣带/武器必须完整在自己列的中央60%宽内；列界各留至少100像素从顶到底贯穿的完全透明竖带，四周至少40像素透明留白。所有脚和头饰完整，绝不裁切或互相遮挡。真正透明背景；绝无地面、阴影、辉光、雾、场景、坐骑、文字、名字、标签、格线、边框、水印或额外人物。兵器竖持或贴近身体，不越到别人的列。原创古典通用人物元素，不使用三国志11或任何现成游戏、影视角色造型。以下三位从左到右必须明显区分：左吕布：成年勇武男将，英俊无须、浓眉、自信神情，玉金小冠上恰好两支短弯雉羽（完整留在画面内，不做过长高耸），玉绿/暖金圆润铠甲，少量暗朱红腰带，竖持一柄方天画戟，中央枪尖和月牙刃完整可见，不画马。中周瑜：年轻成年英俊男将，无胡须、黑发束起，象牙与玉绿军袍、简洁玉金护肩和小玉冠，短披风，右手持一柄完整的玉金短直佩剑收在本列内，左手自然放于腰间，冷静儒雅，不用羽扇以免与诸葛亮混淆。右貂蝉：成年女性但统一2.5头身道家Q版，端庄可爱，乌黑高髻、暖金小凤钗和玉珠坠，完整象牙/青玉长裙与宽袖、只有少量藕粉色飘带点缀，衣着完全得体无暴露，双手持一柄小巧的象牙玉柄圆团扇，鞋脚和全部发饰完整，不画写实成人长腿。",
+        "referenced_image_paths": [
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png"
+        ],
+        "transparent_background": true
+      }
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repair-generation.json",
+      "sha256": "9307e623a7c6e49f045c1bf730efe69a1c4376323750c48a0a57fd5a1e329bc4",
+      "startedAtUtc": "2026-11-30T07:56:29.102Z",
+      "completedAtUtc": "2026-11-30T07:57:15.731Z",
+      "actualSubmittedToolArguments": {
+        "prompt": "精确编辑这张三人角色原画，保留左宋江、中吴用、右李逵的全部人物形状、脸型、服装、材质、颜色、站姿、帽饰和道具；只做清洁透明背景修复。原图错误带有白色纸底和灰绿雾化底，这些背景必须彻底去掉，使人物轮廓之外包括两列间隙、整张四边、人物与道具之间空洞的背景全部为Alpha=0的真正透明。禁止残留半透明纸底、薄雾、背景颜色、地面影、光晕、白边或任何场景。人物内部和手绘抗锯齿边缘正常保留，不要给人物身体打洞。完整保留宋江卷轴、吴用羽扇竹简、李逵两把板斧、所有脚/帽/飘带。不要新增任何人或文字/标签，不改变人物身份，不抄三国志11或影视游戏造型。保持极宽3:1画布和原三等列顺序，如有必要三人整体等比缩小一点，确保两个贯穿顶部至底部的透明竖带各宽100像素，四边至少32像素完全透明，兵器和头冠不被裁断。输出必须是可直接独立竖切三人PNG的透明抠图母图，不是半透明背景预览。",
+        "referenced_image_paths": [
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png"
+        ],
+        "transparent_background": true
+      }
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\generation.json",
+      "sha256": "8dab44b0a6402a2b8f4f477460468a5e5b4915bda19197cd810bea26b4ca8e91",
+      "startedAtUtc": "2026-11-30T07:52:56.491Z",
+      "completedAtUtc": "2026-11-30T07:54:08.951Z",
+      "actualSubmittedToolArguments": {
+        "prompt": "为《一符镇万妖》新增水浒主要人物，制作一张三人完整全身静态原画母图，极宽横版3:1，目标3072×1024。附图1是已确认的本游戏英雄画法，附图2是本项目现有原创水浒角色，只参照其2.5头身大头短肢、明亮大眼、圆润轮廓、玉绿青玉/象牙暖白/暖金材质、精细高清手绘衣纹与武器质感；不要复制附图旧角色身份。三人从左到右各占等宽独立列、同一脚底线、同样三分之四正侧角度。每人连同头冠、衣带、武器都完整留在本列中央60%宽内，不横跨另一个人；两列交界各留至少100像素从顶部到底部贯穿的完全透明竖带，四边至少40像素透明留白。真实透明背景，完全无地面投影、场景、光晕、云雾、底色、卡框、文字、姓名、标签、格线、水印、坐骑或额外人物。所有人都是原创古典人物的道家Q版游戏设计，不参照三国志11或任何现成游戏、影视版的独有服饰和造型，服饰端庄完整，手与道具自然。保持不同脸型、胡须、帽饰、体型与持物有明显区别。左宋江：温和稳重的圆脸中年首领，小八字须，青玉软巾帽与玉绿传统官袍，象牙内袖与暖金细边，双手持一小卷展开但没有文字的卷轴，仪态亲切。中吴用：清雅聪慧的清瘦军师，黑色长髯、青玉纶巾，象牙长袍与浅玉披衣，右手持完整白羽扇，腰系小竹简，脸型较长、沉静眼神。右李逵：圆壮结实的深棕肤色豪杰，浓黑卷胡须、黑发蓬束，深玉绿劲装和简洁金铜护臂，露少量有力前臂，两手各一柄完整板斧、两斧竖靠身侧但不越列，豪爽大笑；不要丑化或写实恐怖。宋江/吴用/李逵的帽、胡须、胖瘦、武器不能互换。",
+        "referenced_image_paths": [
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png"
+        ],
+        "transparent_background": true
+      }
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\generation.json",
+      "sha256": "1e3f95cb0dd3570ee3bfa74dc11715e330842b9339787bf6f2f5c0c2ecc08f1b",
+      "startedAtUtc": "2026-11-30T07:54:11.494Z",
+      "completedAtUtc": "2026-11-30T07:56:12.987Z",
+      "actualSubmittedToolArguments": {
+        "prompt": "为《一符镇万妖》新增水浒主要人物，制作一张三人完整全身静态原画母图，极宽横版3:1，目标3072×1024。附图1是已确认的本游戏英雄画法，附图2是本项目现有原创水浒角色，只参照其2.5头身大头短肢、明亮大眼、圆润轮廓、玉绿青玉/象牙暖白/暖金材质、精细高清手绘衣纹与武器质感；不要复制附图旧角色身份。三人从左到右各占等宽独立列、同一脚底线、同样三分之四正侧角度。每人连同头冠、衣带、武器都完整留在本列中央60%宽内，不横跨另一个人；两列交界各留至少100像素从顶部到底部贯穿的完全透明竖带，四边至少40像素透明留白。真实透明背景，完全无地面投影、场景、光晕、云雾、底色、卡框、文字、姓名、标签、格线、水印、坐骑或额外人物。所有人都是原创古典人物的道家Q版游戏设计，不参照三国志11或任何现成游戏、影视版的独有服饰和造型，服饰端庄完整，手与道具自然。保持不同脸型、胡须、帽饰、体型与持物有明显区别。左晁盖：壮年首领、方圆脸和短黑胡须，玉金小冠，青玉劲装与暖金护甲片，左掌托一座小巧完整的三层青玉玲珑塔作为绰号识别符器，右手竖持完整金铜长棍，神情豪迈可靠。中燕青：俊秀年轻男子、无胡须，黑发半束、青玉小发冠，玉绿利落劲装与象牙短披肩，前臂露一小段精细云纹刺青，右手持一支小巧竹笛靠近胸前，腰有短刀鞘，微笑机敏洒脱，不画影视服装。右公孙胜：仙风道骨但可爱的道士，黑发高髻青玉道冠、八字须及短髯，青玉/象牙云纹道袍，右手持有清楚白毛束的拂尘贴近身侧，左手持小张无文字玉金符箓，神态从容；拂尘丝束是实体道具，不画背景雾或光。三者身份和器物明显区分。",
+        "referenced_image_paths": [
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png"
+        ],
+        "transparent_background": true
+      }
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-a-generation.json",
+      "sha256": "0112b0f120ea3ebb022da8002457891cf3e01bd0e8c7006052be26e942a814a5",
+      "startedAtUtc": "2026-11-30T07:55:07.694Z",
+      "completedAtUtc": "2026-11-30T07:56:33.629Z",
+      "actualSubmittedToolArguments": {
+        "prompt": "为《一符镇万妖》制作原创西游人物透明母图，极宽横版3:1（建议3072×1024），三位完整全身站立人物从左到右各占一个独立等宽方形列。参考图1仅锁定本项目已确认的道家Q版2.5头身、大头短肢、清楚眼神、玉绿/象牙/暖金主色与细腻手绘衣料；图2仅参考原创神怪人物毛发脸型与器物处理，不复制旧身份。所有人物同一三分之四正侧视角、同一脚底线、统一短肢大头比例；保留各自宗教/古典身份，不把菩萨改成道士。各人物连同角、发饰、衣带、器物控制在本列中央60%宽，列交界留至少100像素从顶部到底部贯通的完全透明竖带，四边至少40像素透明留白，方便直线切片。每根武器竖持/贴近身体，全部冠角/脚/器物必须完整不裁断、不跨列。真正透明背景，无地面投影、阴影、光晕、烟雾、景物、底座、格线、文字、名字、水印、其他人物或坐骑。全新原创古典元素，不使用三国志11或任何现成游戏影视角色造型。本图左：小白龙敖烈人形青年，英俊白发、两支小银白龙角，白玉/青玉王子长袍、金玉腰饰，竖持青玉剑，身形轻巧，不画马。中：观音，温和庄重的成年女性菩萨，黑发隐于完整白纱巾和小莲花冠，象牙白与玉绿完整长袍，一手净瓶、一手细柳枝，两件完整贴近身体，面容慈和、站姿，不画大光环或莲座、不加剑或道冠。右：牛魔王，圆壮但可爱的牛面男性，清楚宽牛鼻、两只粗牛角和牛耳，深玉绿暖金小铠甲与象牙衣料，竖持完整混铁棍，神情豪迈，牛面而不是普通人脸，不画血腥写实。三者身份轮廓明显不同，保持同款游戏画法。",
+        "referenced_image_paths": [
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png"
+        ],
+        "transparent_background": true
+      }
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-generation.json",
+      "sha256": "40e5c49ca9a02857eed57e96673a92f344bb1756b6c5598d026b89320651a999",
+      "startedAtUtc": "2026-11-30T08:01:27.557Z",
+      "completedAtUtc": "2026-11-30T08:03:02.716Z",
+      "actualSubmittedToolArguments": {
+        "prompt": "精确清理附图的三位原创道家Q版人物游戏精灵。只移除每个完整人物外缘之外的白色/灰色柔光、雾状描边和扩散光晕，使轮廓之外立即为真正透明，保留正常一像素抗锯齿边缘；不要给人物画白描边或任何阴影。人物内部原本的象牙白衣料、白发、珠饰和金玉纹理必须保留，不能把白色衣物抠空、变黑或染色。保持左铁扇公主、中央红孩儿、右白骨精的脸、发型、衣装配色、器物、站姿和Q版比例不变；三人连同各自全部发饰/衣带/扇叶/枪/法杖作为整体各等比缩小约10%，仍在独立三列，脚底线一致。保持极宽3:1横画布，各列之间有至少100像素完全透明竖带、整张四边至少40像素全透明留白；全部头饰和器物不裁切。真正透明背景，不要米色纸、地面、光效、雾、线框、文字、标记或额外人物。适合在深玉绿或浅象牙任意底色上直接使用，必须看不到外扩白灰光晕。此为原图的透明边缘修正，不重新设计人物，不使用任何现成游戏或影视素材。",
+        "referenced_image_paths": [
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png"
+        ],
+        "transparent_background": true
+      }
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-generation.json",
+      "sha256": "805cb0e7bd838d670aa61bd88a90e2b0d64cee864eec020e205293db5b734bd0",
+      "startedAtUtc": "2026-11-30T07:58:14.836Z",
+      "completedAtUtc": "2026-11-30T07:59:57.935Z",
+      "actualSubmittedToolArguments": {
+        "prompt": "为《一符镇万妖》制作原创西游人物透明母图，极宽横版3:1（建议3072×1024），三位完整全身站立人物从左到右各占一个独立等宽方形列。参考图1仅锁定本项目已确认的道家Q版2.5头身、大头短肢、清楚眼神、玉绿/象牙/暖金主色与细腻手绘衣料；图2仅参考原创神怪人物毛发脸型与器物处理，不复制旧身份。所有人物同一三分之四正侧视角、同一脚底线、统一短肢大头比例；保留各自宗教/古典身份，不把菩萨改成道士。各人物连同角、发饰、衣带、器物控制在本列中央60%宽，列交界留至少100像素从顶部到底部贯通的完全透明竖带，四边至少40像素透明留白，方便直线切片。每根武器竖持/贴近身体，全部冠角/脚/器物必须完整不裁断、不跨列。真正透明背景，无地面投影、阴影、光晕、烟雾、景物、底座、格线、文字、名字、水印、其他人物或坐骑。全新原创古典元素，不使用三国志11或任何现成游戏影视角色造型。本图左：铁扇公主，端庄自信成年女性，乌黑双髻、暖金玉簪，青玉/象牙完整长裙，少量暗朱红腰带点缀，持一把完整的大芭蕉扇竖放身侧贴近身体，扇叶清楚且不跨列，不加火海。中：红孩儿，可爱儿童男角、两只小发髻，红铜/象牙/玉绿完整劲装长裤与靴子，竖持小红缨火尖枪，不画大团火焰遮轮廓，不暴露躯体，不加额外小孩。右：白骨精，可爱神秘成年女妖，白色长发、玉簪与小骨符，象牙白/青玉完整飘带长裙、少量浅紫细节，持白玉骨纹法杖，小圆润骨饰无写实恐怖、无血肉，清楚完整脚和衣裙下摆。三人性别、发色、器物与身份明显区分，保持同款游戏画法。",
+        "referenced_image_paths": [
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png"
+        ],
+        "transparent_background": true
+      }
+    }
+  ],
+  "allThirtyPngsDecodedAndHashMatched": true,
+  "allSelectedNativeCallsHadRealImageInputs": true,
+  "allNovelCharactersClaimedComplete": false,
+  "allUserVisualAccepted": false,
+  "baseConfiguredPictureScopeComplete": true,
+  "baseRuntimeIdCountUnchanged": 242,
+  "frozenUiCountUnchanged": 131,
+  "wholeGameOrNewCharacterAnimationClaimed": false,
+  "historical41NativeCallEvidenceGapPreserved": true
+}

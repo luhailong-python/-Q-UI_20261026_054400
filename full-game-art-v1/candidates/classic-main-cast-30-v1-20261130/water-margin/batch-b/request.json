@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared-before-call",
+  "batch": "batch-b",
+  "characters": [
+    [
+      "chao-gai",
+      "晁盖"
+    ],
+    [
+      "yan-qing",
+      "燕青"
+    ],
+    [
+      "gong-sun-sheng",
+      "公孙胜"
+    ]
+  ],
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "references": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+      "purpose": "已确认英雄母图：2.5头身、大头短肢、玉绿象牙暖金色材与手绘衣纹",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+      "sha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+      "purpose": "本项目原创林冲/鲁智深/扈三娘：水浒人物衣料、武器材质、可爱体型与传统服饰",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+    }
+  ],
+  "actualSubmittedToolArguments": {
+    "prompt": "为《一符镇万妖》新增水浒主要人物，制作一张三人完整全身静态原画母图，极宽横版3:1，目标3072×1024。附图1是已确认的本游戏英雄画法，附图2是本项目现有原创水浒角色，只参照其2.5头身大头短肢、明亮大眼、圆润轮廓、玉绿青玉/象牙暖白/暖金材质、精细高清手绘衣纹与武器质感；不要复制附图旧角色身份。三人从左到右各占等宽独立列、同一脚底线、同样三分之四正侧角度。每人连同头冠、衣带、武器都完整留在本列中央60%宽内，不横跨另一个人；两列交界各留至少100像素从顶部到底部贯穿的完全透明竖带，四边至少40像素透明留白。真实透明背景，完全无地面投影、场景、光晕、云雾、底色、卡框、文字、姓名、标签、格线、水印、坐骑或额外人物。所有人都是原创古典人物的道家Q版游戏设计，不参照三国志11或任何现成游戏、影视版的独有服饰和造型，服饰端庄完整，手与道具自然。保持不同脸型、胡须、帽饰、体型与持物有明显区别。左晁盖：壮年首领、方圆脸和短黑胡须，玉金小冠，青玉劲装与暖金护甲片，左掌托一座小巧完整的三层青玉玲珑塔作为绰号识别符器，右手竖持完整金铜长棍，神情豪迈可靠。中燕青：俊秀年轻男子、无胡须，黑发半束、青玉小发冠，玉绿利落劲装与象牙短披肩，前臂露一小段精细云纹刺青，右手持一支小巧竹笛靠近胸前，腰有短刀鞘，微笑机敏洒脱，不画影视服装。右公孙胜：仙风道骨但可爱的道士，黑发高髻青玉道冠、八字须及短髯，青玉/象牙云纹道袍，右手持有清楚白毛束的拂尘贴近身侧，左手持小张无文字玉金符箓，神态从容；拂尘丝束是实体道具，不画背景雾或光。三者身份和器物明显区分。",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png"
+    ],
+    "transparent_background": true
+  }
+}

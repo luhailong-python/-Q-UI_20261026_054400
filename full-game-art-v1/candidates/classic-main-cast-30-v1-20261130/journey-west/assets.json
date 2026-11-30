@@ -1,0 +1,412 @@
+{
+  "createdAtUtc": "2026-11-30T08:05:39.964860+00:00",
+  "group": "journey-west",
+  "count": 6,
+  "actualAICallsCompleted": 3,
+  "actualModel": null,
+  "actualQuality": null,
+  "status": "independent-static-candidates-awaiting-user-visual-adoption",
+  "allTechnicalChecksPassed": true,
+  "oldRuntime242Changed": false,
+  "assets": [
+    {
+      "id": "xiao-bai-long",
+      "name": "小白龙",
+      "group": "journey-west",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\xiao-bai-long-candidate.png",
+      "sha256": "b19fd4ef6c68063f79c13f912d7d149f4f5a84518b330120bca318a90cfd1b44",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        135,
+        33,
+        619,
+        740
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-a-native.png",
+      "nativeSha256": "ea75d1de9d272f7592c7bfcd7c4f9da3197203494a61978d77a95f0bb9e8536e",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-a-generation.json",
+      "generationRecordSha256": "0112b0f120ea3ebb022da8002457891cf3e01bd0e8c7006052be26e942a814a5",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "本项目已确认同类人物：2.5头身大头短肢、玉绿象牙暖金衣料与精细手绘材质",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "actuallyViewed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+          "purpose": "本项目原创神怪人物的可爱脸型、毛发、冠饰和完整竖持器物处理，不复制孙悟空身份",
+          "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "operation": "Native pixel rectangular crop;32px transparent padding;onlyalpha<=1 numerical tails cleared",
+        "cropBox": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 26371,
+        "resampling": false,
+        "semanticBackgroundRemovalByCode": false,
+        "sourceStrongEdgeClippingDetected": false
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false
+    },
+    {
+      "id": "guan-yin",
+      "name": "观音",
+      "group": "journey-west",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\guan-yin-candidate.png",
+      "sha256": "89b31065a7693885204ac3157b339019b52a67f24c8c5d68e8cd968bf9002bc0",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        156,
+        37,
+        607,
+        740
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-a-native.png",
+      "nativeSha256": "ea75d1de9d272f7592c7bfcd7c4f9da3197203494a61978d77a95f0bb9e8536e",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-a-generation.json",
+      "generationRecordSha256": "0112b0f120ea3ebb022da8002457891cf3e01bd0e8c7006052be26e942a814a5",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "本项目已确认同类人物：2.5头身大头短肢、玉绿象牙暖金衣料与精细手绘材质",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "actuallyViewed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+          "purpose": "本项目原创神怪人物的可爱脸型、毛发、冠饰和完整竖持器物处理，不复制孙悟空身份",
+          "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "operation": "Native pixel rectangular crop;32px transparent padding;onlyalpha<=1 numerical tails cleared",
+        "cropBox": [
+          724,
+          0,
+          1448,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 13863,
+        "resampling": false,
+        "semanticBackgroundRemovalByCode": false,
+        "sourceStrongEdgeClippingDetected": false
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false
+    },
+    {
+      "id": "niu-mo-wang",
+      "name": "牛魔王",
+      "group": "journey-west",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\niu-mo-wang-candidate.png",
+      "sha256": "fd9e9b32ec5c93a6c479930b97346cce687d04550fcdfc719551606c7e8ca03f",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        139,
+        45,
+        696,
+        740
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-a-native.png",
+      "nativeSha256": "ea75d1de9d272f7592c7bfcd7c4f9da3197203494a61978d77a95f0bb9e8536e",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-a-generation.json",
+      "generationRecordSha256": "0112b0f120ea3ebb022da8002457891cf3e01bd0e8c7006052be26e942a814a5",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "本项目已确认同类人物：2.5头身大头短肢、玉绿象牙暖金衣料与精细手绘材质",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "actuallyViewed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+          "purpose": "本项目原创神怪人物的可爱脸型、毛发、冠饰和完整竖持器物处理，不复制孙悟空身份",
+          "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "operation": "Native pixel rectangular crop;32px transparent padding;onlyalpha<=1 numerical tails cleared",
+        "cropBox": [
+          1448,
+          0,
+          2172,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 14188,
+        "resampling": false,
+        "semanticBackgroundRemovalByCode": false,
+        "sourceStrongEdgeClippingDetected": false
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false
+    },
+    {
+      "id": "tie-shan-gong-zhu",
+      "name": "铁扇公主",
+      "group": "journey-west",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\tie-shan-gong-zhu-candidate.png",
+      "sha256": "de96d8f9548dcb73a40cd43069fd13003f6aac926fa467b047411b3579837052",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        182,
+        69,
+        664,
+        724
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-native.png",
+      "nativeSha256": "d768cbd88eb83cf84c5dfaad81d3b54e0cc35e614ccc5f70e145456783937ce3",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-generation.json",
+      "generationRecordSha256": "40e5c49ca9a02857eed57e96673a92f344bb1756b6c5598d026b89320651a999",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png",
+          "sha256": "cb4339d7ff49ab41de05cb7403d9a41356bf3b8c763cc5faf55396763ee02dc3",
+          "purpose": "精确保持本轮铁扇公主/红孩儿/白骨精身份、服装、持物；仅去外围白色柔晕并增加透明留白",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "operation": "Native pixel rectangular crop;32px transparent padding;onlyalpha<=1 numerical tails cleared",
+        "cropBox": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 49297,
+        "resampling": false,
+        "semanticBackgroundRemovalByCode": false,
+        "sourceStrongEdgeClippingDetected": false
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "ancestralReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "本项目已确认同类人物：2.5头身大头短肢、玉绿象牙暖金衣料与精细手绘材质",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "actuallyViewed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+          "purpose": "本项目原创神怪人物的可爱脸型、毛发、冠饰和完整竖持器物处理，不复制孙悟空身份",
+          "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+          "actuallyViewed": true
+        }
+      ],
+      "previousNativeNotSelected": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png"
+    },
+    {
+      "id": "hong-hai-er",
+      "name": "红孩儿",
+      "group": "journey-west",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\hong-hai-er-candidate.png",
+      "sha256": "53962cb6b4a0ab10a48772625359ea08448736ae557bd21eea00df1a488bfda0",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        174,
+        91,
+        613,
+        719
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-native.png",
+      "nativeSha256": "d768cbd88eb83cf84c5dfaad81d3b54e0cc35e614ccc5f70e145456783937ce3",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-generation.json",
+      "generationRecordSha256": "40e5c49ca9a02857eed57e96673a92f344bb1756b6c5598d026b89320651a999",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png",
+          "sha256": "cb4339d7ff49ab41de05cb7403d9a41356bf3b8c763cc5faf55396763ee02dc3",
+          "purpose": "精确保持本轮铁扇公主/红孩儿/白骨精身份、服装、持物；仅去外围白色柔晕并增加透明留白",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "operation": "Native pixel rectangular crop;32px transparent padding;onlyalpha<=1 numerical tails cleared",
+        "cropBox": [
+          724,
+          0,
+          1448,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 50225,
+        "resampling": false,
+        "semanticBackgroundRemovalByCode": false,
+        "sourceStrongEdgeClippingDetected": false
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "ancestralReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "本项目已确认同类人物：2.5头身大头短肢、玉绿象牙暖金衣料与精细手绘材质",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "actuallyViewed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+          "purpose": "本项目原创神怪人物的可爱脸型、毛发、冠饰和完整竖持器物处理，不复制孙悟空身份",
+          "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+          "actuallyViewed": true
+        }
+      ],
+      "previousNativeNotSelected": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png"
+    },
+    {
+      "id": "bai-gu-jing",
+      "name": "白骨精",
+      "group": "journey-west",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\bai-gu-jing-candidate.png",
+      "sha256": "d521851660233e9372919042830c95488a48602967648fd88239412deaa2faa2",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        119,
+        47,
+        615,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-native.png",
+      "nativeSha256": "d768cbd88eb83cf84c5dfaad81d3b54e0cc35e614ccc5f70e145456783937ce3",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-generation.json",
+      "generationRecordSha256": "40e5c49ca9a02857eed57e96673a92f344bb1756b6c5598d026b89320651a999",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png",
+          "sha256": "cb4339d7ff49ab41de05cb7403d9a41356bf3b8c763cc5faf55396763ee02dc3",
+          "purpose": "精确保持本轮铁扇公主/红孩儿/白骨精身份、服装、持物；仅去外围白色柔晕并增加透明留白",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "operation": "Native pixel rectangular crop;32px transparent padding;onlyalpha<=1 numerical tails cleared",
+        "cropBox": [
+          1448,
+          0,
+          2172,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 86670,
+        "resampling": false,
+        "semanticBackgroundRemovalByCode": false,
+        "sourceStrongEdgeClippingDetected": false
+      },
+      "technicalChecksPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "ancestralReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "本项目已确认同类人物：2.5头身大头短肢、玉绿象牙暖金衣料与精细手绘材质",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "actuallyViewed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+          "purpose": "本项目原创神怪人物的可爱脸型、毛发、冠饰和完整竖持器物处理，不复制孙悟空身份",
+          "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+          "actuallyViewed": true
+        }
+      ],
+      "previousNativeNotSelected": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared-before-call",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "reason": "Original native had a diffuse white outer glow visible over dark background and outer-edgeAlphaMax28; keep it as rejected technical snapshot.",
+  "references": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png",
+      "sha256": "cb4339d7ff49ab41de05cb7403d9a41356bf3b8c763cc5faf55396763ee02dc3",
+      "purpose": "精确保持本轮铁扇公主/红孩儿/白骨精身份、服装、持物；仅去外围白色柔晕并增加透明留白",
+      "actuallyViewed": true
+    }
+  ],
+  "actualSubmittedToolArguments": {
+    "prompt": "精确清理附图的三位原创道家Q版人物游戏精灵。只移除每个完整人物外缘之外的白色/灰色柔光、雾状描边和扩散光晕，使轮廓之外立即为真正透明，保留正常一像素抗锯齿边缘；不要给人物画白描边或任何阴影。人物内部原本的象牙白衣料、白发、珠饰和金玉纹理必须保留，不能把白色衣物抠空、变黑或染色。保持左铁扇公主、中央红孩儿、右白骨精的脸、发型、衣装配色、器物、站姿和Q版比例不变；三人连同各自全部发饰/衣带/扇叶/枪/法杖作为整体各等比缩小约10%，仍在独立三列，脚底线一致。保持极宽3:1横画布，各列之间有至少100像素完全透明竖带、整张四边至少40像素全透明留白；全部头饰和器物不裁切。真正透明背景，不要米色纸、地面、光效、雾、线框、文字、标记或额外人物。适合在深玉绿或浅象牙任意底色上直接使用，必须看不到外扩白灰光晕。此为原图的透明边缘修正，不重新设计人物，不使用任何现成游戏或影视素材。",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png"
+    ],
+    "transparent_background": true
+  }
+}

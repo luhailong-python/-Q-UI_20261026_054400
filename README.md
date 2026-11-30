@@ -8,6 +8,8 @@
 
 新增名著人物系列现有[12人离线预览](full-game-art-v1/candidates/classic-heroes-expansion-20261130/index.html)：三国关羽/诸葛亮/赵云/张飞，水浒武松/林冲/鲁智深/扈三娘，西游孙悟空/唐僧/猪八戒/沙悟净。本轮9张新图加上一批3张按字节复用，均为独立透明静态候选；未并入原11身份或既有242个ID，不使用三国志11造型或图片。[12人透明PNG轻量包](full-game-art-v1/delivery/yifu_zhen_wanyao_classic_heroes_12_candidates_20261130.zip) · [本批逐图参考与检查](full-game-art-v1/candidates/classic-heroes-expansion-20261130/README.md)
 
+当前进一步完成[30名主要人物预览](full-game-art-v1/candidates/classic-main-cast-30-v1-20261130/index.html)，每部10名，18新制+12原图复用。新增刘备、曹操、孙权、吕布、周瑜、貂蝉；宋江、吴用、李逵、晁盖、燕青、公孙胜；小白龙、观音、牛魔王、铁扇公主、红孩儿、白骨精。[30人透明PNG包](full-game-art-v1/delivery/yifu_zhen_wanyao_classic_main_cast_30_candidates_20261130.zip) · [逐图真实参考](full-game-art-v1/candidates/classic-main-cast-30-v1-20261130/README.md)。当前为可目验的静态原画选择，不冒称三部小说全部人物或新增完整动作套组，原242运行ID/131UI及先前图片均保持不变。
+
 Unity下一阶段已启动：[接入工程与实际验证状态](unity-project-v1/README.md)。本地旧Git已清理，仅从当前交付快照继续；缓存/Library等不纳入版本。
 
 已完成并验收的本地美术交付，对应固定功能基线与已确认演示扩展。正式名称与Logo已纳入本仓库。

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "status": "source-generated-and-visually-reviewed-static-candidate",
+  "group": "batch-b",
+  "characters": [
+    [
+      "lu-bu",
+      "吕布"
+    ],
+    [
+      "zhou-yu",
+      "周瑜"
+    ],
+    [
+      "diao-chan",
+      "貂蝉"
+    ]
+  ],
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "references": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+      "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+      "actuallyViewed": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+      "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+      "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b",
+      "actuallyViewed": true
+    }
+  ],
+  "referenceViewingEvidence": "本轮已实际打开两张原PNG并完整显示；各调用前再次打开相同原图，真实图像输入为下列原PNG。",
+  "actualSubmittedToolArguments": {
+    "prompt": "为《一符镇万妖》制作一张三国主要人物原创道家Q版三人全身立绘母图。极宽横版3:1，建议3072×1024，三位各占一个等宽方形列。参考图1是本项目已确认英雄画法；参考图2是本项目原创军师/武将同类材质。只参考2.5头身、大头短肢、清楚大眼、玉绿/象牙/暖金配色、高清细腻手绘衣纹和柔软描边，不复制任何参考人物的身份。三人同一三分之四站姿视角、同一脚底线，每人所有头饰/衣带/武器必须完整在自己列的中央60%宽内；列界各留至少100像素从顶到底贯穿的完全透明竖带，四周至少40像素透明留白。所有脚和头饰完整，绝不裁切或互相遮挡。真正透明背景；绝无地面、阴影、辉光、雾、场景、坐骑、文字、名字、标签、格线、边框、水印或额外人物。兵器竖持或贴近身体，不越到别人的列。原创古典通用人物元素，不使用三国志11或任何现成游戏、影视角色造型。以下三位从左到右必须明显区分：左吕布：成年勇武男将，英俊无须、浓眉、自信神情，玉金小冠上恰好两支短弯雉羽（完整留在画面内，不做过长高耸），玉绿/暖金圆润铠甲，少量暗朱红腰带，竖持一柄方天画戟，中央枪尖和月牙刃完整可见，不画马。中周瑜：年轻成年英俊男将，无胡须、黑发束起，象牙与玉绿军袍、简洁玉金护肩和小玉冠，短披风，右手持一柄完整的玉金短直佩剑收在本列内，左手自然放于腰间，冷静儒雅，不用羽扇以免与诸葛亮混淆。右貂蝉：成年女性但统一2.5头身道家Q版，端庄可爱，乌黑高髻、暖金小凤钗和玉珠坠，完整象牙/青玉长裙与宽袖、只有少量藕粉色飘带点缀，衣着完全得体无暴露，双手持一柄小巧的象牙玉柄圆团扇，鞋脚和全部发饰完整，不画写实成人长腿。",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png"
+    ],
+    "transparent_background": true
+  },
+  "actualCallCompleted": true,
+  "startedAtUtc": "2026-11-30T07:53:46.835Z",
+  "completedAtUtc": "2026-11-30T07:54:37.015Z",
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b6b-7a72-7140-a503-88db1ca4e3be\\exec-d0133d28-b0cc-4de3-a3c7-0e8575b346bb.png",
+  "toolResultOutputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22b6b-7a72-7140-a503-88db1ca4e3be as C:\\Users\\luyua\\.codex\\generated_images\\01a22b6b-7a72-7140-a503-88db1ca4e3be\\exec-d0133d28-b0cc-4de3-a3c7-0e8575b346bb.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "output": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\native.png",
+    "sha256": "b403300440d525f3de270f407151061b8a567dc9168e8db44e18156a499a3fa1",
+    "size": [
+      2172,
+      724
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "nativeFileMtimeObservedUtc": "2026-11-30T07:54:36.506274+00:00"
+  },
+  "visualTechnicalReview": {
+    "batch": "batch-b",
+    "actuallyOpenedNativeImage": true,
+    "actuallyOpenedLightDarkInspection": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\light-dark-inspection.jpg",
+    "identitiesDistinct": true,
+    "completeFeetAndProps": true,
+    "verticalCutAlphaMax": [
+      0,
+      0
+    ],
+    "nativeOuterEdgeAlphaMax": 6,
+    "noStrongSilhouetteCutAtSourceEdge": true,
+    "requested3072SizeNotClaimedActual": true,
+    "notes": "Native2172x724 retained; outer edge has only weak alpha tails<=6. Final transparent padding is technical, not new native detail."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "checkedAtUtc": "2026-11-30T08:06:22.222359+00:00",
+  "selectedCandidateCount": 6,
+  "passed": true,
+  "actuallyOpenedFullLightAndDarkExports": true,
+  "reviewImages": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\exports-light.jpg",
+      "sha256": "8adcc8f42f87a39dd0501fffa3a95809e39f683bf00953eb7cfd5fa41d56fdf1"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\exports-dark.jpg",
+      "sha256": "0727f7e456a36126f535eb297b0f13ae92f870717a8e94fec15e01a6a56bdd3a"
+    }
+  ],
+  "visualObservations": [
+    "小白龙银白双龙角与玉剑、观音净瓶柳枝、牛魔王牛鼻双角和棍分别完整可辨。",
+    "铁扇芭蕉扇、红孩儿双髻红缨枪、白骨精白发骨杖完整可辨。",
+    "统一玉绿象牙暖金手绘Q版；后组三人使用实际附原图修正版，原有外扩白色柔晕技术失败保留，未选旧原稿。",
+    "正常衣料/白发柔描边保留；无代码语义抠图或补画。"
+  ],
+  "assets": [
+    {
+      "id": "xiao-bai-long",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\xiao-bai-long-candidate.png",
+      "sha256": "b19fd4ef6c68063f79c13f912d7d149f4f5a84518b330120bca318a90cfd1b44",
+      "decodePassed": true,
+      "edgeAlphaMax": 0
+    },
+    {
+      "id": "guan-yin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\guan-yin-candidate.png",
+      "sha256": "89b31065a7693885204ac3157b339019b52a67f24c8c5d68e8cd968bf9002bc0",
+      "decodePassed": true,
+      "edgeAlphaMax": 0
+    },
+    {
+      "id": "niu-mo-wang",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\niu-mo-wang-candidate.png",
+      "sha256": "fd9e9b32ec5c93a6c479930b97346cce687d04550fcdfc719551606c7e8ca03f",
+      "decodePassed": true,
+      "edgeAlphaMax": 0
+    },
+    {
+      "id": "tie-shan-gong-zhu",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\tie-shan-gong-zhu-candidate.png",
+      "sha256": "de96d8f9548dcb73a40cd43069fd13003f6aac926fa467b047411b3579837052",
+      "decodePassed": true,
+      "edgeAlphaMax": 0
+    },
+    {
+      "id": "hong-hai-er",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\hong-hai-er-candidate.png",
+      "sha256": "53962cb6b4a0ab10a48772625359ea08448736ae557bd21eea00df1a488bfda0",
+      "decodePassed": true,
+      "edgeAlphaMax": 0
+    },
+    {
+      "id": "bai-gu-jing",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\bai-gu-jing-candidate.png",
+      "sha256": "d521851660233e9372919042830c95488a48602967648fd88239412deaa2faa2",
+      "decodePassed": true,
+      "edgeAlphaMax": 0
+    }
+  ],
+  "userVisualAccepted": false,
+  "noGitOrOtherProjectWrites": true
+}

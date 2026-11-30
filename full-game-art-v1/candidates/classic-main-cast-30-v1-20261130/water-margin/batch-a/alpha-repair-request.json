@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared-before-repair",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "references": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+      "purpose": "本轮宋江/吴用/李逵原生原画的精确身份与服装武器，仅修复错误纸底/雾化背景为真实透明",
+      "sha256": "189cef0421f533cf3581568b747680f3198b5d385f669f4ef05f146accfd8df1",
+      "actuallyViewed": true,
+      "viewEvidence": "已实际view_image打开原native，并查看浅米/深玉合成诊断；原Alpha20..252不通过"
+    }
+  ],
+  "actualSubmittedToolArguments": {
+    "prompt": "精确编辑这张三人角色原画，保留左宋江、中吴用、右李逵的全部人物形状、脸型、服装、材质、颜色、站姿、帽饰和道具；只做清洁透明背景修复。原图错误带有白色纸底和灰绿雾化底，这些背景必须彻底去掉，使人物轮廓之外包括两列间隙、整张四边、人物与道具之间空洞的背景全部为Alpha=0的真正透明。禁止残留半透明纸底、薄雾、背景颜色、地面影、光晕、白边或任何场景。人物内部和手绘抗锯齿边缘正常保留，不要给人物身体打洞。完整保留宋江卷轴、吴用羽扇竹简、李逵两把板斧、所有脚/帽/飘带。不要新增任何人或文字/标签，不改变人物身份，不抄三国志11或影视游戏造型。保持极宽3:1画布和原三等列顺序，如有必要三人整体等比缩小一点，确保两个贯穿顶部至底部的透明竖带各宽100像素，四边至少32像素完全透明，兵器和头冠不被裁断。输出必须是可直接独立竖切三人PNG的透明抠图母图，不是半透明背景预览。",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png"
+    ],
+    "transparent_background": true
+  }
+}

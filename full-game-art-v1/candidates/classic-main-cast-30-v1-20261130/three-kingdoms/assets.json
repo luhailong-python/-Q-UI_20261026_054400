@@ -1,0 +1,423 @@
+{
+  "recordedAtUtc": "2026-11-30T07:56:40.932102+00:00",
+  "scope": "Six independent original Daoist chibi Three-Kingdoms static candidates",
+  "count": 6,
+  "actualNativeAICallsCompleted": 2,
+  "actualModel": null,
+  "actualQuality": null,
+  "assets": [
+    {
+      "id": "liu-bei",
+      "name": "刘备",
+      "novel": "三国演义",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\liu-bei-candidate.png",
+      "sha256": "24a29fc429c72fee3af5650434e203e5194d3800097008927313f31976cbc68f",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        137,
+        32,
+        675,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\native.png",
+      "nativeSha256": "f02de64c11e3ab2ecbab5a179a3f211398d9db295b62f322c31cde55c051c813",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\generation.json",
+      "generationRecordSha256": "e9db4e27e1aa8af2afd7c69c4222e320f7f4c1d518fc5867fb3a8927e533b4a3",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "actuallyViewed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+          "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+          "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "type": "native-pixel rectangular extraction,32px transparent padding; no resampling/repaint",
+        "cropBox": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 15852,
+        "strongSourceSilhouetteClipped": false
+      },
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "novelGroup": "three-kingdoms",
+      "relativeFile": "three-kingdoms/liu-bei-candidate.png"
+    },
+    {
+      "id": "cao-cao",
+      "name": "曹操",
+      "novel": "三国演义",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\cao-cao-candidate.png",
+      "sha256": "0235d27713b3e49888f0d89ac207faefaa17251392e03ee1dc7b7e1f6eef3e49",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        86,
+        32,
+        683,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\native.png",
+      "nativeSha256": "f02de64c11e3ab2ecbab5a179a3f211398d9db295b62f322c31cde55c051c813",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\generation.json",
+      "generationRecordSha256": "e9db4e27e1aa8af2afd7c69c4222e320f7f4c1d518fc5867fb3a8927e533b4a3",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "actuallyViewed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+          "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+          "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "type": "native-pixel rectangular extraction,32px transparent padding; no resampling/repaint",
+        "cropBox": [
+          724,
+          0,
+          1448,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 10939,
+        "strongSourceSilhouetteClipped": false
+      },
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "novelGroup": "three-kingdoms",
+      "relativeFile": "three-kingdoms/cao-cao-candidate.png"
+    },
+    {
+      "id": "sun-quan",
+      "name": "孙权",
+      "novel": "三国演义",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\sun-quan-candidate.png",
+      "sha256": "339f75a424ddcfb11dbec4ea02d63ee89a17a70fe3c314da1f5ca01619ad815a",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        97,
+        32,
+        671,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\native.png",
+      "nativeSha256": "f02de64c11e3ab2ecbab5a179a3f211398d9db295b62f322c31cde55c051c813",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\generation.json",
+      "generationRecordSha256": "e9db4e27e1aa8af2afd7c69c4222e320f7f4c1d518fc5867fb3a8927e533b4a3",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "actuallyViewed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+          "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+          "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "type": "native-pixel rectangular extraction,32px transparent padding; no resampling/repaint",
+        "cropBox": [
+          1448,
+          0,
+          2172,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 18122,
+        "strongSourceSilhouetteClipped": false
+      },
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "novelGroup": "three-kingdoms",
+      "relativeFile": "three-kingdoms/sun-quan-candidate.png"
+    },
+    {
+      "id": "lu-bu",
+      "name": "吕布",
+      "novel": "三国演义",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\lu-bu-candidate.png",
+      "sha256": "f4006b861a477af714709ac966132700b7c42bd221f9ba01ae47def08da5c237",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        156,
+        32,
+        678,
+        742
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\native.png",
+      "nativeSha256": "b403300440d525f3de270f407151061b8a567dc9168e8db44e18156a499a3fa1",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\generation.json",
+      "generationRecordSha256": "a0897d21d5d8dd46a15a0f9f0e78ac0644717680515a6aa72a34847bf688aca5",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "actuallyViewed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+          "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+          "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "type": "native-pixel rectangular extraction,32px transparent padding; no resampling/repaint",
+        "cropBox": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 30259,
+        "strongSourceSilhouetteClipped": false
+      },
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "novelGroup": "three-kingdoms",
+      "relativeFile": "three-kingdoms/lu-bu-candidate.png"
+    },
+    {
+      "id": "zhou-yu",
+      "name": "周瑜",
+      "novel": "三国演义",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\zhou-yu-candidate.png",
+      "sha256": "e496fa49fc4ba8cd2d920c9abb17089a560b94cefefcbe32a7b094c04fed26bc",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        134,
+        40,
+        597,
+        744
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\native.png",
+      "nativeSha256": "b403300440d525f3de270f407151061b8a567dc9168e8db44e18156a499a3fa1",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\generation.json",
+      "generationRecordSha256": "a0897d21d5d8dd46a15a0f9f0e78ac0644717680515a6aa72a34847bf688aca5",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "actuallyViewed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+          "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+          "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "type": "native-pixel rectangular extraction,32px transparent padding; no resampling/repaint",
+        "cropBox": [
+          724,
+          0,
+          1448,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 23245,
+        "strongSourceSilhouetteClipped": false
+      },
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "novelGroup": "three-kingdoms",
+      "relativeFile": "three-kingdoms/zhou-yu-candidate.png"
+    },
+    {
+      "id": "diao-chan",
+      "name": "貂蝉",
+      "novel": "三国演义",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\diao-chan-candidate.png",
+      "sha256": "bf5ea2f85400d4c0b5c88b0fef4066d29b4b033e9f4862dd9a7f6b6e65a713df",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        111,
+        32,
+        606,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\native.png",
+      "nativeSha256": "b403300440d525f3de270f407151061b8a567dc9168e8db44e18156a499a3fa1",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\generation.json",
+      "generationRecordSha256": "a0897d21d5d8dd46a15a0f9f0e78ac0644717680515a6aa72a34847bf688aca5",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "actuallyViewed": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+          "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+          "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b",
+          "actuallyViewed": true
+        }
+      ],
+      "normalization": {
+        "type": "native-pixel rectangular extraction,32px transparent padding; no resampling/repaint",
+        "cropBox": [
+          1448,
+          0,
+          2172,
+          724
+        ],
+        "padding": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "alphaOneTailPixelsCleared": 25628,
+        "strongSourceSilhouetteClipped": false
+      },
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false,
+      "novelGroup": "three-kingdoms",
+      "relativeFile": "three-kingdoms/diao-chan-candidate.png"
+    }
+  ],
+  "reviews": [
+    {
+      "batch": "batch-a",
+      "actuallyOpenedNativeImage": true,
+      "actuallyOpenedLightDarkInspection": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\light-dark-inspection.jpg",
+      "identitiesDistinct": true,
+      "completeFeetAndProps": true,
+      "verticalCutAlphaMax": [
+        0,
+        0
+      ],
+      "nativeOuterEdgeAlphaMax": 6,
+      "noStrongSilhouetteCutAtSourceEdge": true,
+      "requested3072SizeNotClaimedActual": true,
+      "notes": "Native2172x724 retained; outer edge has only weak alpha tails<=6. Final transparent padding is technical, not new native detail."
+    },
+    {
+      "batch": "batch-b",
+      "actuallyOpenedNativeImage": true,
+      "actuallyOpenedLightDarkInspection": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\light-dark-inspection.jpg",
+      "identitiesDistinct": true,
+      "completeFeetAndProps": true,
+      "verticalCutAlphaMax": [
+        0,
+        0
+      ],
+      "nativeOuterEdgeAlphaMax": 6,
+      "noStrongSilhouetteCutAtSourceEdge": true,
+      "requested3072SizeNotClaimedActual": true,
+      "notes": "Native2172x724 retained; outer edge has only weak alpha tails<=6. Final transparent padding is technical, not new native detail."
+    }
+  ],
+  "allTechnicalChecksPassed": true,
+  "existingAcceptedAssetsChanged": false,
+  "runtimeOrAnimationClaimed": false
+}

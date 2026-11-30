@@ -1,0 +1,109 @@
+{
+  "createdAtUtc": "2026-11-30T07:53:58.247606+00:00",
+  "scope": "18 new major-character static pictures plus12 existing byte-identical pictures;10 per novel,30 in this reviewable principal-cast selection.",
+  "allNovelCharactersClaimedComplete": false,
+  "userOnlyWantsPictures": true,
+  "currentBaseGamePictureScopeComplete": true,
+  "baseRuntimeIdCountUnchanged": 242,
+  "baseUiCountUnchanged": 131,
+  "referenceWorkflow": "Every actual image call opens matching in-project refs and attaches their original image paths; no ThreeKingdoms11 art or existing TV/game character copying.",
+  "groups": {
+    "three-kingdoms": [
+      {
+        "id": "liu-bei",
+        "name": "刘备",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      },
+      {
+        "id": "cao-cao",
+        "name": "曹操",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      },
+      {
+        "id": "sun-quan",
+        "name": "孙权",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      },
+      {
+        "id": "lu-bu",
+        "name": "吕布",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      },
+      {
+        "id": "zhou-yu",
+        "name": "周瑜",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      },
+      {
+        "id": "diao-chan",
+        "name": "貂蝉",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      }
+    ],
+    "water-margin": [
+      {
+        "id": "song-jiang",
+        "name": "宋江",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      },
+      {
+        "id": "wu-yong",
+        "name": "吴用",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      },
+      {
+        "id": "li-kui",
+        "name": "李逵",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      },
+      {
+        "id": "chao-gai",
+        "name": "晁盖",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      },
+      {
+        "id": "yan-qing",
+        "name": "燕青",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      },
+      {
+        "id": "gong-sun-sheng",
+        "name": "公孙胜",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      }
+    ],
+    "journey-west": [
+      {
+        "id": "xiao-bai-long",
+        "name": "小白龙",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      },
+      {
+        "id": "guan-yin",
+        "name": "观音",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      },
+      {
+        "id": "niu-mo-wang",
+        "name": "牛魔王",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      },
+      {
+        "id": "tie-shan-gong-zhu",
+        "name": "铁扇公主",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      },
+      {
+        "id": "hong-hai-er",
+        "name": "红孩儿",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      },
+      {
+        "id": "bai-gu-jing",
+        "name": "白骨精",
+        "status": "scheduled-in-production-not-yet-claimed-delivered"
+      }
+    ]
+  },
+  "frozenBaselineAndEarlierCandidateFilesModified": false
+}

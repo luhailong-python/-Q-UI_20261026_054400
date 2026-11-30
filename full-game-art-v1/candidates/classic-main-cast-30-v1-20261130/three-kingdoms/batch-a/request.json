@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared-before-generation",
+  "group": "batch-a",
+  "characters": [
+    [
+      "liu-bei",
+      "刘备"
+    ],
+    [
+      "cao-cao",
+      "曹操"
+    ],
+    [
+      "sun-quan",
+      "孙权"
+    ]
+  ],
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "references": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+      "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+      "actuallyViewed": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+      "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+      "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b",
+      "actuallyViewed": true
+    }
+  ],
+  "referenceViewingEvidence": "本轮已实际打开两张原PNG并完整显示；各调用前再次打开相同原图，真实图像输入为下列原PNG。",
+  "actualSubmittedToolArguments": {
+    "prompt": "为《一符镇万妖》制作一张三国主要人物原创道家Q版三人全身立绘母图。极宽横版3:1，建议3072×1024，三位各占一个等宽方形列。参考图1是本项目已确认英雄画法；参考图2是本项目原创军师/武将同类材质。只参考2.5头身、大头短肢、清楚大眼、玉绿/象牙/暖金配色、高清细腻手绘衣纹和柔软描边，不复制任何参考人物的身份。三人同一三分之四站姿视角、同一脚底线，每人所有头饰/衣带/武器必须完整在自己列的中央60%宽内；列界各留至少100像素从顶到底贯穿的完全透明竖带，四周至少40像素透明留白。所有脚和头饰完整，绝不裁切或互相遮挡。真正透明背景；绝无地面、阴影、辉光、雾、场景、坐骑、文字、名字、标签、格线、边框、水印或额外人物。兵器竖持或贴近身体，不越到别人的列。原创古典通用人物元素，不使用三国志11或任何现成游戏、影视角色造型。以下三位从左到右必须明显区分：左刘备：成年仁厚君主，大耳朵明显、温和长眉、细黑八字须和小下须，玉金小冠，象牙与玉绿宽袖战袍，双手各持一把短直剑即两把双股剑（恰好两把，不额外增加剑鞘或第三把），剑尖向下收在本列内。中曹操：成年枭雄，较方的圆脸、沉着锐利眼神、修整的短黑须，深玉黑军袍和暖金细甲片，简洁黑玉冠，一手握一柄竖直下垂的佩剑，另一手持收起的竹简，身形结实但仍短肢Q版。右孙权：成年江东君主，赤棕色眉毛和短胡须、明亮眼睛，暖金玉绿小盔甲与象牙披衣，小冠，一手持青玉兵符，另一手扶腰带，赤棕眉须与另外两位的黑须形成区别。三人都不画真实肖像，不画大头以外的写实成年比例。",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png"
+    ],
+    "transparent_background": true
+  }
+}

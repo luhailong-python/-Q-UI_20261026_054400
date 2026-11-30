@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-11-30T08:00:11.584256+00:00",
+  "scope": "6 new independent Water Margin static candidates",
+  "assets": [
+    {
+      "id": "song-jiang",
+      "name": "宋江",
+      "novelGroup": "water-margin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\song-jiang-candidate.png",
+      "relativeFile": "song-jiang-candidate.png",
+      "sha256": "1fc4dda8ee7f829feab12eabbf27c8d96f9ec525bb5672fca9ca1baef519ae66",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "edgeAlphaMax": 0,
+      "visibleBounds": [
+        113,
+        47,
+        649,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repaired-native.png",
+      "nativeSha256": "6dddd249a21766fd2afcbe9fbaf547f4feb6d2b54482213aa82e974248ae13fa",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repair-generation.json",
+      "generationRecordSha256": "9307e623a7c6e49f045c1bf730efe69a1c4376323750c48a0a57fd5a1e329bc4",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+          "purpose": "本轮宋江/吴用/李逵原生原画的精确身份与服装武器，仅修复错误纸底/雾化背景为真实透明",
+          "sha256": "189cef0421f533cf3581568b747680f3198b5d385f669f4ef05f146accfd8df1",
+          "actuallyViewed": true,
+          "viewEvidence": "已实际view_image打开原native，并查看浅米/深玉合成诊断；原Alpha20..252不通过"
+        }
+      ],
+      "normalization": {
+        "operation": "native-pixel rectangular extraction, transparent32px padding; no resampling or repaint",
+        "cropBox": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "paddingLeftTop": [
+          32,
+          32
+        ],
+        "alphaAtMostOneTailPixelsCleared": 16166
+      },
+      "technicalChecksPassed": true,
+      "visualReviewActuallyOpened": true,
+      "userVisualAccepted": false,
+      "inOriginal242RuntimeAssets": false,
+      "notAnAnimationSet": true,
+      "ancestralStyleReferencesNotSimultaneousLastInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认英雄母图：2.5头身、大头短肢、玉绿象牙暖金色材与手绘衣纹",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+          "sha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+          "purpose": "本项目原创林冲/鲁智深/扈三娘：水浒人物衣料、武器材质、可爱体型与传统服饰",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        }
+      ],
+      "originalGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\generation.json",
+      "originalNativeFailedAlpha": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+        "alphaRange": [
+          20,
+          252
+        ],
+        "status": "preserved rejected native background, not selected export source"
+      }
+    },
+    {
+      "id": "wu-yong",
+      "name": "吴用",
+      "novelGroup": "water-margin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\wu-yong-candidate.png",
+      "relativeFile": "wu-yong-candidate.png",
+      "sha256": "e4b9b3994ce811f7e2b700eb02dfd5ced20e16047a585f1375e6cf8f06652978",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "edgeAlphaMax": 0,
+      "visibleBounds": [
+        111,
+        45,
+        640,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repaired-native.png",
+      "nativeSha256": "6dddd249a21766fd2afcbe9fbaf547f4feb6d2b54482213aa82e974248ae13fa",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repair-generation.json",
+      "generationRecordSha256": "9307e623a7c6e49f045c1bf730efe69a1c4376323750c48a0a57fd5a1e329bc4",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+          "purpose": "本轮宋江/吴用/李逵原生原画的精确身份与服装武器，仅修复错误纸底/雾化背景为真实透明",
+          "sha256": "189cef0421f533cf3581568b747680f3198b5d385f669f4ef05f146accfd8df1",
+          "actuallyViewed": true,
+          "viewEvidence": "已实际view_image打开原native，并查看浅米/深玉合成诊断；原Alpha20..252不通过"
+        }
+      ],
+      "normalization": {
+        "operation": "native-pixel rectangular extraction, transparent32px padding; no resampling or repaint",
+        "cropBox": [
+          724,
+          0,
+          1448,
+          724
+        ],
+        "paddingLeftTop": [
+          32,
+          32
+        ],
+        "alphaAtMostOneTailPixelsCleared": 17568
+      },
+      "technicalChecksPassed": true,
+      "visualReviewActuallyOpened": true,
+      "userVisualAccepted": false,
+      "inOriginal242RuntimeAssets": false,
+      "notAnAnimationSet": true,
+      "ancestralStyleReferencesNotSimultaneousLastInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认英雄母图：2.5头身、大头短肢、玉绿象牙暖金色材与手绘衣纹",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+          "sha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+          "purpose": "本项目原创林冲/鲁智深/扈三娘：水浒人物衣料、武器材质、可爱体型与传统服饰",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        }
+      ],
+      "originalGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\generation.json",
+      "originalNativeFailedAlpha": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+        "alphaRange": [
+          20,
+          252
+        ],
+        "status": "preserved rejected native background, not selected export source"
+      }
+    },
+    {
+      "id": "li-kui",
+      "name": "李逵",
+      "novelGroup": "water-margin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\li-kui-candidate.png",
+      "relativeFile": "li-kui-candidate.png",
+      "sha256": "656b7d954ee40e8c6f2866c477bd55636e51df8a3d351b38070fddc7e6fdce58",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "edgeAlphaMax": 0,
+      "visibleBounds": [
+        51,
+        43,
+        693,
+        752
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repaired-native.png",
+      "nativeSha256": "6dddd249a21766fd2afcbe9fbaf547f4feb6d2b54482213aa82e974248ae13fa",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repair-generation.json",
+      "generationRecordSha256": "9307e623a7c6e49f045c1bf730efe69a1c4376323750c48a0a57fd5a1e329bc4",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+          "purpose": "本轮宋江/吴用/李逵原生原画的精确身份与服装武器，仅修复错误纸底/雾化背景为真实透明",
+          "sha256": "189cef0421f533cf3581568b747680f3198b5d385f669f4ef05f146accfd8df1",
+          "actuallyViewed": true,
+          "viewEvidence": "已实际view_image打开原native，并查看浅米/深玉合成诊断；原Alpha20..252不通过"
+        }
+      ],
+      "normalization": {
+        "operation": "native-pixel rectangular extraction, transparent32px padding; no resampling or repaint",
+        "cropBox": [
+          1448,
+          0,
+          2172,
+          724
+        ],
+        "paddingLeftTop": [
+          32,
+          32
+        ],
+        "alphaAtMostOneTailPixelsCleared": 21129
+      },
+      "technicalChecksPassed": true,
+      "visualReviewActuallyOpened": true,
+      "userVisualAccepted": false,
+      "inOriginal242RuntimeAssets": false,
+      "notAnAnimationSet": true,
+      "ancestralStyleReferencesNotSimultaneousLastInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认英雄母图：2.5头身、大头短肢、玉绿象牙暖金色材与手绘衣纹",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+          "sha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+          "purpose": "本项目原创林冲/鲁智深/扈三娘：水浒人物衣料、武器材质、可爱体型与传统服饰",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        }
+      ],
+      "originalGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\generation.json",
+      "originalNativeFailedAlpha": {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+        "alphaRange": [
+          20,
+          252
+        ],
+        "status": "preserved rejected native background, not selected export source"
+      }
+    },
+    {
+      "id": "chao-gai",
+      "name": "晁盖",
+      "novelGroup": "water-margin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\chao-gai-candidate.png",
+      "relativeFile": "chao-gai-candidate.png",
+      "sha256": "a2ce9f63112f30388dc727222b01536ab6b52667ad1d8dba6ce09b24b965c76d",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "edgeAlphaMax": 0,
+      "visibleBounds": [
+        127,
+        32,
+        690,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\native.png",
+      "nativeSha256": "37c00bce34834367ac326ef13ee4f6b19b44d1528722a7df4d0e301c58ac613c",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\generation.json",
+      "generationRecordSha256": "1e3f95cb0dd3570ee3bfa74dc11715e330842b9339787bf6f2f5c0c2ecc08f1b",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认英雄母图：2.5头身、大头短肢、玉绿象牙暖金色材与手绘衣纹",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+          "sha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+          "purpose": "本项目原创林冲/鲁智深/扈三娘：水浒人物衣料、武器材质、可爱体型与传统服饰",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        }
+      ],
+      "normalization": {
+        "operation": "native-pixel rectangular extraction, transparent32px padding; no resampling or repaint",
+        "cropBox": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "paddingLeftTop": [
+          32,
+          32
+        ],
+        "alphaAtMostOneTailPixelsCleared": 23285
+      },
+      "technicalChecksPassed": true,
+      "visualReviewActuallyOpened": true,
+      "userVisualAccepted": false,
+      "inOriginal242RuntimeAssets": false,
+      "notAnAnimationSet": true
+    },
+    {
+      "id": "yan-qing",
+      "name": "燕青",
+      "novelGroup": "water-margin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\yan-qing-candidate.png",
+      "relativeFile": "yan-qing-candidate.png",
+      "sha256": "7d2be2dddbfb9e3ac6321fdb7319eb8f07dca0826021025385f8ffda694a0948",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "edgeAlphaMax": 0,
+      "visibleBounds": [
+        147,
+        32,
+        595,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\native.png",
+      "nativeSha256": "37c00bce34834367ac326ef13ee4f6b19b44d1528722a7df4d0e301c58ac613c",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\generation.json",
+      "generationRecordSha256": "1e3f95cb0dd3570ee3bfa74dc11715e330842b9339787bf6f2f5c0c2ecc08f1b",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认英雄母图：2.5头身、大头短肢、玉绿象牙暖金色材与手绘衣纹",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+          "sha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+          "purpose": "本项目原创林冲/鲁智深/扈三娘：水浒人物衣料、武器材质、可爱体型与传统服饰",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        }
+      ],
+      "normalization": {
+        "operation": "native-pixel rectangular extraction, transparent32px padding; no resampling or repaint",
+        "cropBox": [
+          724,
+          0,
+          1448,
+          724
+        ],
+        "paddingLeftTop": [
+          32,
+          32
+        ],
+        "alphaAtMostOneTailPixelsCleared": 18918
+      },
+      "technicalChecksPassed": true,
+      "visualReviewActuallyOpened": true,
+      "userVisualAccepted": false,
+      "inOriginal242RuntimeAssets": false,
+      "notAnAnimationSet": true
+    },
+    {
+      "id": "gong-sun-sheng",
+      "name": "公孙胜",
+      "novelGroup": "water-margin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\gong-sun-sheng-candidate.png",
+      "relativeFile": "gong-sun-sheng-candidate.png",
+      "sha256": "5d9e46f6854c692e05f50e0bdd2371bb7bdebce8d0a5c1bddf56155a7795c2a6",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "edgeAlphaMax": 0,
+      "visibleBounds": [
+        83,
+        32,
+        660,
+        756
+      ],
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\native.png",
+      "nativeSha256": "37c00bce34834367ac326ef13ee4f6b19b44d1528722a7df4d0e301c58ac613c",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\generation.json",
+      "generationRecordSha256": "1e3f95cb0dd3570ee3bfa74dc11715e330842b9339787bf6f2f5c0c2ecc08f1b",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+          "purpose": "已确认英雄母图：2.5头身、大头短肢、玉绿象牙暖金色材与手绘衣纹",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+          "sha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+          "purpose": "本项目原创林冲/鲁智深/扈三娘：水浒人物衣料、武器材质、可爱体型与传统服饰",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+        }
+      ],
+      "normalization": {
+        "operation": "native-pixel rectangular extraction, transparent32px padding; no resampling or repaint",
+        "cropBox": [
+          1448,
+          0,
+          2172,
+          724
+        ],
+        "paddingLeftTop": [
+          32,
+          32
+        ],
+        "alphaAtMostOneTailPixelsCleared": 21573
+      },
+      "technicalChecksPassed": true,
+      "visualReviewActuallyOpened": true,
+      "userVisualAccepted": false,
+      "inOriginal242RuntimeAssets": false,
+      "notAnAnimationSet": true
+    }
+  ],
+  "count": 6,
+  "actualCompletedBuiltinImageCalls": 3,
+  "selectedMotherImages": 2,
+  "actualModel": null,
+  "actualQuality": null,
+  "allTechnicalChecksPassed": true,
+  "allUserVisualAccepted": false,
+  "originalAssetsOrOtherDirectoriesModified": false,
+  "visualReviews": [
+    {
+      "batch": "batch-a",
+      "selectedNative": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repaired-native.png",
+      "selectedNativeSha256": "6dddd249a21766fd2afcbe9fbaf547f4feb6d2b54482213aa82e974248ae13fa",
+      "lastGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repair-generation.json",
+      "actuallyOpenedLightAndDarkComposite": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repaired-native-light-dark.jpg",
+      "identityClothingPropsComplete": true,
+      "trueAlphaPassed": true,
+      "cutLineMaxAlpha": [
+        0,
+        0
+      ],
+      "sourceStrongSilhouetteEdgesClearAtAlpha16": true,
+      "sourceWeakNumericalEdgeAlphaNotHidden": true
+    },
+    {
+      "batch": "batch-b",
+      "selectedNative": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\native.png",
+      "selectedNativeSha256": "37c00bce34834367ac326ef13ee4f6b19b44d1528722a7df4d0e301c58ac613c",
+      "lastGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\generation.json",
+      "actuallyOpenedLightAndDarkComposite": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-b\\native-light-dark.jpg",
+      "identityClothingPropsComplete": true,
+      "trueAlphaPassed": true,
+      "cutLineMaxAlpha": [
+        0,
+        0
+      ],
+      "sourceStrongSilhouetteEdgesClearAtAlpha16": true,
+      "sourceWeakNumericalEdgeAlphaNotHidden": true
+    }
+  ],
+  "originalBatchAAlphaFailedAndActuallyAIRepaired": true,
+  "finalExportContactSheetActuallyOpened": true,
+  "finalContactReviewAtUtc": "2026-11-30T08:00:57.528721+00:00",
+  "finalContactSheet": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\six-candidates-light-dark.jpg",
+    "sha256": "6bed5a269977b0cb8a546fd0c09c056a252b274f99a60900ccf8cb121778e5c7",
+    "actualViewMethod": "tools.view_image full image displayed after export"
+  }
+}

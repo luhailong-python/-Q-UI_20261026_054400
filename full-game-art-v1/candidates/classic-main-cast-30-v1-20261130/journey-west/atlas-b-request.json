@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared-before-call",
+  "group": "journey-west",
+  "characters": [
+    "铁扇公主",
+    "红孩儿",
+    "白骨精"
+  ],
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "references": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "purpose": "本项目已确认同类人物：2.5头身大头短肢、玉绿象牙暖金衣料与精细手绘材质",
+      "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+      "actuallyViewed": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+      "purpose": "本项目原创神怪人物的可爱脸型、毛发、冠饰和完整竖持器物处理，不复制孙悟空身份",
+      "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+      "actuallyViewed": true
+    }
+  ],
+  "referenceViewEvidence": "本代理已实际view_image打开并显示两张原参考；每次调用前会再次打开所用原图。",
+  "actualSubmittedToolArguments": {
+    "prompt": "为《一符镇万妖》制作原创西游人物透明母图，极宽横版3:1（建议3072×1024），三位完整全身站立人物从左到右各占一个独立等宽方形列。参考图1仅锁定本项目已确认的道家Q版2.5头身、大头短肢、清楚眼神、玉绿/象牙/暖金主色与细腻手绘衣料；图2仅参考原创神怪人物毛发脸型与器物处理，不复制旧身份。所有人物同一三分之四正侧视角、同一脚底线、统一短肢大头比例；保留各自宗教/古典身份，不把菩萨改成道士。各人物连同角、发饰、衣带、器物控制在本列中央60%宽，列交界留至少100像素从顶部到底部贯通的完全透明竖带，四边至少40像素透明留白，方便直线切片。每根武器竖持/贴近身体，全部冠角/脚/器物必须完整不裁断、不跨列。真正透明背景，无地面投影、阴影、光晕、烟雾、景物、底座、格线、文字、名字、水印、其他人物或坐骑。全新原创古典元素，不使用三国志11或任何现成游戏影视角色造型。本图左：铁扇公主，端庄自信成年女性，乌黑双髻、暖金玉簪，青玉/象牙完整长裙，少量暗朱红腰带点缀，持一把完整的大芭蕉扇竖放身侧贴近身体，扇叶清楚且不跨列，不加火海。中：红孩儿，可爱儿童男角、两只小发髻，红铜/象牙/玉绿完整劲装长裤与靴子，竖持小红缨火尖枪，不画大团火焰遮轮廓，不暴露躯体，不加额外小孩。右：白骨精，可爱神秘成年女妖，白色长发、玉簪与小骨符，象牙白/青玉完整飘带长裙、少量浅紫细节，持白玉骨纹法杖，小圆润骨饰无写实恐怖、无血肉，清楚完整脚和衣裙下摆。三人性别、发色、器物与身份明显区分，保持同款游戏画法。",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png"
+    ],
+    "transparent_background": true
+  }
+}
