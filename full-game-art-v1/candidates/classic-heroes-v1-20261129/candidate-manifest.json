@@ -1,0 +1,115 @@
+{
+  "createdAtUtc": "2026-11-30T03:32:56.409620+00:00",
+  "status": "three-independent-transparent-expansion-candidates-awaiting-user-visual-review",
+  "nativeFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-spaced-native.png",
+  "nativeSha256": "5ad935d6c5a09741d81ec9b838f49b49538b044034e9957a38d145ef4dfd954e",
+  "actualModel": null,
+  "actualQuality": null,
+  "artDirection": "原创道家Q版；不使用三国志11或现成游戏影视造型",
+  "assets": [
+    {
+      "name": "关羽",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\guan-yu-candidate.png",
+      "sha256": "3eb24dcc969eab783ad17afc05aaddb99a27f74291d6561d564e545421e9bd15",
+      "size": [
+        648,
+        809
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        143,
+        98,
+        546,
+        713
+      ],
+      "cropBox": [
+        0,
+        0,
+        648,
+        809
+      ],
+      "alphaOneTailPixelsCleared": 11196,
+      "operation": "Native-pixel rectangular extraction; alpha<=1 tails set to0; no resampling or repaint.",
+      "generationEvidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\spacing-generation.json",
+      "actualInputForLastAICall": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png",
+      "ancestralStyleInputForFirstAICall": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false
+    },
+    {
+      "name": "武松",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\wu-song-candidate.png",
+      "sha256": "5ea0c89699ea931c9474d95b5987fe2c866596f74d57b956fb53b9459789a57d",
+      "size": [
+        647,
+        809
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        122,
+        125,
+        499,
+        717
+      ],
+      "cropBox": [
+        648,
+        0,
+        1295,
+        809
+      ],
+      "alphaOneTailPixelsCleared": 10477,
+      "operation": "Native-pixel rectangular extraction; alpha<=1 tails set to0; no resampling or repaint.",
+      "generationEvidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\spacing-generation.json",
+      "actualInputForLastAICall": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png",
+      "ancestralStyleInputForFirstAICall": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false
+    },
+    {
+      "name": "孙悟空",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+      "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+      "size": [
+        647,
+        809
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        93,
+        139,
+        502,
+        714
+      ],
+      "cropBox": [
+        1295,
+        0,
+        1942,
+        809
+      ],
+      "alphaOneTailPixelsCleared": 11700,
+      "operation": "Native-pixel rectangular extraction; alpha<=1 tails set to0; no resampling or repaint.",
+      "generationEvidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\spacing-generation.json",
+      "actualInputForLastAICall": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png",
+      "ancestralStyleInputForFirstAICall": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "userVisualAccepted": false,
+      "inExistingRuntime242": false
+    }
+  ],
+  "visualReview": {
+    "actuallyOpenedLightAndDarkComposite": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\spaced-light-dark-inspection.jpg",
+    "identitiesDistinct": true,
+    "completePropsAndFeet": true,
+    "straightCutGuttersPassed": true,
+    "transparentEdgesPassed": true,
+    "notAnAnimationSet": true
+  }
+}

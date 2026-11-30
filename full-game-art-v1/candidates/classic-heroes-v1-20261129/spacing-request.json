@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared-before-call",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "referenceViewEvidence": "已查看原生成显示、调用view_image打开本地同字节原图，并实际显示完整768px忠实浅底检查图native-inspection.jpg；实际输入仅原native PNG，不输入检查拼图。",
+  "actualSubmittedToolArguments": {
+    "prompt": "对附图做严格的角色排版编辑，保留原三位关羽、武松、孙悟空的全部身份、脸型、服装、玉绿象牙暖金色材、手绘细节、站姿、持物和2.5头身道家Q版比例。只把每个角色连同其所有头饰、尾巴、衣带、武器等作为一个完整整体等比缩小并分开排放，不再画任何其他角色。横向宽画布，左关羽、中武松、右孙悟空，每人都在自己的等宽列里完全独立，各列之间必须有至少70像素完全透明的从顶部到底部贯穿的竖向空白带（不是只在脚下有空隙）。关羽刀头/衣摆、武松头带/刀鞘和孙悟空尾巴/棒均不越过各自列边，不裁切任何部位。整张图四边至少30像素透明留白，三人同一脚底线。真正透明背景，无地面、投影、光晕、云雾、颜色背景、文字、标签、线框或水印。目标是一张能用两条竖直切线无损拆成三张单人透明PNG的候选原画。不要借鉴三国志11或任何现成游戏影视角色造型，不要改变已有原创设计。",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png"
+    ],
+    "transparent_background": true
+  },
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png",
+      "sha256": "c942b527bf569e4b0bcdecf0ea3bbc81aaaf2025455a6630dd67a74f81fbddff",
+      "purpose": "本轮原创关羽/武松/孙悟空的准确身份与道家Q版画法；仅调整空间布局",
+      "actuallyViewed": true,
+      "inspectionPreview": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\native-inspection.jpg"
+    }
+  ]
+}

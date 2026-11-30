@@ -1,0 +1,80 @@
+{
+  "file": "assets/backgrounds/bg_courtyard_portrait.png",
+  "sha256": "7270768f412aef435fc2e7799bfd8ac527a2ca8d89f0312709eb6f33663256dd",
+  "generatedAt": "2026-10-26T09:52:00.925000+00:00",
+  "generationStartedAt": "2026-10-26T09:50:42.386Z",
+  "generationCompletedAt": "2026-10-26T09:52:00.925Z",
+  "width": 941,
+  "height": 1672,
+  "format": "PNG",
+  "mode": "RGB",
+  "nativeDimensions": [
+    941,
+    1672
+  ],
+  "requestedDimensions": [
+    1440,
+    2560
+  ],
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "toolResultId": null,
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-22",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": false,
+    "referenced_image_paths": [
+      "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具未披露／无可核实模型及画质元数据",
+  "evidence": [
+    {
+      "file": "records/bg_courtyard_portrait.tool-result.json",
+      "fields": [
+        "output_hint",
+        "source",
+        "actualModel",
+        "actualQuality"
+      ]
+    }
+  ],
+  "prompt": "records/prompts/bg_courtyard_portrait.txt",
+  "references": [
+    {
+      "file": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "style_reference"
+    },
+    {
+      "file": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "style_reference"
+    }
+  ],
+  "operation": "new_model_generation; copied without resampling",
+  "sourceOriginal": "C:\\Users\\luyua\\.codex\\generated_images\\01a1779b-e384-7520-a462-80c5a6eef960\\exec-b51a8b96-742a-4a36-b2ff-fce919be941f.png",
+  "sourceOriginalSHA256": "7270768f412aef435fc2e7799bfd8ac527a2ca8d89f0312709eb6f33663256dd",
+  "visualQA": {
+    "reviewed": true,
+    "result": "通过：独立竖版构图、明亮日景、玉绿米白暖金手绘庭院；中心开阔；无人物、文字及UI框板。"
+  },
+  "imageMetadataKeys": []
+}

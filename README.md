@@ -1,6 +1,12 @@
 # 一符镇万妖 · 道家Q版游戏美术
 
-当前为[实际附参考美术正式接入v3](full-game-art-v1/docs/REFERENCE_RUNTIME_V3_20261128.md)：已按用户确认方向将26组新母图归一为115个运行替换ID，并在Unity实际导入和审片通过。当前242运行ID、131张原UI、11身份44帧和正常/半速预览可用；真实完整战斗、实体设备和整款发布验收仍待确认。
+按2026-11-29用户“只要做完图”的范围，当前配置所需图片已完成：242个正式运行ID、131张UI、11身份44帧，373张图片解码及逐项SHA匹配。26组新母图已归一为115个正式替换，Unity导入与审片通过。完整游戏玩法与设备终验属于独立范围，不作为本轮图片交付的欠项。[当前图片完成记录](full-game-art-v1/records/picture-delivery-acceptance-20261129.json)
+
+远端 `codex/reference-refresh-runtime-v3` 已上传全部v3正式资源和114MB增量ZIP，提交8ffd48fde276875a670c288877d294556542bb93及ZIP的LFS下载动作已核验；此前 `codex/reference-runtime-v3-sources` 仍保留源文件备份。新说明、追溯结果及扩展候选在完整交付分支后续正常提交，不改写既有历史。
+
+[最新逐图参考追溯](full-game-art-v1/records/reference-evidence-recheck-20261129/README.md)：242项中188项有明确参数或回执，8项有当时会话附图说明但绝对身份未全证，41项是已验复用、母图调用未确认，5项为程序资源。131张UI均为有实际图片依赖的技术排版，不能冒称131次独立AI调用，也不把未确认历史补记成曾附图。
+
+新增[关羽、武松、孙悟空三名独立透明候选](full-game-art-v1/candidates/classic-heroes-v1-20261129/README.md)已制作并通过浅深底及透明切片检查，尚待用户目验；未并入原11身份或既有242个ID，不使用三国志11造型或图片。
 
 Unity下一阶段已启动：[接入工程与实际验证状态](unity-project-v1/README.md)。本地旧Git已清理，仅从当前交付快照继续；缓存/Library等不纳入版本。
 

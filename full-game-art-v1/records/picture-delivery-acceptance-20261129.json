@@ -1,0 +1,3398 @@
+{
+  "checkedAtUtc": "2026-11-30T03:33:04.962728+00:00",
+  "userScope": "2026-11-29用户：我只要你做完图就行。",
+  "pictureDeliverablesCompleteForConfiguredScope": true,
+  "missingRequiredPictures": [],
+  "formalRuntimeIdCount": 242,
+  "frozenUiDesignCount": 131,
+  "decodedHashMatchedPictureCount": 373,
+  "existingBodies": 11,
+  "existingFourPoseWalkFrames": 44,
+  "unityArtIntegrationPassed": true,
+  "unityEvidence": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\unity-project-v1\\IntegrationReports\\v3-reference-refresh\\playmode-review.json",
+    "sha256": "fcd7f2f8c34ceaea0df20a4647b845959e76b28a86b82abda56c8da37e98439d"
+  },
+  "runtimeManifest": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json",
+    "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21"
+  },
+  "referenceEvidenceRecheck": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\reference-evidence-recheck-20261129\\audit.json",
+    "sha256": "147c21c23ca40a408c7f5cab9edec2d79aad1506064eba45d026f51478d261ae"
+  },
+  "referenceCounts": {
+    "explicitParametersOrCallReceiptsDocumentedLatestMotherInput": 188,
+    "conversationInputExplicitlyStatedButAbsoluteIdentityUnproven": 8,
+    "nativeCallStillUnverified": 41,
+    "proceduralNoAICall": 5
+  },
+  "allHistoricalAICallsHadImages": "unproven; never retroactively asserted",
+  "frozenUiAreTechnicalCompositions": true,
+  "artDirection": "本项目已确认的道家Q版；本轮核对未发现必须补画的风格遗漏。",
+  "newClassicHeroCandidates": 3,
+  "newCandidatesUserVisualAccepted": false,
+  "newCandidateManifest": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\candidate-manifest.json",
+  "completeGameOrDeviceAcceptanceClaimed": false,
+  "gameplayImplementationInThisUserScope": false,
+  "files": [
+    {
+      "file": "assets/final/preserved-ui/backgrounds/bg_courtyard_landscape.png",
+      "sha256": "86b72a2c6dd4fdac1e04d58feff5839bcd0f445143955800b388a4df16524fe3",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/final/preserved-ui/backgrounds/bg_courtyard_portrait.png",
+      "sha256": "7270768f412aef435fc2e7799bfd8ac527a2ca8d89f0312709eb6f33663256dd",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/final/preserved-ui/characters/hero_demo.png",
+      "sha256": "daa2ed747fc003ab41bc6c4de779916c2614b092ccfd9702e52b1e118b453712",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/add_round.png",
+      "sha256": "f5277030ba66d149d3ae6c0fac47cdf30efc4d551a9c6d840404057fd876f0f6",
+      "size": [
+        91,
+        91
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/button_primary.png",
+      "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+      "size": [
+        376,
+        97
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/button_primary_disabled.png",
+      "sha256": "6b619c6c38adb5bee52f66d2854f950a9e760d9242ed628c935d1c0c5e4c1489",
+      "size": [
+        376,
+        97
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/button_primary_pressed.png",
+      "sha256": "c9f154c822ee5c3d9f8522ad3c35e3f7964752824a3c44a28f3a32b8d922f6ea",
+      "size": [
+        376,
+        97
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/button_scheme.png",
+      "sha256": "451990db93a0bba54cf0dc7856196c215ba8cc348672b00bf107a464505f5a32",
+      "size": [
+        389,
+        79
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/button_secondary.png",
+      "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5",
+      "size": [
+        271,
+        82
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/button_secondary_disabled.png",
+      "sha256": "05fac93dd91faf4fca5cf4e759eee0c6536b57da250e2ab149ce557bae32476f",
+      "size": [
+        271,
+        82
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/button_secondary_pressed.png",
+      "sha256": "a7c713d6e494e173609751a35b8932565e0e85561378d67d5f18d02e8ad65199",
+      "size": [
+        271,
+        82
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/card_normal.png",
+      "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+      "size": [
+        419,
+        135
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/card_paper.png",
+      "sha256": "3296c51cee62208be6f4af16d5009999384edb2dacaa6ef88f52eda2192e6d2e",
+      "size": [
+        631,
+        198
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/card_selected.png",
+      "sha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+      "size": [
+        419,
+        135
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/checkbox_off.png",
+      "sha256": "76b6c9f4246d3e979010fe65002dc5566f816f4008892e2a6ef541a747f49407",
+      "size": [
+        98,
+        98
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/checkbox_on.png",
+      "sha256": "35cf5de473b3a6273b1e81113bf4f26852950f9057d1e15382ced690e6af250c",
+      "size": [
+        98,
+        98
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/close.png",
+      "sha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "size": [
+        82,
+        82
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/cooldown_mask.png",
+      "sha256": "ce551906cc4d6de1f6caabbb71f154e2c444d28811a5a30e63388864ad66e7de",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/divider.png",
+      "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+      "size": [
+        34,
+        661
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/dropdown_arrow.png",
+      "sha256": "3e7782d11939e08db08a68ac58e750394ba59f5dc97b74779b8cfc82b239172e",
+      "size": [
+        36,
+        27
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/item_slot_frame.png",
+      "sha256": "fab13d1b2dd5bef7260209fc22fcbd15c9e5a835b83d359ed0d3b5b9d5a0e4a0",
+      "size": [
+        134,
+        115
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/item_slot_tile.png",
+      "sha256": "e169239dce633412d6bfddfb91fd7a337d67f2efb27d9b9ade6ae1e496c306e0",
+      "size": [
+        116,
+        98
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/lantern.png",
+      "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+      "size": [
+        220,
+        393
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/list_row.png",
+      "sha256": "706797419d8d1d8daa67b3915af7b53a01f760ae5590ed5214655985a79a155b",
+      "size": [
+        851,
+        97
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/notice_icon.png",
+      "sha256": "cbf6754ffe44bbbbf2c6fc31e27153e22b07debcd9072ac55188ed388aff510b",
+      "size": [
+        47,
+        47
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/overlay_dim.png",
+      "sha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "size": [
+        16,
+        16
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/panel_main.png",
+      "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663",
+      "size": [
+        1546,
+        743
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/paper_tile.png",
+      "sha256": "1e49b07c8c1fd508ab4798d3b68c28dd827b2421afa6438a15f6c81175d26992",
+      "size": [
+        375,
+        57
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/portrait_ring.png",
+      "sha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945",
+      "size": [
+        91,
+        91
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/section_header.png",
+      "sha256": "98dc6c9898d54286999b7be1010e94019582b7232a24df8cfc714ecebbc0fbda",
+      "size": [
+        422,
+        57
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/section_plate.png",
+      "sha256": "0233d6e1ba16bd2b4b7c11a5a4680ef61fae9b1c6b161c3f3d28f047d23c305f",
+      "size": [
+        433,
+        72
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/slider_fill.png",
+      "sha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "size": [
+        60,
+        23
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/slider_thumb.png",
+      "sha256": "9cab35f55f601663f5f0020600e5815b81de09e303262ddda4be2571207d2aef",
+      "size": [
+        51,
+        51
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/slider_track.png",
+      "sha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "size": [
+        324,
+        23
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/slot_selection.png",
+      "sha256": "b2b403c507f3e51ab3f07499f07df566f007f269a261065b55b68e507c03da37",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/stat_field.png",
+      "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46",
+      "size": [
+        273,
+        62
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/status_offline.png",
+      "sha256": "0a821ae6ec37a9713a2d8a2bbacda259e185e10590b39b3e8893da0feb047263",
+      "size": [
+        30,
+        30
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/status_online.png",
+      "sha256": "9a953fce2f65e4189086d692d9671df706898fe0fa2883b44837fe72ec254011",
+      "size": [
+        30,
+        33
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/step_minus.png",
+      "sha256": "e788695456c8d65c590bf0b35fbfc027b7baaccb4e42ae39983fb72e529feaa6",
+      "size": [
+        66,
+        65
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/step_plate.png",
+      "sha256": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033",
+      "size": [
+        66,
+        65
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/step_plus.png",
+      "sha256": "cc5a01c6224ab1d2c5b29e448ccd8a18d4fd30d431dd068c279d598f2237e71f",
+      "size": [
+        66,
+        65
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/tab_horizontal.png",
+      "sha256": "c5dda5483942a74e0a831f853b9ee5c10ffe46c778960b188fb909617a6aaa65",
+      "size": [
+        279,
+        71
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/tab_vertical_normal.png",
+      "sha256": "6e25333add80f2325ec87c6f58022444453eb7373f4483c817a55ff165b985cc",
+      "size": [
+        97,
+        127
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/tab_vertical_selected.png",
+      "sha256": "67ac18f09129d07a0b52aabdf90e34ae62f3c16e7fb7b8730f10713d2f5f5fb9",
+      "size": [
+        97,
+        127
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/tassel.png",
+      "sha256": "20abbf34762758034e2c87749111a3c06dedf74d013cadc7aa997502517776a5",
+      "size": [
+        30,
+        81
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/common/title_plate.png",
+      "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+      "size": [
+        655,
+        110
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/icons/badge_compass.png",
+      "sha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "size": [
+        120,
+        120
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/icons/badge_lotus.png",
+      "sha256": "15f4ad1ea7ac089d4fefe25f2fae3d46cc459996639afb8192aee3bd84ca0429",
+      "size": [
+        120,
+        120
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/icons/badge_taiji.png",
+      "sha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "size": [
+        120,
+        120
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/icons/icon_boots.png",
+      "sha256": "b980fcec5f8e7307174d45f8f74ef432dfbbbf5f3343c2067976af1a9cdbe2f5",
+      "size": [
+        600,
+        600
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/icons/icon_gourd.png",
+      "sha256": "20eeab348181ca6dc8c24440f6ed8abddb6bf477e5055f74e79a72550088bb99",
+      "size": [
+        600,
+        600
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/icons/icon_pavilion.png",
+      "sha256": "e85ad587ac4a3a68a3afe0b704f2f20a0c871e6088e0967be129f26bd0205a15",
+      "size": [
+        120,
+        120
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/icons/icon_scroll.png",
+      "sha256": "dac54bf8263f566c4f35d837fd02b5d08eb3deb7db7aecb87df31ad337da6232",
+      "size": [
+        600,
+        600
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/icons/icon_sword.png",
+      "sha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+      "size": [
+        600,
+        600
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/icons/icon_talisman.png",
+      "sha256": "d37bacddf236139086ef718493ad9ea974c56a72957fc590dc37aa7fa7ee8107",
+      "size": [
+        600,
+        600
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/icons/reward_coin_tile.png",
+      "sha256": "a01e72ecfb786f61d116f2960fd97d7386a083a9d97335ca9140598522f8c4d1",
+      "size": [
+        116,
+        98
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/icons/reward_crystal_tile.png",
+      "sha256": "0cdd4ef4c8838409317d55a4217b3ffb286673920886cc979aa3395cc8d35d55",
+      "size": [
+        116,
+        98
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/icons/reward_gourd_tile.png",
+      "sha256": "0b2c964de6c69f505f7186939f3045060b5395cf5a8aefee3607858be28fd6b5",
+      "size": [
+        116,
+        98
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/icons/reward_mooncake_tile.png",
+      "sha256": "4c4de1f818220aa09c31bda174d0ff78678ee397367022794c43859ebdd45f51",
+      "size": [
+        116,
+        98
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/monsters/boss01/boss01_E.png",
+      "sha256": "ebcfc3acffcf5f4b54190e3954e3e16dc280c3829447d00e55c601cf2113bc4f",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/monsters/boss01/boss01_target.png",
+      "sha256": "88ef97b4e884352a24c1b3b770694671f1a26921532dd89150296cf58165bab9",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/monsters/elite01/elite01_E.png",
+      "sha256": "f48097dd016557281ee9740e140fbd426967a65a49aba49e1610cbbda07af5ed",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/monsters/elite01/elite01_target.png",
+      "sha256": "f5777be14756356a8d66e71024340ef1342f5e6657cec9a4be0291f563468042",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/monsters/mob01/mob01_E.png",
+      "sha256": "1e0e80f8cf0fb98ba8467f9805b0c26fdaa24def1b5cda1761003ff0b6be9e4c",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/monsters/mob01/mob01_portrait.png",
+      "sha256": "319df0bbbc134a2c8b82f71f7e1c8ce2fd47687ec1db808cee85a318c20b5546",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/monsters/mob01/mob01_target.png",
+      "sha256": "d5dc18592ad7b0265af055b59f04cd33c1f70de5f6e8fd5254788343d8b19482",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/monsters/mob02/mob02_E.png",
+      "sha256": "84339de75ff92d7a877de962b2be3663fbc3f61d1123f2ae4f9052a3fd4288f1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/monsters/mob02/mob02_target.png",
+      "sha256": "84f29be922b5d7e7993cf67a899b6ade6cff8a777dc4cd3202cf4abe42e68edc",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/monsters/mob03/mob03_E.png",
+      "sha256": "2f70c9a67e49f3380619218c5081ce051e5afb4055871dff537e844629d1ba69",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/monsters/mob03/mob03_target.png",
+      "sha256": "c5d774bfd0b0d61b44548b7aa3c57b6cb848f9cff9c53229355c0715d7c329f5",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/monsters/mob04/mob04_E.png",
+      "sha256": "cd709131437fd595bf46a54554ec3b78bc91aa41bfbfdc3f783156fe40cac833",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/preserved-ui/monsters/mob04/mob04_target.png",
+      "sha256": "bc8e48453cd99dced67955a423fae45bf74d1556b6457aa8ffd351e81e954bae",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_mob01_runtime_E.png",
+      "sha256": "5808c1cfc68be80bed4f153577d06f1a4bdfb0579b4df444697489461cb2e7ed",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_mob01_portrait.png",
+      "sha256": "41ad571908cd54eb745e88d4e489214de8dd7257b4d85e00e397b04c4ff2a268",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_mob01_target.png",
+      "sha256": "5afcac1a2b12d255d0d2a952b82733a5d7625978085066d61533e737ec699926",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_mob02_runtime_E.png",
+      "sha256": "1c0a660fba40f8e7e7568aaf29a556b67b23df94d5ad3d3ebb0aacf6bdfec84d",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_mob02_portrait.png",
+      "sha256": "1db16a50e59f65ac2406391589b5384ae56f5fd1f38c5071d8c8c91bdb77f77b",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_mob02_target.png",
+      "sha256": "523dcc9fbaf4b288a539980938f2eafa2600f66fcdb0cdbb201b5e915219db03",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_mob03_runtime_E.png",
+      "sha256": "e872d68b792b36d27e47e96617fc99d0cf22ac957dd15ea309a9d13c15b08d2a",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_mob03_portrait.png",
+      "sha256": "f7b790be4edf818bc46730e5d4282319625cc3d69924213de6184e7d82ac24d8",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_mob03_target.png",
+      "sha256": "9ef3e095b52dc15495b806d14a3b2811910356cccf812a5a13dd65f6d306b9fe",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_mob04_runtime_E.png",
+      "sha256": "7fff263551c4a164074486825b7c4da77490da182a99f4beade02205e75e7e2e",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_mob04_portrait.png",
+      "sha256": "17fa54655235eee4c2ab3d35653c3f3ba40d83af5cb48b91471018743f9cd924",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_mob04_target.png",
+      "sha256": "c8950ebe8d97269d2699e80121b8d44bc186b1452f504211e69ee376d6307f5d",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_boss_minor_runtime_E.png",
+      "sha256": "f2f7bc889ee6faa4c40a6f3cd3152de6c3967963e273f561a61c5e296819e78a",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_boss_minor_portrait.png",
+      "sha256": "f93894a82330d1e8d8956aae8291d9e87cd1a26db242e8a283c9ee5905212582",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_boss_minor_target.png",
+      "sha256": "afb68224cae367eae958b84845aa334dd4471430729ee36bfbb4b3b89ba382c3",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_boss01_runtime_E.png",
+      "sha256": "ee8b1120707a7b1bf3fde57556bbf0c0b4812afef7e661b4f04b0c5a6391ec9c",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_boss01_portrait.png",
+      "sha256": "34a18adfea4ab825ce6970d0cd53d3f64d4ec80e0a014c0fc35cd53fefbd6500",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_boss01_target.png",
+      "sha256": "7f284197e832952302d99d43dadc868379c7f3d03844196255d3706df163f8d7",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__panel_main.png",
+      "sha256": "5bdf33f8830b357e6ecb9ffeb87d28a7e52ca8112413915c7ff082a7150f2b01",
+      "size": [
+        604,
+        627
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__card_normal.png",
+      "sha256": "e3c0ec2e8f646bd428b18d82852b631735e3c3a9e88414643dde63d196f7ea7e",
+      "size": [
+        475,
+        704
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__card_selected.png",
+      "sha256": "e138133f12c1c36d47cb0e689e586aba8ee281ccf286539d2395f958bfc03418",
+      "size": [
+        475,
+        704
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__title_plate.png",
+      "sha256": "f0b3d97f50fb53c5e78a672d21d641477bdcbf652f472c694cf0a8129cc66d6a",
+      "size": [
+        562,
+        152
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__button_primary.png",
+      "sha256": "9cddbf330552234ebac1a325f61f4155c2108456d3aeded227846d7bc336feb4",
+      "size": [
+        435,
+        142
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__button_secondary.png",
+      "sha256": "23bc9d41ae43ae9242efc95966d69671eb8e44a538cbc689a86c1e388a815bc2",
+      "size": [
+        446,
+        141
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__icon_sword.png",
+      "sha256": "fa68ba9179e4af7a6d352066d59dd3c5a2199b49be8f5fede189fd7dac4bc259",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__icon_protection.png",
+      "sha256": "b8f388cd374ddd300c81b398173a244b492809cb2728526e879502dbf66bdaa0",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__icon_gourd.png",
+      "sha256": "9f07b73fea559fdb3e24b267296bc11ef698f6c3f828e63f4bf7c130539db013",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__icon_thunder.png",
+      "sha256": "dd528f0a2e6cefc43ea48598ac6a32d2a840b77269e822da25ba0348d6cb0ef9",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__hero_daotong.png",
+      "sha256": "78ea2578b82a071d08ee5abe1090294553dbefe6894e7c07bf80bb45ba191773",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__hero_lingyi.png",
+      "sha256": "f51a67850b2c3d89ec2903cce544bb9f5cbf48ab499b790684d4467f96ef4877",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/original-base__hero_leixiu.png",
+      "sha256": "0bec63135d7d89a688987ecaa3bab27c75c068ade3572beda572e4c0ea1dd017",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__item_bomb.png",
+      "sha256": "d411ba692b069ecf96b2a2c9378027570460eaecdee278db22a9d3ab9f744198",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__item_magnet.png",
+      "sha256": "6cf46fac81785b013b4cc097e34e3fc3f5c21f37f27ad103b38634484f5c8050",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__item_heal.png",
+      "sha256": "790fdb3c0ca1673622ff258d2a7a47454b974531a2343470d54fa1313a8ecb34",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__item_regen.png",
+      "sha256": "7b7c8382aede7344dafeb34b70944dca9eec55d05ce224ebf615505a9ec73644",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__chest_closed.png",
+      "sha256": "9c3c3983516ea59a6e7736e03be262c2c77703185b172898ceb8506a05169578",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__chest_opening.png",
+      "sha256": "0621c76cbdbbcdd34655cd6565459d578206982d4369a08e3d1a69ffb5fbd025",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__chest_open.png",
+      "sha256": "47fd7afad0c33164abcf48eb907e15e45213849a1ec691b3a4b143c1877da6c4",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/final/original-base/context/bg_courtyard_landscape.png",
+      "sha256": "86b72a2c6dd4fdac1e04d58feff5839bcd0f445143955800b388a4df16524fe3",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/final/original-base/context/bg_courtyard_portrait.png",
+      "sha256": "7270768f412aef435fc2e7799bfd8ac527a2ca8d89f0312709eb6f33663256dd",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__panel_surface.png",
+      "sha256": "ff4dda33e949e1170f80447a8f947b5a990ae0b0a16d4d650a3bedeb340d3f0e",
+      "size": [
+        718,
+        376
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__panel_small.png",
+      "sha256": "b6aa26d80fdb6db1f41b70a5d0b4b04c59796af341bba9e8c957b6b496f471c8",
+      "size": [
+        359,
+        188
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_lightsaber.png",
+      "sha256": "1bde4a42aefdc7a0c603eb93536c8731e827426b34507389007eebe1f17a75ce",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_machete.png",
+      "sha256": "5a694f12195292e6c3b9ebd97a9e68c1e78b93e3d8781cb249803a1a25b4d864",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_lifesteal.png",
+      "sha256": "d6c90c1ea619f50a92b71cd29b2f81bf2bbd727b306cba2f607dbb9a5a763857",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__icon_gourd.png",
+      "sha256": "9f07b73fea559fdb3e24b267296bc11ef698f6c3f828e63f4bf7c130539db013",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_bat.png",
+      "sha256": "771c430fb76f7f4b7eb401a6162081b3d23282f0b9d3bbda3a735d81326c40b4",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_dagger.png",
+      "sha256": "e6e547c3da0f6a1249afde318c8f4add48932c984c9b510e1678589d1ebf38fb",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__icon_sword.png",
+      "sha256": "fa68ba9179e4af7a6d352066d59dd3c5a2199b49be8f5fede189fd7dac4bc259",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__icon_thunder.png",
+      "sha256": "dd528f0a2e6cefc43ea48598ac6a32d2a840b77269e822da25ba0348d6cb0ef9",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_machine_gun.png",
+      "sha256": "702b815c98ddd5e1bf773d67e3c58b1d99015dca3e6d54235eea71c2119808fd",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_shuriken.png",
+      "sha256": "9a4c744f1cd9263e04b8aa996a3a4ae2f67edaefb9a8e7c4c3eb23289fd3ee0c",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_book.png",
+      "sha256": "aeb7345e4adb8ade0193cdc2e80978ace9bae3456887ad676ff3d6607c26f950",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_grenade.png",
+      "sha256": "f8feb4a8d16f76070b1924b7ae684405bb3686bb7a7d43a1fdbde1940235c1eb",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_molotov.png",
+      "sha256": "3beb7b33f3665bb89c5015b7f2f0e097fcc581c7240251b48efd6c926d56612c",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_aoe_upgrade.png",
+      "sha256": "eff7440aa766aa7427d91ef58a326c3328cb35f5c6193b1453def9d2705b515e",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__icon_protection.png",
+      "sha256": "b8f388cd374ddd300c81b398173a244b492809cb2728526e879502dbf66bdaa0",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_cooldown_upgrade.png",
+      "sha256": "89cde335aba0c4fe8d1289e4b864556d5f5c344c825674ad830882ce1e574ce1",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_damage_upgrade.png",
+      "sha256": "61b777b3dee8f0cd9a1cc09c09d73de897f72f2c3142f0d46a059dc5d7cd9974",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_ice_skate.png",
+      "sha256": "d20f34ecb3afbc4854638ad1c30c85626e389ad7fbe8faff503ecd0ae73d9ed7",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_knockback_upgrade.png",
+      "sha256": "921fe85f803f8ca4e6ea0431149334e750f332049b855d3e801058e84de03460",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_projectile_count_upgrade.png",
+      "sha256": "c27582967c36ea279520ff95daf28630272160ccbce20e963976d136174c2503",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_projectile_speed_upgrade.png",
+      "sha256": "67eebec8fa078693c36f8fcdf2a07fb4f83f4d000706fb69dca40d03cd7e8d80",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/proj_wind_blade.png",
+      "sha256": "e8f27a256bd39fc1db2d93675c714a834e5d2cbdb59bc827ed1205b7ed74ebfd",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/proj_jade_bolt.png",
+      "sha256": "b05fb016f089843331afd3305f4f497789dbdba7ab8638bb9a8c35daa79fae81",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/proj_thunder_dart.png",
+      "sha256": "289b95935b918d69d297a2d78ab352394dec30ae455cf3a8df9e424cdf7b9ded",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/throw_grenade.png",
+      "sha256": "c3b3f3aef0bd8f27ddcc69655f9b2a72a211d52a38b0800a2f6100b181a2f52b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/proj_jade_fragment.png",
+      "sha256": "9889e361d99fa445d57ef4b9c4d8d3b54ae2e0cfbdc57889f9801209ee185bb6",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/throw_fire_flask.png",
+      "sha256": "a667be23aacb0d5d55c48825c3b7e0ded7281244c6ee47ad3ac831377e3dc182",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/boom_jade_ring.png",
+      "sha256": "a164f1259b5f88cd6d11e9b9989f8a3f8b873d7a2cf9ec697aea5b76dc569b5b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/boom_flying_knife.png",
+      "sha256": "52a8916219e3d285f515bc5db1f850a9ea5987b47350b237f24a59b11829308e",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/orbit_dao_book.png",
+      "sha256": "da726d55af1189b10f422e83a9a336b7152cc2f10f43e92b22724a4bf61f916b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/enemy_paper_dart.png",
+      "sha256": "550f34024a9ce3873484aae4b0f663b2367e9d086d7205ac827e3b37b60b351b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/enemy_return_disc.png",
+      "sha256": "943195371e3ac198482c9c53163f7193dca61bca60b6e124b648985ef8c0bbd7",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/enemy_lob_orb_pending.png",
+      "sha256": "2d50548d5e054efafa471b72f2bfc128926345f5b1fc075e6e851e73d97381e4",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/xp_white_1.png",
+      "sha256": "40d89292d6a2bbaf155e9cb2c2f211ea4df124216731359ffc8eca35263fc980",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/xp_blue_2.png",
+      "sha256": "3f771e6ef84295299b6e0c0b556140b710bf6fdb0009f37682712841683f3628",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/xp_green_10.png",
+      "sha256": "dd724ae5e771175ebea916e8cee67cf2216b2e92f1c912dbc805b5ca006887a1",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/xp_red_50.png",
+      "sha256": "6464841699d7e61811dfa57d827e218966667aa00f1438182dfa937520014b55",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/money_bronze_1.png",
+      "sha256": "3feb0070da7fdc526dfa17dfa3f30d537bb735984403313f19ed8e153f9af619",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/money_silver_2.png",
+      "sha256": "c7aa67081472d89cb660c37a133d5cda80090c21d47a94f1a963c13b42fbe5f9",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/money_gold_5.png",
+      "sha256": "7f4647f75da599dbdd7d6375bec7169fa029510d70580f0d95a38600b531b18b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/money_pouch_30.png",
+      "sha256": "f24ad99c24da9d8f4c5375e576604b794bca236fddb626d17588843415a844a4",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/money_bag_50.png",
+      "sha256": "83c6063a05f03d9f536574fda218faf6efa8fd2e7939000e4dfd7bda02796264",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/particle_ivory_cloud.png",
+      "sha256": "15b242989095b5c825c90b4d3757477717e54e2789fbfffd94ce6f54c1aaee12",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/particle_gold_spark.png",
+      "sha256": "00d0cd390cbf7b5fb672c8cafcbf78fd38f4623a88f2acbc27a5a55d77a1ae2c",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/particle_jade_leaf.png",
+      "sha256": "c81def7f987900d0e96de2dd9484aa90e03d2cc362784470d96af0af181864b4",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/particle_cinnabar_flame.png",
+      "sha256": "33298ecebab84718b3ab862ab087d844dabff056c8941cb598125256f58db11b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/particle_jade_glow.png",
+      "sha256": "ffa169b769fc14039f8eeba6a82d20a355f9cf12d2db1a16c524b0359d8375d5",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/charge_warning_brush.png",
+      "sha256": "b80b3c5abe148ede2c8c1e53acb66f915861368dae5e3a42f385f80975853747",
+      "size": [
+        512,
+        128
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/weapon_sword.png",
+      "sha256": "4487ad45cd121f9380ff689ff3ceed8b4f12fc7de6fd4312ba52fb67764497c4",
+      "size": [
+        512,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/weapon_mace.png",
+      "sha256": "607670e893d5f626f97270f7b6b04bf39a838ccb7e2c309b82a880390352f7dc",
+      "size": [
+        512,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v2/assets/combat/weapons/weapon_dagger.png",
+      "sha256": "827d2692a18187dbe324d637b9e04dcc2d40f2ed2ce51bd385c440b5d9bdb11a",
+      "size": [
+        512,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/emitter_talisman_case.png",
+      "sha256": "f7b3d5e78d55e40cc05751ae983f2db876ea642e12e9d889f98fa19e8d06fd2f",
+      "size": [
+        512,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/emitter_thunder_launcher.png",
+      "sha256": "4af8f57f8265645242adda2e4429f75eaf6e690e3624665e1fc7dbbaea4f13f2",
+      "size": [
+        512,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/fx_explosion_00.png",
+      "sha256": "e3b70d68deb7b5d000bb991f84ba4543a29ac1f1ea61038e99754feb3beb6980",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/fx_explosion_01.png",
+      "sha256": "3c836236a3830f804b5d1921843cfdfd0c024ba7f0570158f67ca7cbfbf57801",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/fx_explosion_02.png",
+      "sha256": "cf6e066a3919a03fa141fc29f06bf2c7f23ec332639c3b0c626163d26095a927",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/fx_explosion_03.png",
+      "sha256": "c29fb67d4b6cb3c324019b4c65b3583bd89825142c10986f785c805326f3128d",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/fx_explosion_04.png",
+      "sha256": "f1c2c7bd3c51e6e52677d3e7c813211d60eb0f77945aa24b59ad06ab84fe614b",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/fx_explosion_05.png",
+      "sha256": "8a192c965a7454bb27c0c25ab1872d1605007a3432f69da93eebe457c39de142",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/fx_firefield_00.png",
+      "sha256": "50e3ca521a37ea38d8d092902eda0bd0831cbfae35d293dd41a739234185101d",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/fx_firefield_01.png",
+      "sha256": "9fbe159b54228c16ccaae9b0de66e0a67ead3dcf6a9b7bb356fc102f3395beaa",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/fx_firefield_02.png",
+      "sha256": "38c261fce2577998e52ced6ea725aa2abd784844ad4eebd2b61f3416019e5acb",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/fx_firefield_03.png",
+      "sha256": "c1e9b66b1dcc76308aae871d80ff91825385b7b3691e47730ac691ff8cff980e",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/fx_firefield_04.png",
+      "sha256": "18f11cd8c0519a0468687deffdd761ea3eab2f2a52a0768bd87ee147de155e58",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/combat/fx_firefield_05.png",
+      "sha256": "26add6e64b6115c0361f4c8598167a23a8645713b7cb9e94517bd545190c700e",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/orig_mob05_runtime.png",
+      "sha256": "a0eaf7099da50b8b202433598e2656414f880882d75e19e96e6894d5e5a17509",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/orig_mob05_portrait.png",
+      "sha256": "eba7ad035d4404be55eeba588f18e4a53a39f22bab2787e48c72d551ed938489",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/orig_mob05_target.png",
+      "sha256": "6f81ed9c11dd3a8b9382641d79f009e27b774d128f369dcbacaad90644fa106e",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/orig_mob06_runtime.png",
+      "sha256": "f0b988f025a8a12501bb29d0524fca39d8da11bee96a0a7a8821a14bb93d35ac",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/orig_mob06_portrait.png",
+      "sha256": "27ff9838e5cf3565def3d76c82dc4c0450f5a843b79c782d1f80eafa377c2273",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/characters/orig_mob06_target.png",
+      "sha256": "a3cec323719ae201bca8d0c67accf48d68e397c04b735350b86f768c99f0887e",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/environment-utility/fx_gravity_well.png",
+      "sha256": "ba5f03c93a7c81129ca4d1290572410ad3176875ae7b127ba1b319bb3241c865",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/environment-utility/look_indicator.png",
+      "sha256": "5d6bd9f7ddaf658bf986099c29d2a74de1dc4c6475e7a0f2686a28b469fed164",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/environment-utility/soft_shadow.png",
+      "sha256": "1069810ad4935eea9a3054400e08428304bae3f3d9e853b86d160e2d98add435",
+      "size": [
+        512,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/technical/env_repeat_noise.png",
+      "sha256": "68d8906fdf2a973487c9a872d54ef5fc0be917ed746ed896b1a795bda036e4b3",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "L"
+    },
+    {
+      "file": "assets/utility/flash_white.png",
+      "sha256": "508e92238640e05034d4f6ac7d906a3288e82dbe047b7e8f55ff4d993a7523ef",
+      "size": [
+        4,
+        4
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "runtime-overrides-v3/assets/environment-utility/env_battle_ground_01.png",
+      "sha256": "f65dc74881217b8eed8448759a28aed77a48d7eedfedad8230cba415842283eb",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "assets/motion/hero_daotong/walk/hero_daotong_walk_00.png",
+      "sha256": "b2f67279f9e751851f81258fd41826e79d7fcc91693ba51b03cb440476cd6da2",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/hero_daotong/walk/hero_daotong_walk_01.png",
+      "sha256": "6156c0c7f9e476a3b58fe1f9eb8fc8b1cf9e6c68f46784f4b1f59e1dff88226b",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/hero_daotong/walk/hero_daotong_walk_02.png",
+      "sha256": "0f1c4d80251dbb8f13b54319e02c0da70dfe8fd04afc1415710208fc3a18271d",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/hero_daotong/walk/hero_daotong_walk_03.png",
+      "sha256": "fb4b40e18b1e292eb11e20d2c01d162fe43a0c163a19115962eeef109850f178",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/hero_lingyi/walk/hero_lingyi_walk_00.png",
+      "sha256": "f8d26f79e492d17d9b8206c5cd119b744d74ef439b608e00bfa08d41bee89961",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/hero_lingyi/walk/hero_lingyi_walk_01.png",
+      "sha256": "501302e9b38cf9413898944f027fabc90e1a659e981c9ce005b72bf8045cf6c9",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/hero_lingyi/walk/hero_lingyi_walk_02.png",
+      "sha256": "5d7538a675a48d9f5685173fc86235af1ff902723e1277a95c528e3932a59594",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/hero_lingyi/walk/hero_lingyi_walk_03.png",
+      "sha256": "6bc34d6f3f5ddb899c870ee0a28d65417f7fb5ec319899233227a57f3b719d6a",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/hero_leixiu/walk/hero_leixiu_walk_00.png",
+      "sha256": "e7ce7798072fd2357b6038f17e3f0bee9937bc7c697b87b6e75bdfc1c215b771",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/hero_leixiu/walk/hero_leixiu_walk_01.png",
+      "sha256": "cc37d7dfb3b2af1db0372f5b69e4db84be64d9e5ad80c70795e84963295c36a4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/hero_leixiu/walk/hero_leixiu_walk_02.png",
+      "sha256": "7851f46405e3e0585f2fc3aa00db4ad8e2ee94132a63992f8cae9851cc686a46",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/hero_leixiu/walk/hero_leixiu_walk_03.png",
+      "sha256": "822573f7f43f3146de50795cc98d32fed2783efcf9f02651e3b4e5de3306fc44",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob01/walk/orig_mob01_walk_00.png",
+      "sha256": "88cc655926bda41f3ea3b3ab4dc3ba357b3f1345543c6794f41f075c20b658b4",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob01/walk/orig_mob01_walk_01.png",
+      "sha256": "617f580e063c9c4c88adfc88d947e33fcc3275c871ab2447854b2fdfb478aa11",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob01/walk/orig_mob01_walk_02.png",
+      "sha256": "1066035a39c588bffb8c5521666cb10d02c4b16859b7f6b16cfe6c5983781158",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob01/walk/orig_mob01_walk_03.png",
+      "sha256": "fb2ec7a7377cbabfd1d50391c1a9c7104d69d82db42d9bb1c570edf8719a7ff0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob02/walk/orig_mob02_walk_00.png",
+      "sha256": "57de05a1a9ef06c20b3d471e96ae58fedcd7c067680ca01c118930d529a20df6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob02/walk/orig_mob02_walk_01.png",
+      "sha256": "a9a387b8239840067b2601a1d5b777d96762abc256af8980f78a30a94a8ed86e",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob02/walk/orig_mob02_walk_02.png",
+      "sha256": "3180e48e442f2a304590b5bcfa69fc8f5cc5f9468fa21e016d8582c7c396b839",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob02/walk/orig_mob02_walk_03.png",
+      "sha256": "3616cc925ad9d6c4519122aaed2115948f54bfbb1b0470961e86e2d988240ffc",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob03/walk/orig_mob03_walk_00.png",
+      "sha256": "860b1f49cacd8563129f65894c291006b063f2b3d674b5a3c6c62891d539a331",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob03/walk/orig_mob03_walk_01.png",
+      "sha256": "9b7dd0343f601c9cf6f9737d0b0db8652d9e1ae3ecc4352f63eb947663ab095f",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob03/walk/orig_mob03_walk_02.png",
+      "sha256": "2e107cca431eb180852197c3f0ba8b6563a9cfbcf6c617b413be449e24e0a18e",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob03/walk/orig_mob03_walk_03.png",
+      "sha256": "452599e9ca08194af47766a659e40c463a8d363d9a5530aaeff19fb4c126a65c",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob04/walk/orig_mob04_walk_00.png",
+      "sha256": "4627ea114ae5822c3e0f4d996106c2b4c461e1c6d5658cfb973d0e81953338fe",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob04/walk/orig_mob04_walk_01.png",
+      "sha256": "42d274bddaa6d5ca0beca4585046771bbabc7c91d2d3ed3bcb4fe7e71551bfcc",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob04/walk/orig_mob04_walk_02.png",
+      "sha256": "8b29596c492590cac222ed56ab3ff64640dc34916e963ef8928050516f35bf87",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob04/walk/orig_mob04_walk_03.png",
+      "sha256": "3e020ed30b7faf0b3848f5a77913bad084255cd7f0297b63006f192536b4b20a",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob05/walk/orig_mob05_walk_00.png",
+      "sha256": "dec97774bf980f4f9a3ec29872dc1b76afbcb177f7ddf57c090eba11db424388",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob05/walk/orig_mob05_walk_01.png",
+      "sha256": "9bcb55d93f447b129c6641d812c37b97c9cb0b3e05295db46fe42a97479d3c44",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob05/walk/orig_mob05_walk_02.png",
+      "sha256": "bb84b91c6158287988d3a761352ae75846c53d1f24edbc44eb1aa0c07ea3b50c",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob05/walk/orig_mob05_walk_03.png",
+      "sha256": "6ec3bad7083089fed6de0a0b9bf744e119e380b452e2a3558dd3baf602d54d3a",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob06/walk/orig_mob06_walk_00.png",
+      "sha256": "9bf3192b6c33a696255d69b4d34d97a58a2a92e8ab1d46bf905982a1ef75c31e",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob06/walk/orig_mob06_walk_01.png",
+      "sha256": "46f593c0a2aeb9cee7a20366c92720b658f33ae05f98d153ee49ef663857a5d0",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob06/walk/orig_mob06_walk_02.png",
+      "sha256": "a123e7d5a8773be96192a2bd69d5469961ec26b433b7a08f528770fa516a2cdf",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_mob06/walk/orig_mob06_walk_03.png",
+      "sha256": "600b83f1c984e75bb822709758903bf262c6f9f483ae36d482b19e7ebfcc9d3b",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_boss_minor/walk/orig_boss_minor_walk_00.png",
+      "sha256": "2fdf695ed330076952876abd143c10526be18ccf31b23bc3feb2280ddfa37cbd",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_boss_minor/walk/orig_boss_minor_walk_01.png",
+      "sha256": "045018c1614e85186dd3aab733ba8a0c303cd8c6d923028614cdbe5da8bc6208",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_boss_minor/walk/orig_boss_minor_walk_02.png",
+      "sha256": "c14a39d3b7fae23d506a3b96249d5a377d458bdeed4ce4a968b091f62cbc6d0b",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_boss_minor/walk/orig_boss_minor_walk_03.png",
+      "sha256": "9fdf5917eda47f57f42e29c68954df7a42f462915ae3821fcdbd8af25d69f527",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_boss01/walk/orig_boss01_walk_00.png",
+      "sha256": "2547f49d530beef6ec7290b3a1ced90f4257d0423754fbdd55df69454663a514",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_boss01/walk/orig_boss01_walk_01.png",
+      "sha256": "3bf9d636a64e29f958ebe2c87ee85ea927b25ec49efbc8782e23e9fb2b95414e",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_boss01/walk/orig_boss01_walk_02.png",
+      "sha256": "94a0b9c228ad3c2a0295eec1a9ec8349fd935f533288a39506de7197f6be3e5c",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "assets/motion/orig_boss01/walk/orig_boss01_walk_03.png",
+      "sha256": "e0fc1adc000b50cd806e5c46a26238167bb02062f63e001d5a7e6ffc27bf5b43",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "branding-v1/assets/yifu-zhen-wanyao-logo-primary.png",
+      "sha256": "d82510c49589471d5174d373189fd26d6031f8802e47b3d269b0a71b5718582d",
+      "size": [
+        1680,
+        1120
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "branding-v1/assets/yifu-zhen-wanyao-logo-primary-1200w.png",
+      "sha256": "9fc47f8a38b4a05969e405c408f002ad79d3dfe1b3fd810876cd0a96fe339759",
+      "size": [
+        1200,
+        800
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "branding-v1/assets/yifu-zhen-wanyao-logo-primary-768w.png",
+      "sha256": "e2cf3744de0d8b9bba2497aa265f74d9bdfd506a804d17d5aef2efc4b3ae361c",
+      "size": [
+        768,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "branding-v1/assets/yifu-zhen-wanyao-brand-emblem.png",
+      "sha256": "115da8c9d1efea40b59887dbc4e07e8d7e15e1b4b33bb8abc78c387f35bc4299",
+      "size": [
+        1392,
+        1392
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "branding-v1/assets/yifu-zhen-wanyao-brand-emblem-512w.png",
+      "sha256": "6a6c42aa17425e0296d242340dd04a453f9e9d5704632ac7e44f5af0f2a8990e",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "branding-v1/assets/yifu-zhen-wanyao-brand-emblem-256w.png",
+      "sha256": "a50d17b5abed447acc2e579fbb1981089fb86c28fdef0753bd65a34c1c93f9c1",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "branding-v1/assets/yifu-zhen-wanyao-brand-emblem-128w.png",
+      "sha256": "f1b1a1aba9c64641c9c8b36204e9d97442fb863e513d49d7c6508489bb72cff7",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "file": "designs/preserved/landscape/01-main.png",
+      "sha256": "a423aa3def27fd4c9e15e2a5337d50b447f67b4e7f44ae9cab01ab4a2477268e",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/02-settings.png",
+      "sha256": "e4889ce3d829ccde606a92470efba838536c693965629529b4e77a873c162f3d",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/02-settings-display.png",
+      "sha256": "a008ad990b020fc3914a456546a21811eaad0898534dc2c4ab0f1f57febb54ad",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/02-settings-controls.png",
+      "sha256": "e2e60634ea14edb0825ea4f25d40dca10a31cf4ca660aabea941af0a03e8a90e",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/03-character.png",
+      "sha256": "42b321afecc6f1007090790d35c1d05bd232be31cc824793a5880b331c1e75f4",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/03-character-equipment.png",
+      "sha256": "8f846088431a0948ff9e2e3f0c026c128cb87a91d6424231663b1691b2e38f0b",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/03-character-skills.png",
+      "sha256": "594a1eb738805fe419a9e3d7aa7a3dfc5701b282eb333d1cde3c3dd06bc60be9",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/03-character-appearance.png",
+      "sha256": "ee1e204804b84ed055c9ec034fb9cd5b50f1f70daff0f6f8cad46ff19ebc08e0",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/04-inventory.png",
+      "sha256": "67a585df3c8b869a9eba03e12a1271aa45fa53510a09d84b5833671db68a0e89",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/04-inventory-empty.png",
+      "sha256": "f733be99a0331885e2d96339e86c74e32307225e0264153c5164432acbb02b91",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/04-inventory-equipment.png",
+      "sha256": "c0df371d159f33b8d4de0878cb9ebfaf303364a59027839c317ae1d969576ebf",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/04-inventory-consumables.png",
+      "sha256": "3bf11cc0ae5416e6f716c54e4d6828078ae87730b4503a5a2f5fc9f29e418ce7",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/04-inventory-materials.png",
+      "sha256": "54d1402daaec52b639495e1c12774bb439638a98a546f2c4dfe9e9d6a2778728",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/05-battle.png",
+      "sha256": "ff4034e93327eab6e13825c314234853a0861fd4bb3453983f9a82479822fec5",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/05-battle-critical.png",
+      "sha256": "1ba321a96b737cc7f4f33a902f86ec37861b2c43dc6703414b0c7e1e4c3458c7",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/06-pause.png",
+      "sha256": "6b78d83bcd55cf65c60e87b8b2c875b50a1e093544705db899be91cdb5207862",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/07-results.png",
+      "sha256": "24c97efa776381d40a11596e988988f5c38c9fe336f7bbf3490d952a6c35e361",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/07-results-failed.png",
+      "sha256": "7182118ee586d41e108aee4e3ec215af9df95480de9a9fd683b8638fc0dafcc0",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/08-dialog-exit.png",
+      "sha256": "b7ea673b7471ce5908a094f1df494eae856eb9eac6e2ada2b3574c5c08a59798",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/08-dialog-discard.png",
+      "sha256": "3a8b837b0ab5a4f34ee3323fa163052163d6b1533be89119d13c8223eaf9f095",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/08-dialog-restore.png",
+      "sha256": "f1019f53105aa8fbeeb6eb8a287a66b008152a2210926c1c8b2584c6be61c75b",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/08-feedback-settings-saved.png",
+      "sha256": "e6f205eef40031e3f3e67a6d423229917c35a2259cae9813baaff41f79605937",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/08-feedback-item-used.png",
+      "sha256": "0ecc168da7372d04fdd4e1c666f5bdbc3128581cffd6b943e3dedcea3db20b16",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/01-main.png",
+      "sha256": "b0a555c117f3d60df6926c5267db839baee709ed64f0e4e37cc75f0b466aa690",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/02-settings.png",
+      "sha256": "03c31bc56917b564cd61b1d3364ff75d707475c07d13b2a775032b09cf65de1f",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/02-settings-display.png",
+      "sha256": "d3f06dd6233f81c52ffdfcf0c529f7e860425f3363b2af9361578f455da70178",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/02-settings-controls.png",
+      "sha256": "22b904a28d9b424205c81b0bfc0b473e2a2f37b852d5deb98c8ea15a69f1cfaa",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/03-character.png",
+      "sha256": "a41c4e99a063c364240f87b0c499db27161cca91b6285ce570a37cf131d34541",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/03-character-equipment.png",
+      "sha256": "b59f49839b9733fb167356a1450bca4be37b6c39949a76f203defad646d121b8",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/03-character-skills.png",
+      "sha256": "91e0e053ed9f41af0dd86c4e787f33de10c5880fa627e17eef93e784313b4966",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/03-character-appearance.png",
+      "sha256": "df16835b7d3a6725d816dd6e351c9725dcb6f3d8c001f962bb033d08c5a1d088",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/04-inventory.png",
+      "sha256": "c795fb506e242aa4f4e684270a4a5b608a46c16d64ac2adbbb4e404c6cc58b5c",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/04-inventory-empty.png",
+      "sha256": "2b62aa1df3f34e3e4b83ee1ec83c12ae1c6f087858a530322b7472d03ce7ea19",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/04-inventory-equipment.png",
+      "sha256": "3fdfb7b9b75d503b850e36491eba9e22d5ab797afbe168d014e9482db05d4f52",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/04-inventory-consumables.png",
+      "sha256": "23c91c8bfcfee27c969ec0227526bd72d275e7aba103354c059179272d17377e",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/04-inventory-materials.png",
+      "sha256": "1580bd2f50eda77e53a80c91ce84f7366f93ba0cc396d4d7f239d2f443d6bd42",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/04-inventory-page2.png",
+      "sha256": "456da53b3e3665c835d632c6d63aed995b8bb71f2cd60cf80f25fdea0e015b0e",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/05-battle.png",
+      "sha256": "7fbd223768c8c9ef66b3a4f01d59b3c79e1556ae59cb217bdb9bd3769e6213f5",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/05-battle-critical.png",
+      "sha256": "cc479eefab6ae2c6c69f66c6b1d3accbe94537e441984115c1fcf3a262eacff9",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/06-pause.png",
+      "sha256": "29ba1d1e5290c3bfb77da7792f874c654d4204f2346b4bedc1d8ba75f39df893",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/07-results.png",
+      "sha256": "fd8fc82bb2a69945d09630c5285ddbde1ddabd1f6eafeeb2ef4404559897b7c2",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/07-results-failed.png",
+      "sha256": "f1ad0fdb962de7c12760733e1bb9835f8aa48e88f51d805205fd83012ad87ec8",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/08-dialog-exit.png",
+      "sha256": "b25b33dba696ca8eed2ecdbdd3e0baa4e2010ad4de827da3f5112e8cbb2dda17",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/08-dialog-discard.png",
+      "sha256": "e3b792242523aec93f0d1db929cb02b202d5dc71851e3f713bca174e6fe0aa96",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/08-dialog-restore.png",
+      "sha256": "36675c583c2054c65c2fa7af22afacc791f3d48cf5b2775111358f43b5291c9d",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/08-feedback-settings-saved.png",
+      "sha256": "d5a46e63318ee48c0db3c020bc8836297a80c424250cadb165f8a7f4f5997f3e",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/08-feedback-item-used.png",
+      "sha256": "370133b7272e6a78fe1347ff41b0c9a2b1df11db55e937fb21ce3e293af35f35",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_detail_main01.png",
+      "sha256": "0bbe8fa4bdfada720c814116d2511ef420dfc7728059f1c06f4d0f5a053208f0",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_detail_main02.png",
+      "sha256": "b2c04f68eb289f2acdf369d2929160e3c3398ea7a668e48b018702e707866c06",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_detail_main03.png",
+      "sha256": "4cc692ee6e25098f323dae0f0491253725e02ed4b4cbbb0b95a93dad986ce554",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_detail_main04.png",
+      "sha256": "d4da65696be2cd369ba4e0ae97597db3339368511b795a2bee309e9210b37fcb",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_detail_side01.png",
+      "sha256": "cd4baddc001a826e7a97920d417e7e0f1f465ed92e3dea102171708a7deb104a",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_detail_side02.png",
+      "sha256": "43b12a9efdd45050de34e9de46dd37eb32ad5434cd199ba9637cda4967d38e5b",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_detail_side03.png",
+      "sha256": "0b080d4584b0c9608da439cc72f6200d97bd306798e0d4517694396df5b23e04",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_detail_daily01.png",
+      "sha256": "916053b8e18e9bba24a850d3319e83562dfa49d9021df39b1478913716c8605b",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_detail_daily02.png",
+      "sha256": "68d5b2be36241107e379b942a71eb2aa8a94eb95fdf456c791185b61516c3bfb",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_detail_daily03.png",
+      "sha256": "b1f708dd4aaab07a64fb39fff1fa714db997869a1e6eb563b741e971739314a0",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_state_available.png",
+      "sha256": "4fd0cbdb9a0caec881af5fcea6c27fccb779965f29a3375ec78f79dfa5045ad5",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_state_ready.png",
+      "sha256": "79b9a10be54ca88a46b2b14b75cfe81e9b75e4119b9cfd81ccb691d55d231041",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_state_claimed.png",
+      "sha256": "065358ecd1ea5b323301fc3116629a26790d64dccb830d22827c58900323e586",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_state_locked.png",
+      "sha256": "4cc692ee6e25098f323dae0f0491253725e02ed4b4cbbb0b95a93dad986ce554",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_state_empty.png",
+      "sha256": "6e8c833b10a94bf668a014f6dd5400b706e2c3113e91e9058c9141cd2a2ecea0",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_tracker_expanded.png",
+      "sha256": "e437d426163e69a80e539dadb075432830ca396103448f0d29e396efc5de87fa",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_tracker_collapsed.png",
+      "sha256": "3ad84411d678351178aca61693b39f7ef0a8279232a1b89a9008dce0cfaac59f",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_reward_success.png",
+      "sha256": "c2e12697b58e9613f0d719f977cc1c22c38556f4939d805f7f3e33c9149d8215",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/quest_reward_failure.png",
+      "sha256": "4240df3899acfb112ef4016f3bfabbe75a0edb84b9a7182822aec41d7b53807a",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/10-bestiary-overview.png",
+      "sha256": "e34e2bafab696af27026bbf863acd095f5b985be401d479396867097402dd28f",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/10-bestiary-ordinary.png",
+      "sha256": "20daa2227be306b72a1b877f1e0fc92114e4d38c5216f7633f5e8fa4d689ff08",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/10-bestiary-elite.png",
+      "sha256": "bb775ded30ce90576128d44d8115136abedd19e3203cbbf2f0ef99a9f4c73c9f",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/10-bestiary-boss.png",
+      "sha256": "3b923fdf9ba2e754f0f77d99e0c128420a1a14f33583d896e48efa54ea7a6d63",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/10-bestiary-detail-mob01.png",
+      "sha256": "81cec118823b3dd1ff68220f5cedb1d2b37ba833feae6ed495746e85a5008db5",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/10-bestiary-detail-mob02.png",
+      "sha256": "958e534a1cd53fe5e2561f97e9af4f29e4fdf9ff13f3a88af7af3cbcf22f75b7",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/10-bestiary-detail-mob03.png",
+      "sha256": "014a93a9a7f9a305597982fafcfcbae1889ea16abc563a00d2b6992f3617290a",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/10-bestiary-detail-mob04.png",
+      "sha256": "722db275e2aad182362b3902a0fb09dc5abb7d606712fc453ec2767cfa127676",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/10-bestiary-detail-elite01.png",
+      "sha256": "8e097ab3de8851ddc5ff0f5e49f138e3f13d91d5cb1afecac979b4a06c2ff826",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/10-bestiary-detail-boss01.png",
+      "sha256": "4e401b7ec88119352282c1d33adc49035a710a1e69d11fc48957fbc2341bb04e",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/11-encounter-ordinary.png",
+      "sha256": "4105968d5e132ab3ced68c122ed728971071fe8d07c18b1eefc6fd5be93b9456",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/landscape/11-encounter-boss.png",
+      "sha256": "954b325b912893b0c9efd22d0df7b0a7144831834dc00c0326e79af5d0f1f981",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_detail_main01.png",
+      "sha256": "a5c9de6f9cc7003288971919be19aeab8dab27f75ddcfbeaa6206771fb7ecfcc",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_detail_main02.png",
+      "sha256": "8ec7dc4258e49776cd3bd4d511788430f0634cd096d58fdf81bb342d30926f99",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_detail_main03.png",
+      "sha256": "b91e55632c773aff2276bd13b2e919591b6242aab7b6c0c7a3b934c2b995eea6",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_detail_main04.png",
+      "sha256": "0b0bd5ce509b6cce69c82425adac3077db4421e66e8a8f04c9e0f70f95bde53b",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_detail_side01.png",
+      "sha256": "d11fea78d6c79939e1c1ef76e3b4cb46ed3312dfba385c5e07c11c0f43022cf8",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_detail_side02.png",
+      "sha256": "f32f75b7369d8e309ac40608d9192d8cecc2353517acee56bb6c91f71da30b77",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_detail_side03.png",
+      "sha256": "16c7f4c1b391fcb2ff15e6a4c80865e2aa0c91a58d4e72f933de1261fddb3261",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_detail_daily01.png",
+      "sha256": "999c21249715136e37f611a37213ab93876ebea15f2ce3a2f109aaeb9778283d",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_detail_daily02.png",
+      "sha256": "65e2fca45b453de76f870b379caaaa41bcbefdad366017cc35a1f3b75c37ba14",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_detail_daily03.png",
+      "sha256": "3e011af87c1b2904f3ff04b17141ff5b9dcc148ca69a0794253b6ec035d5ee28",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_state_available.png",
+      "sha256": "a9b994aa5ca132e3b9ec0e22bb240366858ddd4f012a3ed91d1dc0366f7f9fd1",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_state_ready.png",
+      "sha256": "2c43aa8165b7cc73e975d76939bdb9c89ed891c1b83920f725cd6bc19b07b6b0",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_state_claimed.png",
+      "sha256": "c47513793960485f5608cb8d3697265acd584511248ac78e988fab815679a963",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_state_locked.png",
+      "sha256": "b91e55632c773aff2276bd13b2e919591b6242aab7b6c0c7a3b934c2b995eea6",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_state_empty.png",
+      "sha256": "66cd2061a51d1629363b23eebd23c903be88c6e3a163c670ed0399a39d6f5f3d",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_tracker_expanded.png",
+      "sha256": "6a8444fa861d72b8d4270be9088e15e87a91d1aba555d09c261521f4289ca6ff",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_tracker_collapsed.png",
+      "sha256": "124e07cf2f481b767c4a38c79e756e3e9d74d83fa08aa1cfa35c48bd81c4aa2b",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_reward_success.png",
+      "sha256": "e8bdb90db8a63bef925c05641a269674cde832b460d3cc889757ee7e84ca92f7",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/quest_reward_failure.png",
+      "sha256": "85735e247de9926ac80e0a2500912ff384a98a007a5dbd30f7c5b65c15993ce5",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/10-bestiary-overview.png",
+      "sha256": "2e9fc1bbe7cc85d35e53f28b64d08e0107c0448bfd5145cd5fe674437ad215c4",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/10-bestiary-ordinary.png",
+      "sha256": "9aaa56c32bd8a468ea133ad8a317dc1551c5e8772fdaddedc6a247f5d73348d7",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/10-bestiary-elite.png",
+      "sha256": "ecacd17181a8cb9b6b4317755f9fb432e93cbf8987838e8e302295bd788753e4",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/10-bestiary-boss.png",
+      "sha256": "0e303f9e3451359f453b5dd69da2de6948dbc6e292b46b75a6dbbdeb29688bce",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/10-bestiary-detail-mob01.png",
+      "sha256": "989007125c65879e5cf2eda3d4eaa90040cc3c084f879b4dfb62cb8ff3c42908",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/10-bestiary-detail-mob02.png",
+      "sha256": "2f02b2202ec519bd959e5c7d6d713a7adf79ce92999e48ab936dea79fb819f57",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/10-bestiary-detail-mob03.png",
+      "sha256": "d7824fabf4e8027aac87314bd0256094803fe3200ed3d1cde33a303ddcc50518",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/10-bestiary-detail-mob04.png",
+      "sha256": "451f56800f23a208248739e67e989c0589029332eae96b9481a17885e178848d",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/10-bestiary-detail-elite01.png",
+      "sha256": "3d6175841eb85bdcb8fefc1f474976414ab125232302897efa489d82edbf72d7",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/10-bestiary-detail-boss01.png",
+      "sha256": "38518c3c13c817c6fdad1470fbe2e7f48c9df446fb7501bbf9ccbf599998094e",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/11-encounter-ordinary.png",
+      "sha256": "f71c568582111dd9144954cc5067c1e5b3b5397b613e4ae2931b10d4e2b2e544",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/preserved/portrait/11-encounter-boss.png",
+      "sha256": "e32cdcb9d2c9d907e60e4b08afe8a2e0be668982f7d057ffd01ac4eac87f8632",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/landscape/character_select_buyable.png",
+      "sha256": "9d95f2e11c443bd40053d8827f51ab900e7fc15fed2a624bf2c1be1aec69120a",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/landscape/character_select_insufficient.png",
+      "sha256": "f09fd4717b3abdbb9c695dc1acd34bba8883d71307ef66251095bf72bbcfd9ac",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/landscape/character_select_owned.png",
+      "sha256": "979b2debff495cb59dc33fb1275ea3a4414adfb7a958b039886d43b51fe2c27f",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/landscape/levelup_four.png",
+      "sha256": "12429e3a5447756ab7648623ee362c1e121a1a00fc2e4d39581aa120c9af0b8f",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/landscape/levelup_one.png",
+      "sha256": "f786ea20f7265111500e02e0b1d05d96475c50a8c1c88615302c1d798715a063",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/landscape/levelup_three.png",
+      "sha256": "05104992533bbbdaf145cb877d9ed7f6eb3c4e41f3368b0415f02966fc7a4db5",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/landscape/locale_dropdown_open.png",
+      "sha256": "fe2f34182a478d15f69bbdf8a85277280bce2cd1be89d914a4e327452cdf602d",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/landscape/survival_hud_empty.png",
+      "sha256": "7dc675e8809a68833e50e69dc743ff18255d03c7a162312cc5419fc11f07a400",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/landscape/survival_hud_normal.png",
+      "sha256": "867e7e1e7c4f594d06af4553a9f562dc322cbdf26f48f88d34c179b393d5e686",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/landscape/survival_results_loss.png",
+      "sha256": "28d462accb20c68161697404fe0b0f826f053076c5ec91d29bfb35da5a3003a2",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/landscape/survival_results_win.png",
+      "sha256": "475763c59c947c03617cc8e906c6ad636493face1f915bd57c4361edcd8b4eb8",
+      "size": [
+        1920,
+        1080
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/portrait/character_select_buyable.png",
+      "sha256": "b42984dc609639ca5187407f058e91ef2117a63cb0ab80c6374fd26ba4a76d7d",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/portrait/character_select_insufficient.png",
+      "sha256": "e7f4170408cef970feb5baf444867e96177e0900a8fcca00b067327467bd661f",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/portrait/character_select_owned.png",
+      "sha256": "064f4f2688d295fb867a8dd2d31bd22c1ada105b13cfa978187282d3c030ee37",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/portrait/levelup_four.png",
+      "sha256": "c8aef370cece6402646d5b514f2e88cd25d2a70f3b85f7ab929eeaea2328a477",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/portrait/levelup_one.png",
+      "sha256": "8aca44978969836189e3c5bd1f88cab7edaf7c1283729f22dc45d26a27491b17",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/portrait/levelup_three.png",
+      "sha256": "5058dc253c65b62031325e56778fc0320863a211fa83e3e4e8e10700443f05d0",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/portrait/locale_dropdown_open.png",
+      "sha256": "d5a0c3ed5151e5f8af89f3a2b8ee0fded16950645049abdcf2ea05747586993c",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/portrait/survival_hud_empty.png",
+      "sha256": "f12dd266f9b487ccebea5d3ccbc196bfe410211345060d40cf69aa0cd80934b6",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/portrait/survival_hud_normal.png",
+      "sha256": "ffd5c20d0bc40e2358a171da1cc2edcf6a6a6a98116aa080a11fd2f71558b42c",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/portrait/survival_results_loss.png",
+      "sha256": "cc5051e9e0a7221cd585ad9f9e6da4d8eadfad3cc6ee9594ba12842dbbca43f2",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    },
+    {
+      "file": "designs/functional/portrait/survival_results_win.png",
+      "sha256": "7706aafda780ad173a19fe2ceca6fbf53750a783956007c2a2eac94a74def72b",
+      "size": [
+        1080,
+        1920
+      ],
+      "mode": "RGB"
+    }
+  ],
+  "errors": []
+}

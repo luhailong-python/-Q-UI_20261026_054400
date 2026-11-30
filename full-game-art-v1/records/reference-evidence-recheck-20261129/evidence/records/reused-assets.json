@@ -1,0 +1,5556 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-10-26T09:56:03.793029+00:00",
+  "referenceRoot": "F:\\work\\image",
+  "referenceRemote": "https://luyuacpp.visualstudio.com/image/_git/image",
+  "projectRoot": "E:\\work\\image\\道家Q版UI_20261026_054400",
+  "operationSummary": "Existing approved PNGs reused; original pixels preserved. Only tab_vertical_normal receives 5px transparent canvas padding on its right. No AI generation in this file.",
+  "unityImportRecommendations": {
+    "textureType": "Sprite (2D and UI)",
+    "spriteMode": "Single",
+    "meshType": "Full Rect",
+    "pixelsPerUnit": 100,
+    "mipmaps": false,
+    "wrapMode": "Clamp",
+    "filterMode": "Bilinear",
+    "compression": "None for art review; platform compression to be validated later",
+    "alphaIsTransparency": true,
+    "maxSize": "at least actual longest edge; do not silently downsize",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "verificationStatus": "recommendations only; no import or runtime validation for this project"
+  },
+  "stateCanvasPairs": [
+    [
+      "tab_vertical_normal",
+      "tab_vertical_selected"
+    ],
+    [
+      "card_normal",
+      "card_selected"
+    ],
+    [
+      "checkbox_off",
+      "checkbox_on"
+    ]
+  ],
+  "sourceEvidenceSnapshotRoot": "records/reference-evidence/",
+  "assets": [
+    {
+      "id": "panel_main",
+      "file": "assets/common/panel_main.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\window_frame.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/window_frame.png",
+      "sourceSha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663",
+      "sourceSize": [
+        1546,
+        743
+      ],
+      "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663",
+      "width": 1546,
+      "height": 743,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 18657,
+        "semiTransparentPixels": 13706,
+        "opaquePixels": 1116315,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        97,
+        74,
+        97,
+        99
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Clean ivory-paper main panel; retain original corners and use inherited Sliced border.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "full-size visual review of chosen source: no business text or unrelated title; no rectangular paper/jade repair patches"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "window_frame",
+          "source": "qdao_ui_style_recut_v10/source/02-main-window.png",
+          "width": 1546,
+          "height": 743,
+          "sourceRectTopLeft": [
+            47,
+            68,
+            1578,
+            793
+          ],
+          "sourceRectNativeTopLeft": [
+            47,
+            68,
+            1578,
+            793
+          ],
+          "borderLeftBottomRightTop": [
+            97,
+            74,
+            97,
+            99
+          ],
+          "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/window_frame",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              128,
+              31,
+              1152,
+              554
+            ],
+            "sourceRectNativeTopLeft": [
+              172,
+              42,
+              1545,
+              743
+            ],
+            "processing": "Nine-part assembly from original gold corners/edges and blank paper; excludes all controls and data."
+          },
+          "artKey": "frame",
+          "cleanArtSize": [
+            1578,
+            793
+          ],
+          "cleanArtPixelSha256": "ec4d7009c2e294664bcc4c63c520742f4c60a7443c0e41a5f93f076d7c348191",
+          "sourceSha256": "5f94cdb6f8867323f20e5834349a9297d4df569b99f1da686b8bb9a6a365933b",
+          "sourceArtworkEntry": {
+            "file": "frame.png",
+            "size": [
+              1578,
+              793
+            ],
+            "source": "source/02-main-window.png",
+            "source_sha256": "5f94cdb6f8867323f20e5834349a9297d4df569b99f1da686b8bb9a6a365933b",
+            "source_box_xyxy": [
+              47,
+              68,
+              1625,
+              861
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "nine_slice": {
+              "left": 290,
+              "top": 200,
+              "right": 285,
+              "bottom": 205
+            }
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "destinationBordersLeftTopRightBottom": [
+            97,
+            99,
+            97,
+            74
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source metadata does not confirm the actual generating model snapshot or quality. Current target configuration is not backfilled.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T05:58:18.649634-04:00",
+        "exportSizeIsNativeGenerationClaim": false
+      },
+      "visualReview": {
+        "reviewedAt": "2026-10-26T05:58:18.649634-04:00",
+        "status": "accepted for this task",
+        "reason": "Clean continuous painted texture, complete edge ornaments and no rectangular repair bands in the selected source.",
+        "sourceContractOnly": "Unity runtime import remains unverified in this task."
+      }
+    },
+    {
+      "id": "title_plate",
+      "file": "assets/common/title_plate.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\title_plate.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/title_plate.png",
+      "sourceSha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+      "sourceSize": [
+        655,
+        110
+      ],
+      "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+      "width": 655,
+      "height": 110,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 18755,
+        "semiTransparentPixels": 5178,
+        "opaquePixels": 48117,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free jade-gold title plaque; preserve aspect ratio and use Simple/contain; source Border is zero.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "full-size visual review of chosen source: no business text or unrelated title; no rectangular paper/jade repair patches"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "title_plate",
+          "source": "qdao_ui_style_recut_v10/source/01-plates.png",
+          "width": 655,
+          "height": 110,
+          "sourceRectTopLeft": [
+            16,
+            905,
+            598,
+            199
+          ],
+          "sourceRectNativeTopLeft": [
+            16,
+            905,
+            598,
+            199
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "processing": "Nine-part assembly of the new title artwork with continuous painted ends, integrated tassels, separate fixed center stamps and a text-free jade middle. Original whole-title sprite remains non-sliced at runtime.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/title_plate",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              477,
+              0,
+              488,
+              82
+            ],
+            "sourceRectNativeTopLeft": [
+              640,
+              0,
+              655,
+              110
+            ],
+            "processing": "Original title ornament and taiji; lettering replaced from clean jade pixels."
+          },
+          "artKey": "title",
+          "cleanArtSize": [
+            598,
+            199
+          ],
+          "cleanArtPixelSha256": "5156dec42e2b7448260e78dfa1944a67797530d26bf1f2b30e6d9bccfe3cabcd",
+          "sourceSha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+          "sourceArtworkEntry": {
+            "resize_mode": "nine_slice",
+            "file": "title.png",
+            "size": [
+              598,
+              199
+            ],
+            "source": "source/01-plates.png",
+            "source_sha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+            "source_box_xyxy": [
+              16,
+              905,
+              614,
+              1104
+            ],
+            "nine_slice": {
+              "left": 146,
+              "top": 65,
+              "right": 145,
+              "bottom": 99
+            },
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "edge_samples": {
+              "top": [
+                195,
+                0,
+                220,
+                65
+              ],
+              "bottom": [
+                195,
+                100,
+                220,
+                199
+              ]
+            },
+            "horizontal_center_sample": [
+              195,
+              0,
+              220,
+              199
+            ],
+            "fixed_stamps": [
+              {
+                "file": "title.stamp-0.png",
+                "source_box_xyxy": [
+                  277,
+                  13,
+                  322,
+                  45
+                ],
+                "anchor": "center-top"
+              },
+              {
+                "file": "title.stamp-1.png",
+                "source_box_xyxy": [
+                  277,
+                  137,
+                  322,
+                  161
+                ],
+                "anchor": "center-bottom"
+              }
+            ],
+            "extracted_hanging_parts": [
+              {
+                "file": "title.tassel-0.png",
+                "source_box_xyxy": [
+                  23,
+                  112,
+                  62,
+                  199
+                ],
+                "anchor": "bottom-left"
+              },
+              {
+                "file": "title.tassel-1.png",
+                "source_box_xyxy": [
+                  541,
+                  112,
+                  581,
+                  199
+                ],
+                "anchor": "bottom-right"
+              }
+            ]
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "assemblyBordersLeftTopRightBottom": [
+            92,
+            36,
+            92,
+            38
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source metadata does not confirm the actual generating model snapshot or quality. Current target configuration is not backfilled.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T05:58:18.649634-04:00",
+        "exportSizeIsNativeGenerationClaim": false
+      },
+      "visualReview": {
+        "reviewedAt": "2026-10-26T05:58:18.649634-04:00",
+        "status": "accepted for this task",
+        "reason": "Clean continuous painted texture, complete edge ornaments and no rectangular repair bands in the selected source.",
+        "sourceContractOnly": "Unity runtime import remains unverified in this task."
+      }
+    },
+    {
+      "id": "section_plate",
+      "file": "assets/common/section_plate.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\section_plate.png",
+      "sourceRelative": "designs/team-ui-v2/unity-slices/png/section_plate.png",
+      "sourceSha256": "0233d6e1ba16bd2b4b7c11a5a4680ef61fae9b1c6b161c3f3d28f047d23c305f",
+      "sourceSize": [
+        433,
+        72
+      ],
+      "sha256": "0233d6e1ba16bd2b4b7c11a5a4680ef61fae9b1c6b161c3f3d28f047d23c305f",
+      "width": 433,
+      "height": 72,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 8151,
+        "semiTransparentPixels": 781,
+        "opaquePixels": 22244,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        76.0,
+        16.0,
+        72.0,
+        21.0
+      ],
+      "borderSource": "designs/team-ui-v2/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Jade section heading plaque.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/team-ui-v2/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "section_plate",
+          "file": "png/section_plate.png",
+          "sourceRectTopLeft1200": [
+            107,
+            75,
+            269,
+            45
+          ],
+          "sourceRectNativeTopLeft": [
+            172,
+            121,
+            433,
+            72
+          ],
+          "width": 433,
+          "height": 72,
+          "borderLeftBottomRightTop": [
+            76.0,
+            16.0,
+            72.0,
+            21.0
+          ],
+          "resourcePath": "UI/Ugui/TeamV2/section_plate",
+          "guid": "5a75f2c1887577b4bbb7ba097246eb49",
+          "sha256": "0233d6e1ba16bd2b4b7c11a5a4680ef61fae9b1c6b161c3f3d28f047d23c305f",
+          "processing": "Original jade section plaque, text cleared with original jade.",
+          "containsDynamicText": false,
+          "containsFixedSymbol": false,
+          "checks": {
+            "sprite": true,
+            "singleSprite": true,
+            "mipmapsDisabled": true,
+            "alphaTransparency": true,
+            "nativeDimensions": true
+          }
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "list_row",
+      "file": "assets/common/list_row.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\member_row.png",
+      "sourceRelative": "designs/team-ui-v2/unity-slices/png/member_row.png",
+      "sourceSha256": "706797419d8d1d8daa67b3915af7b53a01f760ae5590ed5214655985a79a155b",
+      "sourceSize": [
+        851,
+        97
+      ],
+      "sha256": "706797419d8d1d8daa67b3915af7b53a01f760ae5590ed5214655985a79a155b",
+      "width": 851,
+      "height": 97,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 116,
+        "semiTransparentPixels": 76,
+        "opaquePixels": 82355,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        24.0,
+        19.0,
+        24.0,
+        19.0
+      ],
+      "borderSource": "designs/team-ui-v2/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Paper list row or settings row.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/team-ui-v2/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "member_row",
+          "file": "png/member_row.png",
+          "sourceRectTopLeft1200": [
+            121,
+            386,
+            529,
+            60
+          ],
+          "sourceRectNativeTopLeft": [
+            195,
+            621,
+            851,
+            97
+          ],
+          "width": 851,
+          "height": 97,
+          "borderLeftBottomRightTop": [
+            24.0,
+            19.0,
+            24.0,
+            19.0
+          ],
+          "resourcePath": "UI/Ugui/TeamV2/member_row",
+          "guid": "3008a30cb5b01ae41a74cc74064514fe",
+          "sha256": "706797419d8d1d8daa67b3915af7b53a01f760ae5590ed5214655985a79a155b",
+          "processing": "Original empty-member border, clean source paper replaces plus/text.",
+          "containsDynamicText": false,
+          "containsFixedSymbol": false,
+          "checks": {
+            "sprite": true,
+            "singleSprite": true,
+            "mipmapsDisabled": true,
+            "alphaTransparency": true,
+            "nativeDimensions": true
+          }
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "card_paper",
+      "file": "assets/common/card_paper.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\application_card.png",
+      "sourceRelative": "designs/team-ui-v2/unity-slices/png/application_card.png",
+      "sourceSha256": "3296c51cee62208be6f4af16d5009999384edb2dacaa6ef88f52eda2192e6d2e",
+      "sourceSize": [
+        631,
+        198
+      ],
+      "sha256": "3296c51cee62208be6f4af16d5009999384edb2dacaa6ef88f52eda2192e6d2e",
+      "width": 631,
+      "height": 198,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 116,
+        "semiTransparentPixels": 76,
+        "opaquePixels": 124746,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "borderSource": "designs/team-ui-v2/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Secondary ivory content card.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/team-ui-v2/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "application_card",
+          "file": "png/application_card.png",
+          "sourceRectTopLeft1200": [
+            687,
+            148,
+            392,
+            123
+          ],
+          "sourceRectNativeTopLeft": [
+            1105,
+            238,
+            631,
+            198
+          ],
+          "width": 631,
+          "height": 198,
+          "borderLeftBottomRightTop": [
+            27.0,
+            24.0,
+            27.0,
+            24.0
+          ],
+          "resourcePath": "UI/Ugui/TeamV2/application_card",
+          "guid": "abff327a47691ca4e8fe2fc8045fbabc",
+          "sha256": "3296c51cee62208be6f4af16d5009999384edb2dacaa6ef88f52eda2192e6d2e",
+          "processing": "Original application card border and source paper, portrait/text removed.",
+          "containsDynamicText": false,
+          "containsFixedSymbol": false,
+          "checks": {
+            "sprite": true,
+            "singleSprite": true,
+            "mipmapsDisabled": true,
+            "alphaTransparency": true,
+            "nativeDimensions": true
+          }
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "close",
+      "file": "assets/common/close.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\close.png",
+      "sourceRelative": "designs/team-ui-v2/unity-slices/png/close.png",
+      "sourceSha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "sourceSize": [
+        82,
+        82
+      ],
+      "sha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "width": 82,
+      "height": 82,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 1512,
+        "semiTransparentPixels": 244,
+        "opaquePixels": 4968,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "borderSource": "designs/team-ui-v2/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Fixed X close control; keep aspect ratio.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/team-ui-v2/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "close",
+          "file": "png/close.png",
+          "sourceRectTopLeft1200": [
+            1084,
+            22,
+            51,
+            51
+          ],
+          "sourceRectNativeTopLeft": [
+            1744,
+            35,
+            82,
+            82
+          ],
+          "width": 82,
+          "height": 82,
+          "borderLeftBottomRightTop": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "resourcePath": "UI/Ugui/TeamV2/close",
+          "guid": "67a4121e9dee2ec4e833f3058506cf90",
+          "sha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+          "processing": "Original fixed X button with circular alpha.",
+          "containsDynamicText": false,
+          "containsFixedSymbol": true,
+          "checks": {
+            "sprite": true,
+            "singleSprite": true,
+            "mipmapsDisabled": true,
+            "alphaTransparency": true,
+            "nativeDimensions": true
+          }
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "portrait_ring",
+      "file": "assets/common/portrait_ring.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\portrait_frame.png",
+      "sourceRelative": "designs/team-ui-v2/unity-slices/png/portrait_frame.png",
+      "sourceSha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945",
+      "sourceSize": [
+        91,
+        91
+      ],
+      "sha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945",
+      "width": 91,
+      "height": 91,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 6513,
+        "semiTransparentPixels": 528,
+        "opaquePixels": 1240,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "borderSource": "designs/team-ui-v2/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Circular portrait rim; transparent interior.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/team-ui-v2/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "portrait_frame",
+          "file": "png/portrait_frame.png",
+          "sourceRectTopLeft1200": [
+            149,
+            326,
+            57,
+            57
+          ],
+          "sourceRectNativeTopLeft": [
+            240,
+            525,
+            91,
+            91
+          ],
+          "width": 91,
+          "height": 91,
+          "borderLeftBottomRightTop": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "resourcePath": "UI/Ugui/TeamV2/portrait_frame",
+          "guid": "f84f7f8576c0f2e47a0df1414bfd63b2",
+          "sha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945",
+          "processing": "Gold rim from the empty-slot circle; inner pixels removed, transparent ring.",
+          "containsDynamicText": false,
+          "containsFixedSymbol": false,
+          "checks": {
+            "sprite": true,
+            "singleSprite": true,
+            "mipmapsDisabled": true,
+            "alphaTransparency": true,
+            "nativeDimensions": true
+          }
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "add_round",
+      "file": "assets/common/add_round.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\empty_slot.png",
+      "sourceRelative": "designs/team-ui-v2/unity-slices/png/empty_slot.png",
+      "sourceSha256": "f5277030ba66d149d3ae6c0fac47cdf30efc4d551a9c6d840404057fd876f0f6",
+      "sourceSize": [
+        91,
+        91
+      ],
+      "sha256": "f5277030ba66d149d3ae6c0fac47cdf30efc4d551a9c6d840404057fd876f0f6",
+      "width": 91,
+      "height": 91,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 1904,
+        "semiTransparentPixels": 268,
+        "opaquePixels": 6109,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "borderSource": "designs/team-ui-v2/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Fixed plus symbol inside a round paper control.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/team-ui-v2/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "empty_slot",
+          "file": "png/empty_slot.png",
+          "sourceRectTopLeft1200": [
+            149,
+            326,
+            57,
+            57
+          ],
+          "sourceRectNativeTopLeft": [
+            240,
+            525,
+            91,
+            91
+          ],
+          "width": 91,
+          "height": 91,
+          "borderLeftBottomRightTop": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "resourcePath": "UI/Ugui/TeamV2/empty_slot",
+          "guid": "cf8f7e0c086af5842b7b9cb845cf6439",
+          "sha256": "f5277030ba66d149d3ae6c0fac47cdf30efc4d551a9c6d840404057fd876f0f6",
+          "processing": "Original fixed plus symbol with circular alpha.",
+          "containsDynamicText": false,
+          "containsFixedSymbol": true,
+          "checks": {
+            "sprite": true,
+            "singleSprite": true,
+            "mipmapsDisabled": true,
+            "alphaTransparency": true,
+            "nativeDimensions": true
+          }
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "status_online",
+      "file": "assets/common/status_online.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\status_online.png",
+      "sourceRelative": "designs/team-ui-v2/unity-slices/png/status_online.png",
+      "sourceSha256": "9a953fce2f65e4189086d692d9671df706898fe0fa2883b44837fe72ec254011",
+      "sourceSize": [
+        30,
+        33
+      ],
+      "sha256": "9a953fce2f65e4189086d692d9671df706898fe0fa2883b44837fe72ec254011",
+      "width": 30,
+      "height": 33,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 378,
+        "semiTransparentPixels": 86,
+        "opaquePixels": 526,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "borderSource": "designs/team-ui-v2/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Green status dot; label explains semantics.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/team-ui-v2/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "status_online",
+          "file": "png/status_online.png",
+          "sourceRectTopLeft1200": [
+            559,
+            145,
+            19,
+            20
+          ],
+          "sourceRectNativeTopLeft": [
+            900,
+            233,
+            30,
+            33
+          ],
+          "width": 30,
+          "height": 33,
+          "borderLeftBottomRightTop": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "resourcePath": "UI/Ugui/TeamV2/status_online",
+          "guid": "062c59c6fd7f5754dbc7676c516d3564",
+          "sha256": "9a953fce2f65e4189086d692d9671df706898fe0fa2883b44837fe72ec254011",
+          "processing": "Original fixed online indicator with circular alpha.",
+          "containsDynamicText": false,
+          "containsFixedSymbol": false,
+          "checks": {
+            "sprite": true,
+            "singleSprite": true,
+            "mipmapsDisabled": true,
+            "alphaTransparency": true,
+            "nativeDimensions": true
+          }
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "status_offline",
+      "file": "assets/common/status_offline.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\team-ui-v2\\unity-slices\\png\\status_offline.png",
+      "sourceRelative": "designs/team-ui-v2/unity-slices/png/status_offline.png",
+      "sourceSha256": "0a821ae6ec37a9713a2d8a2bbacda259e185e10590b39b3e8893da0feb047263",
+      "sourceSize": [
+        30,
+        30
+      ],
+      "sha256": "0a821ae6ec37a9713a2d8a2bbacda259e185e10590b39b3e8893da0feb047263",
+      "width": 30,
+      "height": 30,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 284,
+        "semiTransparentPixels": 76,
+        "opaquePixels": 540,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "borderSource": "designs/team-ui-v2/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Gray status dot; label explains semantics.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/team-ui-v2/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "status_offline",
+          "file": "png/status_offline.png",
+          "sourceRectTopLeft1200": [
+            559,
+            280,
+            19,
+            19
+          ],
+          "sourceRectNativeTopLeft": [
+            900,
+            451,
+            30,
+            30
+          ],
+          "width": 30,
+          "height": 30,
+          "borderLeftBottomRightTop": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "resourcePath": "UI/Ugui/TeamV2/status_offline",
+          "guid": "e0c6dbbc8a35e514f911b08a6808e5b2",
+          "sha256": "0a821ae6ec37a9713a2d8a2bbacda259e185e10590b39b3e8893da0feb047263",
+          "processing": "Original fixed offline indicator with circular alpha.",
+          "containsDynamicText": false,
+          "containsFixedSymbol": false,
+          "checks": {
+            "sprite": true,
+            "singleSprite": true,
+            "mipmapsDisabled": true,
+            "alphaTransparency": true,
+            "nativeDimensions": true
+          }
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "button_primary",
+      "file": "assets/common/button_primary.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\button_primary.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/button_primary.png",
+      "sourceSha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+      "sourceSize": [
+        376,
+        97
+      ],
+      "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+      "width": 376,
+      "height": 97,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 8527,
+        "semiTransparentPixels": 2893,
+        "opaquePixels": 25052,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        66,
+        30,
+        66,
+        30
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "button_primary",
+          "source": "qdao_ui_style_recut_v10/source/01-plates.png",
+          "width": 376,
+          "height": 97,
+          "sourceRectTopLeft": [
+            16,
+            153,
+            597,
+            215
+          ],
+          "sourceRectNativeTopLeft": [
+            16,
+            153,
+            597,
+            215
+          ],
+          "borderLeftBottomRightTop": [
+            66,
+            30,
+            66,
+            30
+          ],
+          "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/button_primary",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              815,
+              483,
+              280,
+              72
+            ],
+            "sourceRectNativeTopLeft": [
+              1093,
+              648,
+              376,
+              97
+            ],
+            "processing": "Original gold scroll ends and jade plate; text removed from clean neighboring rows."
+          },
+          "artKey": "jade",
+          "cleanArtSize": [
+            597,
+            215
+          ],
+          "cleanArtPixelSha256": "dbc3665a315fe43f472697c7f96d10e94fea1f937cf2531c3fa5ce6b3346dffd",
+          "sourceSha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+          "sourceArtworkEntry": {
+            "resize_mode": "nine_slice",
+            "file": "jade.png",
+            "size": [
+              597,
+              215
+            ],
+            "source": "source/01-plates.png",
+            "source_sha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+            "source_box_xyxy": [
+              16,
+              153,
+              613,
+              368
+            ],
+            "nine_slice": {
+              "left": 144,
+              "top": 69,
+              "right": 144,
+              "bottom": 107
+            },
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "extracted_hanging_parts": [
+              {
+                "file": "jade.tassel-0.png",
+                "source_box_xyxy": [
+                  20,
+                  116,
+                  60,
+                  214
+                ],
+                "anchor": "bottom-left"
+              },
+              {
+                "file": "jade.tassel-1.png",
+                "source_box_xyxy": [
+                  539,
+                  116,
+                  578,
+                  214
+                ],
+                "anchor": "bottom-right"
+              }
+            ]
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "destinationBordersLeftTopRightBottom": [
+            66,
+            30,
+            66,
+            30
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "button_secondary",
+      "file": "assets/common/button_secondary.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\button_secondary.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/button_secondary.png",
+      "sourceSha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5",
+      "sourceSize": [
+        271,
+        82
+      ],
+      "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5",
+      "width": 271,
+      "height": 82,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 3838,
+        "semiTransparentPixels": 2176,
+        "opaquePixels": 16208,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "button_secondary",
+          "source": "qdao_ui_style_recut_v10/source/01-plates.png",
+          "width": 271,
+          "height": 82,
+          "sourceRectTopLeft": [
+            641,
+            153,
+            597,
+            180
+          ],
+          "sourceRectNativeTopLeft": [
+            641,
+            153,
+            597,
+            180
+          ],
+          "borderLeftBottomRightTop": [
+            30,
+            27,
+            30,
+            27
+          ],
+          "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/button_secondary",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              575,
+              488,
+              202,
+              61
+            ],
+            "sourceRectNativeTopLeft": [
+              771,
+              655,
+              271,
+              82
+            ],
+            "processing": "Original ivory button frame; text removed."
+          },
+          "artKey": "ivory",
+          "cleanArtSize": [
+            597,
+            180
+          ],
+          "cleanArtPixelSha256": "d7a2cb11e60f19a9013605f1bf11aac9eb423b2b550c1eb89af35dddc99aac12",
+          "sourceSha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+          "sourceArtworkEntry": {
+            "resize_mode": "nine_slice",
+            "file": "ivory.png",
+            "size": [
+              597,
+              180
+            ],
+            "source": "source/01-plates.png",
+            "source_sha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+            "source_box_xyxy": [
+              641,
+              153,
+              1238,
+              333
+            ],
+            "nine_slice": {
+              "left": 142,
+              "top": 68,
+              "right": 142,
+              "bottom": 66
+            },
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained"
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "destinationBordersLeftTopRightBottom": [
+            30,
+            27,
+            30,
+            27
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "button_scheme",
+      "file": "assets/common/button_scheme.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\button_scheme.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/button_scheme.png",
+      "sourceSha256": "451990db93a0bba54cf0dc7856196c215ba8cc348672b00bf107a464505f5a32",
+      "sourceSize": [
+        389,
+        79
+      ],
+      "sha256": "451990db93a0bba54cf0dc7856196c215ba8cc348672b00bf107a464505f5a32",
+      "width": 389,
+      "height": 79,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 4884,
+        "semiTransparentPixels": 2561,
+        "opaquePixels": 23286,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        30,
+        24,
+        30,
+        24
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "button_scheme",
+          "source": "qdao_ui_style_recut_v10/source/01-plates.png",
+          "width": 389,
+          "height": 79,
+          "sourceRectTopLeft": [
+            641,
+            153,
+            597,
+            180
+          ],
+          "sourceRectNativeTopLeft": [
+            641,
+            153,
+            597,
+            180
+          ],
+          "borderLeftBottomRightTop": [
+            30,
+            24,
+            30,
+            24
+          ],
+          "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/button_scheme",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              189,
+              76,
+              290,
+              59
+            ],
+            "sourceRectNativeTopLeft": [
+              254,
+              102,
+              389,
+              79
+            ],
+            "processing": "Empty scheme dropdown plate; arrow supplied separately."
+          },
+          "artKey": "ivory",
+          "cleanArtSize": [
+            597,
+            180
+          ],
+          "cleanArtPixelSha256": "d7a2cb11e60f19a9013605f1bf11aac9eb423b2b550c1eb89af35dddc99aac12",
+          "sourceSha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+          "sourceArtworkEntry": {
+            "resize_mode": "nine_slice",
+            "file": "ivory.png",
+            "size": [
+              597,
+              180
+            ],
+            "source": "source/01-plates.png",
+            "source_sha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+            "source_box_xyxy": [
+              641,
+              153,
+              1238,
+              333
+            ],
+            "nine_slice": {
+              "left": 142,
+              "top": 68,
+              "right": 142,
+              "bottom": 66
+            },
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained"
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "destinationBordersLeftTopRightBottom": [
+            30,
+            24,
+            30,
+            24
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "451990db93a0bba54cf0dc7856196c215ba8cc348672b00bf107a464505f5a32"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "tab_horizontal",
+      "file": "assets/common/tab_horizontal.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\tab_horizontal.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/tab_horizontal.png",
+      "sourceSha256": "c5dda5483942a74e0a831f853b9ee5c10ffe46c778960b188fb909617a6aaa65",
+      "sourceSize": [
+        279,
+        71
+      ],
+      "sha256": "c5dda5483942a74e0a831f853b9ee5c10ffe46c778960b188fb909617a6aaa65",
+      "width": 279,
+      "height": 71,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 4629,
+        "semiTransparentPixels": 2296,
+        "opaquePixels": 12884,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        27,
+        24,
+        27,
+        24
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "tab_horizontal",
+          "source": "qdao_ui_style_recut_v10/source/01-plates.png",
+          "width": 279,
+          "height": 71,
+          "sourceRectTopLeft": [
+            16,
+            153,
+            597,
+            215
+          ],
+          "sourceRectNativeTopLeft": [
+            16,
+            153,
+            597,
+            215
+          ],
+          "borderLeftBottomRightTop": [
+            27,
+            24,
+            27,
+            24
+          ],
+          "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/tab_horizontal",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              527,
+              91,
+              208,
+              53
+            ],
+            "sourceRectNativeTopLeft": [
+              707,
+              122,
+              279,
+              71
+            ],
+            "processing": "Empty jade attribute-points tab."
+          },
+          "artKey": "jade",
+          "cleanArtSize": [
+            597,
+            215
+          ],
+          "cleanArtPixelSha256": "dbc3665a315fe43f472697c7f96d10e94fea1f937cf2531c3fa5ce6b3346dffd",
+          "sourceSha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+          "sourceArtworkEntry": {
+            "resize_mode": "nine_slice",
+            "file": "jade.png",
+            "size": [
+              597,
+              215
+            ],
+            "source": "source/01-plates.png",
+            "source_sha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+            "source_box_xyxy": [
+              16,
+              153,
+              613,
+              368
+            ],
+            "nine_slice": {
+              "left": 144,
+              "top": 69,
+              "right": 144,
+              "bottom": 107
+            },
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "extracted_hanging_parts": [
+              {
+                "file": "jade.tassel-0.png",
+                "source_box_xyxy": [
+                  20,
+                  116,
+                  60,
+                  214
+                ],
+                "anchor": "bottom-left"
+              },
+              {
+                "file": "jade.tassel-1.png",
+                "source_box_xyxy": [
+                  539,
+                  116,
+                  578,
+                  214
+                ],
+                "anchor": "bottom-right"
+              }
+            ]
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "destinationBordersLeftTopRightBottom": [
+            27,
+            24,
+            27,
+            24
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "c5dda5483942a74e0a831f853b9ee5c10ffe46c778960b188fb909617a6aaa65"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "tab_vertical_normal",
+      "file": "assets/common/tab_vertical_normal.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\tab_vertical_normal.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/tab_vertical_normal.png",
+      "sourceSha256": "1e2f8ff206c9e208c206ea94aab3befe965aefae05546a9b5eedfa1275b1f7bc",
+      "sourceSize": [
+        92,
+        127
+      ],
+      "sha256": "6e25333add80f2325ec87c6f58022444453eb7373f4483c817a55ff165b985cc",
+      "width": 97,
+      "height": 127,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 1659,
+        "semiTransparentPixels": 992,
+        "opaquePixels": 9668,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        13,
+        21,
+        29,
+        21
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "reuse_derived",
+        "operation": {
+          "type": "alpha_canvas_padding",
+          "anchor": "top-left",
+          "originalSize": [
+            92,
+            127
+          ],
+          "exportSize": [
+            97,
+            127
+          ],
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "tab_vertical_normal",
+          "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+          "width": 92,
+          "height": 127,
+          "sourceRectTopLeft": [
+            156,
+            598,
+            100,
+            284
+          ],
+          "sourceRectNativeTopLeft": [
+            156,
+            598,
+            100,
+            284
+          ],
+          "borderLeftBottomRightTop": [
+            13,
+            21,
+            24,
+            21
+          ],
+          "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/tab_vertical_normal",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              1260,
+              108,
+              68,
+              95
+            ],
+            "sourceRectNativeTopLeft": [
+              1690,
+              145,
+              92,
+              127
+            ],
+            "processing": "Original vertical tab; text removed; attach to the window's right edge."
+          },
+          "artKey": "tab_vertical_normal",
+          "cleanArtSize": [
+            100,
+            284
+          ],
+          "cleanArtPixelSha256": "1769f25ee8a22aab3f3dfd7496da282bfb58cef1528c4506679c170725a79f9c",
+          "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "sourceArtworkEntry": {
+            "file": "tab_vertical_normal.png",
+            "size": [
+              100,
+              284
+            ],
+            "source": "source/06-attribute-fields.png",
+            "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+            "source_box_xyxy": [
+              156,
+              598,
+              256,
+              882
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "nine_slice": {
+              "left": 35,
+              "top": 68,
+              "right": 35,
+              "bottom": 85
+            }
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "destinationBordersLeftTopRightBottom": [
+            13,
+            21,
+            24,
+            21
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "1e2f8ff206c9e208c206ea94aab3befe965aefae05546a9b5eedfa1275b1f7bc"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "tab_vertical_selected",
+      "file": "assets/common/tab_vertical_selected.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\tab_vertical_selected.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/tab_vertical_selected.png",
+      "sourceSha256": "67ac18f09129d07a0b52aabdf90e34ae62f3c16e7fb7b8730f10713d2f5f5fb9",
+      "sourceSize": [
+        97,
+        127
+      ],
+      "sha256": "67ac18f09129d07a0b52aabdf90e34ae62f3c16e7fb7b8730f10713d2f5f5fb9",
+      "width": 97,
+      "height": 127,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 1026,
+        "semiTransparentPixels": 1044,
+        "opaquePixels": 10249,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        13,
+        21,
+        24,
+        21
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "selected",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "tab_vertical_selected",
+          "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+          "width": 97,
+          "height": 127,
+          "sourceRectTopLeft": [
+            577,
+            598,
+            100,
+            284
+          ],
+          "sourceRectNativeTopLeft": [
+            577,
+            598,
+            100,
+            284
+          ],
+          "borderLeftBottomRightTop": [
+            13,
+            21,
+            24,
+            21
+          ],
+          "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/tab_vertical_selected",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              1260,
+              207,
+              72,
+              95
+            ],
+            "sourceRectNativeTopLeft": [
+              1690,
+              278,
+              97,
+              127
+            ],
+            "processing": "Original vertical tab; text removed; attach to the window's right edge."
+          },
+          "artKey": "tab_vertical_selected",
+          "cleanArtSize": [
+            100,
+            284
+          ],
+          "cleanArtPixelSha256": "22404a3be3abfefb5fef17946917f00a978fc8439e1429633f3e4456b21b46c4",
+          "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "sourceArtworkEntry": {
+            "file": "tab_vertical_selected.png",
+            "size": [
+              100,
+              284
+            ],
+            "source": "source/06-attribute-fields.png",
+            "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+            "source_box_xyxy": [
+              577,
+              598,
+              677,
+              882
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "nine_slice": {
+              "left": 35,
+              "top": 68,
+              "right": 35,
+              "bottom": 85
+            }
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "destinationBordersLeftTopRightBottom": [
+            13,
+            21,
+            24,
+            21
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "67ac18f09129d07a0b52aabdf90e34ae62f3c16e7fb7b8730f10713d2f5f5fb9"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "section_header",
+      "file": "assets/common/section_header.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\section_header.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/section_header.png",
+      "sourceSha256": "98dc6c9898d54286999b7be1010e94019582b7232a24df8cfc714ecebbc0fbda",
+      "sourceSize": [
+        422,
+        57
+      ],
+      "sha256": "98dc6c9898d54286999b7be1010e94019582b7232a24df8cfc714ecebbc0fbda",
+      "width": 422,
+      "height": 57,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 2530,
+        "semiTransparentPixels": 2645,
+        "opaquePixels": 18879,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        42,
+        20,
+        42,
+        20
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "section_header",
+          "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+          "width": 422,
+          "height": 57,
+          "sourceRectTopLeft": [
+            849,
+            699,
+            390,
+            97
+          ],
+          "sourceRectNativeTopLeft": [
+            849,
+            699,
+            390,
+            97
+          ],
+          "borderLeftBottomRightTop": [
+            42,
+            20,
+            42,
+            20
+          ],
+          "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/section_header",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "pet",
+            "sourceRectTopLeft": [
+              714,
+              237,
+              314,
+              43
+            ],
+            "sourceRectNativeTopLeft": [
+              957,
+              318,
+              422,
+              57
+            ],
+            "processing": "Ivory section heading with two gold studs; text-free."
+          },
+          "artKey": "section_header",
+          "cleanArtSize": [
+            390,
+            97
+          ],
+          "cleanArtPixelSha256": "d8dc1c091546334628bb0d5585e848cefafa6394118be6eb1438c00cb56b4867",
+          "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "sourceArtworkEntry": {
+            "file": "section_header.png",
+            "size": [
+              390,
+              97
+            ],
+            "source": "source/06-attribute-fields.png",
+            "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+            "source_box_xyxy": [
+              849,
+              699,
+              1239,
+              796
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "nine_slice": {
+              "left": 70,
+              "top": 32,
+              "right": 100,
+              "bottom": 35
+            }
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "destinationBordersLeftTopRightBottom": [
+            42,
+            20,
+            42,
+            20
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "98dc6c9898d54286999b7be1010e94019582b7232a24df8cfc714ecebbc0fbda"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "paper_tile",
+      "file": "assets/common/paper_tile.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\paper_tile.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/paper_tile.png",
+      "sourceSha256": "1e49b07c8c1fd508ab4798d3b68c28dd827b2421afa6438a15f6c81175d26992",
+      "sourceSize": [
+        375,
+        57
+      ],
+      "sha256": "1e49b07c8c1fd508ab4798d3b68c28dd827b2421afa6438a15f6c81175d26992",
+      "width": 375,
+      "height": 57,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 255,
+        "max": 255,
+        "transparentPixels": 0,
+        "semiTransparentPixels": 0,
+        "opaquePixels": 21375,
+        "actualTransparency": false
+      },
+      "borderLeftBottomRightTop": [
+        11,
+        11,
+        11,
+        11
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "paper_tile",
+          "source": "qdao_ui_style_recut_v10/source/03-content-window.png",
+          "width": 375,
+          "height": 57,
+          "sourceRectTopLeft": [
+            43,
+            68,
+            1586,
+            802
+          ],
+          "sourceRectNativeTopLeft": [
+            43,
+            68,
+            1586,
+            802
+          ],
+          "borderLeftBottomRightTop": [
+            11,
+            11,
+            11,
+            11
+          ],
+          "processing": "Text-free paper texture cropped from the clean center of the new painted panel, resampled to the contracted tile size.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/paper_tile",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              862,
+              95,
+              280,
+              42
+            ],
+            "sourceRectNativeTopLeft": [
+              1157,
+              127,
+              375,
+              57
+            ],
+            "processing": "Exact native-pixel crop."
+          },
+          "artKey": "panel",
+          "cleanArtSize": [
+            1586,
+            802
+          ],
+          "cleanArtPixelSha256": "fc2821d9b8ce4aaa58e83301002e4ba91a5ea20eef7832e78d1c95636b6bc2d1",
+          "sourceSha256": "13dec555aecee13b7da0b32301b2339843aef3e813ee6373aede8db16f78dd22",
+          "sourceArtworkEntry": {
+            "file": "panel.png",
+            "size": [
+              1586,
+              802
+            ],
+            "source": "source/03-content-window.png",
+            "source_sha256": "13dec555aecee13b7da0b32301b2339843aef3e813ee6373aede8db16f78dd22",
+            "source_box_xyxy": [
+              43,
+              68,
+              1629,
+              870
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "nine_slice": {
+              "left": 180,
+              "top": 130,
+              "right": 180,
+              "bottom": 130
+            }
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "cleanArtCropXYXY": [
+            571,
+            305,
+            1015,
+            497
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 0,
+          "recutVersion": "v10",
+          "sha256": "1e49b07c8c1fd508ab4798d3b68c28dd827b2421afa6438a15f6c81175d26992"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "stat_field",
+      "file": "assets/common/stat_field.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\stat_field.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/stat_field.png",
+      "sourceSha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46",
+      "sourceSize": [
+        273,
+        62
+      ],
+      "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46",
+      "width": 273,
+      "height": 62,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 779,
+        "semiTransparentPixels": 1835,
+        "opaquePixels": 14312,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "stat_field",
+          "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+          "width": 273,
+          "height": 62,
+          "sourceRectTopLeft": [
+            25,
+            100,
+            368,
+            93
+          ],
+          "sourceRectNativeTopLeft": [
+            25,
+            100,
+            368,
+            93
+          ],
+          "borderLeftBottomRightTop": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/stat_field",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              277,
+              147,
+              204,
+              46
+            ],
+            "sourceRectNativeTopLeft": [
+              372,
+              197,
+              273,
+              62
+            ],
+            "processing": "Empty value field, no reference numeric value."
+          },
+          "artKey": "stat_field",
+          "cleanArtSize": [
+            368,
+            93
+          ],
+          "cleanArtPixelSha256": "8961df30fd439a20ae326d4e92255da444ce436db41ef8bb5e3327e576085fd1",
+          "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "sourceArtworkEntry": {
+            "file": "stat_field.png",
+            "size": [
+              368,
+              93
+            ],
+            "source": "source/06-attribute-fields.png",
+            "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+            "source_box_xyxy": [
+              25,
+              100,
+              393,
+              193
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "nine_slice": {
+              "left": 65,
+              "top": 32,
+              "right": 80,
+              "bottom": 32
+            }
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "destinationBordersLeftTopRightBottom": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "c175e6e627776393cb7371df797ebe88bdfa0916769829269089ee22ac9b8c46"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "step_minus",
+      "file": "assets/common/step_minus.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\step_minus.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/step_minus.png",
+      "sourceSha256": "e788695456c8d65c590bf0b35fbfc027b7baaccb4e42ae39983fb72e529feaa6",
+      "sourceSize": [
+        66,
+        65
+      ],
+      "sha256": "e788695456c8d65c590bf0b35fbfc027b7baaccb4e42ae39983fb72e529feaa6",
+      "width": 66,
+      "height": 65,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 530,
+        "semiTransparentPixels": 660,
+        "opaquePixels": 3100,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "step_minus",
+          "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+          "width": 66,
+          "height": 65,
+          "sourceRectTopLeft": [
+            528,
+            348,
+            198,
+            188
+          ],
+          "sourceRectNativeTopLeft": [
+            528,
+            348,
+            198,
+            188
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "processing": "New painted blank step button with an antialiased native fixed minus glyph; dynamic data remains separate.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/step_minus",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              685,
+              221,
+              49,
+              49
+            ],
+            "sourceRectNativeTopLeft": [
+              919,
+              297,
+              66,
+              65
+            ],
+            "processing": "Fixed minus symbol."
+          },
+          "artKey": "step_normal",
+          "cleanArtSize": [
+            198,
+            188
+          ],
+          "cleanArtPixelSha256": "6b667e1366cc3e9db4d4bb074526def00d2049dccf7d41b5fb0ea2d773f78234",
+          "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "sourceArtworkEntry": {
+            "file": "step_normal.png",
+            "size": [
+              198,
+              188
+            ],
+            "source": "source/06-attribute-fields.png",
+            "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+            "source_box_xyxy": [
+              528,
+              348,
+              726,
+              536
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "nine_slice": {
+              "left": 72,
+              "top": 66,
+              "right": 76,
+              "bottom": 76
+            }
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "e788695456c8d65c590bf0b35fbfc027b7baaccb4e42ae39983fb72e529feaa6"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "step_plus",
+      "file": "assets/common/step_plus.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\step_plus.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/step_plus.png",
+      "sourceSha256": "cc5a01c6224ab1d2c5b29e448ccd8a18d4fd30d431dd068c279d598f2237e71f",
+      "sourceSize": [
+        66,
+        65
+      ],
+      "sha256": "cc5a01c6224ab1d2c5b29e448ccd8a18d4fd30d431dd068c279d598f2237e71f",
+      "width": 66,
+      "height": 65,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 530,
+        "semiTransparentPixels": 660,
+        "opaquePixels": 3100,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "step_plus",
+          "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+          "width": 66,
+          "height": 65,
+          "sourceRectTopLeft": [
+            528,
+            348,
+            198,
+            188
+          ],
+          "sourceRectNativeTopLeft": [
+            528,
+            348,
+            198,
+            188
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "processing": "New painted blank step button with an antialiased native fixed plus glyph; dynamic data remains separate.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/step_plus",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              1135,
+              221,
+              49,
+              49
+            ],
+            "sourceRectNativeTopLeft": [
+              1523,
+              297,
+              66,
+              65
+            ],
+            "processing": "Fixed plus symbol."
+          },
+          "artKey": "step_normal",
+          "cleanArtSize": [
+            198,
+            188
+          ],
+          "cleanArtPixelSha256": "6b667e1366cc3e9db4d4bb074526def00d2049dccf7d41b5fb0ea2d773f78234",
+          "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "sourceArtworkEntry": {
+            "file": "step_normal.png",
+            "size": [
+              198,
+              188
+            ],
+            "source": "source/06-attribute-fields.png",
+            "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+            "source_box_xyxy": [
+              528,
+              348,
+              726,
+              536
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "nine_slice": {
+              "left": 72,
+              "top": 66,
+              "right": 76,
+              "bottom": 76
+            }
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "cc5a01c6224ab1d2c5b29e448ccd8a18d4fd30d431dd068c279d598f2237e71f"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "step_plate",
+      "file": "assets/common/step_plate.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\step_plate.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/step_plate.png",
+      "sourceSha256": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033",
+      "sourceSize": [
+        66,
+        65
+      ],
+      "sha256": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033",
+      "width": 66,
+      "height": 65,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 287,
+        "semiTransparentPixels": 507,
+        "opaquePixels": 3496,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "step_plate",
+          "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+          "width": 66,
+          "height": 65,
+          "sourceRectTopLeft": [
+            528,
+            348,
+            198,
+            188
+          ],
+          "sourceRectNativeTopLeft": [
+            528,
+            348,
+            198,
+            188
+          ],
+          "borderLeftBottomRightTop": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/step_plate",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              685,
+              221,
+              49,
+              49
+            ],
+            "sourceRectNativeTopLeft": [
+              919,
+              297,
+              66,
+              65
+            ],
+            "processing": "Empty square step button; use a native plus/minus label when desired."
+          },
+          "artKey": "step_normal",
+          "cleanArtSize": [
+            198,
+            188
+          ],
+          "cleanArtPixelSha256": "6b667e1366cc3e9db4d4bb074526def00d2049dccf7d41b5fb0ea2d773f78234",
+          "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "sourceArtworkEntry": {
+            "file": "step_normal.png",
+            "size": [
+              198,
+              188
+            ],
+            "source": "source/06-attribute-fields.png",
+            "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+            "source_box_xyxy": [
+              528,
+              348,
+              726,
+              536
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "nine_slice": {
+              "left": 72,
+              "top": 66,
+              "right": 76,
+              "bottom": 76
+            }
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "destinationBordersLeftTopRightBottom": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "slider_track",
+      "file": "assets/common/slider_track.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\slider_track.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/slider_track.png",
+      "sourceSha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "sourceSize": [
+        324,
+        23
+      ],
+      "sha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "width": 324,
+      "height": 23,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 4884,
+        "semiTransparentPixels": 1295,
+        "opaquePixels": 1273,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "slider_track",
+          "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+          "width": 324,
+          "height": 23,
+          "sourceRectTopLeft": [
+            445,
+            113,
+            364,
+            64
+          ],
+          "sourceRectNativeTopLeft": [
+            445,
+            113,
+            364,
+            64
+          ],
+          "borderLeftBottomRightTop": [
+            7,
+            7,
+            7,
+            7
+          ],
+          "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/slider_track",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              876,
+              235,
+              241,
+              17
+            ],
+            "sourceRectNativeTopLeft": [
+              1175,
+              315,
+              324,
+              23
+            ],
+            "processing": "Exact native-pixel crop."
+          },
+          "artKey": "slider_track",
+          "cleanArtSize": [
+            364,
+            64
+          ],
+          "cleanArtPixelSha256": "cdc872a4a218d79749b87a1c50ac9337ff23f4913a7b17af1108cd9b9a37ffa1",
+          "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "sourceArtworkEntry": {
+            "file": "slider_track.png",
+            "size": [
+              364,
+              64
+            ],
+            "source": "source/06-attribute-fields.png",
+            "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+            "source_box_xyxy": [
+              445,
+              113,
+              809,
+              177
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "nine_slice": {
+              "left": 48,
+              "top": 21,
+              "right": 48,
+              "bottom": 21
+            },
+            "resize_mode": "horizontal_caps"
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "destinationBordersLeftTopRightBottom": [
+            7,
+            7,
+            7,
+            7
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "slider_fill",
+      "file": "assets/common/slider_fill.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\slider_fill.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/slider_fill.png",
+      "sourceSha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "sourceSize": [
+        60,
+        23
+      ],
+      "sha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "width": 60,
+      "height": 23,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 924,
+        "semiTransparentPixels": 238,
+        "opaquePixels": 218,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "slider_fill",
+          "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+          "width": 60,
+          "height": 23,
+          "sourceRectTopLeft": [
+            864,
+            113,
+            363,
+            64
+          ],
+          "sourceRectNativeTopLeft": [
+            864,
+            113,
+            363,
+            64
+          ],
+          "borderLeftBottomRightTop": [
+            7,
+            7,
+            7,
+            7
+          ],
+          "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/slider_fill",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              749,
+              235,
+              45,
+              17
+            ],
+            "sourceRectNativeTopLeft": [
+              1005,
+              315,
+              60,
+              23
+            ],
+            "processing": "Exact native-pixel crop."
+          },
+          "artKey": "slider_fill",
+          "cleanArtSize": [
+            363,
+            64
+          ],
+          "cleanArtPixelSha256": "93a2056bcea86beeada55f781de5ff2947169e6bf757883be72f1fd38ce856be",
+          "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "sourceArtworkEntry": {
+            "file": "slider_fill.png",
+            "size": [
+              363,
+              64
+            ],
+            "source": "source/06-attribute-fields.png",
+            "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+            "source_box_xyxy": [
+              864,
+              113,
+              1227,
+              177
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "nine_slice": {
+              "left": 46,
+              "top": 21,
+              "right": 46,
+              "bottom": 21
+            },
+            "resize_mode": "horizontal_caps"
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "destinationBordersLeftTopRightBottom": [
+            7,
+            7,
+            7,
+            7
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "slider_thumb",
+      "file": "assets/common/slider_thumb.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\slider_thumb.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/slider_thumb.png",
+      "sourceSha256": "9cab35f55f601663f5f0020600e5815b81de09e303262ddda4be2571207d2aef",
+      "sourceSize": [
+        51,
+        51
+      ],
+      "sha256": "9cab35f55f601663f5f0020600e5815b81de09e303262ddda4be2571207d2aef",
+      "width": 51,
+      "height": 51,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 1096,
+        "semiTransparentPixels": 374,
+        "opaquePixels": 1131,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "slider_thumb",
+          "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+          "width": 51,
+          "height": 51,
+          "sourceRectTopLeft": [
+            115,
+            362,
+            187,
+            157
+          ],
+          "sourceRectNativeTopLeft": [
+            115,
+            362,
+            187,
+            157
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "processing": "Proportional fit of complete newly painted element onto original transparent canvas; fixed ornament geometry preserved.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/slider_thumb",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              800,
+              225,
+              38,
+              38
+            ],
+            "sourceRectNativeTopLeft": [
+              1073,
+              302,
+              51,
+              51
+            ],
+            "processing": "Original fixed circular icon; geometric alpha excludes neighboring UI."
+          },
+          "artKey": "slider_thumb",
+          "cleanArtSize": [
+            187,
+            157
+          ],
+          "cleanArtPixelSha256": "d7871fcc6bc226f439ba5efaab0a908d846f2e14eb4c25c2828e622aad015232",
+          "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "sourceArtworkEntry": {
+            "file": "slider_thumb.png",
+            "size": [
+              187,
+              157
+            ],
+            "source": "source/06-attribute-fields.png",
+            "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+            "source_box_xyxy": [
+              115,
+              362,
+              302,
+              519
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained"
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "9cab35f55f601663f5f0020600e5815b81de09e303262ddda4be2571207d2aef"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "divider",
+      "file": "assets/common/divider.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\divider.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/divider.png",
+      "sourceSha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+      "sourceSize": [
+        34,
+        661
+      ],
+      "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+      "width": 34,
+      "height": 661,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 14530,
+        "semiTransparentPixels": 4149,
+        "opaquePixels": 3795,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "divider",
+          "source": "qdao_ui_style_recut_v10/source/05-ornaments.png",
+          "width": 34,
+          "height": 661,
+          "sourceRectTopLeft": [
+            828,
+            180,
+            398,
+            82
+          ],
+          "sourceRectNativeTopLeft": [
+            828,
+            180,
+            398,
+            82
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "processing": "Rotate new horizontal painted divider 90 degrees; preserve both fixed end ornaments and the round crescent center, stretching only the unornamented rails to the original vertical canvas.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/divider",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              496,
+              67,
+              25,
+              493
+            ],
+            "sourceRectNativeTopLeft": [
+              665,
+              90,
+              34,
+              661
+            ],
+            "processing": "Original gold divider and ornaments; paper background removed."
+          },
+          "artKey": "divider",
+          "cleanArtSize": [
+            398,
+            82
+          ],
+          "cleanArtPixelSha256": "c10de246bf28c8067a53b18296d3deeb96d8af5747730fc978fc47730243b4cb",
+          "sourceSha256": "b1ba6592bc76aa39dd0153b106f5cb2b1a5653a131e7b1aef7cb40028a904d87",
+          "sourceArtworkEntry": {
+            "file": "divider.png",
+            "size": [
+              398,
+              82
+            ],
+            "source": "source/05-ornaments.png",
+            "source_sha256": "b1ba6592bc76aa39dd0153b106f5cb2b1a5653a131e7b1aef7cb40028a904d87",
+            "source_box_xyxy": [
+              828,
+              180,
+              1226,
+              262
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "fixed_horizontal_segments": {
+              "left_end": [
+                0,
+                0,
+                126,
+                82
+              ],
+              "left_rail": [
+                127,
+                0,
+                155,
+                82
+              ],
+              "center": [
+                155,
+                0,
+                243,
+                82
+              ],
+              "right_rail": [
+                244,
+                0,
+                272,
+                82
+              ],
+              "right_end": [
+                272,
+                0,
+                398,
+                82
+              ]
+            }
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "rotationDegrees": 90,
+          "centerOrnamentPreserved": true,
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "dropdown_arrow",
+      "file": "assets/common/dropdown_arrow.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\dropdown_arrow.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/dropdown_arrow.png",
+      "sourceSha256": "3e7782d11939e08db08a68ac58e750394ba59f5dc97b74779b8cfc82b239172e",
+      "sourceSize": [
+        36,
+        27
+      ],
+      "sha256": "3e7782d11939e08db08a68ac58e750394ba59f5dc97b74779b8cfc82b239172e",
+      "width": 36,
+      "height": 27,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 420,
+        "semiTransparentPixels": 227,
+        "opaquePixels": 325,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "dropdown_arrow",
+          "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+          "width": 36,
+          "height": 27,
+          "sourceRectTopLeft": [
+            967,
+            1011,
+            156,
+            108
+          ],
+          "sourceRectNativeTopLeft": [
+            967,
+            1011,
+            156,
+            108
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "processing": "Proportional fit of complete newly painted element onto original transparent canvas; fixed ornament geometry preserved.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/dropdown_arrow",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              431,
+              96,
+              27,
+              20
+            ],
+            "sourceRectNativeTopLeft": [
+              578,
+              129,
+              36,
+              27
+            ],
+            "processing": "Original fixed dropdown symbol."
+          },
+          "artKey": "dropdown_arrow",
+          "cleanArtSize": [
+            156,
+            108
+          ],
+          "cleanArtPixelSha256": "41f8956c49722ad093a1e7759272aabe5430a7ed9079f3f0d6eeb57b1ad7dcf1",
+          "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "sourceArtworkEntry": {
+            "file": "dropdown_arrow.png",
+            "size": [
+              156,
+              108
+            ],
+            "source": "source/06-attribute-fields.png",
+            "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+            "source_box_xyxy": [
+              967,
+              1011,
+              1123,
+              1119
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained"
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "3e7782d11939e08db08a68ac58e750394ba59f5dc97b74779b8cfc82b239172e"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "notice_icon",
+      "file": "assets/common/notice_icon.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\notice_icon.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/notice_icon.png",
+      "sourceSha256": "cbf6754ffe44bbbbf2c6fc31e27153e22b07debcd9072ac55188ed388aff510b",
+      "sourceSize": [
+        47,
+        47
+      ],
+      "sha256": "cbf6754ffe44bbbbf2c6fc31e27153e22b07debcd9072ac55188ed388aff510b",
+      "width": 47,
+      "height": 47,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 799,
+        "semiTransparentPixels": 362,
+        "opaquePixels": 1048,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Text-free shared UI control; use its named function.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "notice_icon",
+          "source": "qdao_ui_style_recut_v10/source/05-ornaments.png",
+          "width": 47,
+          "height": 47,
+          "sourceRectTopLeft": [
+            485,
+            900,
+            273,
+            242
+          ],
+          "sourceRectNativeTopLeft": [
+            485,
+            900,
+            273,
+            242
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "processing": "New painted blank circular knob skin with a native fixed notice exclamation glyph.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/notice_icon",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              531,
+              164,
+              35,
+              35
+            ],
+            "sourceRectNativeTopLeft": [
+              712,
+              220,
+              47,
+              47
+            ],
+            "processing": "Original fixed circular icon; geometric alpha excludes neighboring UI."
+          },
+          "artKey": "knob",
+          "cleanArtSize": [
+            273,
+            242
+          ],
+          "cleanArtPixelSha256": "2f956709d103c4e1f81a4aa6c9ada991c52281cf4e9b1d6bb02c96e46f7112d9",
+          "sourceSha256": "b1ba6592bc76aa39dd0153b106f5cb2b1a5653a131e7b1aef7cb40028a904d87",
+          "sourceArtworkEntry": {
+            "file": "knob.png",
+            "size": [
+              273,
+              242
+            ],
+            "source": "source/05-ornaments.png",
+            "source_sha256": "b1ba6592bc76aa39dd0153b106f5cb2b1a5653a131e7b1aef7cb40028a904d87",
+            "source_box_xyxy": [
+              485,
+              900,
+              758,
+              1142
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained"
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "cbf6754ffe44bbbbf2c6fc31e27153e22b07debcd9072ac55188ed388aff510b"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "card_normal",
+      "file": "assets/common/card_normal.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\pet_card_normal.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/pet_card_normal.png",
+      "sourceSha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+      "sourceSize": [
+        419,
+        135
+      ],
+      "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+      "width": 419,
+      "height": 135,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 2725,
+        "semiTransparentPixels": 2625,
+        "opaquePixels": 51215,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Shared card state.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "pet_card_normal",
+          "source": "qdao_ui_style_recut_v10/source/01-plates.png",
+          "width": 419,
+          "height": 135,
+          "sourceRectTopLeft": [
+            13,
+            514,
+            601,
+            200
+          ],
+          "sourceRectNativeTopLeft": [
+            13,
+            514,
+            601,
+            200
+          ],
+          "borderLeftBottomRightTop": [
+            21,
+            21,
+            21,
+            21
+          ],
+          "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/pet_card_normal",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "pet",
+            "sourceRectTopLeft": [
+              175,
+              208,
+              313,
+              101
+            ],
+            "sourceRectNativeTopLeft": [
+              235,
+              279,
+              419,
+              135
+            ],
+            "processing": "Original outer card border; cleared portrait, name, level and state; clean source-color interior."
+          },
+          "artKey": "card_normal",
+          "cleanArtSize": [
+            601,
+            200
+          ],
+          "cleanArtPixelSha256": "25abeef0b399e46ff8a37fa01d157c84be583d0dbd1068f68c1086878ed2e29a",
+          "sourceSha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+          "sourceArtworkEntry": {
+            "resize_mode": "nine_slice",
+            "file": "card_normal.png",
+            "size": [
+              601,
+              200
+            ],
+            "source": "source/01-plates.png",
+            "source_sha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+            "source_box_xyxy": [
+              13,
+              514,
+              614,
+              714
+            ],
+            "nine_slice": {
+              "left": 89,
+              "top": 51,
+              "right": 89,
+              "bottom": 54
+            },
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "fixed_side_edge_ornaments": true,
+            "fit_borders_within_contract": true,
+            "side_rail_x": {
+              "left": 31,
+              "right": 64
+            }
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "destinationBordersLeftTopRightBottom": [
+            21,
+            21,
+            21,
+            21
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "card_selected",
+      "file": "assets/common/card_selected.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\pet_card_selected.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/pet_card_selected.png",
+      "sourceSha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+      "sourceSize": [
+        419,
+        135
+      ],
+      "sha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+      "width": 419,
+      "height": 135,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 2717,
+        "semiTransparentPixels": 3006,
+        "opaquePixels": 50842,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "selected",
+      "usage": "Shared card state.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "pet_card_selected",
+          "source": "qdao_ui_style_recut_v10/source/01-plates.png",
+          "width": 419,
+          "height": 135,
+          "sourceRectTopLeft": [
+            640,
+            514,
+            600,
+            200
+          ],
+          "sourceRectNativeTopLeft": [
+            640,
+            514,
+            600,
+            200
+          ],
+          "borderLeftBottomRightTop": [
+            21,
+            21,
+            21,
+            21
+          ],
+          "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/pet_card_selected",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "pet",
+            "sourceRectTopLeft": [
+              175,
+              105,
+              313,
+              101
+            ],
+            "sourceRectNativeTopLeft": [
+              235,
+              141,
+              419,
+              135
+            ],
+            "processing": "Original outer card border; cleared portrait, name, level and state; clean source-color interior."
+          },
+          "artKey": "card_selected",
+          "cleanArtSize": [
+            600,
+            200
+          ],
+          "cleanArtPixelSha256": "23c7f345eddd46185bfb0c61ad7391df7cd515a375adbfddbb3e82a0ef4022c4",
+          "sourceSha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+          "sourceArtworkEntry": {
+            "resize_mode": "nine_slice",
+            "file": "card_selected.png",
+            "size": [
+              600,
+              200
+            ],
+            "source": "source/01-plates.png",
+            "source_sha256": "02e2156e95676c54b3e94fd2f71f31c176000b0cbdac1f0aa82201a980ee0af3",
+            "source_box_xyxy": [
+              640,
+              514,
+              1240,
+              714
+            ],
+            "nine_slice": {
+              "left": 87,
+              "top": 51,
+              "right": 87,
+              "bottom": 54
+            },
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "fixed_side_edge_ornaments": true,
+            "fit_borders_within_contract": true,
+            "side_rail_x": {
+              "left": 31,
+              "right": 61
+            }
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "destinationBordersLeftTopRightBottom": [
+            21,
+            21,
+            21,
+            21
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "item_slot_frame",
+      "file": "assets/common/item_slot_frame.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\portrait_frame.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/portrait_frame.png",
+      "sourceSha256": "fab13d1b2dd5bef7260209fc22fcbd15c9e5a835b83d359ed0d3b5b9d5a0e4a0",
+      "sourceSize": [
+        134,
+        115
+      ],
+      "sha256": "fab13d1b2dd5bef7260209fc22fcbd15c9e5a835b83d359ed0d3b5b9d5a0e4a0",
+      "width": 134,
+      "height": 115,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 12463,
+        "semiTransparentPixels": 1929,
+        "opaquePixels": 1018,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        11,
+        11,
+        11,
+        11
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Empty rim for inventory slots; transparent interior.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "portrait_frame",
+          "source": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+          "width": 134,
+          "height": 115,
+          "sourceRectTopLeft": [
+            57,
+            912,
+            303,
+            296
+          ],
+          "sourceRectNativeTopLeft": [
+            57,
+            912,
+            303,
+            296
+          ],
+          "borderLeftBottomRightTop": [
+            11,
+            11,
+            11,
+            11
+          ],
+          "processing": "Nine-part mechanical assembly from new text-free painted art, preserving original Unity destination borders; no legacy skin pixels.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/portrait_frame",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "pet",
+            "sourceRectTopLeft": [
+              184,
+              114,
+              100,
+              86
+            ],
+            "sourceRectNativeTopLeft": [
+              247,
+              153,
+              134,
+              115
+            ],
+            "processing": "Frame only. Portrait and level are separate runtime elements."
+          },
+          "artKey": "portrait_frame",
+          "cleanArtSize": [
+            303,
+            296
+          ],
+          "cleanArtPixelSha256": "6607cd24bfe87851821ffe59221a79d2a11355e7c9beca3d6f6e81afef7bdd40",
+          "sourceSha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+          "sourceArtworkEntry": {
+            "file": "portrait_frame.png",
+            "size": [
+              303,
+              296
+            ],
+            "source": "source/06-attribute-fields.png",
+            "source_sha256": "68f1ba166730c224886a115cf221c86bc3e8981b386a626195c7f270dda4220d",
+            "source_box_xyxy": [
+              57,
+              912,
+              360,
+              1208
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained",
+            "nine_slice": {
+              "left": 78,
+              "top": 75,
+              "right": 88,
+              "bottom": 84
+            }
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "destinationBordersLeftTopRightBottom": [
+            11,
+            11,
+            11,
+            11
+          ],
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "fab13d1b2dd5bef7260209fc22fcbd15c9e5a835b83d359ed0d3b5b9d5a0e4a0"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "tassel",
+      "file": "assets/common/tassel.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\attribute-panels\\v2-painted\\unity-slices\\png\\close_tassel.png",
+      "sourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/close_tassel.png",
+      "sourceSha256": "20abbf34762758034e2c87749111a3c06dedf74d013cadc7aa997502517776a5",
+      "sourceSize": [
+        30,
+        81
+      ],
+      "sha256": "20abbf34762758034e2c87749111a3c06dedf74d013cadc7aa997502517776a5",
+      "width": 30,
+      "height": 81,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 1688,
+        "semiTransparentPixels": 535,
+        "opaquePixels": 207,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Fixed decoration.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/attribute-panels/v2-painted/unity-slices/manifest.json",
+        "sourceMetadataEntry": {
+          "name": "close_tassel",
+          "source": "qdao_ui_style_recut_v10/source/05-ornaments.png",
+          "width": 30,
+          "height": 81,
+          "sourceRectTopLeft": [
+            124,
+            440,
+            190,
+            384
+          ],
+          "sourceRectNativeTopLeft": [
+            124,
+            440,
+            190,
+            384
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "processing": "Proportional fit of complete newly painted element onto original transparent canvas; fixed ornament geometry preserved.",
+          "resourcePath": "UI/Ugui/AttributesPaintedV2/close_tassel",
+          "containsDynamicText": false,
+          "containsStaticTitle": false,
+          "legacySourceContract": {
+            "source": "character",
+            "sourceRectTopLeft": [
+              1310,
+              50,
+              23,
+              60
+            ],
+            "sourceRectNativeTopLeft": [
+              1758,
+              67,
+              30,
+              81
+            ],
+            "processing": "Separate jade beads and red tassel."
+          },
+          "artKey": "tassel",
+          "cleanArtSize": [
+            190,
+            384
+          ],
+          "cleanArtPixelSha256": "36d4b143d7889b918f0e70a840ee6d80ba32aae99797086cdb6185facbe32c92",
+          "sourceSha256": "b1ba6592bc76aa39dd0153b106f5cb2b1a5653a131e7b1aef7cb40028a904d87",
+          "sourceArtworkEntry": {
+            "file": "tassel.png",
+            "size": [
+              190,
+              384
+            ],
+            "source": "source/05-ornaments.png",
+            "source_sha256": "b1ba6592bc76aa39dd0153b106f5cb2b1a5653a131e7b1aef7cb40028a904d87",
+            "source_box_xyxy": [
+              124,
+              440,
+              314,
+              824
+            ],
+            "alpha_cleanup": "Strong magenta field plus a 3px fringe only; chroma-key coverage and magenta edge unmatting, opaque painted interiors, every disconnected foreground component retained"
+          },
+          "cropProvenance": "qdao_ui_style_recut_v10/artwork/index.json",
+          "preservedArtwork": false,
+          "transparentGuardPixels": 1,
+          "recutVersion": "v10",
+          "sha256": "20abbf34762758034e2c87749111a3c06dedf74d013cadc7aa997502517776a5"
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "lantern",
+      "file": "assets/common/lantern.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\mail-ui-v1\\assets\\lantern.png",
+      "sourceRelative": "designs/mail-ui-v1/assets/lantern.png",
+      "sourceSha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+      "sourceSize": [
+        220,
+        393
+      ],
+      "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+      "width": 220,
+      "height": 393,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 48353,
+        "semiTransparentPixels": 1726,
+        "opaquePixels": 36381,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Small gold lantern decoration; keep aspect ratio.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+        "sourceMetadataEntry": {
+          "file": "assets/lantern.png",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "size": [
+            220,
+            393
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "borderVerifiedAgainst": null
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "checkbox_off",
+      "file": "assets/common/checkbox_off.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\equipment-ui-20261008\\sprites\\checkbox_off.png",
+      "sourceRelative": "designs/equipment-ui-20261008/sprites/checkbox_off.png",
+      "sourceSha256": "76b6c9f4246d3e979010fe65002dc5566f816f4008892e2a6ef541a747f49407",
+      "sourceSize": [
+        98,
+        98
+      ],
+      "sha256": "76b6c9f4246d3e979010fe65002dc5566f816f4008892e2a6ef541a747f49407",
+      "width": 98,
+      "height": 98,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 253,
+        "transparentPixels": 922,
+        "semiTransparentPixels": 8682,
+        "opaquePixels": 0,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": null,
+      "borderStatus": "fixed aspect, no nine-slice",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Checkbox state pair, same 98 x 98 canvas.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": null,
+        "sourceMetadataEntry": {},
+        "historicalGenerationRecords": [
+          "designs/equipment-ui-20261008/sprites/checkbox_off.png.generation.json"
+        ],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "checkbox_on",
+      "file": "assets/common/checkbox_on.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\equipment-ui-20261008\\sprites\\checkbox_on.png",
+      "sourceRelative": "designs/equipment-ui-20261008/sprites/checkbox_on.png",
+      "sourceSha256": "35cf5de473b3a6273b1e81113bf4f26852950f9057d1e15382ced690e6af250c",
+      "sourceSize": [
+        98,
+        98
+      ],
+      "sha256": "35cf5de473b3a6273b1e81113bf4f26852950f9057d1e15382ced690e6af250c",
+      "width": 98,
+      "height": 98,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 253,
+        "transparentPixels": 1403,
+        "semiTransparentPixels": 8201,
+        "opaquePixels": 0,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": null,
+      "borderStatus": "fixed aspect, no nine-slice",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "selected",
+      "usage": "Checkbox state pair, same 98 x 98 canvas.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": null,
+        "sourceMetadataEntry": {},
+        "historicalGenerationRecords": [
+          "designs/equipment-ui-20261008/sprites/checkbox_on.png.generation.json"
+        ],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "icon_pavilion",
+      "file": "assets/icons/icon_pavilion.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\mail-ui-v1\\assets\\icon-chest.png",
+      "sourceRelative": "designs/mail-ui-v1/assets/icon-chest.png",
+      "sourceSha256": "e85ad587ac4a3a68a3afe0b704f2f20a0c871e6088e0967be129f26bd0205a15",
+      "sourceSize": [
+        120,
+        120
+      ],
+      "sha256": "e85ad587ac4a3a68a3afe0b704f2f20a0c871e6088e0967be129f26bd0205a15",
+      "width": 120,
+      "height": 120,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 4941,
+        "semiTransparentPixels": 1033,
+        "opaquePixels": 8426,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Decorative item/badge icon; keep aspect ratio. Talisman marks are fixed decorative art, not editable business text.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+        "sourceMetadataEntry": {
+          "file": "assets/icon-chest.png",
+          "sha256": "e85ad587ac4a3a68a3afe0b704f2f20a0c871e6088e0967be129f26bd0205a15",
+          "size": [
+            120,
+            120
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "borderVerifiedAgainst": null
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "icon_gourd",
+      "file": "assets/icons/icon_gourd.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\mail-ui-v1\\assets\\icon-pill.png",
+      "sourceRelative": "designs/mail-ui-v1/assets/icon-pill.png",
+      "sourceSha256": "20eeab348181ca6dc8c24440f6ed8abddb6bf477e5055f74e79a72550088bb99",
+      "sourceSize": [
+        600,
+        600
+      ],
+      "sha256": "20eeab348181ca6dc8c24440f6ed8abddb6bf477e5055f74e79a72550088bb99",
+      "width": 600,
+      "height": 600,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 144055,
+        "semiTransparentPixels": 8853,
+        "opaquePixels": 207092,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Decorative item/badge icon; keep aspect ratio. Talisman marks are fixed decorative art, not editable business text.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+        "sourceMetadataEntry": {
+          "file": "assets/icon-pill.png",
+          "sha256": "20eeab348181ca6dc8c24440f6ed8abddb6bf477e5055f74e79a72550088bb99",
+          "size": [
+            600,
+            600
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "borderVerifiedAgainst": null
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "icon_scroll",
+      "file": "assets/icons/icon_scroll.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\mail-ui-v1\\assets\\icon-scroll.png",
+      "sourceRelative": "designs/mail-ui-v1/assets/icon-scroll.png",
+      "sourceSha256": "dac54bf8263f566c4f35d837fd02b5d08eb3deb7db7aecb87df31ad337da6232",
+      "sourceSize": [
+        600,
+        600
+      ],
+      "sha256": "dac54bf8263f566c4f35d837fd02b5d08eb3deb7db7aecb87df31ad337da6232",
+      "width": 600,
+      "height": 600,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 129355,
+        "semiTransparentPixels": 9089,
+        "opaquePixels": 221556,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Decorative item/badge icon; keep aspect ratio. Talisman marks are fixed decorative art, not editable business text.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+        "sourceMetadataEntry": {
+          "file": "assets/icon-scroll.png",
+          "sha256": "dac54bf8263f566c4f35d837fd02b5d08eb3deb7db7aecb87df31ad337da6232",
+          "size": [
+            600,
+            600
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "borderVerifiedAgainst": null
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "icon_talisman",
+      "file": "assets/icons/icon_talisman.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\mail-ui-v1\\assets\\icon-talisman.png",
+      "sourceRelative": "designs/mail-ui-v1/assets/icon-talisman.png",
+      "sourceSha256": "d37bacddf236139086ef718493ad9ea974c56a72957fc590dc37aa7fa7ee8107",
+      "sourceSize": [
+        600,
+        600
+      ],
+      "sha256": "d37bacddf236139086ef718493ad9ea974c56a72957fc590dc37aa7fa7ee8107",
+      "width": 600,
+      "height": 600,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 142489,
+        "semiTransparentPixels": 9549,
+        "opaquePixels": 207962,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Decorative item/badge icon; keep aspect ratio. Talisman marks are fixed decorative art, not editable business text.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+        "sourceMetadataEntry": {
+          "file": "assets/icon-talisman.png",
+          "sha256": "d37bacddf236139086ef718493ad9ea974c56a72957fc590dc37aa7fa7ee8107",
+          "size": [
+            600,
+            600
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "borderVerifiedAgainst": null
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "badge_compass",
+      "file": "assets/icons/badge_compass.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\mail-ui-v1\\assets\\round_badge_compass.png",
+      "sourceRelative": "designs/mail-ui-v1/assets/round_badge_compass.png",
+      "sourceSha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "sourceSize": [
+        120,
+        120
+      ],
+      "sha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "width": 120,
+      "height": 120,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 4932,
+        "semiTransparentPixels": 1041,
+        "opaquePixels": 8427,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Decorative item/badge icon; keep aspect ratio. Talisman marks are fixed decorative art, not editable business text.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+        "sourceMetadataEntry": {
+          "file": "assets/round_badge_compass.png",
+          "sha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+          "size": [
+            120,
+            120
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "borderVerifiedAgainst": null
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "badge_lotus",
+      "file": "assets/icons/badge_lotus.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\mail-ui-v1\\assets\\round_badge_lotus.png",
+      "sourceRelative": "designs/mail-ui-v1/assets/round_badge_lotus.png",
+      "sourceSha256": "15f4ad1ea7ac089d4fefe25f2fae3d46cc459996639afb8192aee3bd84ca0429",
+      "sourceSize": [
+        120,
+        120
+      ],
+      "sha256": "15f4ad1ea7ac089d4fefe25f2fae3d46cc459996639afb8192aee3bd84ca0429",
+      "width": 120,
+      "height": 120,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 5059,
+        "semiTransparentPixels": 1033,
+        "opaquePixels": 8308,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Decorative item/badge icon; keep aspect ratio. Talisman marks are fixed decorative art, not editable business text.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+        "sourceMetadataEntry": {
+          "file": "assets/round_badge_lotus.png",
+          "sha256": "15f4ad1ea7ac089d4fefe25f2fae3d46cc459996639afb8192aee3bd84ca0429",
+          "size": [
+            120,
+            120
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "borderVerifiedAgainst": null
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "badge_taiji",
+      "file": "assets/icons/badge_taiji.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\mail-ui-v1\\assets\\round_badge_taiji.png",
+      "sourceRelative": "designs/mail-ui-v1/assets/round_badge_taiji.png",
+      "sourceSha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "sourceSize": [
+        120,
+        120
+      ],
+      "sha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "width": 120,
+      "height": 120,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 4993,
+        "semiTransparentPixels": 1035,
+        "opaquePixels": 8372,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Decorative item/badge icon; keep aspect ratio. Talisman marks are fixed decorative art, not editable business text.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/mail-ui-v1/unity-slices/input-manifest.json",
+        "sourceMetadataEntry": {
+          "file": "assets/round_badge_taiji.png",
+          "sha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+          "size": [
+            120,
+            120
+          ],
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "borderVerifiedAgainst": null
+        },
+        "historicalGenerationRecords": [],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "icon_sword",
+      "file": "assets/icons/icon_sword.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\equipment-ui-20261008\\sprites\\icon_sword.png",
+      "sourceRelative": "designs/equipment-ui-20261008/sprites/icon_sword.png",
+      "sourceSha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+      "sourceSize": [
+        600,
+        600
+      ],
+      "sha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+      "width": 600,
+      "height": 600,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 290185,
+        "semiTransparentPixels": 68770,
+        "opaquePixels": 1045,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": null,
+      "borderStatus": "fixed aspect, no nine-slice",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Equipment icon; 600px is an earlier crop/resample/pad export, not a new native 600px generation.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": null,
+        "sourceMetadataEntry": {},
+        "historicalGenerationRecords": [
+          "designs/equipment-ui-20261008/sprites/icon_sword.png.generation.json"
+        ],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "icon_boots",
+      "file": "assets/icons/icon_boots.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\equipment-ui-20261008\\sprites\\icon_boots.png",
+      "sourceRelative": "designs/equipment-ui-20261008/sprites/icon_boots.png",
+      "sourceSha256": "b980fcec5f8e7307174d45f8f74ef432dfbbbf5f3343c2067976af1a9cdbe2f5",
+      "sourceSize": [
+        600,
+        600
+      ],
+      "sha256": "b980fcec5f8e7307174d45f8f74ef432dfbbbf5f3343c2067976af1a9cdbe2f5",
+      "width": 600,
+      "height": 600,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 0,
+        "max": 255,
+        "transparentPixels": 229075,
+        "semiTransparentPixels": 129924,
+        "opaquePixels": 1001,
+        "actualTransparency": true
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": null,
+      "borderStatus": "fixed aspect, no nine-slice",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Equipment icon; 600px is an earlier crop/resample/pad export, not a new native 600px generation.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": null,
+        "sourceMetadataEntry": {},
+        "historicalGenerationRecords": [
+          "designs/equipment-ui-20261008/sprites/icon_boots.png.generation.json"
+        ],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "reward_coin_tile",
+      "file": "assets/icons/reward_coin_tile.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\mail-ui-v1\\fidelity-20261016\\client\\Assets\\Resources\\UI\\Ugui\\MailV1Fidelity\\mail_reward_coin.png",
+      "sourceRelative": "designs/mail-ui-v1/fidelity-20261016/client/Assets/Resources/UI/Ugui/MailV1Fidelity/mail_reward_coin.png",
+      "sourceSha256": "a01e72ecfb786f61d116f2960fd97d7386a083a9d97335ca9140598522f8c4d1",
+      "sourceSize": [
+        116,
+        98
+      ],
+      "sha256": "a01e72ecfb786f61d116f2960fd97d7386a083a9d97335ca9140598522f8c4d1",
+      "width": 116,
+      "height": 98,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 255,
+        "max": 255,
+        "transparentPixels": 0,
+        "semiTransparentPixels": 0,
+        "opaquePixels": 11368,
+        "actualTransparency": false
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/mail-ui-v1/fidelity-20261016/sprite-manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Opaque framed reward tile. Keep aspect ratio; not a transparent floating icon.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/mail-ui-v1/fidelity-20261016/sprite-manifest.json",
+        "sourceMetadataEntry": {
+          "key": "mail_reward_coin",
+          "assetPath": "Assets/Resources/UI/Ugui/MailV1Fidelity/mail_reward_coin.png",
+          "source": "E:\\work\\image\\designs\\mail-ui-v1\\fidelity-20261016\\art\\mail-clean-skin.png",
+          "sourceRectXYWH": [
+            951,
+            585,
+            116,
+            98
+          ],
+          "width": 116,
+          "height": 98,
+          "sha256": "a01e72ecfb786f61d116f2960fd97d7386a083a9d97335ca9140598522f8c4d1",
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "operation": "crop approved text-free skin; optional polygon alpha only; no resampling"
+        },
+        "historicalGenerationRecords": [
+          "designs/mail-ui-v1/fidelity-20261016/client/Assets/Resources/UI/Ugui/MailV1Fidelity/mail_reward_coin.png.generation.json"
+        ],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "reward_crystal_tile",
+      "file": "assets/icons/reward_crystal_tile.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\mail-ui-v1\\fidelity-20261016\\client\\Assets\\Resources\\UI\\Ugui\\MailV1Fidelity\\mail_reward_crystal.png",
+      "sourceRelative": "designs/mail-ui-v1/fidelity-20261016/client/Assets/Resources/UI/Ugui/MailV1Fidelity/mail_reward_crystal.png",
+      "sourceSha256": "0cdd4ef4c8838409317d55a4217b3ffb286673920886cc979aa3395cc8d35d55",
+      "sourceSize": [
+        116,
+        98
+      ],
+      "sha256": "0cdd4ef4c8838409317d55a4217b3ffb286673920886cc979aa3395cc8d35d55",
+      "width": 116,
+      "height": 98,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 255,
+        "max": 255,
+        "transparentPixels": 0,
+        "semiTransparentPixels": 0,
+        "opaquePixels": 11368,
+        "actualTransparency": false
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/mail-ui-v1/fidelity-20261016/sprite-manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Opaque framed reward tile. Keep aspect ratio; not a transparent floating icon.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/mail-ui-v1/fidelity-20261016/sprite-manifest.json",
+        "sourceMetadataEntry": {
+          "key": "mail_reward_crystal",
+          "assetPath": "Assets/Resources/UI/Ugui/MailV1Fidelity/mail_reward_crystal.png",
+          "source": "E:\\work\\image\\designs\\mail-ui-v1\\fidelity-20261016\\art\\mail-clean-skin.png",
+          "sourceRectXYWH": [
+            1099,
+            585,
+            116,
+            98
+          ],
+          "width": 116,
+          "height": 98,
+          "sha256": "0cdd4ef4c8838409317d55a4217b3ffb286673920886cc979aa3395cc8d35d55",
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "operation": "crop approved text-free skin; optional polygon alpha only; no resampling"
+        },
+        "historicalGenerationRecords": [
+          "designs/mail-ui-v1/fidelity-20261016/client/Assets/Resources/UI/Ugui/MailV1Fidelity/mail_reward_crystal.png.generation.json"
+        ],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "reward_gourd_tile",
+      "file": "assets/icons/reward_gourd_tile.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\mail-ui-v1\\fidelity-20261016\\client\\Assets\\Resources\\UI\\Ugui\\MailV1Fidelity\\mail_reward_gourd.png",
+      "sourceRelative": "designs/mail-ui-v1/fidelity-20261016/client/Assets/Resources/UI/Ugui/MailV1Fidelity/mail_reward_gourd.png",
+      "sourceSha256": "0b2c964de6c69f505f7186939f3045060b5395cf5a8aefee3607858be28fd6b5",
+      "sourceSize": [
+        116,
+        98
+      ],
+      "sha256": "0b2c964de6c69f505f7186939f3045060b5395cf5a8aefee3607858be28fd6b5",
+      "width": 116,
+      "height": 98,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 255,
+        "max": 255,
+        "transparentPixels": 0,
+        "semiTransparentPixels": 0,
+        "opaquePixels": 11368,
+        "actualTransparency": false
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/mail-ui-v1/fidelity-20261016/sprite-manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Opaque framed reward tile. Keep aspect ratio; not a transparent floating icon.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/mail-ui-v1/fidelity-20261016/sprite-manifest.json",
+        "sourceMetadataEntry": {
+          "key": "mail_reward_gourd",
+          "assetPath": "Assets/Resources/UI/Ugui/MailV1Fidelity/mail_reward_gourd.png",
+          "source": "E:\\work\\image\\designs\\mail-ui-v1\\fidelity-20261016\\art\\mail-clean-skin.png",
+          "sourceRectXYWH": [
+            1386,
+            585,
+            116,
+            98
+          ],
+          "width": 116,
+          "height": 98,
+          "sha256": "0b2c964de6c69f505f7186939f3045060b5395cf5a8aefee3607858be28fd6b5",
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "operation": "crop approved text-free skin; optional polygon alpha only; no resampling"
+        },
+        "historicalGenerationRecords": [
+          "designs/mail-ui-v1/fidelity-20261016/client/Assets/Resources/UI/Ugui/MailV1Fidelity/mail_reward_gourd.png.generation.json"
+        ],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "reward_mooncake_tile",
+      "file": "assets/icons/reward_mooncake_tile.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\mail-ui-v1\\fidelity-20261016\\client\\Assets\\Resources\\UI\\Ugui\\MailV1Fidelity\\mail_reward_mooncake.png",
+      "sourceRelative": "designs/mail-ui-v1/fidelity-20261016/client/Assets/Resources/UI/Ugui/MailV1Fidelity/mail_reward_mooncake.png",
+      "sourceSha256": "4c4de1f818220aa09c31bda174d0ff78678ee397367022794c43859ebdd45f51",
+      "sourceSize": [
+        116,
+        98
+      ],
+      "sha256": "4c4de1f818220aa09c31bda174d0ff78678ee397367022794c43859ebdd45f51",
+      "width": 116,
+      "height": 98,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 255,
+        "max": 255,
+        "transparentPixels": 0,
+        "semiTransparentPixels": 0,
+        "opaquePixels": 11368,
+        "actualTransparency": false
+      },
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "borderSource": "designs/mail-ui-v1/fidelity-20261016/sprite-manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Opaque framed reward tile. Keep aspect ratio; not a transparent floating icon.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": true,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/mail-ui-v1/fidelity-20261016/sprite-manifest.json",
+        "sourceMetadataEntry": {
+          "key": "mail_reward_mooncake",
+          "assetPath": "Assets/Resources/UI/Ugui/MailV1Fidelity/mail_reward_mooncake.png",
+          "source": "E:\\work\\image\\designs\\mail-ui-v1\\fidelity-20261016\\art\\mail-clean-skin.png",
+          "sourceRectXYWH": [
+            1244,
+            585,
+            116,
+            98
+          ],
+          "width": 116,
+          "height": 98,
+          "sha256": "4c4de1f818220aa09c31bda174d0ff78678ee397367022794c43859ebdd45f51",
+          "borderLeftBottomRightTop": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "operation": "crop approved text-free skin; optional polygon alpha only; no resampling"
+        },
+        "historicalGenerationRecords": [
+          "designs/mail-ui-v1/fidelity-20261016/client/Assets/Resources/UI/Ugui/MailV1Fidelity/mail_reward_mooncake.png.generation.json"
+        ],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    },
+    {
+      "id": "item_slot_tile",
+      "file": "assets/common/item_slot_tile.png",
+      "sourceAbsolute": "F:\\work\\image\\designs\\mail-ui-v1\\fidelity-20261016\\client\\Assets\\Resources\\UI\\Ugui\\MailV1Fidelity\\mail_reward_slot.png",
+      "sourceRelative": "designs/mail-ui-v1/fidelity-20261016/client/Assets/Resources/UI/Ugui/MailV1Fidelity/mail_reward_slot.png",
+      "sourceSha256": "e169239dce633412d6bfddfb91fd7a337d67f2efb27d9b9ade6ae1e496c306e0",
+      "sourceSize": [
+        116,
+        98
+      ],
+      "sha256": "e169239dce633412d6bfddfb91fd7a337d67f2efb27d9b9ade6ae1e496c306e0",
+      "width": 116,
+      "height": 98,
+      "mode": "RGBA",
+      "alpha": {
+        "hasChannel": true,
+        "min": 255,
+        "max": 255,
+        "transparentPixels": 0,
+        "semiTransparentPixels": 0,
+        "opaquePixels": 11368,
+        "actualTransparency": false
+      },
+      "borderLeftBottomRightTop": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "borderSource": "designs/mail-ui-v1/fidelity-20261016/sprite-manifest.json",
+      "borderStatus": "source contract",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "state": "normal",
+      "usage": "Opaque empty reward slot tile; keep aspect ratio.",
+      "text": {
+        "dynamic": false,
+        "decorativeSymbols": false,
+        "review": "visual contact-sheet review; no unrelated project name or business text"
+      },
+      "provenance": {
+        "type": "direct_reuse",
+        "operation": {
+          "type": "byte_copy",
+          "resampling": false
+        },
+        "sourceMetadata": "designs/mail-ui-v1/fidelity-20261016/sprite-manifest.json",
+        "sourceMetadataEntry": {
+          "key": "mail_reward_slot",
+          "assetPath": "Assets/Resources/UI/Ugui/MailV1Fidelity/mail_reward_slot.png",
+          "source": "E:\\work\\image\\designs\\mail-ui-v1\\fidelity-20261016\\art\\mail-controls-clean.png",
+          "sourceRectXYWH": [
+            951,
+            585,
+            116,
+            98
+          ],
+          "width": 116,
+          "height": 98,
+          "sha256": "e169239dce633412d6bfddfb91fd7a337d67f2efb27d9b9ade6ae1e496c306e0",
+          "borderLeftBottomRightTop": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "operation": "Direct crop of AI-cleaned same-original control skin; no donor patches, no resampling"
+        },
+        "historicalGenerationRecords": [
+          "designs/mail-ui-v1/fidelity-20261016/client/Assets/Resources/UI/Ugui/MailV1Fidelity/mail_reward_slot.png.generation.json"
+        ],
+        "actualModel": null,
+        "actualQuality": null,
+        "unverifiedReason": "Historical bitmap reuse. No new image generation; source records do not confirm an actual model snapshot or quality. Current configuration is not backfilled into historical results.",
+        "generatedAt": null,
+        "reusedAt": "2026-10-26T09:56:03.793029+00:00",
+        "exportSizeIsNativeGenerationClaim": false
+      }
+    }
+  ],
+  "lastSelectedFrameRevisionAt": "2026-10-26T05:58:18.649634-04:00"
+}

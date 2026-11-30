@@ -1,0 +1,43 @@
+{
+  "file": "assets/common/button_primary_disabled.png",
+  "sha256": "6b619c6c38adb5bee52f66d2854f950a9e760d9242ed628c935d1c0c5e4c1489",
+  "width": 376,
+  "height": 97,
+  "format": "PNG",
+  "mode": "RGBA",
+  "derivedAt": "2026-10-26T09:55:18.849854+00:00",
+  "actualModel": null,
+  "actualQuality": null,
+  "derivedFrom": [
+    {
+      "file": "source/button-states-sheet.png",
+      "sha256": "abeb167b8b39ebb436788bb73af8f1090f5a75b329d8f19490bd21939a5a71d8",
+      "generationRecord": "source/button-states-sheet.png.generation.json"
+    },
+    {
+      "file": "assets/common/button_primary.png",
+      "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+      "generationRecord": "records/reused-assets.json#button_primary"
+    }
+  ],
+  "operation": {
+    "type": "AI-state-face crop, resize and local composite onto existing normal art",
+    "sourceRectXYXY": [
+      1130,
+      174,
+      1740,
+      329
+    ],
+    "targetFaceRectXYXY": [
+      51,
+      17,
+      325,
+      77
+    ],
+    "resampling": "Lanczos for AI face texture only; original normal artwork is never resized",
+    "geometry": "Normal canvas, entire alpha silhouette, original gold rim and exterior ornaments preserved exactly",
+    "mask": "Interior face stencil, 2px soft blend; technical compositing stencil is not drawn artwork",
+    "nativeResolution": false
+  },
+  "unverifiedReason": "Original AI sheet actual model and quality were not disclosed; normal base is historical reuse. No new generation during extraction/compositing."
+}

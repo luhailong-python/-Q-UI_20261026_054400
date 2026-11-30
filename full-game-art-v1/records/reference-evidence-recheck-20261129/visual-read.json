@@ -1,0 +1,26 @@
+{
+  "reviewedAtUtc": "2026-11-30T02:27:26.928104+00:00",
+  "actuallyViewedAbsolutePaths": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\previews\\reused-assets-contact.png",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\previews\\button-states.png",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\previews\\monsters\\monsters-overview.jpg",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\backgrounds\\bg_courtyard_landscape.png",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\backgrounds\\bg_courtyard_portrait.png",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\characters\\hero_demo.png"
+  ],
+  "scope": "Reduced49-control contact sheet, button-state contact sheet, six-identity E/W overview, two actual courtyard backgrounds and one actual hero demo. Not a new full131-screen visual acceptance.",
+  "findings": [
+    "Controls retain ivory warm paper, jade fill and gold trim; checkbox and badge symbols are purpose-driven, no clear new style-blocking mismatch observed in these contacts.",
+    "Six old pet identities have ornamental jade/gold/silk treatment; non-green body colors express identity, not automatic style failure.",
+    "Both courtyards are coherent painted jade-roof/ivory-stone UI scenery; not top-down battle tiles.",
+    "Hero_demo is an explicitly generic demonstration character, not a substitute for the three official heroes; jade/ivory/gold robe language remains coherent."
+  ],
+  "newArtworkMandatoryByThisAudit": false,
+  "originalImagesModified": false,
+  "newGeneratedCandidates": 0,
+  "limits": [
+    "No new per-pixel review of every74 asset",
+    "No re-review of all131 actual UI compositions",
+    "History input evidence deficits are not by themselves visual failures"
+  ]
+}

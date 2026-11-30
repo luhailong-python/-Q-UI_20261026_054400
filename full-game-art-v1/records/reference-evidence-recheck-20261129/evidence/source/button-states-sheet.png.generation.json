@@ -1,0 +1,85 @@
+{
+  "file": "source/button-states-sheet.png",
+  "sha256": "abeb167b8b39ebb436788bb73af8f1090f5a75b329d8f19490bd21939a5a71d8",
+  "generatedAt": "2026-10-26T09:52:30.232Z",
+  "width": 1933,
+  "height": 814,
+  "format": "PNG",
+  "mode": "RGBA",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-22",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    }
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_primary.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_secondary.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "evidence": {
+    "receipt": "records/button-states-tool-receipt.json",
+    "returnedFields": [
+      "image_url",
+      "output_hint"
+    ],
+    "imageFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\source\\button-states-sheet.png"
+  },
+  "unverifiedReason": "Host managed; the built-in tool exposed no model/quality selector and returned no verifiable model or quality metadata. Configuration target and prompt are not proof of actual model.",
+  "prompt": "records/button-states.prompt.txt",
+  "references": [
+    {
+      "file": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "style reference"
+    },
+    {
+      "file": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "style reference"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_primary.png",
+      "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+      "role": "normal primary edit target"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_secondary.png",
+      "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5",
+      "role": "normal secondary edit target"
+    }
+  ],
+  "visualReview": {
+    "result": "four text-free button states with true alpha",
+    "limitation": "Generated secondary ornament silhouette differs from existing normal. Final state assets therefore preserve existing normal alpha and gold outline, and composite only AI-generated interior face material; the raw sheet is not a drop-in runtime state atlas."
+  },
+  "retention": {
+    "status": "removed_after_verified_exports",
+    "removedAt": "2026-10-26T10:06:55.7935413+00:00",
+    "reason": "Final state PNGs verified; remove AI processing source image under user retention rule; preserve hash, prompt, source record and receipts",
+    "finalOutputs": [
+      "assets/common/button_primary_pressed.png",
+      "assets/common/button_primary_disabled.png",
+      "assets/common/button_secondary_pressed.png",
+      "assets/common/button_secondary_disabled.png"
+    ]
+  }
+}

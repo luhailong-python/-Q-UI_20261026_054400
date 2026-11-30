@@ -1,0 +1,35 @@
+{
+  "asset": "assets/backgrounds/bg_courtyard_portrait.png",
+  "source": "C:\\Users\\luyua\\.codex\\generated_images\\01a1779b-e384-7520-a462-80c5a6eef960\\exec-b51a8b96-742a-4a36-b2ff-fce919be941f.png",
+  "startedAt": "2026-10-26T09:50:42.386Z",
+  "completedAt": "2026-10-26T09:52:00.925Z",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "output_hint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a1779b-e384-7520-a462-80c5a6eef960 as C:\\Users\\luyua\\.codex\\generated_images\\01a1779b-e384-7520-a462-80c5a6eef960\\exec-b51a8b96-742a-4a36-b2ff-fce919be941f.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "prompt": "records/prompts/bg_courtyard_portrait.txt",
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": false,
+    "referenced_image_paths": [
+      "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+    ]
+  },
+  "requestedDimensions": [
+    1440,
+    2560
+  ],
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具未披露／无可核实模型及画质元数据",
+  "visualQA": {
+    "reviewed": true,
+    "result": "通过：独立竖版构图、明亮日景、玉绿米白暖金手绘庭院；中心开阔；无人物、文字及UI框板。"
+  },
+  "returnedKeys": [
+    "image_url",
+    "output_hint"
+  ],
+  "imageDataOmitted": true
+}

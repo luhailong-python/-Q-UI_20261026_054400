@@ -1,0 +1,109 @@
+{
+  "file": "assets/characters/hero_demo.png",
+  "sha256": "daa2ed747fc003ab41bc6c4de779916c2614b092ccfd9702e52b1e118b453712",
+  "generatedAt": "2026-10-26T05:52:25.370724-04:00",
+  "width": 1024,
+  "height": 1536,
+  "format": "PNG",
+  "mode": "RGBA",
+  "alphaExtrema": [
+    0,
+    254
+  ],
+  "alphaZeroPixels": 928967,
+  "alphaPartialPixels": 643897,
+  "alphaOpaquePixels": 0,
+  "alphaVisibleBBox": [
+    48,
+    55,
+    986,
+    1486
+  ],
+  "alpha200BBox": [
+    51,
+    153,
+    970,
+    1427
+  ],
+  "pngMetadataKeys": [],
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "originalToolFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a1779c-324a-77e3-9052-d5d8f4b39f23\\exec-6b46a064-de8c-4cf8-8a1e-9d70f4e6773f.png",
+  "artifactFileStem": "exec-6b46a064-de8c-4cf8-8a1e-9d70f4e6773f",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.5",
+    "selection": "latest_verified",
+    "preferred_route": "builtin",
+    "verified_on": "2026-10-22",
+    "sources": {
+      "release": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "quality": "https://developers.openai.com/api/reference/resources/images/methods/generate"
+    }
+  },
+  "officialVerification": {
+    "verifiedBy": "parent agent",
+    "verifiedOn": "2026-10-26",
+    "sources": [
+      "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+      "https://developers.openai.com/api/docs/guides/image-prompting"
+    ],
+    "conclusion": "configured target remains current quality-priority model and max quality target; this is not returned-model evidence"
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true,
+    "referenced_image_paths": [
+      "C:\\Users\\luyua\\.codex\\generated_images\\01a1779c-324a-77e3-9052-d5d8f4b39f23\\exec-0a80cf6c-eb6e-44b2-9488-034765a94fd7.png",
+      "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+    ]
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，工具未开放 model/quality 参数，返回结果未披露实际型号与质量；配置目标与官方公告不视为实际返回证明。",
+  "evidence": {
+    "toolResult": "records/character/hero_demo.tool-result.json",
+    "resultFields": [
+      "image_url",
+      "output_hint"
+    ],
+    "imageBytes": {
+      "file": "assets/characters/hero_demo.png",
+      "sha256": "daa2ed747fc003ab41bc6c4de779916c2614b092ccfd9702e52b1e118b453712"
+    }
+  },
+  "prompt": "records/character/hero_demo_padding.prompt.txt",
+  "references": [
+    {
+      "path": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2",
+      "role": "primary Daoist chibi painted visual style reference; not copied UI or character identity"
+    },
+    {
+      "path": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750",
+      "role": "primary Daoist chibi painted visual style reference; not copied UI or character identity"
+    }
+  ],
+  "postprocessing": "none; original generated PNG bytes copied unchanged",
+  "role": "original generic demonstration character, not an approved formal project character",
+  "editTarget": {
+    "file": "C:\\Users\\luyua\\.codex\\generated_images\\01a1779c-324a-77e3-9052-d5d8f4b39f23\\exec-0a80cf6c-eb6e-44b2-9488-034765a94fd7.png",
+    "originalToolFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a1779c-324a-77e3-9052-d5d8f4b39f23\\exec-0a80cf6c-eb6e-44b2-9488-034765a94fd7.png",
+    "sha256": "a1c53fe42126ce9748c1e14146408da88d6026be966b96e6de46c37ffa90a7bd",
+    "generationRecord": "records/character/hero_demo_v1.generation.json",
+    "status": "superseded after safety-padding edit"
+  },
+  "status": "selected",
+  "visualQA": {
+    "alpha": "real transparent alpha; inspected composited against ivory and dark green backgrounds",
+    "subject": "complete one original chibi Daoist with sword, gourd, headband; no text or UI",
+    "padding": "visible high-alpha silhouette does not intersect edges; exact output padding is recorded in alpha200BBox",
+    "limitations": "this is static demonstration illustration only; no animation, skeletal rig or battle character implementation"
+  }
+}

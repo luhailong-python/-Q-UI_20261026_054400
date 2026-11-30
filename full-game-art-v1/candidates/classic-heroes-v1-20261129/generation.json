@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "status": "generated-candidate-awaiting-technical-and-user-review",
+  "scope": "独立扩展候选；不修改原242运行ID",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "referenceViewEvidence": "本轮tools.view_image已实际显示并检查本项目21-hero-roster.png；仅此图作为本次实际输入。",
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+      "purpose": "已确认同类英雄的道家Q版比例、玉绿象牙暖金色材和衣料绘制；不复制其身份",
+      "actuallyViewed": true
+    }
+  ],
+  "actualSubmittedToolArguments": {
+    "prompt": "为《一符镇万妖》制作一张原创古典人物扩展候选原画，横向3:2、三人各占独立等宽格，从左到右是关羽、武松、孙悟空。只参照附图中本项目已确认的道家Q版人物比例、衣料、玉绿/象牙/暖金色材与细腻手绘质感，不复制附图三位原有人物的身份。所有人物统一约2.5头身、大头短肢、圆润可爱、清楚大眼、三分之四正侧视角、完整站姿与同一脚底线。左：原创关羽，温和英武、红润面色、长美髯、青绿头巾与云纹绿袍、小块玉金护甲，单手持青龙偃月刀，长刀竖立留在本格内。中：原创武松，浓眉勇健、黑发束额、象牙与青玉劲装、少量虎纹披肩、拳脚人物气质，腰悬一柄朴刀与小葫芦，双手姿势自然且手指简洁正确。右：原创孙悟空，金棕猴毛、明显猴脸和圆耳、金色紧箍、青玉象牙云纹道袍，持一根金箍棒，保留猴尾。三者沿用游戏东方修行题材，身份区分明确，道具不可互换。不参考、不复刻《三国志11》或任何现成游戏、影视版角色造型，只采用古典人物通用识别元素并原创设计。真实透明背景，完全无场景、底色、地面、背景辉光或投影，不出现文字、名字、标签、格线、卡框、水印或其他人物。每个人、脚、头饰、胡须、尾巴和道具完整不裁切，人物之间留下足够透明空隙供后续独立切片，边缘清洁。此图是供用户目验的新增角色候选，不是现有英雄替换或动作帧。",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png"
+    ],
+    "transparent_background": true
+  },
+  "actualCallCompleted": true,
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-1d1a-7e70-a40d-92378e616268\\exec-453afc6b-b6cf-4431-a39c-88f4d008e2a7.png",
+  "output": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png",
+    "sha256": "c942b527bf569e4b0bcdecf0ea3bbc81aaaf2025455a6630dd67a74f81fbddff",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ]
+  },
+  "visualReview": {
+    "actuallyDisplayed": true,
+    "identities": [
+      "关羽",
+      "武松",
+      "孙悟空"
+    ],
+    "style": "道家Q版玉绿象牙暖金，身份可分",
+    "notUsedAsFormalRuntime": true,
+    "needsAlphaInspection": true
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "assets": [
+    {
+      "id": "overlay_dim",
+      "file": "assets/common/overlay_dim.png",
+      "width": 16,
+      "height": 16,
+      "sha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "operation": "procedural_ui_mask_or_outline",
+      "recipe": "uniform dark translucent quad",
+      "notAIGenerated": true,
+      "source": "source/compose_ui.py#auxiliary_assets",
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "usage": "UI mask/selection; preserve alpha. overlay_dim opacity is set per instance."
+    },
+    {
+      "id": "cooldown_mask",
+      "file": "assets/common/cooldown_mask.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "ce551906cc4d6de1f6caabbb71f154e2c444d28811a5a30e63388864ad66e7de",
+      "operation": "procedural_ui_mask_or_outline",
+      "recipe": "rounded dark translucent quad",
+      "notAIGenerated": true,
+      "source": "source/compose_ui.py#auxiliary_assets",
+      "borderLeftBottomRightTop": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "usage": "UI mask/selection; preserve alpha. overlay_dim opacity is set per instance."
+    },
+    {
+      "id": "slot_selection",
+      "file": "assets/common/slot_selection.png",
+      "width": 128,
+      "height": 128,
+      "sha256": "b2b403c507f3e51ab3f07499f07df566f007f269a261065b55b68e507c03da37",
+      "operation": "procedural_ui_mask_or_outline",
+      "recipe": "warm gold rounded selection stroke",
+      "notAIGenerated": true,
+      "source": "source/compose_ui.py#auxiliary_assets",
+      "borderLeftBottomRightTop": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "usage": "UI mask/selection; preserve alpha. overlay_dim opacity is set per instance."
+    }
+  ]
+}
