@@ -1,0 +1,501 @@
+{
+  "checkedAtUtc": "2026-11-30T06:48:20.909Z",
+  "scope": "Final static candidate QA for nine new and three byte-identical reused classic characters; not full-novel cast, runtime integration, animation or user acceptance.",
+  "manifestSha256": "dff8b1f8d0c858f0e17fe6bc28ab46e2bed960c2a2c9b825c1dcd5fc83b6f2ed",
+  "newCount": 9,
+  "reusedCount": 3,
+  "technical": [
+    {
+      "id": "zhuge-liang",
+      "name": "诸葛亮",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\zhuge-liang-candidate.png",
+      "sha256": "521817678c85cec183e65206ac137638a86d040b0d70e411c341662ce9237139",
+      "matchesCandidateManifest": true,
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        163,
+        50,
+        621,
+        736
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true
+    },
+    {
+      "id": "zhao-yun",
+      "name": "赵云",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\zhao-yun-candidate.png",
+      "sha256": "e9ead53f09d771b495a26728b3e6fddb52edb41b7afff7ed62de30eecf182e20",
+      "matchesCandidateManifest": true,
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        131,
+        32,
+        644,
+        738
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true
+    },
+    {
+      "id": "zhang-fei",
+      "name": "张飞",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\zhang-fei-candidate.png",
+      "sha256": "31980702a3eda0a9a62ca4715caa142ba65a32da8179979a9e4cc948c94b7553",
+      "matchesCandidateManifest": true,
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        143,
+        32,
+        676,
+        732
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true
+    },
+    {
+      "id": "lin-chong",
+      "name": "林冲",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\lin-chong-candidate.png",
+      "sha256": "8dfe59ad5e4f2cabb7c70bf05e55c8b588650f510a8faf717bfbfe8894ac92e2",
+      "matchesCandidateManifest": true,
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        130,
+        39,
+        645,
+        756
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true
+    },
+    {
+      "id": "lu-zhishen",
+      "name": "鲁智深",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\lu-zhishen-candidate.png",
+      "sha256": "622d29dad6bd045e5bc65d1206105cf76da7610916c3ac8642f4e224957ee72e",
+      "matchesCandidateManifest": true,
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        111,
+        32,
+        660,
+        756
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true
+    },
+    {
+      "id": "hu-sanniang",
+      "name": "扈三娘",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\hu-sanniang-candidate.png",
+      "sha256": "2757126be76c44349148e734ff0a154eb869cf96e10c1ffe3a3c5ee778cd0763",
+      "matchesCandidateManifest": true,
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        121,
+        53,
+        680,
+        756
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true
+    },
+    {
+      "id": "tang-sanzang",
+      "name": "唐僧",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\tang-sanzang-candidate.png",
+      "sha256": "c9d9e1497f493be65451f5266cefa28fa1de1373fc43a6f1c231543cc3ccf090",
+      "matchesCandidateManifest": true,
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        187,
+        49,
+        593,
+        756
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true
+    },
+    {
+      "id": "zhu-bajie",
+      "name": "猪八戒",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\zhu-bajie-candidate.png",
+      "sha256": "e76fd867b6242df5021b467026ad7bd5d009a87e2b77745c431ca6eee75224e4",
+      "matchesCandidateManifest": true,
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        121,
+        50,
+        666,
+        750
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true
+    },
+    {
+      "id": "sha-wujing",
+      "name": "沙悟净",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\sha-wujing-candidate.png",
+      "sha256": "0912c4bfa3dc56aafae0cea20c64c14b6e641b3ba6cce8a762f6b359668dddc9",
+      "matchesCandidateManifest": true,
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        148,
+        46,
+        627,
+        742
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true
+    },
+    {
+      "id": "guan-yu",
+      "name": "关羽",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\guan-yu-candidate.png",
+      "sha256": "3eb24dcc969eab783ad17afc05aaddb99a27f74291d6561d564e545421e9bd15",
+      "matchesCandidateManifest": true,
+      "size": [
+        648,
+        809
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        143,
+        98,
+        546,
+        713
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true
+    },
+    {
+      "id": "wu-song",
+      "name": "武松",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\wu-song-candidate.png",
+      "sha256": "5ea0c89699ea931c9474d95b5987fe2c866596f74d57b956fb53b9459789a57d",
+      "matchesCandidateManifest": true,
+      "size": [
+        647,
+        809
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        122,
+        125,
+        499,
+        717
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true
+    },
+    {
+      "id": "sun-wukong",
+      "name": "孙悟空",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+      "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+      "matchesCandidateManifest": true,
+      "size": [
+        647,
+        809
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        93,
+        139,
+        502,
+        714
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true
+    }
+  ],
+  "pngTechnicalChecksPassed": true,
+  "browser": {
+    "passed": true,
+    "availability": {
+      "cards": 12,
+      "ready": 12,
+      "missing": 0,
+      "availability": "可显示 12 / 12 张 · 全部读取成功",
+      "images": [
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-v1-20261129/guan-yu-candidate.png",
+          "width": 648,
+          "height": 809,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/three-kingdoms/zhuge-liang-candidate.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/three-kingdoms/zhao-yun-candidate.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/three-kingdoms/zhang-fei-candidate.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-v1-20261129/wu-song-candidate.png",
+          "width": 647,
+          "height": 809,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/water-margin/lin-chong-candidate.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/water-margin/lu-zhishen-candidate.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/water-margin/hu-sanniang-candidate.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-v1-20261129/sun-wukong-candidate.png",
+          "width": 647,
+          "height": 809,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/journey-west/tang-sanzang-candidate.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/journey-west/zhu-bajie-candidate.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/journey-west/sha-wujing-candidate.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        }
+      ],
+      "links": [
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-v1-20261129/guan-yu-candidate.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/three-kingdoms/zhuge-liang-candidate.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/three-kingdoms/zhao-yun-candidate.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/three-kingdoms/zhang-fei-candidate.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-v1-20261129/wu-song-candidate.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/water-margin/lin-chong-candidate.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/water-margin/lu-zhishen-candidate.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/water-margin/hu-sanniang-candidate.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-v1-20261129/sun-wukong-candidate.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/journey-west/tang-sanzang-candidate.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/journey-west/zhu-bajie-candidate.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/full-game-art-v1/candidates/classic-heroes-expansion-20261130/journey-west/sha-wujing-candidate.png",
+          "hidden": false
+        }
+      ]
+    },
+    "pngLinksExist": true,
+    "allAndIndividualBackgroundSwitchesPassed": true,
+    "checkerBackgroundPassed": true,
+    "refreshPassed": true,
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390
+    },
+    "scriptErrors": [],
+    "captures": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\diagnostics\\final-three-kingdoms-light.png",
+        "sha256": "0418bdd1760f8961dfe115497774df1f1a5fa3066611375feaa60ddcd97c70c9",
+        "computedBackgroundColor": "rgb(243, 237, 218)",
+        "actualChromeScreenshot": true,
+        "visuallyOpened": false
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\diagnostics\\final-water-margin-light.png",
+        "sha256": "11271ceebf19776e5b47e565aecea664e700873ad4a13a4fb84beb0b61bd60ca",
+        "computedBackgroundColor": "rgb(243, 237, 218)",
+        "actualChromeScreenshot": true,
+        "visuallyOpened": false
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\diagnostics\\final-journey-west-light.png",
+        "sha256": "e831fea12ab4c684b1ed90bdd5bbe0797d73fe5806692e060bd0c87e6d06d8ef",
+        "computedBackgroundColor": "rgb(243, 237, 218)",
+        "actualChromeScreenshot": true,
+        "visuallyOpened": false
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\diagnostics\\final-three-kingdoms-dark.png",
+        "sha256": "203f0ad198d76c236cf98539b3ee29351ffb0fd235bca3846de5fc0e5703fc85",
+        "computedBackgroundColor": "rgb(21, 60, 53)",
+        "actualChromeScreenshot": true,
+        "visuallyOpened": false
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\diagnostics\\final-water-margin-dark.png",
+        "sha256": "2568c3c099ce6ed7c255435db6dd7af4b235436d9348db018c9e6ad2547815ad",
+        "computedBackgroundColor": "rgb(21, 60, 53)",
+        "actualChromeScreenshot": true,
+        "visuallyOpened": false
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\diagnostics\\final-journey-west-dark.png",
+        "sha256": "d0d18afccc4ced6a20d758b07fcdaab829affa6638ce628209073a3df08c47fc",
+        "computedBackgroundColor": "rgb(21, 60, 53)",
+        "actualChromeScreenshot": true,
+        "visuallyOpened": false
+      }
+    ]
+  },
+  "pigRakeVisualCount": 9,
+  "pigRakeActuallyOpenedFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\zhu-bajie-candidate.png",
+  "overviewActuallyOpened": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\overview-12.jpg",
+  "allTwelveTechnicalChecksPassed": true,
+  "allTwelveReviewedCandidatesPassed": true,
+  "visualReview": {
+    "completedForStaticCandidateScope": true,
+    "overviewActuallyOpened": true,
+    "pigActualPngOpenedAndNineTeethCounted": true,
+    "previousElevenReviewStillBoundByIdenticalHashes": true,
+    "previousReview": "qa-initial.json",
+    "additionalFinalBrowserCapturesAreOptionalDiagnostics": true,
+    "additionalFinalBrowserCapturesActuallyOpened": false,
+    "pendingFinalCaptureOpening": false,
+    "note": "Eleven previous PNGs were actually reviewed in light/dark gallery captures; their hashes are unchanged. Current twelve-person overview and corrected pig actual PNG were opened. No duplicate per-pixel review or user adoption claimed."
+  },
+  "userVisualAdoptionClaimed": false
+}

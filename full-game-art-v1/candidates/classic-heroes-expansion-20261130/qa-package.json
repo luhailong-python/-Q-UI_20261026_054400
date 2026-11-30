@@ -1,0 +1,276 @@
+{
+  "checkedAtUtc": "2026-11-30T06:48:21.531Z",
+  "scope": "Independent lightweight picture ZIP only; masters and original reference PNGs are intentionally not packaged, full provenance stays in project Git.",
+  "passed": true,
+  "tempDirectory": "E:\\work\\image\\道家Q版UI_20261026_054400\\.git\\classic-heroes-package-qa-9sybrf_2",
+  "index": "E:\\work\\image\\道家Q版UI_20261026_054400\\.git\\classic-heroes-package-qa-9sybrf_2\\classic-heroes-12-candidates\\index.html",
+  "zipFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\delivery\\yifu_zhen_wanyao_classic_heroes_12_candidates_20261130.zip",
+  "zipBytes": 6900813,
+  "zipSha256": "4138cd8551dde30901c05bc0418657304b681043e5948727c5c5ac1aa2f14890",
+  "entryCount": 23,
+  "allPathsVerifiedBeforeExtract": true,
+  "crcPassed": true,
+  "entries": [
+    {
+      "zipPath": "classic-heroes-12-candidates/12人总览.jpg",
+      "size": 241892,
+      "sha256": "d6ff57c4f69cf7864376e723c6428c9a709100dfb412d5b6c39d2619d140fbea"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/PNG/三国演义/关羽.png",
+      "size": 471458,
+      "sha256": "3eb24dcc969eab783ad17afc05aaddb99a27f74291d6561d564e545421e9bd15"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/PNG/三国演义/张飞.png",
+      "size": 655477,
+      "sha256": "31980702a3eda0a9a62ca4715caa142ba65a32da8179979a9e4cc948c94b7553"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/PNG/三国演义/诸葛亮.png",
+      "size": 559941,
+      "sha256": "521817678c85cec183e65206ac137638a86d040b0d70e411c341662ce9237139"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/PNG/三国演义/赵云.png",
+      "size": 614629,
+      "sha256": "e9ead53f09d771b495a26728b3e6fddb52edb41b7afff7ed62de30eecf182e20"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/PNG/水浒传/扈三娘.png",
+      "size": 568330,
+      "sha256": "2757126be76c44349148e734ff0a154eb869cf96e10c1ffe3a3c5ee778cd0763"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/PNG/水浒传/林冲.png",
+      "size": 593742,
+      "sha256": "8dfe59ad5e4f2cabb7c70bf05e55c8b588650f510a8faf717bfbfe8894ac92e2"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/PNG/水浒传/武松.png",
+      "size": 411797,
+      "sha256": "5ea0c89699ea931c9474d95b5987fe2c866596f74d57b956fb53b9459789a57d"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/PNG/水浒传/鲁智深.png",
+      "size": 619262,
+      "sha256": "622d29dad6bd045e5bc65d1206105cf76da7610916c3ac8642f4e224957ee72e"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/PNG/西游记/唐僧.png",
+      "size": 503458,
+      "sha256": "c9d9e1497f493be65451f5266cefa28fa1de1373fc43a6f1c231543cc3ccf090"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/PNG/西游记/孙悟空.png",
+      "size": 429053,
+      "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/PNG/西游记/沙悟净.png",
+      "size": 630401,
+      "sha256": "0912c4bfa3dc56aafae0cea20c64c14b6e641b3ba6cce8a762f6b359668dddc9"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/PNG/西游记/猪八戒.png",
+      "size": 598005,
+      "sha256": "e76fd867b6242df5021b467026ad7bd5d009a87e2b77745c431ca6eee75224e4"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/index.html",
+      "size": 8513,
+      "sha256": "94c8cfdf4af2402b035767953bcc038393ed8a8476a61cea8655b3705dc421a1"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/preview.css",
+      "size": 5156,
+      "sha256": "c9b2ec2a19ddccd3daf932410f43321378153f6bfb675dfce79a3d97394d12c4"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/制作记录/journey-west/generation.json",
+      "size": 4513,
+      "sha256": "720707b893e2c5a06709b37496a6bd749f8d44f06012092d594278e1bda41dfd"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/制作记录/journey-west/rake-repair-generation.json",
+      "size": 3454,
+      "sha256": "6801f0d15d65bd43e6e43d18f458adb579eef775abe4195b11f34bdd92d302bb"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/制作记录/three-kingdoms/generation.json",
+      "size": 4367,
+      "sha256": "690c2a76f7869b5add10483fae93676fb25f9ec1edd95e0439c046b23a9bdc7b"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/制作记录/water-margin/generation.json",
+      "size": 4451,
+      "sha256": "8ab4e1c31e7544c2095637f7057cd531f7641f5e2ec92d74b6d403b2df172ab0"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/制作记录/首组三人/generation.json",
+      "size": 3556,
+      "sha256": "a49b7a8e090dc729f7f08323c3b9cad1672e28d94090080559d0dc3f3c52d422"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/制作记录/首组三人/spacing-generation.json",
+      "size": 3022,
+      "sha256": "f535cb0dba17c894498497f9fe5cca4abaf8f1374da3b446b59f1276cf67b108"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/参考图清单.md",
+      "size": 12807,
+      "sha256": "8109c8b523a3d922365599c71f81e694992dd84b079015a8f0d55ddae2fdcdc4"
+    },
+    {
+      "zipPath": "classic-heroes-12-candidates/图片清单.json",
+      "size": 3759,
+      "sha256": "dbce359760cb5ab86ab2c2efc4cc00c75ed49c20877a6b362f986d6ddd306c30"
+    }
+  ],
+  "allTwelvePackagedPngHashesMatchSource": true,
+  "browser": {
+    "passed": true,
+    "availability": {
+      "cards": 12,
+      "ready": 12,
+      "missing": 0,
+      "availability": "可显示 12 / 12 张 · 全部读取成功",
+      "images": [
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/%E5%85%B3%E7%BE%BD.png",
+          "width": 648,
+          "height": 809,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/%E8%AF%B8%E8%91%9B%E4%BA%AE.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/%E8%B5%B5%E4%BA%91.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/%E5%BC%A0%E9%A3%9E.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E6%B0%B4%E6%B5%92%E4%BC%A0/%E6%AD%A6%E6%9D%BE.png",
+          "width": 647,
+          "height": 809,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E6%B0%B4%E6%B5%92%E4%BC%A0/%E6%9E%97%E5%86%B2.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E6%B0%B4%E6%B5%92%E4%BC%A0/%E9%B2%81%E6%99%BA%E6%B7%B1.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E6%B0%B4%E6%B5%92%E4%BC%A0/%E6%89%88%E4%B8%89%E5%A8%98.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E8%A5%BF%E6%B8%B8%E8%AE%B0/%E5%AD%99%E6%82%9F%E7%A9%BA.png",
+          "width": 647,
+          "height": 809,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E8%A5%BF%E6%B8%B8%E8%AE%B0/%E5%94%90%E5%83%A7.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E8%A5%BF%E6%B8%B8%E8%AE%B0/%E7%8C%AA%E5%85%AB%E6%88%92.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        },
+        {
+          "src": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E8%A5%BF%E6%B8%B8%E8%AE%B0/%E6%B2%99%E6%82%9F%E5%87%80.png",
+          "width": 788,
+          "height": 788,
+          "complete": true
+        }
+      ],
+      "links": [
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/%E5%85%B3%E7%BE%BD.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/%E8%AF%B8%E8%91%9B%E4%BA%AE.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/%E8%B5%B5%E4%BA%91.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89/%E5%BC%A0%E9%A3%9E.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E6%B0%B4%E6%B5%92%E4%BC%A0/%E6%AD%A6%E6%9D%BE.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E6%B0%B4%E6%B5%92%E4%BC%A0/%E6%9E%97%E5%86%B2.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E6%B0%B4%E6%B5%92%E4%BC%A0/%E9%B2%81%E6%99%BA%E6%B7%B1.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E6%B0%B4%E6%B5%92%E4%BC%A0/%E6%89%88%E4%B8%89%E5%A8%98.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E8%A5%BF%E6%B8%B8%E8%AE%B0/%E5%AD%99%E6%82%9F%E7%A9%BA.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E8%A5%BF%E6%B8%B8%E8%AE%B0/%E5%94%90%E5%83%A7.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E8%A5%BF%E6%B8%B8%E8%AE%B0/%E7%8C%AA%E5%85%AB%E6%88%92.png",
+          "hidden": false
+        },
+        {
+          "href": "file:///E:/work/image/%E9%81%93%E5%AE%B6Q%E7%89%88UI_20261026_054400/.git/classic-heroes-package-qa-9sybrf_2/classic-heroes-12-candidates/PNG/%E8%A5%BF%E6%B8%B8%E8%AE%B0/%E6%B2%99%E6%82%9F%E5%87%80.png",
+          "hidden": false
+        }
+      ]
+    },
+    "pngLinksExist": true,
+    "allAndIndividualBackgroundSwitchesPassed": true,
+    "checkerBackgroundPassed": true,
+    "refreshPassed": true,
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390
+    },
+    "scriptErrors": [],
+    "captures": []
+  },
+  "tempDirectoryCleaned": true,
+  "originalSourcePicturesUnchanged": true
+}

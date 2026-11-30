@@ -1,0 +1,369 @@
+{
+  "checkedAtUtc": "2026-11-30T06:40:40.494Z",
+  "scope": "Initial technical QA: eight new and three previous independent candidates only. Pig repair not accepted here.",
+  "checkedCandidateCount": 11,
+  "newCandidatesChecked": 8,
+  "previousCandidatesChecked": 3,
+  "pigRepairReviewed": false,
+  "allTwelvePassed": false,
+  "pngTechnicalChecksPassed": true,
+  "technical": [
+    {
+      "name": "关羽",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\guan-yu-candidate.png",
+      "sha256": "3eb24dcc969eab783ad17afc05aaddb99a27f74291d6561d564e545421e9bd15",
+      "size": [
+        648,
+        809
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        143,
+        98,
+        546,
+        713
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true,
+      "visualObservation": "长美髯、青绿冠袍与关刀；刀头、刀尾和两脚完整。",
+      "visuallyReviewedAtActualGalleryScale": true
+    },
+    {
+      "name": "诸葛亮",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\zhuge-liang-candidate.png",
+      "sha256": "521817678c85cec183e65206ac137638a86d040b0d70e411c341662ce9237139",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        163,
+        50,
+        621,
+        736
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true,
+      "visualObservation": "羽扇、纶巾及宽袖衣袍；扇与衣带完整。",
+      "visuallyReviewedAtActualGalleryScale": true
+    },
+    {
+      "name": "赵云",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\zhao-yun-candidate.png",
+      "sha256": "e9ead53f09d771b495a26728b3e6fddb52edb41b7afff7ed62de30eecf182e20",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        131,
+        32,
+        644,
+        738
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true,
+      "visualObservation": "白缨、银玉甲与直枪；枪尖、枪尾和两脚完整。",
+      "visuallyReviewedAtActualGalleryScale": true
+    },
+    {
+      "name": "张飞",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\zhang-fei-candidate.png",
+      "sha256": "31980702a3eda0a9a62ca4715caa142ba65a32da8179979a9e4cc948c94b7553",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        143,
+        32,
+        676,
+        732
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true,
+      "visualObservation": "浓须、强壮圆身与波形刃长兵器；无边界裁断。",
+      "visuallyReviewedAtActualGalleryScale": true
+    },
+    {
+      "name": "武松",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\wu-song-candidate.png",
+      "sha256": "5ea0c89699ea931c9474d95b5987fe2c866596f74d57b956fb53b9459789a57d",
+      "size": [
+        647,
+        809
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        122,
+        125,
+        499,
+        717
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true,
+      "visualObservation": "束额、虎纹披肩、腰刀与葫芦；可与持枪林冲区分。",
+      "visuallyReviewedAtActualGalleryScale": true
+    },
+    {
+      "name": "林冲",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\lin-chong-candidate.png",
+      "sha256": "8dfe59ad5e4f2cabb7c70bf05e55c8b588650f510a8faf717bfbfe8894ac92e2",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        130,
+        39,
+        645,
+        756
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true,
+      "visualObservation": "束发、小髭、长枪与红缨；枪及两脚完整。",
+      "visuallyReviewedAtActualGalleryScale": true
+    },
+    {
+      "name": "鲁智深",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\lu-zhishen-candidate.png",
+      "sha256": "622d29dad6bd045e5bc65d1206105cf76da7610916c3ac8642f4e224957ee72e",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        111,
+        32,
+        660,
+        756
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true,
+      "visualObservation": "光头、浓须、纹身、大念珠与禅杖；完整可辨。",
+      "visuallyReviewedAtActualGalleryScale": true
+    },
+    {
+      "name": "扈三娘",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\hu-sanniang-candidate.png",
+      "sha256": "2757126be76c44349148e734ff0a154eb869cf96e10c1ffe3a3c5ee778cd0763",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        121,
+        53,
+        680,
+        756
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true,
+      "visualObservation": "女性双束发、双刀与甲裙；两刀均完整。",
+      "visuallyReviewedAtActualGalleryScale": true
+    },
+    {
+      "name": "孙悟空",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+      "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+      "size": [
+        647,
+        809
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        93,
+        139,
+        502,
+        714
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true,
+      "visualObservation": "猴脸、金箍、猴尾与棒；轮廓完整。",
+      "visuallyReviewedAtActualGalleryScale": true
+    },
+    {
+      "name": "唐僧",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\tang-sanzang-candidate.png",
+      "sha256": "c9d9e1497f493be65451f5266cefa28fa1de1373fc43a6f1c231543cc3ccf090",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        187,
+        49,
+        593,
+        756
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true,
+      "visualObservation": "光头、冠饰、袈裟与佛杖；身份与悟净分明。",
+      "visuallyReviewedAtActualGalleryScale": true
+    },
+    {
+      "name": "沙悟净",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\sha-wujing-candidate.png",
+      "sha256": "0912c4bfa3dc56aafae0cea20c64c14b6e641b3ba6cce8a762f6b359668dddc9",
+      "size": [
+        788,
+        788
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBounds": [
+        148,
+        46,
+        627,
+        742
+      ],
+      "edgeAlphaMax": 0,
+      "pngDecodePassed": true,
+      "visualObservation": "红发大胡须、大念珠与月牙铲；铲头及铲底完整。",
+      "visuallyReviewedAtActualGalleryScale": true
+    }
+  ],
+  "browser": {
+    "passed": true,
+    "initial": {
+      "cards": 12,
+      "ready": 11,
+      "missing": 1,
+      "availability": "可显示 11 / 12 张 · 其余图片尚未就绪",
+      "brokenDisplayed": 0,
+      "pigDisplayed": false
+    },
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390
+    },
+    "globalAndIndividualBackgroundsPassed": true,
+    "refreshPassed": true,
+    "scriptErrors": [],
+    "actualLightAndDarkComputedColorsVerified": true
+  },
+  "captures": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\diagnostics\\initial-three-kingdoms-light.png",
+      "sha256": "0418bdd1760f8961dfe115497774df1f1a5fa3066611375feaa60ddcd97c70c9",
+      "actualChromeScreenshot": true,
+      "computedBackgroundColor": "rgb(243, 237, 218)",
+      "visuallyOpened": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\diagnostics\\initial-water-margin-light.png",
+      "sha256": "11271ceebf19776e5b47e565aecea664e700873ad4a13a4fb84beb0b61bd60ca",
+      "actualChromeScreenshot": true,
+      "computedBackgroundColor": "rgb(243, 237, 218)",
+      "visuallyOpened": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\diagnostics\\initial-journey-west-light.png",
+      "sha256": "e628e693e5510491c7e1fb77f44a7c7cd284f087a711bfcd04c43d203416bcd2",
+      "actualChromeScreenshot": true,
+      "computedBackgroundColor": "rgb(243, 237, 218)",
+      "visuallyOpened": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\diagnostics\\initial-three-kingdoms-dark.png",
+      "sha256": "203f0ad198d76c236cf98539b3ee29351ffb0fd235bca3846de5fc0e5703fc85",
+      "actualChromeScreenshot": true,
+      "computedBackgroundColor": "rgb(21, 60, 53)",
+      "visuallyOpened": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\diagnostics\\initial-water-margin-dark.png",
+      "sha256": "2568c3c099ce6ed7c255435db6dd7af4b235436d9348db018c9e6ad2547815ad",
+      "actualChromeScreenshot": true,
+      "computedBackgroundColor": "rgb(21, 60, 53)",
+      "visuallyOpened": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\diagnostics\\initial-journey-west-dark.png",
+      "sha256": "ea85190525d7b71d92e3f342c4677248380be8104c7e8c4bf8a6364a3f110110",
+      "actualChromeScreenshot": true,
+      "computedBackgroundColor": "rgb(21, 60, 53)",
+      "visuallyOpened": true
+    }
+  ],
+  "visualReview": {
+    "completed": true,
+    "nativeFamilyContactImagesOpenedBeforeThisReport": true,
+    "actualExportedGalleryCapturesOpened": 6,
+    "sharedDaoistChibiStyleCoherent": true,
+    "distinctIdentitiesAndProps": true,
+    "visiblePropsFeetAndHairNotClipped": true,
+    "pigRepairNotReviewed": true,
+    "observationsScope": "Eight new and three old actual PNGs. Native pig in initial source contact was seen but explicitly not passed."
+  },
+  "userVisualAdoptionClaimed": false,
+  "existing242RuntimeUnchangedByThisAudit": true,
+  "nativeEdges": [
+    {
+      "family": "three-kingdoms",
+      "nontrivialAlphaOver16AtOuterEdge": false,
+      "note": "Native edge maxima4/9/2 respectively; final reviewed PNG edges are0."
+    },
+    {
+      "family": "water-margin",
+      "nontrivialAlphaOver16AtOuterEdge": false,
+      "note": "Native edge maxima4/9/2 respectively; final reviewed PNG edges are0."
+    },
+    {
+      "family": "journey-west",
+      "nontrivialAlphaOver16AtOuterEdge": false,
+      "note": "Native edge maxima4/9/2 respectively; final reviewed PNG edges are0."
+    }
+  ],
+  "passedForElevenReviewedCandidates": true
+}
