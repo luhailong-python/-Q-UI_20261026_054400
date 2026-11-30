@@ -1,0 +1,8 @@
+{
+  "enabled": false,
+  "backgrounds": {},
+  "assetOverrides": {},
+  "decorations": [],
+  "fontFiles": {},
+  "notes": "Only enable after actual Spring PNG inputs exist. backgrounds keys landscape/portrait map to absolute in-project PNGs. decorations entries: file,roles(title/panel/button/slot),corners(top-left/top-right/bottom-left/bottom-right),maxSize,padding. Static composition is not an independent AI generation."
+}

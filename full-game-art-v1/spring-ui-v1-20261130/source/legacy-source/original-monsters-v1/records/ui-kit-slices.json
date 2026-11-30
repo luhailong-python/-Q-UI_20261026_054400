@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-10-27T02:28:28.091541+00:00",
+  "sourceAtlas": "assets/ui-kit/ui_kit_atlas.png",
+  "sourceSha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+  "assets": [
+    {
+      "id": "panel_main",
+      "file": "assets/ui-kit/panel_main.png",
+      "sha256": "d97f410d20a07a1e06b43d6890dcf7d98f4b36b06d6e8a6662932c464e13267c",
+      "width": 604,
+      "height": 627,
+      "sourceRectLTRB": [
+        17,
+        85,
+        605,
+        696
+      ],
+      "offset": [
+        8,
+        8
+      ],
+      "derivedFrom": {
+        "file": "assets/ui-kit/ui_kit_atlas.png",
+        "sha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+        "generationRecord": "assets/ui-kit/ui_kit_atlas.png.generation.json",
+        "nativeSize": [
+          1536,
+          1024
+        ]
+      },
+      "operation": "Ownership crop and transparent canvas padding; source artwork pixels unscaled",
+      "borderLeftBottomRightTop": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "imageType": "Sliced",
+      "notNewAIGeneration": true,
+      "alphaRange": [
+        0,
+        254
+      ]
+    },
+    {
+      "id": "card_normal",
+      "file": "assets/ui-kit/card_normal.png",
+      "sha256": "67142fc5227eedc474c31c5afa05ff61041e970db8f6a85bac05f42496026deb",
+      "width": 475,
+      "height": 704,
+      "sourceRectLTRB": [
+        610,
+        52,
+        1046,
+        724
+      ],
+      "offset": [
+        19,
+        8
+      ],
+      "derivedFrom": {
+        "file": "assets/ui-kit/ui_kit_atlas.png",
+        "sha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+        "generationRecord": "assets/ui-kit/ui_kit_atlas.png.generation.json",
+        "nativeSize": [
+          1536,
+          1024
+        ]
+      },
+      "operation": "Ownership crop and transparent canvas padding; source artwork pixels unscaled",
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "imageType": "Simple",
+      "notNewAIGeneration": true,
+      "alphaRange": [
+        0,
+        254
+      ]
+    },
+    {
+      "id": "card_selected",
+      "file": "assets/ui-kit/card_selected.png",
+      "sha256": "8976ed85831ffb503181aef04285409bedfb5a5ae6dfd1c9a6cc0098ab184bd0",
+      "width": 475,
+      "height": 704,
+      "sourceRectLTRB": [
+        1062,
+        45,
+        1521,
+        733
+      ],
+      "offset": [
+        8,
+        8
+      ],
+      "derivedFrom": {
+        "file": "assets/ui-kit/ui_kit_atlas.png",
+        "sha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+        "generationRecord": "assets/ui-kit/ui_kit_atlas.png.generation.json",
+        "nativeSize": [
+          1536,
+          1024
+        ]
+      },
+      "operation": "Ownership crop and transparent canvas padding; source artwork pixels unscaled",
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "imageType": "Simple",
+      "notNewAIGeneration": true,
+      "alphaRange": [
+        0,
+        254
+      ]
+    },
+    {
+      "id": "title_plate",
+      "file": "assets/ui-kit/title_plate.png",
+      "sha256": "adc27cb8bdb50b39e78413a4b1e9f19d50ec0cff07be80b6b1277bd6385e8a2c",
+      "width": 562,
+      "height": 152,
+      "sourceRectLTRB": [
+        31,
+        791,
+        577,
+        927
+      ],
+      "offset": [
+        8,
+        8
+      ],
+      "derivedFrom": {
+        "file": "assets/ui-kit/ui_kit_atlas.png",
+        "sha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+        "generationRecord": "assets/ui-kit/ui_kit_atlas.png.generation.json",
+        "nativeSize": [
+          1536,
+          1024
+        ]
+      },
+      "operation": "Ownership crop and transparent canvas padding; source artwork pixels unscaled",
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "imageType": "Simple",
+      "notNewAIGeneration": true,
+      "alphaRange": [
+        0,
+        253
+      ]
+    },
+    {
+      "id": "button_primary",
+      "file": "assets/ui-kit/button_primary.png",
+      "sha256": "381d4f6e95e5da37446fe41411160aaa71ae05423abc4e3c548526332bb39ee9",
+      "width": 435,
+      "height": 142,
+      "sourceRectLTRB": [
+        618,
+        801,
+        1037,
+        927
+      ],
+      "offset": [
+        8,
+        8
+      ],
+      "derivedFrom": {
+        "file": "assets/ui-kit/ui_kit_atlas.png",
+        "sha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+        "generationRecord": "assets/ui-kit/ui_kit_atlas.png.generation.json",
+        "nativeSize": [
+          1536,
+          1024
+        ]
+      },
+      "operation": "Ownership crop and transparent canvas padding; source artwork pixels unscaled",
+      "borderLeftBottomRightTop": [
+        50,
+        34,
+        50,
+        34
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "imageType": "Sliced",
+      "notNewAIGeneration": true,
+      "alphaRange": [
+        0,
+        253
+      ]
+    },
+    {
+      "id": "button_secondary",
+      "file": "assets/ui-kit/button_secondary.png",
+      "sha256": "fa30c922cd8194ee30ba14614e2625a68d2a37f24058f142d055218e639a1da2",
+      "width": 446,
+      "height": 141,
+      "sourceRectLTRB": [
+        1077,
+        801,
+        1507,
+        926
+      ],
+      "offset": [
+        8,
+        8
+      ],
+      "derivedFrom": {
+        "file": "assets/ui-kit/ui_kit_atlas.png",
+        "sha256": "ea01c36a6801bbccd0017677f4cf3f2ece1e670c6c6f99d54358422c85c4c30d",
+        "generationRecord": "assets/ui-kit/ui_kit_atlas.png.generation.json",
+        "nativeSize": [
+          1536,
+          1024
+        ]
+      },
+      "operation": "Ownership crop and transparent canvas padding; source artwork pixels unscaled",
+      "borderLeftBottomRightTop": [
+        50,
+        34,
+        50,
+        34
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "imageType": "Sliced",
+      "notNewAIGeneration": true,
+      "alphaRange": [
+        0,
+        254
+      ]
+    }
+  ],
+  "sameStateCanvas": [
+    475,
+    704
+  ],
+  "notes": [
+    "Model did not obey equal cell geometry; six nonoverlapping source ownership rectangles preserve each component",
+    "Card selected/normal share padded canvas; artwork silhouettes have intentionally different painted borders"
+  ],
+  "errors": []
+}

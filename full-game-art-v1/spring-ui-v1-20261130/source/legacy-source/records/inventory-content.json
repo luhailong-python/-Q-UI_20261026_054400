@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-10-26T13:40:02.857668+00:00",
+  "purpose": "Illustrative static UI content, not confirmed game rules",
+  "capacity": 80,
+  "occupiedSlots": 24,
+  "pageSize": {
+    "landscape": 24,
+    "portrait": 12
+  },
+  "categoryCounts": {
+    "all": 24,
+    "equipment": 6,
+    "consumables": 8,
+    "materials": 10
+  },
+  "items": [
+    {
+      "id": "c01",
+      "name": "回元葫芦",
+      "count": 12,
+      "category": "consumables",
+      "icon": "icon_gourd",
+      "description": "温润灵葫，蕴养元气。\n使用后恢复部分气血。",
+      "note": "游历途中，可于行囊中使用。"
+    },
+    {
+      "id": "e01",
+      "name": "凝气青玉剑",
+      "count": 1,
+      "category": "equipment",
+      "icon": "icon_sword",
+      "description": "青玉为锋，凝气如虹。\n基础攻击  +30",
+      "note": "装备需求：道童等级 10"
+    },
+    {
+      "id": "c02",
+      "name": "镇邪符",
+      "count": 5,
+      "category": "consumables",
+      "icon": "icon_talisman",
+      "description": "符中藏灵，镇邪护身。\n使用后获得短时守护。",
+      "note": "一次使用消耗 1 张。"
+    },
+    {
+      "id": "e06",
+      "name": "道法卷轴",
+      "count": 1,
+      "category": "equipment",
+      "icon": "icon_scroll",
+      "description": "旧卷承道，凝神静心。\n基础灵力  +18",
+      "note": "装备位置：法卷"
+    },
+    {
+      "id": "e02",
+      "name": "逐云靴",
+      "count": 1,
+      "category": "equipment",
+      "icon": "icon_boots",
+      "description": "轻踏青云，步履从容。\n基础身法  +12",
+      "note": "装备位置：足部"
+    },
+    {
+      "id": "m01",
+      "name": "莲华灵印",
+      "count": 3,
+      "category": "materials",
+      "icon": "badge_lotus",
+      "description": "清莲灵印，温润澄明。\n可用于道法修习。",
+      "note": "用途：技能修习与灵印合成。"
+    },
+    {
+      "id": "e05",
+      "name": "太极护符",
+      "count": 1,
+      "category": "equipment",
+      "icon": "badge_taiji",
+      "description": "阴阳相济，守心定神。\n基础防御  +10",
+      "note": "装备位置：护符"
+    },
+    {
+      "id": "m02",
+      "name": "卦纹玉佩",
+      "count": 2,
+      "category": "materials",
+      "icon": "badge_compass",
+      "description": "玉上卦纹，蕴藏灵息。\n可用于法器养成。",
+      "note": "用途：法器进阶所需材料。"
+    },
+    {
+      "id": "c03",
+      "name": "灵气葫芦",
+      "count": 4,
+      "category": "consumables",
+      "icon": "icon_gourd",
+      "description": "灵气凝露，清润回甘。\n使用后恢复部分灵力。",
+      "note": "一次使用消耗 1 份。"
+    },
+    {
+      "id": "e03",
+      "name": "护身符",
+      "count": 1,
+      "category": "equipment",
+      "icon": "icon_talisman",
+      "description": "一纸灵符，护持周身。\n基础气血  +80",
+      "note": "装备位置：灵符"
+    },
+    {
+      "id": "c04",
+      "name": "清心卷",
+      "count": 8,
+      "category": "consumables",
+      "icon": "icon_scroll",
+      "description": "展开清心道卷。\n使用后获得修习助益。",
+      "note": "一次使用消耗 1 卷。"
+    },
+    {
+      "id": "e04",
+      "name": "聚灵葫芦",
+      "count": 1,
+      "category": "equipment",
+      "icon": "icon_gourd",
+      "description": "聚气成露，养灵归元。\n基础灵力  +20",
+      "note": "装备位置：灵葫"
+    },
+    {
+      "id": "m03",
+      "name": "细灵晶",
+      "count": 20,
+      "category": "materials",
+      "icon": "reward_crystal_tile",
+      "description": "晶光清澈，灵气初凝。\n可用于装备强化。",
+      "note": "用途：初阶装备强化材料。"
+    },
+    {
+      "id": "m04",
+      "name": "净灵晶",
+      "count": 7,
+      "category": "materials",
+      "icon": "reward_crystal_tile",
+      "description": "净透灵晶，温润如水。\n可用于法器养成。",
+      "note": "用途：法器进阶所需材料。"
+    },
+    {
+      "id": "m05",
+      "name": "护符纹样",
+      "count": 9,
+      "category": "materials",
+      "icon": "icon_talisman",
+      "description": "护符之纹，收存道意。\n可用于灵符修习。",
+      "note": "用途：灵符升级所需材料。"
+    },
+    {
+      "id": "c05",
+      "name": "桂花月饼",
+      "count": 2,
+      "category": "consumables",
+      "icon": "reward_mooncake_tile",
+      "description": "桂香入饼，暖意相随。\n使用后恢复部分气血。",
+      "note": "一次使用消耗 1 枚。"
+    },
+    {
+      "id": "m06",
+      "name": "道法残卷",
+      "count": 6,
+      "category": "materials",
+      "icon": "icon_scroll",
+      "description": "道法残卷，尚待参悟。\n可用于技能修习。",
+      "note": "用途：技能升级所需材料。"
+    },
+    {
+      "id": "c06",
+      "name": "回元灵饮",
+      "count": 3,
+      "category": "consumables",
+      "icon": "icon_gourd",
+      "description": "灵饮清润，行路相伴。\n使用后缓缓恢复气血。",
+      "note": "一次使用消耗 1 份。"
+    },
+    {
+      "id": "c07",
+      "name": "守心符",
+      "count": 4,
+      "category": "consumables",
+      "icon": "icon_talisman",
+      "description": "守心定神，气息平和。\n使用后获得短时守护。",
+      "note": "一次使用消耗 1 张。"
+    },
+    {
+      "id": "m07",
+      "name": "太极玉片",
+      "count": 5,
+      "category": "materials",
+      "icon": "badge_taiji",
+      "description": "阴阳玉纹，道意凝成。\n可用于护符养成。",
+      "note": "用途：护符升阶所需材料。"
+    },
+    {
+      "id": "c08",
+      "name": "桂香月饼",
+      "count": 3,
+      "category": "consumables",
+      "icon": "reward_mooncake_tile",
+      "description": "软糯月饼，桂香清甜。\n使用后恢复部分灵力。",
+      "note": "一次使用消耗 1 枚。"
+    },
+    {
+      "id": "m08",
+      "name": "青玉罗盘",
+      "count": 2,
+      "category": "materials",
+      "icon": "badge_compass",
+      "description": "青玉成盘，指引灵脉。\n可用于法器修习。",
+      "note": "用途：法器升级所需材料。"
+    },
+    {
+      "id": "m09",
+      "name": "清莲灵印",
+      "count": 4,
+      "category": "materials",
+      "icon": "badge_lotus",
+      "description": "清莲之印，静候灵光。\n可用于道法修习。",
+      "note": "用途：技能修习所需材料。"
+    },
+    {
+      "id": "m10",
+      "name": "通用灵晶",
+      "count": 16,
+      "category": "materials",
+      "icon": "reward_crystal_tile",
+      "description": "纯净灵晶，储存灵息。\n可用于装备与法器养成。",
+      "note": "用途：多类养成所需材料。"
+    }
+  ],
+  "useSuccessState": {
+    "itemId": "c01",
+    "before": 12,
+    "after": 11,
+    "occupiedSlotsBefore": 24,
+    "occupiedSlotsAfter": 24
+  },
+  "pagination": {
+    "allPortraitPage1": [
+      "c01",
+      "e01",
+      "c02",
+      "e06",
+      "e02",
+      "m01",
+      "e05",
+      "m02",
+      "c03",
+      "e03",
+      "c04",
+      "e04"
+    ],
+    "allPortraitPage2": [
+      "m03",
+      "m04",
+      "m05",
+      "c05",
+      "m06",
+      "c06",
+      "c07",
+      "m07",
+      "c08",
+      "m08",
+      "m09",
+      "m10"
+    ]
+  },
+  "materialAction": "Uses are already expanded in the detail card; action disabled, no unseen destination implied."
+}

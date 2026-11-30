@@ -1,0 +1,671 @@
+{
+  "sourceReport": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\render-report-spring.json",
+  "sourceReportSha256": "a9ee41f53317bf6281c9310e6aa9693e4f073c910017e6c11dca87ce8846b45e",
+  "uiCount": 131,
+  "allThumbnailsFaithful": true,
+  "notReferenceInputsToAIGeneration": true,
+  "rootActuallyViewed": true,
+  "sheets": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\ui-contact-01.jpg",
+      "sha256": "d99bddb719333225e9add902b54035aa661676bc128ed8a2399c1084209a4532",
+      "sourceScreens": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\01-main.png",
+          "sha256": "db724760a658305bfddb1cd4511d42ff989d7e22dfedb88ce99cab83fad11b3b"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\02-settings.png",
+          "sha256": "e7b9321990a8ab6d78197dee267634a9254b8f16ae0ed8042cc2abc3f5b8cecd"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\02-settings-display.png",
+          "sha256": "2a424adac4c5c3cce41bcbb82ad56c8071f0d9df6cd695846dff978b901d4f31"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\02-settings-controls.png",
+          "sha256": "eff0baf323d7a1b76450060370b2c2e5c1d18663f0132e6f13d414834be8502d"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\03-character.png",
+          "sha256": "e5bf4852914d34db76f30dc2071bdf563ab58259248d2dcd070010fbc1fcd507"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\03-character-equipment.png",
+          "sha256": "b864d387474155ad0309b23652d0a26a9f8ac8d967ee4cc8a387ef790bedb9d0"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\03-character-skills.png",
+          "sha256": "6c4ab46cd1243918655ef105653e94c665a8af188e9c84c459c6e8064307e8fb"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\03-character-appearance.png",
+          "sha256": "884260618df383347da831c27b49725d5d6200b433af00417856c3d019098b31"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\04-inventory.png",
+          "sha256": "d16d1c6edd8a2a623c75dce902ba176f4916b317269f2a5c1dcbeaafc8f7c74a"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\04-inventory-empty.png",
+          "sha256": "cf8bc7fc0de1f29128508b9eae8d610ec57c156db7147e1af70818fb4d10c7f5"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\04-inventory-equipment.png",
+          "sha256": "21f96740b01003e9f4cc4d9380aab8265bca7e5c869cfef2d7af999b343a2f5a"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\04-inventory-consumables.png",
+          "sha256": "bd8582c93d6ad8b6c03b4d03ec09365e4c9cd614562c060d5b3c19e604e9edaa"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\04-inventory-materials.png",
+          "sha256": "10e7749e88ddba47b51f1c5db1afa03f183765abf08f3cfcda04c184a63d41c8"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\05-battle.png",
+          "sha256": "76fadd33df46f4f1d9ea1b54120fdc4779ca8eeb597121aa940f9948b40ecf0d"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\05-battle-critical.png",
+          "sha256": "b6aae7236a87839711c40f3b6f9770a23b30a203b9dd9190deecb4651c6af60b"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\06-pause.png",
+          "sha256": "f07f722b70af4d71db9dd2ec85c5a6ccf50266f13713fd5e48d8e9feddb1e623"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\07-results.png",
+          "sha256": "a3e319e41827ee309b194b30ed45cb695fe9f4cfdf5796025f166b97f4ab7a44"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\07-results-failed.png",
+          "sha256": "e0580870f04c896602216471950e5a3fa98b8638e74d5763089edddf4be5ed3f"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\08-dialog-exit.png",
+          "sha256": "1779683e088219785ff75fac5defcc075aa797d1f4023b1c6ceed17ee6579410"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\08-dialog-discard.png",
+          "sha256": "8d74ae703c176dce2ab8724fe5be3680c5dd1a350bae25b9d5f924a78885daf4"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\08-dialog-restore.png",
+          "sha256": "88f5bce87e81cb077d42ebd576b1c35218c6792bbb9a95c004b3614df0bac066"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\08-feedback-settings-saved.png",
+          "sha256": "846fa4e688621ff16c31857b773daf2a31b32b0620a21f9e1199b15e973bc9d3"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\08-feedback-item-used.png",
+          "sha256": "c7edc08a34a00f78c16bc2ec30150ef1a2d71e9ed453d0e06165367c75cf706d"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\01-main.png",
+          "sha256": "6500e627d6cb9f9ca8b423874c6d83bb356d83c8dfb3b9bcbedb5e9c189fa3ac"
+        }
+      ]
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\ui-contact-02.jpg",
+      "sha256": "863e490cfcd1578b8ac916240374a34aaf9b72f752df1b2b7fa83a9d66d5ca51",
+      "sourceScreens": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\02-settings.png",
+          "sha256": "c9bc5d1ef1aa192ddea3a1615225dbcf0c1fffe37755f204bd4f0f4d820d00c9"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\02-settings-display.png",
+          "sha256": "976cb95706fc7428a96f0d0d19d62d3723aeff9d18dfdd588c4f28403131e4b2"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\02-settings-controls.png",
+          "sha256": "edd512af7e5af1d72d9dc64293dfcf782ec8c2b85d90502774ce7df6830e63a7"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\03-character.png",
+          "sha256": "46bcc3f108fd5e1a60612c5ef6e0dae33fe22ec78c61d22421ba375a5b20d345"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\03-character-equipment.png",
+          "sha256": "65a97085d6a19a35f6d1950bc004f2dac0fed666c8d36ca2a9612cd778152f6a"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\03-character-skills.png",
+          "sha256": "1f2adb56ad20d73f14ae32e4fe0de763f6c58d96c7439aaea15384d074cabce0"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\03-character-appearance.png",
+          "sha256": "49b6d00c4e795c34184e0ce0afe26907022188553c0de42f6c871617d4805498"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\04-inventory.png",
+          "sha256": "dbadae74604c57a68be3bc141230c197af168237a7de1fcedb38f97af2ff7b25"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\04-inventory-empty.png",
+          "sha256": "655ec5f0acf1254272f6df6709288d3a5b61920e9c705a1240a5c2557734f5c2"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\04-inventory-equipment.png",
+          "sha256": "50b4c912cb4c079742609351bce2ff5dc57587fb73411fd564173e387a070721"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\04-inventory-consumables.png",
+          "sha256": "971b58578632c5d7f9ba4a8c1aaa73ef982e06e9865a02f121c615fafd19c006"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\04-inventory-materials.png",
+          "sha256": "3fc525dc691d7d5e02b544836c189290e73c0222a6893eb183a73081d0f3a942"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\04-inventory-page2.png",
+          "sha256": "35cd961f749e645701cc4a6336dbcc236fced596223f4ff1018b106dd89d46c8"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\05-battle.png",
+          "sha256": "e212a113d106be86561fe1a64c8768bc08e9d58f074e80f0bb0a10ab7e9b84c9"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\05-battle-critical.png",
+          "sha256": "b02928cc7d2e832d6956658647e94b9d8b476e5976dec71726ae3381399fc17f"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\06-pause.png",
+          "sha256": "b45703af1836b1a93424189e64a09c2a91247c20cc7b3a04938f0387e17c929a"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\07-results.png",
+          "sha256": "51642e1c919bda637aec675046aadf333a24fa4fb125245cd1bccdb884918b6c"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\07-results-failed.png",
+          "sha256": "50f633521cb9a6f4013bfbfc9ab9e2efac85b55d53ac256f045a3b7f3814ceb1"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\08-dialog-exit.png",
+          "sha256": "29fd6b6481fafba5a06424e72501bae3e303035071926fc2b8ef66e24b536f1d"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\08-dialog-discard.png",
+          "sha256": "8243f96659146fb30d611f4b44e88cb04f263e54dd18bd53baeb1fd14f92bb15"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\08-dialog-restore.png",
+          "sha256": "fdd556153a517036d35e14e6f3ac90d434030fa02a6e33d30228b831a3d331f5"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\08-feedback-settings-saved.png",
+          "sha256": "7fbfc7881b605f94915725def99381eddc1c98dc46397ae11d68ec5d9a9e06ec"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\08-feedback-item-used.png",
+          "sha256": "4ac7ca3679b3babe6aa24ac1cea18d3d7bcff62a9dbce1a09f4f7d8895b89815"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_detail_main01.png",
+          "sha256": "7a3a4a11e00bff7fd772fc0da3a6b30521f8a26516473dc0ad8a7e0306c7eabf"
+        }
+      ]
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\ui-contact-03.jpg",
+      "sha256": "e6fc076cd7cde0ad8b2012fb9c67a89b91c2df5e624a54f352e0b1c12fb16d0c",
+      "sourceScreens": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_detail_main02.png",
+          "sha256": "8fc12931ebd44fcf18de116e387225a627c944e2acd242ceebd68f53715d4e01"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_detail_main03.png",
+          "sha256": "8f62e17639690f284ea415de194431b0935d2aa70b98303107b14246f556dbd2"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_detail_main04.png",
+          "sha256": "ed70f1336b0125d8f22832cc28d950e2a20ebff4b78bf6a787c1ad9d6aa1d662"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_detail_side01.png",
+          "sha256": "8f076b0c2e7168332e568f46d080c2fd1a185886f70bd0b2720b24414f0d22d4"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_detail_side02.png",
+          "sha256": "0c05e03b421b00f130c15312ed4bb1c1319d521f14111d43564dc10c5981c276"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_detail_side03.png",
+          "sha256": "fe49f305dfe3cf11b0ecd598a3c39b1202be0c82905d5e1eedbfb166e83b1217"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_detail_daily01.png",
+          "sha256": "5a541b1eb1e02ac81f6b34dc64f4e075713e95aac4f4b714f4d75580bb1632d7"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_detail_daily02.png",
+          "sha256": "85ab26ad03c67b5106d265540cedf10caa5c4ddadc005dbb9b053a6a976a89bb"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_detail_daily03.png",
+          "sha256": "3a176dc053fdc56f61f262461e640232aa61fac1778e14da9eca2752bfc109d8"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_state_available.png",
+          "sha256": "53c19f1305edf93def89a769511768052b8fa49adb36cbd20bc17f28ee8d25ec"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_state_ready.png",
+          "sha256": "24ca0fb8c66f9292db4b80b6799ceb9c9c5c313ea6bead40de6b130a3050a671"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_state_claimed.png",
+          "sha256": "3187077ce65ddcaf442ad5f8688febf113faee08852eb1f6da633cada1ffddcb"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_state_locked.png",
+          "sha256": "8f62e17639690f284ea415de194431b0935d2aa70b98303107b14246f556dbd2"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_state_empty.png",
+          "sha256": "68cea077ba2be8816000ae3cc548ae6b762400cf9f94d16d2dc91bd20607bf4e"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_tracker_expanded.png",
+          "sha256": "f5723b5fbff8c5e025e129ee9ab11903bdf705be07f479bb228ebb9ba8245d20"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_tracker_collapsed.png",
+          "sha256": "803d35238b16619d162799f5bb46815e30a0eff8eb10e473d3d7933a178555cf"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_reward_success.png",
+          "sha256": "74021c13a60aeb4993db6054243caad8225500d1ce5555dcc760ae179c497dcc"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\quest_reward_failure.png",
+          "sha256": "e8d6e0b31c27b602b7f2657a0ac1850c1c12cd465ece968ba08f95cfc6d2c958"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\10-bestiary-overview.png",
+          "sha256": "f8ea914b5bec77afb5015d12bbc9cca7e7dedf269317f0df66dcf865fa92aa95"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\10-bestiary-ordinary.png",
+          "sha256": "f175835407e64e4c46c6c24a02503a63e5e3bc3b28c539af4c65234418b4b7f4"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\10-bestiary-elite.png",
+          "sha256": "b74ea5c40bfd45b48d07ebee059adf4ec154a8d4368b5be7277f7da65a269c57"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\10-bestiary-boss.png",
+          "sha256": "e89e3ec258b87ecca61498b0bea7d2159dcfc5d8e13f6ff5ae8af380b5fd492e"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\10-bestiary-detail-mob01.png",
+          "sha256": "ad5d2a712458643ac5cb4d4e4739f2f0ab410d38281006370938c5187cc31544"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\10-bestiary-detail-mob02.png",
+          "sha256": "b66e66b37c89a8ac1ae6f1690b39a30a3f9f9917b51346dc5c47a597d78f05bd"
+        }
+      ]
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\ui-contact-04.jpg",
+      "sha256": "66b5073317bd59650655a988e574fbcad96fbb3240cb636084b5b0640f05c131",
+      "sourceScreens": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\10-bestiary-detail-mob03.png",
+          "sha256": "84228312bd625998068535d0a4484ca6943f56e54bb369e71f26c08ddb95c0cc"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\10-bestiary-detail-mob04.png",
+          "sha256": "d0e1c4c2f8204afa87455afbcd6cb74f51bb81315da8f7e507c33e083bc585c0"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\10-bestiary-detail-elite01.png",
+          "sha256": "c49761baefbf1ca1e27e971b55a5193b4c7d5b18c7f078253d98d92a0846ef01"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\10-bestiary-detail-boss01.png",
+          "sha256": "d49423a0d4878b09b994050cb827fd5bb9207d97b2dbe83d2c7acab5520669e0"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\11-encounter-ordinary.png",
+          "sha256": "f7d5490523eb0274b78faf4914a826560b98e798a9b96fba2f18e45c60276587"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\11-encounter-boss.png",
+          "sha256": "8f1d7c52da963cfda938604d07f995c796588c81a2cfc18f165e79294bdbee26"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_detail_main01.png",
+          "sha256": "edca12ddc7bce84481e2e7041ef05ad6b82e05a758cef80b358d78b4235ef00a"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_detail_main02.png",
+          "sha256": "f5e2454491efe1c98a497fd9f3968d38d443ff4ae734eacc366992b860934190"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_detail_main03.png",
+          "sha256": "33dce8a34434b53e8c4260c34343a14414233613d7eaa03296045ee4492ae1cd"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_detail_main04.png",
+          "sha256": "657d25f0c9b918a4e3603ca8a1cece349b33e672605d4f1489b4f8ab710fa2d5"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_detail_side01.png",
+          "sha256": "b2bc2e707486d441730a7cc0878e808a52783ae9a2abe55c939c0b90f5abae06"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_detail_side02.png",
+          "sha256": "66afe29324c6386c1a2d0596fe3aa192ba8ff524800a7199396faee5972b444a"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_detail_side03.png",
+          "sha256": "18c20a5d6d1840f0e8a541db832289e1472c2398b972dc68a21c45dc7f8c41ce"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_detail_daily01.png",
+          "sha256": "a6c17af9248ab4921c6eb2ccdb756e5df95a67d78cbe6e7062abd05d78dbad5b"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_detail_daily02.png",
+          "sha256": "28f573dbdce082c95a3feb390b0cbf005e1558be57e4a135b618a069c38b6f7a"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_detail_daily03.png",
+          "sha256": "db116c4cf9b72a3bdf50b3c54e5b55be5bd0397fb8c60ef5d9ec8d3fd8e29948"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_state_available.png",
+          "sha256": "3b647fe6c98a55127f4b54d16e22daef408673c9a9ea511219e78b4c0db56c72"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_state_ready.png",
+          "sha256": "78a9b90947222b93e94ff7af836c2f2bcd4dd6d24f1a2c7eb03d78399b2ee6c6"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_state_claimed.png",
+          "sha256": "ff7a0d0a037dabc7dfd9d6b098e55d1192e21c5e0b1e9c3eb752c7f7f0e16607"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_state_locked.png",
+          "sha256": "33dce8a34434b53e8c4260c34343a14414233613d7eaa03296045ee4492ae1cd"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_state_empty.png",
+          "sha256": "79af813f29dbdcacc2e5044def98c924c5d2728cd8adeebc02dcb75e2cfdca57"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_tracker_expanded.png",
+          "sha256": "677389ffcb219c87ee22c08c7d1d9a24ac29cabe2cc8d38653a5d65f1dbf7444"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_tracker_collapsed.png",
+          "sha256": "d5a2fdd045023c5de751702372609a75edd3956590f02a65aa569ac7771f8ec5"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_reward_success.png",
+          "sha256": "aab321d85b4376912b93d81a840b6aae4de4024552634dd20d730884e3da2753"
+        }
+      ]
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\ui-contact-05.jpg",
+      "sha256": "e48ef3dcdcc39a26f8b826420f6d2007c093eea8eb48a2ce9e8e2ac46a142d2d",
+      "sourceScreens": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_reward_failure.png",
+          "sha256": "2d6968167f24f2fc5578e1853b73d5dd8e1f21c4d8fdf501d0f04199b8de5dc9"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\10-bestiary-overview.png",
+          "sha256": "1a2c84d91a3fe1712bb505bb824ac2edc44b52f170497043bcd39f403dc43289"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\10-bestiary-ordinary.png",
+          "sha256": "8a351cb85b98a90475e0c245bb3e84cbb4057b152fdd4dc56ed6b7c4c31bae3c"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\10-bestiary-elite.png",
+          "sha256": "6e2d0680ae5b1235065939a2bc7e32481450fdd4a8794cd1052cd6237b540a44"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\10-bestiary-boss.png",
+          "sha256": "3bd55d3e2e1743e9ad34206466bc205700faf1505cc976c1fe85cb2f283917ec"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\10-bestiary-detail-mob01.png",
+          "sha256": "a1cae75e2d2211ecf520a8d122f327c4fc92dcadf2ae9c9b068313c006d51768"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\10-bestiary-detail-mob02.png",
+          "sha256": "2b26fb6ba5080f9d57902be52e5539be9ea78dcab3757e85644f561d05031c29"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\10-bestiary-detail-mob03.png",
+          "sha256": "2380bef543e517de88a27ac9a2e4f0589cb5ac49ceb867668f730dee0aa5200d"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\10-bestiary-detail-mob04.png",
+          "sha256": "4c3b91cc0c921c155a150197feff34a006b1c12b855029657adcd435e6de4ce5"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\10-bestiary-detail-elite01.png",
+          "sha256": "1918e11ca9e9384f17957d343b5d83488a9702134a7a3ef0ec5e6b36a58bccb4"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\10-bestiary-detail-boss01.png",
+          "sha256": "508bc6bfebbd11b063e9a196c754b2011c569cc0c87fec4a0a36b395ebf9f506"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\11-encounter-ordinary.png",
+          "sha256": "996dc4ba620682f300ca23c8abef769f40fce71ae9827dc9b9687f04bcc881b7"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\11-encounter-boss.png",
+          "sha256": "41dbed2cf9ecd1b1bafc1786a6c74d44f309132e5116818b12383c7c2c4667f8"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\character_select_buyable.png",
+          "sha256": "3e8a32dd8673649e80eedd3c94c73be4eeb94cdd1705c95cd8cacf8365b7db99"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\character_select_insufficient.png",
+          "sha256": "b91f6f56c6b886aef8523e0a90f4ed39e76d79050a58c074fdfc7994b8520918"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\character_select_owned.png",
+          "sha256": "b6c1f84f8cdc9fedd84fa36e8acf639179abe684fd36ed112814ea8db7e60b9c"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\levelup_four.png",
+          "sha256": "0196decb1187c5172289c8ccd87e250c55b0a17dfbe4c3e30eae4d0a27674d88"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\levelup_one.png",
+          "sha256": "50ba642479d0d5e3a303825a9015749c0c90d2369b8df51079307f0f0eae26d4"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\levelup_three.png",
+          "sha256": "a655daa8270150681b5e7a26cb10472696326473f8bb36a50f92b5eb020d6c31"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\locale_dropdown_open.png",
+          "sha256": "eed296976f6c4cfbbca3d4fbdb1bab891c664df51649d5675a9ecc930196c1a8"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\survival_hud_empty.png",
+          "sha256": "6c2ce4289ce03ab0cc88948575523c2f19d1b6e320389210dcc6a256abaa8280"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\survival_hud_normal.png",
+          "sha256": "9c1623b5305649d6752bc9ca7afcbdaea7ad2cc6adfc87c65bda7cdee8b8f5ff"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\survival_results_loss.png",
+          "sha256": "a9a71357795d6c4829718a20dd73f8155b200ccef3ac64f3eb6a37b8c7c37c43"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\survival_results_win.png",
+          "sha256": "1a5dfc9b544f8b2d41f476c41e899076e00b8f05635ce07387c3173917a5921a"
+        }
+      ]
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\ui-contact-06.jpg",
+      "sha256": "e941f4c5c5d258c72d2a435e71c93bc3e22917778a01f762abe9d4d348652ab4",
+      "sourceScreens": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\character_select_buyable.png",
+          "sha256": "632b8993132e7bbfb3dac5237cf5b8cddc9d2be0ec87c8c8da3257b2e31687f4"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\character_select_insufficient.png",
+          "sha256": "5d460fbcaa62e6776abb00d50e98c827d583c69bbb85eca91c6ffb959acdf359"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\character_select_owned.png",
+          "sha256": "835da958561118b31b29d5bc1f536867562611f0fc24c76a5f8e27375e9f2be7"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\levelup_four.png",
+          "sha256": "66524ff8cdf816512973b3e09ed2c126afb276ddfa21f6f820a69dc17e4c926c"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\levelup_one.png",
+          "sha256": "84f357a24a91fbcfd60b28f0a873b000e485b266303e425819d8bbbfebc8b3f7"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\levelup_three.png",
+          "sha256": "918855d6b3e109b714333abe0abeff4f3fac97df303a1516a50691d51468c93e"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\locale_dropdown_open.png",
+          "sha256": "a0f41d3fb4f9efdcfab357573617b6954eaf9161f5dd6c1fcde9e1b2171d1023"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\survival_hud_empty.png",
+          "sha256": "c431b2ef3b45a5430bc93a99943dae63afebbd8737d0559402a6fa28bf4ee81b"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\survival_hud_normal.png",
+          "sha256": "72c9c98fcb3c3e4492cc818da8d095c18f22650bae931393a3d7cd992935774d"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\survival_results_loss.png",
+          "sha256": "3acb05daea8b08192b2816561d9081f71f40951638aacd264d399f61de7e829a"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\survival_results_win.png",
+          "sha256": "31af15335d8643ba62c9d89f5f2ac171805fac03fe6c90e384cbb6f6eed88390"
+        }
+      ]
+    }
+  ],
+  "representatives": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\preserved-landscape-01-main.jpg",
+      "sha256": "32bf96138635f1998aa245e740268240eb4e1dbc3949b270351180b290d2dfe4",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\01-main.png",
+      "sourceSha256": "db724760a658305bfddb1cd4511d42ff989d7e22dfedb88ce99cab83fad11b3b"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\preserved-landscape-04-inventory.jpg",
+      "sha256": "94ac96ed8279aab8d38b2f08cf72d5eefb4b805f9089fbb055b1c25a124ed8ef",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\04-inventory.png",
+      "sourceSha256": "d16d1c6edd8a2a623c75dce902ba176f4916b317269f2a5c1dcbeaafc8f7c74a"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\preserved-landscape-06-pause.jpg",
+      "sha256": "5e0cff9815380de8846b478af93dc8fe99d2a5f1474e64e9c4babdab9d56312d",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\06-pause.png",
+      "sourceSha256": "f07f722b70af4d71db9dd2ec85c5a6ccf50266f13713fd5e48d8e9feddb1e623"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\preserved-portrait-01-main.jpg",
+      "sha256": "c10bf7183d1c550f8835fe5cb4f4863191e845f982c4d5d8783c2886472b7057",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\01-main.png",
+      "sourceSha256": "6500e627d6cb9f9ca8b423874c6d83bb356d83c8dfb3b9bcbedb5e9c189fa3ac"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\preserved-portrait-04-inventory.jpg",
+      "sha256": "eade161d85dbe0af8fc3b99d0329f9a545a1286806ba1ca0ec36df551c738329",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\04-inventory.png",
+      "sourceSha256": "dbadae74604c57a68be3bc141230c197af168237a7de1fcedb38f97af2ff7b25"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\preserved-portrait-06-pause.jpg",
+      "sha256": "dbc183ade0b53ff39299c887c7f4715e2e90700c8bebe107a9a904d3ba3c5715",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\06-pause.png",
+      "sourceSha256": "b45703af1836b1a93424189e64a09c2a91247c20cc7b3a04938f0387e17c929a"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\functional-landscape-character_select_buyable.jpg",
+      "sha256": "acb5dcb996fceee9022418f957da21536bdb8981ad3788a79325e2c3b345daff",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\character_select_buyable.png",
+      "sourceSha256": "3e8a32dd8673649e80eedd3c94c73be4eeb94cdd1705c95cd8cacf8365b7db99"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\functional-landscape-survival_hud_empty.jpg",
+      "sha256": "99ea1a348a617f7dc96589bbc18a013a103aae35a033126a5be8ed237875e20e",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\survival_hud_empty.png",
+      "sourceSha256": "6c2ce4289ce03ab0cc88948575523c2f19d1b6e320389210dcc6a256abaa8280"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\functional-landscape-survival_hud_normal.jpg",
+      "sha256": "118621be4bf7cf9299fc95a300785420ee6d76c637bfa78c405b009f07886777",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\survival_hud_normal.png",
+      "sourceSha256": "9c1623b5305649d6752bc9ca7afcbdaea7ad2cc6adfc87c65bda7cdee8b8f5ff"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\functional-landscape-survival_results_win.jpg",
+      "sha256": "91de89d240ddfc7ec0e0dec836bbbb4032f9b542161b19a2c50b059b07e0e98d",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\survival_results_win.png",
+      "sourceSha256": "1a5dfc9b544f8b2d41f476c41e899076e00b8f05635ce07387c3173917a5921a"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\functional-portrait-character_select_buyable.jpg",
+      "sha256": "213edc9336fd5ccc9b894890ead506f45dbe90470df98e3755b2989bd8b77315",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\character_select_buyable.png",
+      "sourceSha256": "632b8993132e7bbfb3dac5237cf5b8cddc9d2be0ec87c8c8da3257b2e31687f4"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\functional-portrait-survival_hud_empty.jpg",
+      "sha256": "e310b7568b7726494bd36a9b2b41f70c545aac9ce29ad4e6698ce21590e32273",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\survival_hud_empty.png",
+      "sourceSha256": "c431b2ef3b45a5430bc93a99943dae63afebbd8737d0559402a6fa28bf4ee81b"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\functional-portrait-survival_hud_normal.jpg",
+      "sha256": "989e5ebf81fc648912f86026756d169f551f12585deffccca407757aee0c2a92",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\survival_hud_normal.png",
+      "sourceSha256": "72c9c98fcb3c3e4492cc818da8d095c18f22650bae931393a3d7cd992935774d"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\functional-portrait-survival_results_win.jpg",
+      "sha256": "f8a90420f4cf3eb9d5a3faa980a9409edba3b4fb25c46efc9bd0f3104ffada79",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\survival_results_win.png",
+      "sourceSha256": "31af15335d8643ba62c9d89f5f2ac171805fac03fe6c90e384cbb6f6eed88390"
+    }
+  ],
+  "rootReviewedAtUtc": "2026-11-30T12:28:55.741857+00:00",
+  "rootReviewScope": "All131 layout thumbnails in six full contact sheets; four named larger representative screens; not full-resolution manual reading of every glyph.",
+  "rootLayoutVisualReviewPassed": true,
+  "userVisualAccepted": false,
+  "rootActuallyOpenedRepresentativeFiles": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\preserved-landscape-01-main.jpg",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\functional-portrait-character_select_buyable.jpg",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\functional-portrait-survival_hud_normal.jpg",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\preserved-landscape-06-pause.jpg"
+  ],
+  "rootFindings": [
+    "春节春联/横批/福窗花/红灯笼与哑红金边饰可辨，柔和日景，中央道路和人物主体保持开阔。",
+    "131布局总览无丢屏/错方向/人物截头；较大代表文字清晰，按钮端饰未盖字。",
+    "业务文字/状态保留和131新饰件ink0由独立技术记录证明；并非真实游戏验收。"
+  ]
+}

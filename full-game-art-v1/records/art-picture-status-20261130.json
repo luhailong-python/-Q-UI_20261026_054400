@@ -1,0 +1,109 @@
+{
+  "checkedAtUtc": "2026-11-30T12:35:48.272931+00:00",
+  "userScope": "只要做完图；本项目道家Q版春节UI及三国/水浒/西游原创角色；排除三国志11。",
+  "configuredPictureDeliverablesComplete": true,
+  "missingConfiguredPictures": [],
+  "acceptedConfiguredScope": {
+    "runtimeIds": 242,
+    "frozenUiPictures": 131,
+    "pictureFiles": 373,
+    "actorIdentities": 11,
+    "walkHoverKeyFrames": 44,
+    "evidence": {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-delivery-acceptance-20261129.json",
+      "sha256": "7dfb37ca6f3b9e4586acb2e2acee0a2cc0f7ad74ad9f1e4d73c4758bd59bf969"
+    }
+  },
+  "springUi": {
+    "productionComplete": true,
+    "pictureCount": 131,
+    "landscape": 65,
+    "portrait": 66,
+    "componentCount": 31,
+    "decorationSlices": 12,
+    "courtyardBackgrounds": 2,
+    "actualNativeAICalls": 5,
+    "newAICallsForUiComposition": 0,
+    "all131ActualTextDecorationInkOverlapZero": true,
+    "all131BusinessTextStateAndAssetRectPreserved": true,
+    "frozenFilesUnchanged": true,
+    "userVisualAccepted": false,
+    "renderReport": {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\render-report-spring.json",
+      "sha256": "a9ee41f53317bf6281c9310e6aa9693e4f073c910017e6c11dca87ce8846b45e"
+    },
+    "technicalManifest": {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\technical-manifest.json",
+      "sha256": "46510330e8f22d157ccdb2d8a6572b7e923dbde95d22bb389d47a5ea98d20139"
+    },
+    "perImageReferenceList": {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\picture-references.json",
+      "sha256": "c130930b28abe70a158c5000012fbe0fedd528b7523025ef1d5dcaeeaa5f2ddb"
+    },
+    "rootVisualReview": {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\visual-review-index.json",
+      "sha256": "b1c1fe1bb0d7c083f1f3f9b2bb1b92157ff46ab0ce70c62b716dd7ba43e0fc60"
+    }
+  },
+  "classicCharacters": {
+    "scope": "30 selected principal literary characters, ten per novel; independent picture candidates.",
+    "fullBody": 30,
+    "portraits": 30,
+    "galleryCards": 30,
+    "allStaticPictureProductionComplete": true,
+    "existingConfiguredActorsReplaced": false,
+    "newPlayableCharactersConfigured": false,
+    "newBattleAnimationSetsClaimed": false,
+    "userVisualAccepted": false,
+    "fullBodyManifest": {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\main-cast-manifest.json",
+      "sha256": "edbcf4d70ad5d38667d874f2628a782659b8b9ff64e1aaa28660ac5da923f77e"
+    },
+    "portraitManifest": {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\manifest.json",
+      "sha256": "420e3e8b029c3bf23b4b6c97eb769ba021efb480b06598bd4d6251407bd23e8b"
+    },
+    "cardManifest": {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\manifest.json",
+      "sha256": "b23e10090147aa5c0c6412bf3c193974d5f9ec5c91de3c732e3b8fcb9e717b9d"
+    }
+  },
+  "browserVerification": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\spring-ui-browser-qa-20261130.json",
+    "sha256": "23d70abfed11232ede05f1e2acc3d531d72b8111f284d6175c5512f04dee42ec"
+  },
+  "package": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\delivery\\yifu_zhen_wanyao_spring_ui_and_portraits_stage_20261130.zip",
+    "sha256": "373b862eabe63e6d0e34eef85e17d7fa11060e43985869f7c23965f8f1fb18b1",
+    "bytes": 493182349,
+    "entries": 842,
+    "losslessUiPngCount": 131,
+    "characterPicturePngCount": 90,
+    "record": {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\spring-ui-and-portraits-package-20261130.json",
+      "sha256": "64093de4d4a8c9234f02274fbd515114af7fb88b894f449f1482a8d3ce150623"
+    }
+  },
+  "historicalRuntimeReferenceEvidence": {
+    "explicitParametersOrCallReceiptsDocumentedLatestMotherInput": 188,
+    "conversationInputExplicitlyStatedButAbsoluteIdentityUnproven": 8,
+    "nativeCallStillUnverified": 41,
+    "proceduralNoAICall": 5,
+    "scope": "Prior 242 runtime image audit; not the current 78 UI source-input selection."
+  },
+  "currentUiSourceSelection": {
+    "originalSourcePngSnapshots": 78,
+    "themeSelectedLogicalInputs": 50,
+    "historicalOriginalInputsUsed": 28
+  },
+  "pendingVisualAdoption": [
+    "Spring Festival UI new version",
+    "Thirty literary-character full bodies, portraits and gallery cards"
+  ],
+  "conditionalFutureArt": "Only if the new candidates are formally configured as playable roles, determine needed facings, actions and special FX from their actual gameplay/skills. Current source does not define thirty new battle sets.",
+  "canNormalStageCommitAndPush": true,
+  "wholeGameFinalAccepted": false,
+  "pictureProductionCompleteDoesNotGrantUserVisualApproval": true,
+  "oldHistoricalInputFactsNotRewritten": true,
+  "recovery": "All131 lossless UI PNG/layout/reference JSON in the single stage ZIP; extract into full-game-art-v1. Native inputs/source snapshots and new character pictures also normally tracked. Shadow/baseline PNG are regenerated caches; Windows fonts not redistributed."
+}

@@ -1,0 +1,552 @@
+{
+  "checkedAtUtc": "2026-11-30T12:30:46.106Z",
+  "method": "Installed Chrome via Playwright; file:// offline source and freshly extracted ZIP; four-image decode batches",
+  "expected": {
+    "all": 131,
+    "landscape": 65,
+    "portrait": 66,
+    "functional": 22,
+    "preserved": 109
+  },
+  "passed": true,
+  "runs": [
+    {
+      "name": "source",
+      "index": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\index.html",
+      "checks": [
+        {
+          "name": "All 131 UI cards and exact orientation/group coverage",
+          "passed": true,
+          "detail": {
+            "all": 131,
+            "landscape": 65,
+            "portrait": 66,
+            "functional": 22,
+            "preserved": 109
+          }
+        },
+        {
+          "name": "Every local page link, layout JSON and per-image reference JSON exists",
+          "passed": true,
+          "detail": {
+            "pageLinks": 266,
+            "layouts": 131,
+            "perImageReferences": 131,
+            "globalReferenceRows": 131,
+            "visualApprovalUnchanged": true
+          }
+        },
+        {
+          "name": "Chrome decodes all 131 offline PNGs in four-image batches",
+          "passed": true,
+          "detail": {
+            "decoded": 131,
+            "batchSize": 4,
+            "dimensionsMatchedManifest": true,
+            "orientationDimensionsMatched": true
+          }
+        },
+        {
+          "name": "Orientation filters and count labels",
+          "passed": true,
+          "detail": {
+            "landscape": 65,
+            "portrait": 66
+          }
+        },
+        {
+          "name": "Function/original filters and all four group-orientation combinations",
+          "passed": true,
+          "detail": {
+            "functional": 22,
+            "preserved": 109,
+            "combinations": [
+              {
+                "group": "functional",
+                "orientation": "landscape",
+                "count": 11
+              },
+              {
+                "group": "functional",
+                "orientation": "portrait",
+                "count": 11
+              },
+              {
+                "group": "preserved",
+                "orientation": "landscape",
+                "count": 54
+              },
+              {
+                "group": "preserved",
+                "orientation": "portrait",
+                "count": 55
+              }
+            ]
+          }
+        },
+        {
+          "name": "Search, no-match state, combined filters and clearing restores all 131",
+          "passed": true,
+          "detail": {
+            "caseInsensitiveQuery": "functional / character_select_buyable / portrait buyable",
+            "combinedCount": 1,
+            "noMatchCount": 0,
+            "clearedCount": 131
+          }
+        },
+        {
+          "name": "1440px layout and expanded reference text have no horizontal overflow",
+          "passed": true,
+          "detail": {
+            "closed": {
+              "viewport": 1440,
+              "document": 1440,
+              "body": 1440
+            },
+            "expanded": {
+              "viewport": 1440,
+              "document": 1440,
+              "body": 1440
+            }
+          }
+        },
+        {
+          "name": "390px layout and expanded reference text have no horizontal overflow",
+          "passed": true,
+          "detail": {
+            "closed": {
+              "viewport": 390,
+              "document": 390,
+              "body": 390
+            },
+            "expanded": {
+              "viewport": 390,
+              "document": 390,
+              "body": 390
+            }
+          }
+        },
+        {
+          "name": "Representative screenshots rendered in desktop and mobile Chrome",
+          "passed": true,
+          "detail": {
+            "screenshots": 4
+          }
+        },
+        {
+          "name": "No page JavaScript errors, failed file requests or network dependencies",
+          "passed": true,
+          "detail": {
+            "pageErrors": 0,
+            "consoleErrors": 0,
+            "failedRequests": 0,
+            "networkRequests": 0
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "networkRequests": [],
+      "passed": true
+    },
+    {
+      "name": "extracted-zip",
+      "index": "E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-browser-y43w4l\\full-game-art-v1\\spring-ui-v1-20261130\\index.html",
+      "checks": [
+        {
+          "name": "All 131 UI cards and exact orientation/group coverage",
+          "passed": true,
+          "detail": {
+            "all": 131,
+            "landscape": 65,
+            "portrait": 66,
+            "functional": 22,
+            "preserved": 109
+          }
+        },
+        {
+          "name": "Every local page link, layout JSON and per-image reference JSON exists",
+          "passed": true,
+          "detail": {
+            "pageLinks": 266,
+            "layouts": 131,
+            "perImageReferences": 131,
+            "globalReferenceRows": 131,
+            "visualApprovalUnchanged": true
+          }
+        },
+        {
+          "name": "Chrome decodes all 131 offline PNGs in four-image batches",
+          "passed": true,
+          "detail": {
+            "decoded": 131,
+            "batchSize": 4,
+            "dimensionsMatchedManifest": true,
+            "orientationDimensionsMatched": true
+          }
+        },
+        {
+          "name": "Orientation filters and count labels",
+          "passed": true,
+          "detail": {
+            "landscape": 65,
+            "portrait": 66
+          }
+        },
+        {
+          "name": "Function/original filters and all four group-orientation combinations",
+          "passed": true,
+          "detail": {
+            "functional": 22,
+            "preserved": 109,
+            "combinations": [
+              {
+                "group": "functional",
+                "orientation": "landscape",
+                "count": 11
+              },
+              {
+                "group": "functional",
+                "orientation": "portrait",
+                "count": 11
+              },
+              {
+                "group": "preserved",
+                "orientation": "landscape",
+                "count": 54
+              },
+              {
+                "group": "preserved",
+                "orientation": "portrait",
+                "count": 55
+              }
+            ]
+          }
+        },
+        {
+          "name": "Search, no-match state, combined filters and clearing restores all 131",
+          "passed": true,
+          "detail": {
+            "caseInsensitiveQuery": "functional / character_select_buyable / portrait buyable",
+            "combinedCount": 1,
+            "noMatchCount": 0,
+            "clearedCount": 131
+          }
+        },
+        {
+          "name": "1440px layout and expanded reference text have no horizontal overflow",
+          "passed": true,
+          "detail": {
+            "closed": {
+              "viewport": 1440,
+              "document": 1440,
+              "body": 1440
+            },
+            "expanded": {
+              "viewport": 1440,
+              "document": 1440,
+              "body": 1440
+            }
+          }
+        },
+        {
+          "name": "390px layout and expanded reference text have no horizontal overflow",
+          "passed": true,
+          "detail": {
+            "closed": {
+              "viewport": 390,
+              "document": 390,
+              "body": 390
+            },
+            "expanded": {
+              "viewport": 390,
+              "document": 390,
+              "body": 390
+            }
+          }
+        },
+        {
+          "name": "Representative screenshots rendered in desktop and mobile Chrome",
+          "passed": true,
+          "detail": {
+            "screenshots": 4
+          }
+        },
+        {
+          "name": "No page JavaScript errors, failed file requests or network dependencies",
+          "passed": true,
+          "detail": {
+            "pageErrors": 0,
+            "consoleErrors": 0,
+            "failedRequests": 0,
+            "networkRequests": 0
+          }
+        }
+      ],
+      "pageErrors": [],
+      "consoleErrors": [],
+      "failedRequests": [],
+      "networkRequests": [],
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "screenshots": [
+    {
+      "run": "source",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\source-desktop-all.png",
+      "sha256": "0b3719efce80e6d0823395ef7085489b786746e834c827bad080fe054ac30b19",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "orientation": "",
+      "group": ""
+    },
+    {
+      "run": "source",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\source-desktop-functional-landscape.png",
+      "sha256": "7889e501eb93c1631dba1028efe1e1b13396539c06cfde9828a9573fb5b33e38",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "orientation": "landscape",
+      "group": "functional"
+    },
+    {
+      "run": "source",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\source-mobile-portrait.png",
+      "sha256": "39c58e1de302cc8df7145a83dcca1104d58583a2d895c52b4b6074d3fb727ab9",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "orientation": "portrait",
+      "group": ""
+    },
+    {
+      "run": "source",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\source-mobile-functional-portrait.png",
+      "sha256": "6dc4742d02f1b8def5f5db61b7bac75849110e637b68fb24c436368cb0bf71ba",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "orientation": "portrait",
+      "group": "functional"
+    },
+    {
+      "run": "extracted-zip",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\extracted-zip-desktop-all.png",
+      "sha256": "8a503b836429fc07c5395ce86c4198d938892ee5bcbe1a5d83edbb7299b638c0",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "orientation": "",
+      "group": ""
+    },
+    {
+      "run": "extracted-zip",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\extracted-zip-desktop-functional-landscape.png",
+      "sha256": "047c719d951bdfecc281bd8d076715d0aefe668f608a2e220c4d1fa9e09ee8d9",
+      "viewport": {
+        "width": 1440,
+        "height": 1040
+      },
+      "orientation": "landscape",
+      "group": "functional"
+    },
+    {
+      "run": "extracted-zip",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\extracted-zip-mobile-portrait.png",
+      "sha256": "39c58e1de302cc8df7145a83dcca1104d58583a2d895c52b4b6074d3fb727ab9",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "orientation": "portrait",
+      "group": ""
+    },
+    {
+      "run": "extracted-zip",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\extracted-zip-mobile-functional-portrait.png",
+      "sha256": "6dc4742d02f1b8def5f5db61b7bac75849110e637b68fb24c436368cb0bf71ba",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "orientation": "portrait",
+      "group": "functional"
+    }
+  ],
+  "extraction": {
+    "archive": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\delivery\\yifu_zhen_wanyao_spring_ui_and_portraits_stage_20261130.zip",
+    "temporaryDirectory": "E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-browser-y43w4l",
+    "restoreRoot": "E:\\work\\image\\道家Q版UI_20261026_054400\\.qa-spring-ui-browser-y43w4l\\full-game-art-v1",
+    "entryCount": 842,
+    "allPathsValidatedBeforeWriting": true,
+    "symlinksRejected": true,
+    "extractionReadCrcChecked": true,
+    "cleanedAfterCheck": true,
+    "archiveSha256": "373b862eabe63e6d0e34eef85e17d7fa11060e43985869f7c23965f8f1fb18b1"
+  },
+  "verifier": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\verify_review_browser.cjs",
+    "sha256": "1b86fe62924a3f6ca9f9d2ead89df638321fbb7248b0e0c6a48254b1014ea4fc"
+  },
+  "actualGameplayVerified": false,
+  "userVisualAccepted": false,
+  "wholeGameFinalClaimed": false,
+  "browser": {
+    "executable": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "version": "158.0.8127.37"
+  },
+  "completedAtUtc": "2026-11-30T12:31:00.646Z",
+  "screenshotInspection": {
+    "checkedAtUtc": "2026-11-30T12:32:54.498225+00:00",
+    "method": "Each of the eight saved screenshots was opened individually with view_image after the successful browser run.",
+    "filesOpened": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\source-desktop-all.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\source-desktop-functional-landscape.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\source-mobile-portrait.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\source-mobile-functional-portrait.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\extracted-zip-desktop-all.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\extracted-zip-desktop-functional-landscape.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\extracted-zip-mobile-portrait.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\extracted-zip-mobile-functional-portrait.png"
+    ],
+    "desktopAndMobileBothSourcesInspected": true,
+    "findings": "Desktop 1440px and mobile 390px review pages render readable controls, count labels and loaded artwork. Landscape/portrait and functional/preserved samples display the expected Taoist chibi Spring Festival UI; no visible page clipping or broken-image placeholders in the saved viewports.",
+    "issues": [],
+    "scope": "Agent technical and screenshot inspection only; does not grant user visual adoption or actual gameplay approval."
+  },
+  "newCharacterCardGallery": {
+    "checkedAtUtc": "2026-11-30T12:34:33.502Z",
+    "index": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\index.html",
+    "scope": "Source cards-v1/index.html browser check only. The ZIP payload was previously hash-and-CRC verified; no repeat ZIP extraction or 131-UI rerun.",
+    "method": "Installed Chrome via Playwright, offline file://, 30 image decodes in four-image batches",
+    "passed": true,
+    "checks": [
+      {
+        "name": "All 30 PNGs decode in offline Chrome with 768x1024 dimensions",
+        "passed": true,
+        "detail": {
+          "articles": 30,
+          "uniqueImages": 30,
+          "decoded": 30,
+          "dimensions": [
+            768,
+            1024
+          ],
+          "batchSize": 4
+        }
+      },
+      {
+        "name": "Every href/src is a local existing file and matches the verified ZIP payload",
+        "passed": true,
+        "detail": {
+          "hrefAndSrcOccurrences": 61,
+          "uniqueLocalResources": 31,
+          "indexAlsoHashMatched": true,
+          "sourceFilesMatchedPackagePayload": 32
+        }
+      },
+      {
+        "name": "1440px and 390px light/dark layouts have no horizontal overflow; toggle works",
+        "passed": true,
+        "detail": {
+          "viewports": [
+            {
+              "width": 1440,
+              "light": {
+                "viewport": 1440,
+                "document": 1440,
+                "body": 1440,
+                "dark": false
+              },
+              "dark": {
+                "viewport": 1440,
+                "document": 1440,
+                "body": 1440,
+                "dark": true
+              }
+            },
+            {
+              "width": 390,
+              "light": {
+                "viewport": 390,
+                "document": 390,
+                "body": 390,
+                "dark": false
+              },
+              "dark": {
+                "viewport": 390,
+                "document": 390,
+                "body": 390,
+                "dark": true
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "390px screenshot is rendered and saved",
+        "passed": true,
+        "detail": {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\source-character-cards-mobile-390.png",
+          "sha256": "2190f5f1cbfcbbbdfe3bfdb587bca488c7ad9c85e09defd3be55c109d9618e72",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "openedForInspection": false
+        }
+      },
+      {
+        "name": "No JavaScript/console errors, failed requests, or network dependencies",
+        "passed": true,
+        "detail": {
+          "pageErrors": 0,
+          "consoleErrors": 0,
+          "failedRequests": 0,
+          "networkRequests": 0
+        }
+      }
+    ],
+    "pageErrors": [],
+    "consoleErrors": [],
+    "failedRequests": [],
+    "networkRequests": [],
+    "failures": [],
+    "userVisualAccepted": false,
+    "actualGameplayVerified": false,
+    "browserVersion": "158.0.8127.37",
+    "packageEvidence": {
+      "record": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\spring-ui-and-portraits-package-20261130.json",
+      "recordSha256": "64093de4d4a8c9234f02274fbd515114af7fb88b894f449f1482a8d3ce150623",
+      "zipSha256": "373b862eabe63e6d0e34eef85e17d7fa11060e43985869f7c23965f8f1fb18b1",
+      "previouslyVerifiedAllPayloadHashes": true,
+      "previouslyVerifiedCrc": true,
+      "sourceResourcesMatchedPackageRows": 32,
+      "sourceOnlyBrowserRun": true,
+      "zipNotReextracted": true
+    },
+    "screenshot": {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\previews\\browser\\source-character-cards-mobile-390.png",
+      "sha256": "2190f5f1cbfcbbbdfe3bfdb587bca488c7ad9c85e09defd3be55c109d9618e72",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "openedForInspection": true,
+      "inspectedAtUtc": "2026-11-30T12:34:53.571029+00:00",
+      "inspectionMethod": "Opened individually with view_image after capture.",
+      "findings": "At 390px, title, review-status text, theme toggle and manifest link are readable. Liu Bei card is fully displayed in one-column flow with no clipped sides or broken-image placeholder.",
+      "userVisualAcceptanceGranted": false
+    },
+    "completedAtUtc": "2026-11-30T12:34:35.051Z"
+  }
+}

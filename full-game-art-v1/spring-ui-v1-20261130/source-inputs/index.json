@@ -1,0 +1,960 @@
+{
+  "count": 78,
+  "images": [
+    {
+      "logicalProjectRelative": "assets/backgrounds/bg_courtyard_landscape.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\backgrounds\\bg_courtyard_landscape.png",
+      "sha256": "86b72a2c6dd4fdac1e04d58feff5839bcd0f445143955800b388a4df16524fe3",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\backgrounds\\bg_courtyard_landscape.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\backgrounds\\bg_courtyard_landscape.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/overlay_dim.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\overlay_dim.png",
+      "sha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "size": [
+        16,
+        16
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\overlay_dim.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\overlay_dim.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/title_plate.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\title_plate.png",
+      "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+      "size": [
+        655,
+        110
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\title_plate.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\title_plate.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\card_paper.png",
+      "sha256": "3296c51cee62208be6f4af16d5009999384edb2dacaa6ef88f52eda2192e6d2e",
+      "size": [
+        631,
+        198
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\card_paper.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\card_paper.png"
+    },
+    {
+      "logicalProjectRelative": "assets/icons/badge_taiji.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_taiji.png",
+      "sha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "size": [
+        120,
+        120
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\badge_taiji.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\badge_taiji.png"
+    },
+    {
+      "logicalProjectRelative": "assets/icons/reward_coin_tile.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\reward_coin_tile.png",
+      "sha256": "a01e72ecfb786f61d116f2960fd97d7386a083a9d97335ca9140598522f8c4d1",
+      "size": [
+        116,
+        98
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\reward_coin_tile.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\reward_coin_tile.png"
+    },
+    {
+      "logicalProjectRelative": "assets/characters/hero_demo.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\characters\\hero_demo.png",
+      "sha256": "daa2ed747fc003ab41bc6c4de779916c2614b092ccfd9702e52b1e118b453712",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\characters\\hero_demo.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\characters\\hero_demo.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/panel_main.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\panel_main.png",
+      "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663",
+      "size": [
+        1546,
+        743
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\panel_main.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\panel_main.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/button_primary.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\button_primary.png",
+      "sha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+      "size": [
+        376,
+        97
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_primary.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_primary.png"
+    },
+    {
+      "logicalProjectRelative": "assets/icons/icon_scroll.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_scroll.png",
+      "sha256": "dac54bf8263f566c4f35d837fd02b5d08eb3deb7db7aecb87df31ad337da6232",
+      "size": [
+        600,
+        600
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\icon_scroll.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\icon_scroll.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/notice_icon.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\notice_icon.png",
+      "sha256": "cbf6754ffe44bbbbf2c6fc31e27153e22b07debcd9072ac55188ed388aff510b",
+      "size": [
+        47,
+        47
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\notice_icon.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\notice_icon.png"
+    },
+    {
+      "logicalProjectRelative": "assets/monsters/mob01/mob01_portrait.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\mob01\\mob01_portrait.png",
+      "sha256": "319df0bbbc134a2c8b82f71f7e1c8ce2fd47687ec1db808cee85a318c20b5546",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob01\\mob01_portrait.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob01\\mob01_portrait.png"
+    },
+    {
+      "logicalProjectRelative": "assets/icons/badge_compass.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_compass.png",
+      "sha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "size": [
+        120,
+        120
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\badge_compass.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\badge_compass.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/close.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\close.png",
+      "sha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "size": [
+        82,
+        82
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\close.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\close.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/button_secondary.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\button_secondary.png",
+      "sha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5",
+      "size": [
+        271,
+        82
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_secondary.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_secondary.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/slider_track.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\slider_track.png",
+      "sha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "size": [
+        324,
+        23
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slider_track.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slider_track.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/slider_fill.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\slider_fill.png",
+      "sha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "size": [
+        60,
+        23
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slider_fill.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slider_fill.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/slider_thumb.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\slider_thumb.png",
+      "sha256": "9cab35f55f601663f5f0020600e5815b81de09e303262ddda4be2571207d2aef",
+      "size": [
+        51,
+        51
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slider_thumb.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slider_thumb.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/checkbox_on.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\checkbox_on.png",
+      "sha256": "35cf5de473b3a6273b1e81113bf4f26852950f9057d1e15382ced690e6af250c",
+      "size": [
+        98,
+        98
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\checkbox_on.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\checkbox_on.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/checkbox_off.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\checkbox_off.png",
+      "sha256": "76b6c9f4246d3e979010fe65002dc5566f816f4008892e2a6ef541a747f49407",
+      "size": [
+        98,
+        98
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\checkbox_off.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\checkbox_off.png"
+    },
+    {
+      "logicalProjectRelative": "assets/icons/icon_sword.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_sword.png",
+      "sha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+      "size": [
+        600,
+        600
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\icon_sword.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\icon_sword.png"
+    },
+    {
+      "logicalProjectRelative": "assets/icons/icon_boots.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_boots.png",
+      "sha256": "b980fcec5f8e7307174d45f8f74ef432dfbbbf5f3343c2067976af1a9cdbe2f5",
+      "size": [
+        600,
+        600
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\icon_boots.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\icon_boots.png"
+    },
+    {
+      "logicalProjectRelative": "assets/icons/icon_talisman.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_talisman.png",
+      "sha256": "d37bacddf236139086ef718493ad9ea974c56a72957fc590dc37aa7fa7ee8107",
+      "size": [
+        600,
+        600
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\icon_talisman.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\icon_talisman.png"
+    },
+    {
+      "logicalProjectRelative": "assets/icons/icon_gourd.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_gourd.png",
+      "sha256": "20eeab348181ca6dc8c24440f6ed8abddb6bf477e5055f74e79a72550088bb99",
+      "size": [
+        600,
+        600
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\icon_gourd.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\icon_gourd.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/card_selected.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\card_selected.png",
+      "sha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+      "size": [
+        419,
+        135
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\card_selected.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\card_selected.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/card_normal.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\card_normal.png",
+      "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+      "size": [
+        419,
+        135
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\card_normal.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\card_normal.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/button_primary_disabled.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\button_primary_disabled.png",
+      "sha256": "6b619c6c38adb5bee52f66d2854f950a9e760d9242ed628c935d1c0c5e4c1489",
+      "size": [
+        376,
+        97
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_primary_disabled.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_primary_disabled.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/item_slot_tile.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\item_slot_tile.png",
+      "sha256": "e169239dce633412d6bfddfb91fd7a337d67f2efb27d9b9ade6ae1e496c306e0",
+      "size": [
+        116,
+        98
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\item_slot_tile.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\item_slot_tile.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/slot_selection.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\slot_selection.png",
+      "sha256": "b2b403c507f3e51ab3f07499f07df566f007f269a261065b55b68e507c03da37",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slot_selection.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slot_selection.png"
+    },
+    {
+      "logicalProjectRelative": "assets/icons/badge_lotus.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_lotus.png",
+      "sha256": "15f4ad1ea7ac089d4fefe25f2fae3d46cc459996639afb8192aee3bd84ca0429",
+      "size": [
+        120,
+        120
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\badge_lotus.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\badge_lotus.png"
+    },
+    {
+      "logicalProjectRelative": "assets/icons/reward_crystal_tile.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\reward_crystal_tile.png",
+      "sha256": "0cdd4ef4c8838409317d55a4217b3ffb286673920886cc979aa3395cc8d35d55",
+      "size": [
+        116,
+        98
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\reward_crystal_tile.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\reward_crystal_tile.png"
+    },
+    {
+      "logicalProjectRelative": "assets/icons/reward_mooncake_tile.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\reward_mooncake_tile.png",
+      "sha256": "4c4de1f818220aa09c31bda174d0ff78678ee397367022794c43859ebdd45f51",
+      "size": [
+        116,
+        98
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\reward_mooncake_tile.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\reward_mooncake_tile.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/button_secondary_disabled.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\button_secondary_disabled.png",
+      "sha256": "05fac93dd91faf4fca5cf4e759eee0c6536b57da250e2ab149ce557bae32476f",
+      "size": [
+        271,
+        82
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_secondary_disabled.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_secondary_disabled.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/portrait_ring.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\portrait_ring.png",
+      "sha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945",
+      "size": [
+        91,
+        91
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\portrait_ring.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\portrait_ring.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/cooldown_mask.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\cooldown_mask.png",
+      "sha256": "ce551906cc4d6de1f6caabbb71f154e2c444d28811a5a30e63388864ad66e7de",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\cooldown_mask.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\cooldown_mask.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/section_plate.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\section_plate.png",
+      "sha256": "0233d6e1ba16bd2b4b7c11a5a4680ef61fae9b1c6b161c3f3d28f047d23c305f",
+      "size": [
+        433,
+        72
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\section_plate.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\section_plate.png"
+    },
+    {
+      "logicalProjectRelative": "assets/backgrounds/bg_courtyard_portrait.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\backgrounds\\bg_courtyard_portrait.png",
+      "sha256": "7270768f412aef435fc2e7799bfd8ac527a2ca8d89f0312709eb6f33663256dd",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGB",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\backgrounds\\bg_courtyard_portrait.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\backgrounds\\bg_courtyard_portrait.png"
+    },
+    {
+      "logicalProjectRelative": "assets/monsters/mob01/mob01_target.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\mob01\\mob01_target.png",
+      "sha256": "d5dc18592ad7b0265af055b59f04cd33c1f70de5f6e8fd5254788343d8b19482",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob01\\mob01_target.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob01\\mob01_target.png"
+    },
+    {
+      "logicalProjectRelative": "assets/monsters/elite01/elite01_target.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\elite01\\elite01_target.png",
+      "sha256": "f5777be14756356a8d66e71024340ef1342f5e6657cec9a4be0291f563468042",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\elite01\\elite01_target.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\elite01\\elite01_target.png"
+    },
+    {
+      "logicalProjectRelative": "assets/monsters/boss01/boss01_target.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\boss01\\boss01_target.png",
+      "sha256": "88ef97b4e884352a24c1b3b770694671f1a26921532dd89150296cf58165bab9",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\boss01\\boss01_target.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\boss01\\boss01_target.png"
+    },
+    {
+      "logicalProjectRelative": "assets/monsters/mob02/mob02_target.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\mob02\\mob02_target.png",
+      "sha256": "84f29be922b5d7e7993cf67a899b6ade6cff8a777dc4cd3202cf4abe42e68edc",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob02\\mob02_target.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob02\\mob02_target.png"
+    },
+    {
+      "logicalProjectRelative": "assets/monsters/mob03/mob03_target.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\mob03\\mob03_target.png",
+      "sha256": "c5d774bfd0b0d61b44548b7aa3c57b6cb848f9cff9c53229355c0715d7c329f5",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob03\\mob03_target.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob03\\mob03_target.png"
+    },
+    {
+      "logicalProjectRelative": "assets/monsters/mob04/mob04_target.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\mob04\\mob04_target.png",
+      "sha256": "bc8e48453cd99dced67955a423fae45bf74d1556b6457aa8ffd351e81e954bae",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob04\\mob04_target.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob04\\mob04_target.png"
+    },
+    {
+      "logicalProjectRelative": "assets/monsters/mob01/mob01_E.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\mob01\\mob01_E.png",
+      "sha256": "1e0e80f8cf0fb98ba8467f9805b0c26fdaa24def1b5cda1761003ff0b6be9e4c",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob01\\mob01_E.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob01\\mob01_E.png"
+    },
+    {
+      "logicalProjectRelative": "assets/monsters/mob02/mob02_E.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\mob02\\mob02_E.png",
+      "sha256": "84339de75ff92d7a877de962b2be3663fbc3f61d1123f2ae4f9052a3fd4288f1",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob02\\mob02_E.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob02\\mob02_E.png"
+    },
+    {
+      "logicalProjectRelative": "assets/monsters/mob03/mob03_E.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\mob03\\mob03_E.png",
+      "sha256": "2f70c9a67e49f3380619218c5081ce051e5afb4055871dff537e844629d1ba69",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob03\\mob03_E.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob03\\mob03_E.png"
+    },
+    {
+      "logicalProjectRelative": "assets/monsters/mob04/mob04_E.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\mob04\\mob04_E.png",
+      "sha256": "cd709131437fd595bf46a54554ec3b78bc91aa41bfbfdc3f783156fe40cac833",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob04\\mob04_E.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob04\\mob04_E.png"
+    },
+    {
+      "logicalProjectRelative": "assets/monsters/elite01/elite01_E.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\elite01\\elite01_E.png",
+      "sha256": "f48097dd016557281ee9740e140fbd426967a65a49aba49e1610cbbda07af5ed",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\elite01\\elite01_E.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\elite01\\elite01_E.png"
+    },
+    {
+      "logicalProjectRelative": "assets/monsters/boss01/boss01_E.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\boss01\\boss01_E.png",
+      "sha256": "ebcfc3acffcf5f4b54190e3954e3e16dc280c3829447d00e55c601cf2113bc4f",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\boss01\\boss01_E.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\boss01\\boss01_E.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/panel_main.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "sha256": "d97f410d20a07a1e06b43d6890dcf7d98f4b36b06d6e8a6662932c464e13267c",
+      "size": [
+        604,
+        627
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\panel_main.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/title_plate.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "sha256": "adc27cb8bdb50b39e78413a4b1e9f19d50ec0cff07be80b6b1277bd6385e8a2c",
+      "size": [
+        562,
+        152
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\title_plate.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/card_normal.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+      "sha256": "67142fc5227eedc474c31c5afa05ff61041e970db8f6a85bac05f42496026deb",
+      "size": [
+        475,
+        704
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\card_normal.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/heroes/hero_daotong.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\heroes\\hero_daotong.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\heroes\\hero_daotong.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/heroes/hero_lingyi.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\heroes\\hero_lingyi.png",
+      "sha256": "10cd58ca8f0c3fc2965ba93efd45af192cc31c6416ca2ce6819082632bc07498",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\heroes\\hero_lingyi.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\heroes\\hero_lingyi.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/card_selected.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\ui-kit\\card_selected.png",
+      "sha256": "8976ed85831ffb503181aef04285409bedfb5a5ae6dfd1c9a6cc0098ab184bd0",
+      "size": [
+        475,
+        704
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\card_selected.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\card_selected.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/heroes/hero_leixiu.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\heroes\\hero_leixiu.png",
+      "sha256": "442ea1aa1cfc11a275b209eeb6e458608609b04f327cf00953341b19205213bd",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\heroes\\hero_leixiu.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\heroes\\hero_leixiu.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/button_secondary.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\ui-kit\\button_secondary.png",
+      "sha256": "fa30c922cd8194ee30ba14614e2625a68d2a37f24058f142d055218e639a1da2",
+      "size": [
+        446,
+        141
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\button_secondary.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\button_secondary.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/button_primary.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\ui-kit\\button_primary.png",
+      "sha256": "381d4f6e95e5da37446fe41411160aaa71ae05423abc4e3c548526332bb39ee9",
+      "size": [
+        435,
+        142
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\button_primary.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\button_primary.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/icons/icon_sword.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\icons\\icon_sword.png",
+      "sha256": "dbf1fff5f1a25872471adca5ef8397b280001f68731404d1d22bdf5c03020da1",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\icon_sword.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\icon_sword.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/icons/icon_protection.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\icons\\icon_protection.png",
+      "sha256": "92ef2a57e07da95e22a39fcfc0de8a15ad93c3b7a6b8fba3cc1c2fa5f99e86fd",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\icon_protection.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\icon_protection.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/icons/icon_gourd.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\icons\\icon_gourd.png",
+      "sha256": "0c315e057fa88e5ab14ec7905c214e362784778e2a2e283b49bcbfe043814435",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\icon_gourd.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\icon_gourd.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/icons/icon_thunder.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\icons\\icon_thunder.png",
+      "sha256": "6eab93c5d8d70022a7864c8fe831ae33515242470a97ac590af84e523cc450c1",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\icon_thunder.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\icon_thunder.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/panel_small.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "sha256": "d98b10756f20121447a5ae9c7fe7129f70ecf9e515b4480e9a98714b74a84cc3",
+      "size": [
+        359,
+        188
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\panel_small.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/context/bg_courtyard_landscape.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\context\\bg_courtyard_landscape.png",
+      "sha256": "86b72a2c6dd4fdac1e04d58feff5839bcd0f445143955800b388a4df16524fe3",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\context\\bg_courtyard_landscape.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\context\\bg_courtyard_landscape.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/runtime/orig_mob01_runtime_E.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\runtime\\orig_mob01_runtime_E.png",
+      "sha256": "1a2e274eb5bb938437310c582d5f4cb27e4b2aaefd7218117f6ce3de033d3e06",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\runtime\\orig_mob01_runtime_E.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\runtime\\orig_mob01_runtime_E.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/runtime/orig_mob02_runtime_E.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\runtime\\orig_mob02_runtime_E.png",
+      "sha256": "67f5b9b97235f3e9f4429db74846340314569dfcc485a4e15948a3308318fd06",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\runtime\\orig_mob02_runtime_E.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\runtime\\orig_mob02_runtime_E.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/runtime/orig_mob03_runtime_E.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\runtime\\orig_mob03_runtime_E.png",
+      "sha256": "44d301453f2ce88371aa4c112e9ba5beafe95af4c7b695591f923eb59be9b3ef",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\runtime\\orig_mob03_runtime_E.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\runtime\\orig_mob03_runtime_E.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/runtime/orig_mob04_runtime_E.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\runtime\\orig_mob04_runtime_E.png",
+      "sha256": "dbdfd25234153a928d16ec21e4b72dda01b5a85a2656ed7013923e88883e23b6",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\runtime\\orig_mob04_runtime_E.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\runtime\\orig_mob04_runtime_E.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/icons/item_bomb.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\icons\\item_bomb.png",
+      "sha256": "7c3e236ca46ff50af81d639f0186cdb497a7b07dca4d3ba7435d6658b9171f6e",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\item_bomb.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\item_bomb.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/icons/item_magnet.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\icons\\item_magnet.png",
+      "sha256": "a62f3f05ccda0738f2a1d2f15ecd2dde9c0c928b1d95d56eed6008d3d6f2f362",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\item_magnet.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\item_magnet.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/icons/item_heal.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\icons\\item_heal.png",
+      "sha256": "9d41a40cfd6eebd110c32b9aad799553fdb5e334f9aa8c762604e148dc37eefe",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\item_heal.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\item_heal.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/icons/item_regen.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\icons\\item_regen.png",
+      "sha256": "5d41b6fc7a1fb601cbe8fad44c905c26c25fd37c9e1f4c5fd7df2029d3e5b9e7",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\item_regen.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\icons\\item_regen.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/panel_surface.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\ui-kit\\panel_surface.png",
+      "sha256": "c8694f59ff5562c71d58b61f7fd1619e662afbc103b7adaecd3d4831193a47cb",
+      "size": [
+        718,
+        376
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\panel_surface.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\panel_surface.png"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/assets/context/bg_courtyard_portrait.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\original-monsters-v1\\assets\\context\\bg_courtyard_portrait.png",
+      "sha256": "7270768f412aef435fc2e7799bfd8ac527a2ca8d89f0312709eb6f33663256dd",
+      "size": [
+        941,
+        1672
+      ],
+      "mode": "RGB",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\context\\bg_courtyard_portrait.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\context\\bg_courtyard_portrait.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/button_primary_pressed.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\button_primary_pressed.png",
+      "sha256": "c9f154c822ee5c3d9f8522ad3c35e3f7964752824a3c44a28f3a32b8d922f6ea",
+      "size": [
+        376,
+        97
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_primary_pressed.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_primary_pressed.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/button_secondary_pressed.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\button_secondary_pressed.png",
+      "sha256": "a7c713d6e494e173609751a35b8932565e0e85561378d67d5f18d02e8ad65199",
+      "size": [
+        271,
+        82
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_secondary_pressed.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_secondary_pressed.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/tab_vertical_normal.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\tab_vertical_normal.png",
+      "sha256": "6e25333add80f2325ec87c6f58022444453eb7373f4483c817a55ff165b985cc",
+      "size": [
+        97,
+        127
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\tab_vertical_normal.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\tab_vertical_normal.png"
+    },
+    {
+      "logicalProjectRelative": "assets/common/tab_vertical_selected.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\tab_vertical_selected.png",
+      "sha256": "67ac18f09129d07a0b52aabdf90e34ae62f3c16e7fb7b8730f10713d2f5f5fb9",
+      "size": [
+        97,
+        127
+      ],
+      "mode": "RGBA",
+      "acceptedSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\tab_vertical_selected.png",
+      "originalAcceptedSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\tab_vertical_selected.png"
+    }
+  ],
+  "fontDependencies": [
+    {
+      "role": "heading",
+      "file": "C:\\Windows\\Fonts\\STKAITI.TTF",
+      "sha256": "a29c99c161fc43ce6aba2d7c152065359c2cb3019be4ae6248171178cb7d04d5",
+      "redistributed": false,
+      "requiredOnRebuildHost": true,
+      "crossPlatformPixelIdentityClaimed": false
+    },
+    {
+      "role": "body",
+      "file": "C:\\Windows\\Fonts\\msyh.ttc",
+      "sha256": "d79c55e68b1131eea0cc1c47be4f572d964f28c682e143db2ad09c1e4cb07a3f",
+      "redistributed": false,
+      "requiredOnRebuildHost": true,
+      "crossPlatformPixelIdentityClaimed": false
+    }
+  ],
+  "fontFilesRedistributed": false
+}

@@ -1,0 +1,59 @@
+{
+  "sourceComponentManifest": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\components-manifest.json",
+  "sourceComponentManifestSha256": "d8232a90c8b3b6794cb5eacda1a52ddecfe69c7b4b167bec70bc3def09f62a0e",
+  "selectedFrameRecipe": {
+    "id": "original-monsters-v1/assets/ui-kit/card_normal.png",
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+    "sha256": "c48adb92b1ec9c27bee7152b032811d15f6a768577f97be061505290f0fc33c1",
+    "size": [
+      475,
+      704
+    ],
+    "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+    "decorationMaskSha256": "c5be0b943121d24c44a27cac5d0ab61054f2388fa3666564b20dfe6271a97855",
+    "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+    "originalSha256": "67142fc5227eedc474c31c5afa05ff61041e970db8f6a85bac05f42496026deb",
+    "borderContract": [
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "originalBoundaryPixelsPreserved": true,
+    "sameDimensionsAndNineSliceContract": true,
+    "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+    "decorativePlacements": [
+      {
+        "part": "fu",
+        "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+        "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+        "rectTopLeft": [
+          2,
+          2,
+          7,
+          9
+        ],
+        "opacity": 255
+      }
+    ],
+    "actualTechnicalImageInputs": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+        "sha256": "67142fc5227eedc474c31c5afa05ff61041e970db8f6a85bac05f42496026deb",
+        "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+        "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+        "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+      }
+    ],
+    "newAIGeneration": false,
+    "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+    "userVisualAccepted": false
+  },
+  "actualNewAICallsForCards": 0,
+  "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true
+}

@@ -1,0 +1,55 @@
+{
+  "count": 30,
+  "allThirtyTechnicalPassed": true,
+  "visualReviewPassed": true,
+  "manifestSha256": "b23e10090147aa5c0c6412bf3c193974d5f9ec5c91de3c732e3b8fcb9e717b9d",
+  "fullBodyNoCropAndTextFitPassedCount": 30,
+  "sourceFullBodyHashesPassedCount": 30,
+  "noNewAICalls": true,
+  "userVisualAccepted": false,
+  "visualInspection": {
+    "actuallyOpened": true,
+    "reviewer": "/root/cards_final_qa",
+    "files": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\overview-light.jpg",
+        "sha256": "c363865f05d34811974284390bc3d89d9ed7c79c48e4cadfec1faa25124b723f"
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\overview-dark.jpg",
+        "sha256": "b0f74554fa5d58ee694b41aa1bf7310681afd857d9c4e755aba794e1d312174e"
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\niu-mo-wang-card-768x1024.png",
+        "sha256": "d35f64a3eee31fb2f7e17199c8ef3cc256d7945172fae18a8858f2973f54bba6"
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\zhao-yun-card-768x1024.png",
+        "sha256": "2b27b2b9f3dc5e0b0d2668f1bdd59e9c7a5adcc2fafcc17daf8417b218140662"
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\inputs\\card_normal.png",
+        "sha256": "c48adb92b1ec9c27bee7152b032811d15f6a768577f97be061505290f0fc33c1"
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\inputs\\title_ribbon_cloud.png",
+        "sha256": "d633540215dc5ac8109ba2b68cab6fc751ef98dfacd90a47cdf80007c3550c43"
+      }
+    ],
+    "result": "实际打开30张明暗底完整总览逐人查看，并打开牛魔王/赵云全尺寸单卡及真实纸框/春节顶饰输入复核。头面冠饰角、武器、脚完整；姓名/名著清晰且已上移避开底部玉牌；框外V0小福浮点已排除。顶饰与人物/文字无相互遮挡；统一玉绿暖纸金线与克制春节红绸。",
+    "userAdoptionNotAsserted": true
+  },
+  "independentRecompositionCheck": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\records\\independent-final-check.json",
+    "sha256": "09ad666341f5a0765c93645041f6458601387e5dabf23831f85788a76af21110",
+    "passedCount": 30,
+    "newAIGeneration": false
+  },
+  "rootReview": {
+    "reviewer": "/root",
+    "recordedAtUtc": "2026-11-30T12:28:45.627099+00:00",
+    "evidence": "Parent agent message: root实际打开30card明/暗全量总览与赵云单卡。",
+    "result": "全部人物脚/角/持物完整，名字书名与框无碰撞，春节顶饰适度，道家Q风格一致。",
+    "userVisualAccepted": false
+  }
+}

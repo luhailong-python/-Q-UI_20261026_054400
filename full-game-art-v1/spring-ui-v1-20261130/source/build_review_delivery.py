@@ -20,6 +20,7 @@ VERSION = Path(__file__).resolve().parents[1]
 ART = VERSION.parent
 PROJECT = ART.parent
 CAST = ART / 'candidates/classic-main-cast-30-v1-20261130/portraits-v1'
+CARDS = CAST.parent/'cards-v1'
 CANDIDATES = ART / 'candidates/spring-ui-v1-20261130'
 DELIVERY = ART / 'delivery/yifu_zhen_wanyao_spring_ui_and_portraits_stage_20261130.zip'
 
@@ -67,7 +68,7 @@ article{border:1px solid #c4b48b;border-radius:10px;overflow:hidden;background:#
 @media(max-width:500px){header{padding:14px}main{padding:0 12px 20px}article img{height:auto;max-height:520px}}
 </style><header><h1>一符镇万妖 · 道家Q版春节界面</h1>
 <p>131张界面与状态的无损原图。点击图片查看全尺寸；本批为待视觉验收的阶段成果。</p>
-<p><a href="picture-references.json">逐张参考清单</a> · <a href="delivery-manifest.json">交付清单</a> · <a href="../candidates/classic-main-cast-30-v1-20261130/portraits-v1/overview-light.jpg">30名人物头像</a></p>
+<p><a href="picture-references.json">逐张参考清单</a> · <a href="delivery-manifest.json">交付清单</a> · <a href="../candidates/classic-main-cast-30-v1-20261130/portraits-v1/overview-light.jpg">30名人物头像</a> · <a href="../candidates/classic-main-cast-30-v1-20261130/cards-v1/README.md">30张图鉴候选卡面</a></p>
 <nav><select id="orientation"><option value="">全部方向</option><option value="landscape">横屏</option><option value="portrait">竖屏</option></select>
 <select id="group"><option value="">全部界面</option><option value="preserved">原界面扩展</option><option value="functional">战斗及功能界面</option></select>
 <input id="search" aria-label="搜索界面" placeholder="搜索名称或状态"><span id="count"></span></nav></header><main>'''
@@ -90,6 +91,11 @@ def main():
     assert components['count'] == 31
     portraits = read(CAST/'manifest.json')
     assert portraits['count'] == 30 and not portraits['newAIGeneration']
+    cards=read(CARDS/'manifest.json')
+    assert cards['count']==30 and not cards['newAIGeneration']
+    fullbody_manifest=CAST.parent/'main-cast-manifest.json'
+    fullbodies=read(fullbody_manifest)
+    assert fullbodies['combinedCount']==30
     rows = []
     for output in report['outputs']:
         p=Path(output['file']); assert p.is_relative_to(VERSION/'designs/spring')
@@ -120,23 +126,30 @@ def main():
     counts=Counter(x['orientation'] for x in rows);assert counts=={'landscape':65,'portrait':66}
     for row in portraits['assets']:
         assert sha(Path(row['file']))==row['sha256']
+    for row in cards['assets']:
+        assert sha(Path(row['file']))==row['sha256']
+    for row in fullbodies['assets']:
+        assert sha(Path(row['file']))==row['sha256']
     refs={'scope':'131张春节UI逐图实际像素输入；AI母图实际输入另见native generation记录，旧图历史证据不足不补记。',
           'newAICallsForCompositions':0,'images':rows,'componentMotherReferencesFile':str(VERSION/'components/components-manifest.json'),
           'backgroundMotherGenerationFiles':[str(CANDIDATES/'backgrounds'/f'{o}-generation.json') for o in ['landscape','portrait']],
-          'historicalEvidenceCaveat':'旧41项原始AI调用附图证据仍未齐；不影响已有采用事实，不声称每张旧源曾附参考。'}
+          'historicalEvidenceCaveat':'原242运行清单追溯中的41项旧AI调用附图证据仍未齐，另8项仅会话说明；这是此前运行资产审计范围，不能当作本轮78项UI输入中的缺证数量。已有采用事实保留，不补记历史附图。',
+          'currentUiSourceSelection':{'acceptedSourcePngCount':78,'themeConfiguredSelectionCount':50,'historicalOriginalSelectionCount':28}}
     write(VERSION/'picture-references.json',refs)
     manifest={'createdAtUtc':datetime.now(timezone.utc).isoformat(),'status':'production-complete-awaiting-user-visual-review',
-              'scope':'道家Q版春节UI131张、31控件、春节饰件、30名名著人物专用头像；保持独立版本，不自动替换冻结原图。',
-              'counts':{'ui':131,'landscape':65,'portrait':66,'components':31,'characterPortraits':30},
+              'scope':'道家Q版春节UI131张、31控件、春节饰件、30名名著人物专用头像和图鉴候选卡面；保持独立版本，不自动替换冻结原图。',
+              'counts':{'ui':131,'landscape':65,'portrait':66,'components':31,'characterFullBodyPictures':30,'characterPortraits':30,'characterCards':30},
               'renderReport':str(report_path),'renderReportSha256':sha(report_path),'ui':rows,'portraitsManifest':str(CAST/'manifest.json'),
               'portraitsManifestSha256':sha(CAST/'manifest.json'),'userVisualAccepted':False,'wholeGameFinalClaimed':False,
+              'cardsManifest':str(CARDS/'manifest.json'),'cardsManifestSha256':sha(CARDS/'manifest.json'),
+              'fullBodyManifest':str(fullbody_manifest),'fullBodyManifestSha256':sha(fullbody_manifest),
               'newCharactersPlayable':False,'windowsFontsRedistributed':False,
               'recovery':'ZIP内保存全部131张无损PNG和布局，解压到full-game-art-v1；无需重新渲染或安装字体即可使用图片。'}
     write(VERSION/'delivery-manifest.json',manifest)
     review_html(rows)
     (VERSION/'README.md').write_text('''# 一符镇万妖 · 春节UI与人物头像阶段交付
 
-打开 index.html 审阅131张春节界面；点击图片查看完整PNG。30名人物头像在相邻 candidates/classic-main-cast-30-v1-20261130/portraits-v1。
+打开 index.html 审阅131张春节界面；点击图片查看完整PNG。30名人物全身原画、专用头像和图鉴候选卡面随包；头像和卡面在相邻 candidates/classic-main-cast-30-v1-20261130/portraits-v1 与 cards-v1。
 
 原242张运行素材、131张已确认旧UI、44动作帧和冻结ZIP继续保留。此目录是春节新版本，尚待用户视觉确认；新增30名人物没有自动并入原角色配置。
 
@@ -151,10 +164,13 @@ picture-references.json 按131张图列实际输入绝对路径、SHA和用途�
 重放入口 source/safe_replay.py；隔离shadow和baseline为可再生检查缓存，不随包。重新逐像素渲染依赖原记录所列本机字体，未再分发Windows字体；直接使用包内PNG不依赖字体。
 ''',encoding='utf-8',newline='\n')
     include=[]
-    for root in [VERSION/'designs/spring',VERSION/'components',VERSION/'source-inputs',VERSION/'selected-runtime-inputs',VERSION/'derived-inputs',VERSION/'source',VERSION/'previews',CAST,CANDIDATES,ART/'records/spring-ui-audit-20261130']:
+    for root in [VERSION/'designs/spring',VERSION/'components',VERSION/'source-inputs',VERSION/'selected-runtime-inputs',VERSION/'source',VERSION/'previews',CAST,CARDS,CANDIDATES,ART/'records/spring-ui-audit-20261130']:
         if root.exists():
             include.extend(p for p in root.rglob('*') if p.is_file() and '__pycache__' not in p.parts and p.suffix!='.pyc')
     include.extend(p for p in VERSION.iterdir() if p.is_file() and p.suffix in ['.json','.html','.md'] and p.name!='render-report-baseline.json')
+    include.append(fullbody_manifest)
+    include.extend(Path(row['file']) for row in fullbodies['assets'])
+    include.extend(Path(ref['recoveryFile']) for row in rows for ref in row['references'] if Path(ref['recoveryFile']).is_relative_to(VERSION/'derived-inputs'))
     include=sorted(set(include));names=set();payload=[]
     for p in include:
         assert p.resolve().is_relative_to(ART.resolve()) and not p.is_symlink()
@@ -171,8 +187,8 @@ picture-references.json 按131张图列实际输入绝对路径、SHA和用途�
     write(ART/'records/spring-ui-and-portraits-package-20261130.json',{'createdAtUtc':datetime.now(timezone.utc).isoformat(),
           'file':str(DELIVERY),'sha256':digest,'bytes':DELIVERY.stat().st_size,'entryCount':len(include),
           'allEntryHashesVerified':True,'crcPassed':True,'status':'review-stage','payload':payload,
-          'uiLosslessPngCount':131,'portraitPngCount':30,'userVisualAccepted':False})
-    print(json.dumps({'ui':131,'portraits':30,'entries':len(include),'zipBytes':DELIVERY.stat().st_size,'sha256':digest}))
+          'uiLosslessPngCount':131,'fullBodyPngCount':30,'portraitPngCount':30,'cardPngCount':30,'userVisualAccepted':False})
+    print(json.dumps({'ui':131,'portraits':30,'cards':30,'entries':len(include),'zipBytes':DELIVERY.stat().st_size,'sha256':digest}))
 
 
 if __name__=='__main__':main()

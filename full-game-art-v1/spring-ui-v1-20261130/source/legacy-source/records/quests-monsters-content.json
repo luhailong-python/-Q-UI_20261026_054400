@@ -1,0 +1,969 @@
+{
+  "schemaVersion": 1,
+  "taskRoot": "E:\\work\\image\\道家Q版UI_20261026_054400",
+  "createdOn": "2026-10-26",
+  "timezone": "America/New_York",
+  "status": "bound_content_contract_for_art_production",
+  "authorization": "User has no specified list and authorized completing quests and monsters for the current demo project.",
+  "chapter": {
+    "id": "chapter01",
+    "name": "山门试炼",
+    "heroRole": "道童",
+    "heroLevel": 12,
+    "scene": "山门庭院",
+    "formalProjectName": null,
+    "projectRepository": null,
+    "businessDataIsIllustrative": true
+  },
+  "scope": {
+    "mainQuests": 4,
+    "sideQuests": 3,
+    "dailyQuests": 3,
+    "questTotal": 10,
+    "ordinaryMonsterTypes": 4,
+    "eliteMonsterTypes": 1,
+    "bossMonsterTypes": 1,
+    "monsterTotal": 6,
+    "newGameModules": [],
+    "unityImplementation": false
+  },
+  "categoryNames": {
+    "main": "主线",
+    "side": "支线",
+    "daily": "日常"
+  },
+  "stateNames": {
+    "active": "进行中",
+    "claimable": "可领取",
+    "claimed": "已领取",
+    "locked": "未解锁",
+    "daily_completed": "今日已完成",
+    "available": "待接取"
+  },
+  "rewardCatalog": [
+    {
+      "id": "currency_copper",
+      "name": "铜钱",
+      "kind": "currency",
+      "iconAssetId": "reward_coin_tile",
+      "inventoryItemId": null
+    },
+    {
+      "id": "progress_cultivation",
+      "name": "修为",
+      "kind": "progression",
+      "iconAssetId": "badge_taiji",
+      "inventoryItemId": null
+    },
+    {
+      "id": "item_c01",
+      "name": "回元葫芦",
+      "kind": "item",
+      "iconAssetId": "icon_gourd",
+      "inventoryItemId": "c01"
+    },
+    {
+      "id": "item_m06",
+      "name": "道法残卷",
+      "kind": "item",
+      "iconAssetId": "icon_scroll",
+      "inventoryItemId": "m06"
+    },
+    {
+      "id": "item_m10",
+      "name": "通用灵晶",
+      "kind": "item",
+      "iconAssetId": "reward_crystal_tile",
+      "inventoryItemId": "m10"
+    }
+  ],
+  "monsterRoles": [
+    {
+      "id": "mob01",
+      "tier": "ordinary",
+      "tierLabel": "普通",
+      "name": "烛翎",
+      "actualSpecies": "灵鸦",
+      "sourceArt": {
+        "staticDirectory": "designs/pets-xianling-20260924/runtime/01-zhuling",
+        "portrait": "designs/pets-xianling-20260924/ui/01-zhuling/portrait_512.png",
+        "combatDirectory": "designs/creature-combat-20261005/pets/01-zhuling",
+        "associationType": "直接复用形象；演示用途改作试炼灵影",
+        "newImageGeneration": false
+      },
+      "artStatus": "bound_to_existing_original_pet_art",
+      "chapterRole": "石阶入口普通目标",
+      "referencedByQuestIds": [
+        "main02"
+      ],
+      "suggestedDropRewardIds": [
+        "currency_copper",
+        "item_m10"
+      ],
+      "level": 10,
+      "hp": 180,
+      "description": "靛羽如墨，赤金翎纹随风流转。\n试炼灵影在石阶上盘旋。",
+      "traits": [
+        "靛青羽翼",
+        "赤金翎纹",
+        "扇形长尾"
+      ],
+      "sourceRole": "原参考仓库原创宠物；本演示改作试炼灵影",
+      "sourceOriginalName": "烛翎",
+      "sourceSlug": "01-zhuling",
+      "portraitAssetId": "mob01_portrait",
+      "targetAssetId": "mob01_target",
+      "illustrationAssetId": "mob01_E",
+      "displayScale": {
+        "ordinaryWorldHeightPixels": 180,
+        "note": "UI与场景排布建议；待Unity接入验证，无原生细节升级"
+      }
+    },
+    {
+      "id": "mob02",
+      "tier": "ordinary",
+      "tierLabel": "普通",
+      "name": "霜团貂",
+      "actualSpecies": "灵貂",
+      "sourceArt": {
+        "staticDirectory": "designs/pets-xianling-20260924/runtime/03-shuangtuan",
+        "portrait": "designs/pets-xianling-20260924/ui/03-shuangtuan/portrait_512.png",
+        "combatDirectory": "designs/creature-combat-20261005/pets/03-shuangtuan",
+        "associationType": "直接复用形象；演示用途改作试炼灵影",
+        "newImageGeneration": false
+      },
+      "artStatus": "bound_to_existing_original_pet_art",
+      "chapterRole": "庭院侧路支线目标",
+      "referencedByQuestIds": [
+        "side01"
+      ],
+      "suggestedDropRewardIds": [
+        "currency_copper",
+        "item_c01"
+      ],
+      "level": 10,
+      "hp": 220,
+      "description": "团团霜毛裹着一缕青绢。\n轻巧的灵影徘徊于庭院侧路。",
+      "traits": [
+        "圆耳霜毛",
+        "玉色卷尾",
+        "青绢围巾"
+      ],
+      "sourceRole": "原参考仓库原创宠物；本演示改作试炼灵影",
+      "sourceOriginalName": "霜团貂",
+      "sourceSlug": "03-shuangtuan",
+      "portraitAssetId": "mob02_portrait",
+      "targetAssetId": "mob02_target",
+      "illustrationAssetId": "mob02_E",
+      "displayScale": {
+        "ordinaryWorldHeightPixels": 180,
+        "note": "UI与场景排布建议；待Unity接入验证，无原生细节升级"
+      }
+    },
+    {
+      "id": "mob03",
+      "tier": "ordinary",
+      "tierLabel": "普通",
+      "name": "汐螺",
+      "actualSpecies": "寄居蟹灵",
+      "sourceArt": {
+        "staticDirectory": "designs/pets-xianling-20260924/runtime/06-xiluo",
+        "portrait": "designs/pets-xianling-20260924/ui/06-xiluo/portrait_512.png",
+        "combatDirectory": "designs/creature-combat-20261005/pets/06-xiluo",
+        "associationType": "直接复用形象；演示用途改作试炼灵影",
+        "newImageGeneration": false
+      },
+      "artStatus": "bound_to_existing_original_pet_art",
+      "chapterRole": "外庭日常目标",
+      "referencedByQuestIds": [
+        "daily01"
+      ],
+      "suggestedDropRewardIds": [
+        "currency_copper",
+        "item_m10"
+      ],
+      "level": 11,
+      "hp": 250,
+      "description": "青玉螺壳盛着海潮般的灵气。\n外庭巡察时可见它横行而过。",
+      "traits": [
+        "珊瑚色蟹钳",
+        "青玉云纹壳",
+        "低矮横行"
+      ],
+      "sourceRole": "原参考仓库原创宠物；本演示改作试炼灵影",
+      "sourceOriginalName": "汐螺",
+      "sourceSlug": "06-xiluo",
+      "portraitAssetId": "mob03_portrait",
+      "targetAssetId": "mob03_target",
+      "illustrationAssetId": "mob03_E",
+      "displayScale": {
+        "ordinaryWorldHeightPixels": 180,
+        "note": "UI与场景排布建议；待Unity接入验证，无原生细节升级"
+      }
+    },
+    {
+      "id": "mob04",
+      "tier": "ordinary",
+      "tierLabel": "普通",
+      "name": "竹风狸",
+      "actualSpecies": "灵狸",
+      "sourceArt": {
+        "staticDirectory": "designs/pets-xianling-20260924/runtime/08-zhufengli",
+        "portrait": "designs/pets-xianling-20260924/ui/08-zhufengli/portrait_512.png",
+        "combatDirectory": "designs/creature-combat-20261005/pets/08-zhufengli",
+        "associationType": "直接复用形象；演示用途改作试炼灵影",
+        "newImageGeneration": false
+      },
+      "artStatus": "bound_to_existing_original_pet_art",
+      "chapterRole": "松径日常目标",
+      "referencedByQuestIds": [
+        "daily02"
+      ],
+      "suggestedDropRewardIds": [
+        "currency_copper",
+        "item_m06"
+      ],
+      "level": 11,
+      "hp": 260,
+      "description": "披着竹叶青衣，尾纹一圈圈。\n松径间常有它灵巧的身影。",
+      "traits": [
+        "栗色短绒",
+        "竹叶披肩",
+        "环纹长尾"
+      ],
+      "sourceRole": "原参考仓库原创宠物；本演示改作试炼灵影",
+      "sourceOriginalName": "竹风狸",
+      "sourceSlug": "08-zhufengli",
+      "portraitAssetId": "mob04_portrait",
+      "targetAssetId": "mob04_target",
+      "illustrationAssetId": "mob04_E",
+      "displayScale": {
+        "ordinaryWorldHeightPixels": 180,
+        "note": "UI与场景排布建议；待Unity接入验证，无原生细节升级"
+      }
+    },
+    {
+      "id": "elite01",
+      "tier": "elite",
+      "tierLabel": "精英",
+      "name": "玄潮龟",
+      "actualSpecies": "灵龟",
+      "sourceArt": {
+        "staticDirectory": "designs/pets-xianling-20260924/runtime/10-xuanchaogui",
+        "portrait": "designs/pets-xianling-20260924/ui/10-xuanchaogui/portrait_512.png",
+        "combatDirectory": "designs/creature-combat-20261005/pets/10-xuanchaogui",
+        "associationType": "直接复用形象；演示用途改作试炼灵影",
+        "newImageGeneration": false
+      },
+      "artStatus": "bound_to_existing_original_pet_art",
+      "chapterRole": "内庭关口精英",
+      "referencedByQuestIds": [
+        "main03"
+      ],
+      "suggestedDropRewardIds": [
+        "currency_copper",
+        "item_m06",
+        "item_m10"
+      ],
+      "level": 12,
+      "hp": 1800,
+      "description": "背负一泓玄潮，玉甲凝光。\n作为内庭关口的守关灵影。",
+      "traits": [
+        "深青鳞甲",
+        "水盂龟壳",
+        "月牙玉饰"
+      ],
+      "sourceRole": "原参考仓库原创宠物；本演示改作试炼灵影",
+      "sourceOriginalName": "玄潮龟",
+      "sourceSlug": "10-xuanchaogui",
+      "portraitAssetId": "elite01_portrait",
+      "targetAssetId": "elite01_target",
+      "illustrationAssetId": "elite01_E",
+      "displayScale": {
+        "ordinaryWorldHeightPixels": 260,
+        "note": "UI与场景排布建议；待Unity接入验证，无原生细节升级"
+      }
+    },
+    {
+      "id": "boss01",
+      "tier": "boss",
+      "tierLabel": "首领",
+      "name": "苍嶂麟",
+      "actualSpecies": "麒麟",
+      "sourceArt": {
+        "staticDirectory": "designs/pets-xianling-20260924/runtime/07-cangzhanglin",
+        "portrait": "designs/pets-xianling-20260924/ui/07-cangzhanglin/portrait_512.png",
+        "combatDirectory": "designs/creature-combat-20261005/pets/07-cangzhanglin",
+        "associationType": "直接复用形象；演示用途改作试炼灵影",
+        "newImageGeneration": false
+      },
+      "artStatus": "bound_to_existing_original_pet_art",
+      "chapterRole": "本章终点首领",
+      "referencedByQuestIds": [
+        "main04"
+      ],
+      "suggestedDropRewardIds": [
+        "currency_copper",
+        "item_m06",
+        "item_m10",
+        "item_c01"
+      ],
+      "level": 15,
+      "hp": 5200,
+      "description": "苍玉鳞片间流转着金光。\n本章终点的灵影考验来者本心。",
+      "traits": [
+        "象牙双角",
+        "青金鳞甲",
+        "云鬃长尾"
+      ],
+      "sourceRole": "原参考仓库原创宠物；本演示改作试炼灵影",
+      "sourceOriginalName": "苍嶂麟",
+      "sourceSlug": "07-cangzhanglin",
+      "portraitAssetId": "boss01_portrait",
+      "targetAssetId": "boss01_target",
+      "illustrationAssetId": "boss01_E",
+      "displayScale": {
+        "ordinaryWorldHeightPixels": 350,
+        "note": "UI与场景排布建议；待Unity接入验证，无原生细节升级"
+      }
+    }
+  ],
+  "quests": [
+    {
+      "id": "main01",
+      "title": "初入山门",
+      "category": "main",
+      "description": "沿云阶来到山门石碑前，读懂试炼指引。",
+      "targetType": "visit_landmark",
+      "targetLandmarkId": "landmark_gate_stone",
+      "targetLabel": "山门石碑",
+      "targetMonsterId": null,
+      "targetItemId": null,
+      "targetCount": 1,
+      "progress": 1,
+      "state": "claimed",
+      "prerequisite": [],
+      "tracked": false,
+      "objectiveTemplate": "到达{targetLabel} {progress}/{targetCount}",
+      "actionLabel": "已领取",
+      "actionEnabled": false,
+      "rewards": [
+        {
+          "rewardId": "currency_copper",
+          "count": 60
+        },
+        {
+          "rewardId": "progress_cultivation",
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "main02",
+      "title": "扫清石阶",
+      "category": "main",
+      "description": "石阶附近灵影聚集，先清理入口，确保来路畅通。",
+      "targetType": "defeat_monster",
+      "targetLabel": null,
+      "targetMonsterId": "mob01",
+      "targetItemId": null,
+      "targetCount": 8,
+      "progress": 3,
+      "state": "active",
+      "prerequisite": [
+        {
+          "questId": "main01",
+          "requiredState": "claimed"
+        }
+      ],
+      "tracked": true,
+      "objectiveTemplate": "击败{monsterName} {progress}/{targetCount}",
+      "actionLabel": "取消追踪",
+      "actionEnabled": true,
+      "rewards": [
+        {
+          "rewardId": "currency_copper",
+          "count": 100
+        },
+        {
+          "rewardId": "progress_cultivation",
+          "count": 80
+        },
+        {
+          "rewardId": "item_m10",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "main03",
+      "title": "破除阻碍",
+      "category": "main",
+      "description": "穿过入口后，挑战内庭关口的守关精英。",
+      "targetType": "defeat_monster",
+      "targetLabel": null,
+      "targetMonsterId": "elite01",
+      "targetItemId": null,
+      "targetCount": 1,
+      "progress": 0,
+      "state": "locked",
+      "prerequisite": [
+        {
+          "questId": "main02",
+          "requiredState": "claimed"
+        }
+      ],
+      "tracked": false,
+      "objectiveTemplate": "击败{monsterName} {progress}/{targetCount}",
+      "actionLabel": "未解锁",
+      "actionEnabled": false,
+      "lockReason": "完成并领取「扫清石阶」奖励后解锁",
+      "rewards": [
+        {
+          "rewardId": "currency_copper",
+          "count": 160
+        },
+        {
+          "rewardId": "progress_cultivation",
+          "count": 120
+        },
+        {
+          "rewardId": "item_m06",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "main04",
+      "title": "试炼终章",
+      "category": "main",
+      "description": "直面本章首领，守住本心，完成山门试炼。",
+      "targetType": "defeat_monster",
+      "targetLabel": null,
+      "targetMonsterId": "boss01",
+      "targetItemId": null,
+      "targetCount": 1,
+      "progress": 0,
+      "state": "locked",
+      "prerequisite": [
+        {
+          "questId": "main03",
+          "requiredState": "claimed"
+        }
+      ],
+      "tracked": false,
+      "objectiveTemplate": "击败{monsterName} {progress}/{targetCount}",
+      "actionLabel": "未解锁",
+      "actionEnabled": false,
+      "lockReason": "完成并领取「破除阻碍」奖励后解锁",
+      "rewards": [
+        {
+          "rewardId": "currency_copper",
+          "count": 280
+        },
+        {
+          "rewardId": "progress_cultivation",
+          "count": 240
+        },
+        {
+          "rewardId": "item_m06",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "side01",
+      "title": "清理侧路",
+      "category": "side",
+      "description": "清理庭院侧路的灵影，让往来道友安心通行。",
+      "targetType": "defeat_monster",
+      "targetLabel": null,
+      "targetMonsterId": "mob02",
+      "targetItemId": null,
+      "targetCount": 6,
+      "progress": 6,
+      "state": "claimable",
+      "prerequisite": [
+        {
+          "questId": "main01",
+          "requiredState": "claimed"
+        }
+      ],
+      "tracked": false,
+      "objectiveTemplate": "击败{monsterName} {progress}/{targetCount}",
+      "actionLabel": "领取奖励",
+      "actionEnabled": true,
+      "rewards": [
+        {
+          "rewardId": "currency_copper",
+          "count": 90
+        },
+        {
+          "rewardId": "progress_cultivation",
+          "count": 60
+        },
+        {
+          "rewardId": "item_c01",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "side02",
+      "title": "聚晶修习",
+      "category": "side",
+      "description": "收集本次游历中新获得的通用灵晶，留作修习之用。",
+      "targetType": "collect_new_item",
+      "targetLabel": "通用灵晶",
+      "targetMonsterId": null,
+      "targetItemId": "m10",
+      "targetCount": 5,
+      "progress": 2,
+      "state": "active",
+      "prerequisite": [
+        {
+          "questId": "main01",
+          "requiredState": "claimed"
+        }
+      ],
+      "tracked": false,
+      "objectiveTemplate": "新获得{itemName} {progress}/{targetCount}",
+      "progressBasis": "Items collected after quest activation, not current inventory total",
+      "actionLabel": "追踪任务",
+      "actionEnabled": true,
+      "rewards": [
+        {
+          "rewardId": "currency_copper",
+          "count": 80
+        },
+        {
+          "rewardId": "progress_cultivation",
+          "count": 60
+        },
+        {
+          "rewardId": "item_m06",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "side03",
+      "title": "同道相助",
+      "category": "side",
+      "description": "向山门补给处交付一只回元葫芦，为后来道友备一份心意。",
+      "targetType": "deliver_item",
+      "targetLabel": "山门补给处",
+      "targetMonsterId": null,
+      "targetItemId": "c01",
+      "targetCount": 1,
+      "progress": 1,
+      "state": "claimed",
+      "prerequisite": [
+        {
+          "questId": "main01",
+          "requiredState": "claimed"
+        }
+      ],
+      "tracked": false,
+      "objectiveTemplate": "交付{itemName} {progress}/{targetCount}",
+      "progressBasis": "Explicit delivery event; owning an item alone does not consume it or complete delivery",
+      "actionLabel": "已领取",
+      "actionEnabled": false,
+      "rewards": [
+        {
+          "rewardId": "currency_copper",
+          "count": 70
+        },
+        {
+          "rewardId": "progress_cultivation",
+          "count": 50
+        }
+      ]
+    },
+    {
+      "id": "daily01",
+      "title": "外庭巡察",
+      "category": "daily",
+      "description": "完成今日外庭巡察，清理徘徊的灵影。",
+      "targetType": "defeat_monster",
+      "targetLabel": null,
+      "targetMonsterId": "mob03",
+      "targetItemId": null,
+      "targetCount": 6,
+      "progress": 6,
+      "state": "claimable",
+      "prerequisite": [],
+      "tracked": false,
+      "objectiveTemplate": "击败{monsterName} {progress}/{targetCount}",
+      "actionLabel": "领取奖励",
+      "actionEnabled": true,
+      "rewards": [
+        {
+          "rewardId": "currency_copper",
+          "count": 80
+        },
+        {
+          "rewardId": "progress_cultivation",
+          "count": 50
+        },
+        {
+          "rewardId": "item_m10",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "daily02",
+      "title": "松径除扰",
+      "category": "daily",
+      "description": "让松径恢复清静，完成今日除扰。",
+      "targetType": "defeat_monster",
+      "targetLabel": null,
+      "targetMonsterId": "mob04",
+      "targetItemId": null,
+      "targetCount": 4,
+      "progress": 4,
+      "state": "daily_completed",
+      "prerequisite": [],
+      "tracked": false,
+      "objectiveTemplate": "击败{monsterName} {progress}/{targetCount}",
+      "actionLabel": "今日已完成",
+      "actionEnabled": false,
+      "rewards": [
+        {
+          "rewardId": "currency_copper",
+          "count": 80
+        },
+        {
+          "rewardId": "progress_cultivation",
+          "count": 50
+        },
+        {
+          "rewardId": "item_m06",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "daily03",
+      "title": "再赴试炼",
+      "category": "daily",
+      "description": "今日完成一次山门试炼，温习所学道法。",
+      "targetType": "complete_chapter",
+      "targetLabel": "山门试炼",
+      "targetMonsterId": null,
+      "targetItemId": null,
+      "targetCount": 1,
+      "progress": 0,
+      "state": "active",
+      "prerequisite": [],
+      "tracked": false,
+      "objectiveTemplate": "完成{targetLabel} {progress}/{targetCount}",
+      "actionLabel": "追踪任务",
+      "actionEnabled": true,
+      "rewards": [
+        {
+          "rewardId": "currency_copper",
+          "count": 100
+        },
+        {
+          "rewardId": "progress_cultivation",
+          "count": 80
+        },
+        {
+          "rewardId": "item_c01",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "baselineSnapshot": {
+    "id": "baseline",
+    "selectedQuestId": "main02",
+    "category": "main",
+    "trackedQuestId": "main02",
+    "stateSource": "quests[].progress/state",
+    "claimableQuestIds": [
+      "side01",
+      "daily01"
+    ],
+    "claimableCount": 2,
+    "claimedQuestIds": [
+      "main01",
+      "side03"
+    ],
+    "dailyCompletedQuestIds": [
+      "daily02"
+    ],
+    "lockedQuestIds": [
+      "main03",
+      "main04"
+    ]
+  },
+  "snapshots": [
+    {
+      "id": "quest_active",
+      "base": "baseline",
+      "selectedQuestId": "main02",
+      "trackedQuestId": "main02",
+      "overrides": {},
+      "presentation": "Main detail and tracked HUD show the same 3/8 target."
+    },
+    {
+      "id": "quest_ready",
+      "base": "baseline",
+      "selectedQuestId": "main02",
+      "trackedQuestId": "main02",
+      "overrides": {
+        "main02": {
+          "progress": 8,
+          "state": "claimable",
+          "actionLabel": "领取奖励",
+          "actionEnabled": true
+        }
+      },
+      "presentation": "8/8, completed target and enabled claim; next main quest stays locked until claim succeeds."
+    },
+    {
+      "id": "quest_claimed",
+      "base": "quest_ready",
+      "selectedQuestId": "main02",
+      "trackedQuestId": "main03",
+      "overrides": {
+        "main02": {
+          "progress": 8,
+          "state": "claimed",
+          "actionLabel": "已领取",
+          "actionEnabled": false
+        },
+        "main03": {
+          "progress": 0,
+          "state": "active",
+          "actionLabel": "取消追踪",
+          "actionEnabled": true,
+          "tracked": true
+        }
+      },
+      "presentation": "Claim receipt, disabled claimed button, next main task unlocked. Update claimable badge by recomputing state, not a hardcoded number."
+    },
+    {
+      "id": "quest_boss_active",
+      "base": "baseline",
+      "selectedQuestId": "main04",
+      "trackedQuestId": "main04",
+      "overrides": {
+        "main02": {
+          "progress": 8,
+          "state": "claimed"
+        },
+        "main03": {
+          "progress": 1,
+          "state": "claimed"
+        },
+        "main04": {
+          "progress": 0,
+          "state": "active",
+          "actionLabel": "取消追踪",
+          "actionEnabled": true
+        }
+      },
+      "presentation": "Boss target detail, current target portrait and boss HUD share boss01 binding."
+    },
+    {
+      "id": "chapter_ready",
+      "base": "quest_boss_active",
+      "selectedQuestId": "main04",
+      "trackedQuestId": "main04",
+      "overrides": {
+        "main04": {
+          "progress": 1,
+          "state": "claimable",
+          "actionLabel": "领取奖励",
+          "actionEnabled": true
+        },
+        "daily03": {
+          "progress": 1,
+          "state": "claimable",
+          "actionLabel": "领取奖励",
+          "actionEnabled": true
+        }
+      },
+      "presentation": "Chapter complete screenshot and quest target completion are separate from reward claim."
+    },
+    {
+      "id": "chapter_claimed",
+      "base": "chapter_ready",
+      "selectedQuestId": "main04",
+      "trackedQuestId": null,
+      "overrides": {
+        "main04": {
+          "progress": 1,
+          "state": "claimed",
+          "actionLabel": "已领取",
+          "actionEnabled": false
+        }
+      },
+      "presentation": "Claimed end-state; do not count the separate daily reward as automatically claimed."
+    },
+    {
+      "id": "quest_locked",
+      "base": "baseline",
+      "selectedQuestId": "main03",
+      "trackedQuestId": "main02",
+      "overrides": {},
+      "presentation": "Lock reason visible, target and reward previews readable, claim/action disabled."
+    },
+    {
+      "id": "quest_empty",
+      "base": "baseline",
+      "category": "side",
+      "visibleQuestIds": [],
+      "selectedQuestId": null,
+      "trackedQuestId": "main02",
+      "overrides": {},
+      "presentation": "Filter/no-result design sample only, not deletion of all actual quests; hide old detail and disable claim."
+    },
+    {
+      "id": "quest_untracked",
+      "base": "baseline",
+      "selectedQuestId": "main02",
+      "trackedQuestId": null,
+      "overrides": {
+        "main02": {
+          "tracked": false,
+          "actionLabel": "追踪任务",
+          "actionEnabled": true
+        }
+      },
+      "presentation": "HUD tracker collapsed/empty; current quest progress stays 3/8."
+    },
+    {
+      "id": "daily_completed",
+      "base": "baseline",
+      "category": "daily",
+      "selectedQuestId": "daily02",
+      "trackedQuestId": "main02",
+      "overrides": {},
+      "presentation": "Show today-completed badge and disabled action; no countdown/reset time is invented."
+    },
+    {
+      "id": "trial_retry",
+      "base": "quest_boss_active",
+      "selectedQuestId": "main04",
+      "trackedQuestId": "main04",
+      "overrides": {
+        "main04": {
+          "progress": 0,
+          "state": "active"
+        }
+      },
+      "presentation": "Failed battle does not fabricate boss kill or reward claim; retry starts encounter HUD while chapter task remains 0/1."
+    },
+    {
+      "id": "quest_claim_failure",
+      "base": "quest_ready",
+      "selectedQuestId": "main02",
+      "trackedQuestId": "main02",
+      "overrides": {},
+      "presentation": "Optional brief feedback can reuse existing notice/feedback art; keep 8/8 claimable and allow retry, do not show both claimed and failure."
+    },
+    {
+      "id": "quest_available",
+      "base": "baseline",
+      "category": "side",
+      "selectedQuestId": "side02",
+      "trackedQuestId": "main02",
+      "overrides": {
+        "side02": {
+          "state": "available",
+          "progress": 0,
+          "actionLabel": "接取任务",
+          "actionEnabled": true
+        }
+      },
+      "presentation": "Alternative pre-accept snapshot: side02 has not started counting new acquisitions. Accepting starts at 0/5; baseline 2/5 belongs to the already-active snapshot."
+    }
+  ],
+  "rules": {
+    "oneCurrentStatePerQuestPerSnapshot": true,
+    "resolveSnapshot": "Recursively clone the named base, then apply overrides to quest IDs; derive action state, claimable badge and tracked flags from that resolved snapshot. Never combine two alternative snapshots into one list.",
+    "trackedQuestRule": "At most one quest tracked. trackedQuestId is authoritative and overrides legacy quests[].tracked flags. Only active or claimable unlocked quests may be tracked.",
+    "claimableCondition": "Unlocked and progress>=targetCount and reward not claimed; progress is clamped to targetCount for display.",
+    "claimCondition": "Claim succeeds exactly once; switch claimable to claimed (daily to daily_completed), disable repeated claim and unlock the next main quest.",
+    "prerequisiteCondition": "Main sequence unlock requires the previous task reward to be claimed, not merely target progress reached.",
+    "dailyRule": "daily_completed is a terminal claimed state for the illustrated day. Reset timezone/time and actual scheduling are unspecified and not implemented.",
+    "collectRule": "side02 counts new acquisitions after activation; the inventory baseline m10=16 does not make new-acquisition progress 16/5.",
+    "deliveryRule": "side03 counts an explicit delivery; owning c01 is not auto-delivery and does not silently consume it.",
+    "baselineInventoryRule": "The existing inventory is a present-time art snapshot. Historical claimed rewards are already reflected or spent; no new global inventory totals are inferred from old claims. Alternative claim/retry snapshots do not silently rewrite unrelated existing UI data.",
+    "killRule": "Defeat targets refer to monster role IDs. Bind one real name/species/art set per role before rendering; target icon, list name, tracker name and monster detail must use that same binding.",
+    "dropRule": "suggestedDropRewardIds identify allowed illustrated drop types only, with no probability or guaranteed drop counts. Quest reward quantities are separate explicit rewards; actual drop rates are not invented.",
+    "targetTextRule": "Resolve {monsterName} from the bound monster catalog, {itemName} from current inventory-content.json, and {targetLabel} from the quest. Render progress as integers, never expose placeholder role labels in a final game preview.",
+    "fixedTextRule": "Quest titles and business copy stay independent text layers; only fixed symbolic talisman marks may be painted into assets.",
+    "failureRule": "Failure/retreat does not auto-complete targets, auto-claim rewards or clear historical completed tasks. Existing partial progress persistence is an illustrative design choice, not a server rule."
+  },
+  "artScopeRecommendation": {
+    "questScreenFamiliesPerOrientation": [
+      "main_list_active",
+      "side_list_claimable",
+      "daily_list_completed",
+      "detail_ready",
+      "detail_claimed",
+      "detail_locked",
+      "empty_filtered",
+      "tracked_hud"
+    ],
+    "questScreensRecommended": 16,
+    "optionalSharedStates": [
+      "tracker_empty",
+      "claim_feedback_success",
+      "claim_feedback_failure"
+    ],
+    "sharedStatesPolicy": "A reused state control and written mapping may cover the same feedback on multiple parent screens; do not require a fresh baked screen for each quest or each progress integer.",
+    "monsterScreenFamiliesPerOrientation": [
+      "bestiary_overview",
+      "bestiary_ordinary",
+      "bestiary_elite",
+      "bestiary_boss",
+      "bestiary_detail_mob01",
+      "bestiary_detail_mob02",
+      "bestiary_detail_mob03",
+      "bestiary_detail_mob04",
+      "bestiary_detail_elite01",
+      "bestiary_detail_boss01"
+    ],
+    "monsterUIScreensRecommended": 20,
+    "monsterRuntimeTypesRecommended": 6,
+    "monsterStaticAssetsPerType": [
+      "clean transparent master or retained formal source",
+      "registered runtime sprite at documented game display size",
+      "portrait/icon derived from the same identity"
+    ],
+    "monsterMotionRequirement": "Inspect source audit first. Preserve existing real formal frame sets when available. A single still is not called an animation; any missing requested action remains explicit in the final production contract.",
+    "sourceAndAcceptance": [
+      "Per-file provenance/model evidence",
+      "Actual alpha/size/hash",
+      "Root/pivot/display scale",
+      "Action/frame/direction availability",
+      "Task-to-monster-to-art mapping",
+      "Unity import recommendations marked unverified"
+    ]
+  },
+  "rootMustFinalize": [
+    "Validate produced PNG hashes, Alpha, sprite frames and warnings against monster export ledger.",
+    "Validate final screen and asset totals and update package after production."
+  ],
+  "catalogVersion": 2,
+  "bindingEvidence": {
+    "checkedDate": "2026-10-26",
+    "readOnlyReferenceRoot": "F:\\work\\image",
+    "actualViewedReferences": [
+      "designs/mail-ui-v1/01-mail-event.png",
+      "designs/team-ui-v2/team-ui-v2.png",
+      "designs/pets-xianling-20260924/previews/E-roster.png"
+    ],
+    "sourceRoleRetained": true,
+    "newGenerationInThisExpansion": false,
+    "demoStatsNotConfirmedGameBalance": true,
+    "fixedNamesAndTextIndependentFromArtwork": true
+  }
+}

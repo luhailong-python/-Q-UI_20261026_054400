@@ -2,6 +2,8 @@
 
 按2026-11-29用户“只要做完图”的范围，当前配置所需图片已完成：242个正式运行ID、131张UI、11身份44帧，373张图片解码及逐项SHA匹配。26组新母图已归一为115个正式替换，Unity导入与审片通过。完整游戏玩法与设备终验属于独立范围，不作为本轮图片交付的欠项。[当前图片完成记录](full-game-art-v1/records/picture-delivery-acceptance-20261129.json)
 
+2026-11-30补齐[131张道家Q版春节界面](full-game-art-v1/spring-ui-v1-20261130/index.html)、31种控件及12张春节饰件切片；三国、水浒、西游各10名主要人物已有完整原画、[30张专用头像](full-game-art-v1/candidates/classic-main-cast-30-v1-20261130/portraits-v1/README.md)和[30张图鉴候选卡面](full-game-art-v1/candidates/classic-main-cast-30-v1-20261130/cards-v1/index.html)。本轮新生成真实附入同类参考，技术合成与裁切逐图记录实际输入，未补写历史来源。春节界面131项状态、文字、矩形保留，实际字形与新饰件重叠0；新版本仍待用户视觉采用。[本批无损图片阶段包](full-game-art-v1/delivery/yifu_zhen_wanyao_spring_ui_and_portraits_stage_20261130.zip) · [逐项状态与范围](full-game-art-v1/docs/ART_PICTURE_STATUS_20261130.md)。为避免重复保存，131张春节最终PNG与布局以这一份ZIP作Git恢复副本；解压到full-game-art-v1后可离线打开审图入口。
+
 远端 `codex/reference-refresh-runtime-v3` 已上传全部v3正式资源和114MB增量ZIP，提交8ffd48fde276875a670c288877d294556542bb93及ZIP的LFS下载动作已核验；此前 `codex/reference-runtime-v3-sources` 仍保留源文件备份。新说明、追溯结果及扩展候选在完整交付分支后续正常提交，不改写既有历史。
 
 [最新逐图参考追溯](full-game-art-v1/records/reference-evidence-recheck-20261129/README.md)：242项中188项有明确参数或回执，8项有当时会话附图说明但绝对身份未全证，41项是已验复用、母图调用未确认，5项为程序资源。131张UI均为有实际图片依赖的技术排版，不能冒称131次独立AI调用，也不把未确认历史补记成曾附图。
