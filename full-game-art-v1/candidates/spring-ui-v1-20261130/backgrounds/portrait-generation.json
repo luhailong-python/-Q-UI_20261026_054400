@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "status": "visually-reviewed-candidate-ready-for-ui-replay-pending-user",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "orientation": "portrait",
+  "referenceViewingEvidence": "本轮已实际view_image打开并完整查看该已验庭院原PNG；每次实际调用前再打开选定同一原图。",
+  "references": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\backgrounds\\bg_courtyard_portrait.png",
+      "purpose": "本项目已验同类庭院：精确镜头/建筑道路位置、道家Q版环境画法和青玉象牙暖金材质；仅新增春节物件并压制不合新口径的过亮灯笼",
+      "sha256": "7270768f412aef435fc2e7799bfd8ac527a2ca8d89f0312709eb6f33663256dd",
+      "actuallyViewed": true
+    }
+  ],
+  "actualSubmittedToolArguments": {
+    "prompt": "将附图中本项目已验收的道家Q版高清手绘仙门庭院，做成清楚可辨的春节版本。严格保留原视角、建筑位置、青玉屋瓦/象牙石铺地/暖金细饰、山峦与太极练功坪构图，继续为游戏UI提供安静宽阔留白；不要添加人物、UI面板或标题。春节不是只有桃花绿树：在门柱/亭柱自然贴成对的哑红春联，左联清晰写「迎春纳福」，右联写「吉庆安康」，适量小横批「新春大吉」；门扇或窗棂加小红色福字窗花，檐角少量红绸中国结和一对红灯笼。墙脚/栏杆旁可有少量小金元宝钱串、礼盒、未点燃鞭炮串与几片红纸屑，不占用路面或中央练功坪。春节装饰自然适度，主要配色仍青玉绿、象牙、克制暖金，红色只作节庆点缀。坚持明亮柔和的白日日景，天空和地面保留层次，灯笼不点亮；压制原图灯笼过亮高光。绝无夜景黄昏、过曝泛白、霓虹光边、发光雾、密集亮粒、烟花爆炸或浓烟。石路和中部空场必须完全畅通，前景保留大面积可叠角色/操作UI的干净空间，别摆满年货。不要另起写实摄影画风、不要改变已有游戏美术比例材质，不使用三国志11或其他现成游戏影视图。保留原图完整画面，不加黑边/文字水印/徽章，背景是不透明完整场景。严格竖版9:16，与原图同样的纵深石阶、远处门亭和前景太极铺地构图；远门和两侧亭柱自然贴春联，装饰沿边与檐角布局，纵向中部石路完全保留。",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\backgrounds\\bg_courtyard_portrait.png"
+    ],
+    "transparent_background": false
+  },
+  "actualCallCompleted": true,
+  "startedAtUtc": "2026-11-30T10:48:41.289Z",
+  "completedAtUtc": "2026-11-30T10:49:38.501Z",
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-1d1a-7e70-a40d-92378e616268\\exec-f1c0f601-cddf-4437-81db-5810fb043388.png",
+  "toolResultOutputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-1d1a-7e70-a40d-92378e616268 as C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-1d1a-7e70-a40d-92378e616268\\exec-f1c0f601-cddf-4437-81db-5810fb043388.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "output": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+    "sha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+    "size": [
+      941,
+      1672
+    ],
+    "mode": "RGB",
+    "alphaRange": null,
+    "nativeFileMtimeObservedUtc": "2026-11-30T10:49:37.902898+00:00"
+  },
+  "visualReview": {
+    "actuallyOpenedNativeOrFaithfulFullImageInspection": true,
+    "inspection": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\portrait-inspection.jpg",
+    "pairedCoupletsAndRedLanternFuKnotsVisible": true,
+    "daylightAndRestrainedHighlights": true,
+    "centralUiAndRoadSpaceClear": true,
+    "noNewCharactersOrInterfaceBakedIntoBackground": true,
+    "oldOriginalUnchanged": true
+  }
+}

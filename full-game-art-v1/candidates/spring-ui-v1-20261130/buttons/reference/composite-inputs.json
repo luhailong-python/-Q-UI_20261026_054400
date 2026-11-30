@@ -1,0 +1,43 @@
+{
+  "composite": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-states.jpg",
+  "sha256": "174c1a037497c50da91699836e0dad2bce8e7bec96fcfeb2cb843b87e23550e0",
+  "includedOriginalImages": [
+    {
+      "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+      "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary.png",
+      "sha256": "7dba28ed4f98d53eee1ca7bdfb64fc039982181c5f2fd5096ed6a1eb984a1fe8",
+      "purpose": "primary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+    },
+    {
+      "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_pressed.png",
+      "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_pressed.png",
+      "sha256": "d1e63aaa2b386b7ff846a18ebc44f387df86c480bf616ba557a9f7251248030e",
+      "purpose": "primary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+    },
+    {
+      "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+      "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_disabled.png",
+      "sha256": "513e7b3938f64bb0fecab2f249257a03b161899bbbed4a98b6c2dd7a2d6e8ebf",
+      "purpose": "primary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+    },
+    {
+      "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary.png",
+      "sha256": "f7cdde49b3e54b64c767ae72cf97cf9a3d443eaabc2f89caa64cb2a24a47bf1e",
+      "purpose": "secondary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+    },
+    {
+      "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_pressed.png",
+      "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_pressed.png",
+      "sha256": "c98058405cdef95dd9ed8d1614160de1d24c7e632f09dd0e6874bfdf1a618e0c",
+      "purpose": "secondary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+    },
+    {
+      "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_disabled.png",
+      "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_disabled.png",
+      "sha256": "eca47b4ad306b0fde3edc2a4ab1b2c830bed0bca2d096f079e5d149d879a65d0",
+      "purpose": "secondary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+    }
+  ],
+  "compositeUse": "UI控件风格/状态拼图；原source路径将来可更新，冻结副本保存当次所含源字节"
+}

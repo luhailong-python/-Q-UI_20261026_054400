@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "checkedAtUtc": "2026-11-30T11:57:53.607791+00:00",
+  "count": 12,
+  "allTwelveTechnicalPassed": true,
+  "manifestSha256": "258dcd958c2ef37040f9f56e0a1c5b18d8731cd75fe80e1a82192e56f6ac126a",
+  "nativeRequestGenerationUnchanged": {
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\request.json": "20a89f6c52ed67f366648379dd85007be017b045d7ee3e781bad1018597fc822"
+  },
+  "strongAlphaClippingDetected": false,
+  "weakAlphaSplitIds": [
+    "lantern_left",
+    "lantern_right"
+  ],
+  "sourceCropPixelRebuildMatchedCount": 12,
+  "visualReviewPassed": true,
+  "userVisualAccepted": false,
+  "visualInspection": {
+    "actuallyOpened": true,
+    "reviewer": "/root/portraits_decorations_finish",
+    "files": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-light.jpg",
+        "sha256": "6b444a8cc9514151f1c98d75bcbcf4c7a961e483042faeeea9aa0d4d7a8f6dfb"
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-dark.jpg",
+        "sha256": "5f3a7fde8639106af6b92eec244bbdd2cbfd6e67b943287e46b7488a27e4cf5c"
+      }
+    ],
+    "result": "12切片明暗底逐项查看；形制完整、福字正确，柔和材质，无可见背景底色；灯笼弱Alpha分界按记录保留。"
+  }
+}

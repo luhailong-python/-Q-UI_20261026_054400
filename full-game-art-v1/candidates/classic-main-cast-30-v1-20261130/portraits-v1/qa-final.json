@@ -1,0 +1,708 @@
+{
+  "schemaVersion": 1,
+  "checkedAtUtc": "2026-11-30T11:58:25.548331+00:00",
+  "scope": "30个静态候选头像；不是新增AI原画、动作或运行角色采用",
+  "count": 30,
+  "allThirtyPassed": true,
+  "manifest": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\manifest.json",
+  "manifestSha256": "420e3e8b029c3bf23b4b6c97eb769ba021efb480b06598bd4d6251407bd23e8b",
+  "sourceManifestSha256": "edbcf4d70ad5d38667d874f2628a782659b8b9ff64e1aaa28660ac5da923f77e",
+  "novelCounts": {
+    "三国演义": 10,
+    "水浒传": 10,
+    "西游记": 10
+  },
+  "actualNewAICalls": 0,
+  "independentCropPixelRebuildMatchedCount": 30,
+  "userVisualAccepted": false,
+  "inExistingRuntime242": false,
+  "visualInspection": {
+    "actuallyOpened": true,
+    "reviewer": "/root/portraits_decorations_finish",
+    "rootReviewerActuallyOpened": true,
+    "files": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\overview-light.jpg",
+        "sha256": "ca43b5a376e7ece763512f6cecc6999ceea432268347e200aaf5d79b6c2672ed"
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\overview-dark.jpg",
+        "sha256": "66369fbe1a077152bba38b94b97a954bca4f6b5ea9b2ab980c49683b015c6581"
+      }
+    ],
+    "result": "30人明暗底均检查，脸部、冠饰、龙角牛角完整，Alpha外缘无可见底色；肩胸和兵器下端为头像裁切。"
+  },
+  "uniqueInheritedActualReferenceCount": 8,
+  "inheritedReferencesHashVerified": {
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png": "c942b527bf569e4b0bcdecf0ea3bbc81aaaf2025455a6630dd67a74f81fbddff",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png": "189cef0421f533cf3581568b747680f3198b5d385f669f4ef05f146accfd8df1",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\zhu-bajie-before-rake-repair.png": "745833da65e7c0ad28ff5b4d1027fde74b10826304bfbe9e308739d547681dbb",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png": "cb4339d7ff49ab41de05cb7403d9a41356bf3b8c763cc5faf55396763ee02dc3"
+  },
+  "assets": [
+    {
+      "id": "liu-bei",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\liu-bei-portrait-512.png",
+      "sha256": "4036dc6115f89f96075f81306233b4059f48df5a34875da13a12ea4198aae7b4",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "guan-yu",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\guan-yu-portrait-512.png",
+      "sha256": "7abc61f3a98c98e21bcbe59171fd9404f1148ec5d608a6275430f1662ecfabd7",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "zhang-fei",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\zhang-fei-portrait-512.png",
+      "sha256": "0ea163bfa27b09705ed37689ab4316413945aa6dadee36f82127241d0e50e5fc",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "zhao-yun",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\zhao-yun-portrait-512.png",
+      "sha256": "d70071b6ae0d28c864bbd1a801fe2389a98958c8df16dda8f8763571ec384ad5",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "zhuge-liang",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\zhuge-liang-portrait-512.png",
+      "sha256": "60ace44a4706ecf6576be38d7eafd706d53827396e23f3fb703b610bcd97daaa",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "cao-cao",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\cao-cao-portrait-512.png",
+      "sha256": "957de81de7b90c45f53cd06ae8573e7a965327c805d2cc6a4b593a08ac2ad729",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "sun-quan",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\sun-quan-portrait-512.png",
+      "sha256": "53ac0e1a048414e5acadd66ea9c2c1183e2dd5740bf79b4f2767228ebd1a99cb",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "lu-bu",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\lu-bu-portrait-512.png",
+      "sha256": "02fcc73e99d70e6516736a8fb316b5f75e0dbb7790a551291fa593424a32dcda",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "zhou-yu",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\zhou-yu-portrait-512.png",
+      "sha256": "99187fa0dbe04aabdf01011e195ac09271cb9fd40ea8995b63491d4d4f66353d",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "diao-chan",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\diao-chan-portrait-512.png",
+      "sha256": "acef3b971007c13cd86cc3d8bd1a8c71593c49245706eeb0e36237d63e13b59f",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "song-jiang",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\song-jiang-portrait-512.png",
+      "sha256": "d6e1633e00491ccaef45d5c6e821d12c753097516fb3c123acf8a85cd2024d5a",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "wu-yong",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\wu-yong-portrait-512.png",
+      "sha256": "621f0b867becd85e9533166102d252563af9888f85b08bac523026793eda022e",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "chao-gai",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\chao-gai-portrait-512.png",
+      "sha256": "c0101d928bec10020cbb4b7cf4175eb0a2d92867234558780c4ba9fdebd3a03a",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "li-kui",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\li-kui-portrait-512.png",
+      "sha256": "99da28e83e2e34f29df3e3c8a3233128b1cfa44fb696e962944caa29a8e7f239",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "wu-song",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\wu-song-portrait-512.png",
+      "sha256": "6d963e13e01943e22d3b58c8543a40a974e305c55119639a5e6c5b1df3b26dc7",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "lin-chong",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\lin-chong-portrait-512.png",
+      "sha256": "b4a3ce00345f8a4663cbb1349583cd0d72bda1ee7c217a698ae74da76945178f",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "lu-zhishen",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\lu-zhishen-portrait-512.png",
+      "sha256": "5820f8d05bb7bef387d7f6ee45140bf2967554bb49e6a83c60cf8aab1b02824b",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "yan-qing",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\yan-qing-portrait-512.png",
+      "sha256": "035dab069f628af1869c5a8892bb7cf33da6d773df848685764fb141bf7f6965",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "gong-sun-sheng",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\gong-sun-sheng-portrait-512.png",
+      "sha256": "70da45933c473c280f4a741feffdcc95276a3e9e479d11ff599764490aa6249d",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "hu-sanniang",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\hu-sanniang-portrait-512.png",
+      "sha256": "0d9f88658ff830bc9dfda8875e2f820292bcdecb1a0bfd04d5908211e7def31c",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "sun-wukong",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\sun-wukong-portrait-512.png",
+      "sha256": "92ca7e38aada5db70b6463de6a6c44692a3a1c1da7f7ba5d236dcab8ffaa84f5",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "tang-sanzang",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\tang-sanzang-portrait-512.png",
+      "sha256": "6dd3d1f5aaa97ae7768c770afe0d0ceaaa65b41bba2c93f3269a36cef4bf61a0",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "zhu-bajie",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\zhu-bajie-portrait-512.png",
+      "sha256": "4cc6743535165ca750cd3b6cc6b8e7ac0b9703ca190337a168bb98cbf1146c0a",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "sha-wujing",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\sha-wujing-portrait-512.png",
+      "sha256": "ec71285aef8db63826aca443c30d8c92811127a8a6f78fe90488c0cf766291e7",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "xiao-bai-long",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\xiao-bai-long-portrait-512.png",
+      "sha256": "429acfed695ac36a6f484b7db0ee13a61eec7b37a5149981124c3653ea629019",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "guan-yin",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\guan-yin-portrait-512.png",
+      "sha256": "b43f35cd1aedc66abcca11af1fac2cc0a529a9d68ba75548d3a1a6f0bb271284",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "niu-mo-wang",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\niu-mo-wang-portrait-512.png",
+      "sha256": "6db582ecf65f006345ea5ae88838130d1184ca4064588f7c204e917c0ff7fafe",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": false,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "tie-shan-gong-zhu",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\tie-shan-gong-zhu-portrait-512.png",
+      "sha256": "59ba9046225229ad46a94dfba7756cc1fcc46a3e57c2b0471d48a6da0cf7f441",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "hong-hai-er",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\hong-hai-er-portrait-512.png",
+      "sha256": "041450caab6702181289b98e847606d60a6c59fc205c8faeb42be2f0a6d27071",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "bai-gu-jing",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\bai-gu-jing-portrait-512.png",
+      "sha256": "eefe94be8f72ab20d7c550ec2b3fa52e6dbf4895d21118591671cfa8d71261c4",
+      "independentCropPixelRebuildMatched": true,
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "nativeAndGenerationHashesPassed": true,
+      "actualLastAIArgumentsReferencesMatched": true,
+      "firstCallStyleReferencesVerified": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false
+    }
+  ]
+}

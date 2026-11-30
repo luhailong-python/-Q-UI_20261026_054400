@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .DS_Store
 unity-project-v1/IntegrationReports/**/*.log
+# Recreated UI work area; the final lossless PNGs/layouts are backed up in the stage ZIP.
+/full-game-art-v1/spring-ui-v1-20261130/shadow/
+/full-game-art-v1/spring-ui-v1-20261130/designs/

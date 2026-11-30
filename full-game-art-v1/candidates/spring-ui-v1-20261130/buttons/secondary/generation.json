@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "status": "generated-awaiting-normalization",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "kind": "secondary",
+  "startedAtUtc": "2026-11-30T11:46:28.293Z",
+  "completedAtUtc": "2026-11-30T11:47:07.333Z",
+  "nativeSourceFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-1d1a-7e70-a40d-92378e616268\\exec-8c82491b-e761-41c4-bdf2-27ef8d184d39.png",
+  "nativeFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\secondary\\native.png",
+  "nativeSha256": "feea7a58dcdb84a51997afea9bd6037b37956de50c02231a9abb5565ff810053",
+  "actualSubmittedToolArguments": {
+    "prompt": "为本项目道家Q版春节UI重新绘制一张可切片的三态按钮母图。附图1是现有主/副按钮六态风格拼图，只参考指定的一列的框型、玉绿象牙暖金手绘材质与清楚状态顺序，不复制拼图里的英文标签或纸色画布；附图2是本轮春节饰件，只用于红绸中国结、红灯笼、福斗方、元宝钱串和金云的细节语言，绝不复制它透明像素底下的颜色光晕。画面上下三行，依次正常/按下/禁用，每行恰好一个独立、等大小、同结构的无字横条按钮，互相之间至少60像素完全透明带，四周至少32像素留白，按钮包括边饰完整不裁。每个按钮左右各最外8%宽内自然融合小红绸结/小元宝或红灯笼，中心84%必须空净供代码文字使用；饰件不能横穿中心，不能超出原矩形按钮高度/宽度，也不要大块春节背景或多余悬挂物。仍以青玉绿、象牙暖纸、克制暖金为主体，红色作明确而适度的春节点缀，不是只改整图色调；高清精细手绘Q版，柔和日景材质，金属哑光。三种状态肉眼清楚区分，按下有明显更深内凹感与边框受压感；禁用明显低饱和低对比但保清晰轮廓。真正透明背景，不是米纸海报，无场景/地面/投影/光晕/发光粒子/夜景/霓虹/过曝高光，无任何文字/标号/水印/网格/标题，不能把普通PNG背景画成光雾。不要重画角色或其它元素，不使用三国志11或现成游戏影视造型。本张只画副按钮，参考附图1右列。每条宽高比例约271:82（约3.30:1），如原象牙暖纸配玉金细边。正常中心象牙米白纤维纸；按下中心明显深一档茶米色并有内凹暗边；禁用中心浅灰米纸、边框红饰低饱和弱化；三态中心都能放深绿色文字。",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-states.jpg",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png"
+    ],
+    "transparent_background": true
+  },
+  "references": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-states.jpg",
+      "sha256": "174c1a037497c50da91699836e0dad2bce8e7bec96fcfeb2cb843b87e23550e0",
+      "purpose": "本项目同类按钮框型/材质/三状态拼图；本次实际输入为该拼图",
+      "actuallyViewed": true,
+      "inspectionPreview": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-inspection.jpg",
+      "includedOriginalImages": [
+        {
+          "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+          "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary.png",
+          "sha256": "7dba28ed4f98d53eee1ca7bdfb64fc039982181c5f2fd5096ed6a1eb984a1fe8",
+          "purpose": "primary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+        },
+        {
+          "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_pressed.png",
+          "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_pressed.png",
+          "sha256": "d1e63aaa2b386b7ff846a18ebc44f387df86c480bf616ba557a9f7251248030e",
+          "purpose": "primary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+        },
+        {
+          "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+          "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_disabled.png",
+          "sha256": "513e7b3938f64bb0fecab2f249257a03b161899bbbed4a98b6c2dd7a2d6e8ebf",
+          "purpose": "primary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+        },
+        {
+          "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+          "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary.png",
+          "sha256": "f7cdde49b3e54b64c767ae72cf97cf9a3d443eaabc2f89caa64cb2a24a47bf1e",
+          "purpose": "secondary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+        },
+        {
+          "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_pressed.png",
+          "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_pressed.png",
+          "sha256": "c98058405cdef95dd9ed8d1614160de1d24c7e632f09dd0e6874bfdf1a618e0c",
+          "purpose": "secondary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+        },
+        {
+          "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_disabled.png",
+          "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_disabled.png",
+          "sha256": "eca47b4ad306b0fde3edc2a4ab1b2c830bed0bca2d096f079e5d149d879a65d0",
+          "purpose": "secondary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+        }
+      ]
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+      "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+      "purpose": "本轮实际附图春节母图的哑红绸/灯笼/元宝钱串/福斗方/金云；仅取节庆元素与色材，不取透明底RGB光晕",
+      "actuallyViewed": true
+    }
+  ],
+  "outputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-1d1a-7e70-a40d-92378e616268 as C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-1d1a-7e70-a40d-92378e616268\\exec-8c82491b-e761-41c4-bdf2-27ef8d184d39.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+}

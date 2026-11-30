@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "status": "native-generated-awaiting-alpha-and-slice-QA",
+  "scope": "春节版道家Q版UI装饰六项独立候选；不覆盖原UI",
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "references": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+      "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+      "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+      "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+      "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+      "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+      "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+    }
+  ],
+  "actualSubmittedToolArguments": {
+    "prompt": "制作《一符镇万妖》春节版道家Q版UI装饰素材母图。是真正中国春节，不是只画春季花草。严格参照输入图的本项目已验青玉/象牙/暖金细线高清手绘质感，少量朱红绸纸作节庆点缀；不另起画风。输入1仅供标题边饰材质与云纹，不重画其大底板；输入2仅供圆润灯笼形制，不要复制其明亮发光；输入3仅供细线分隔饰。整体柔和日景材质、哑金与哑红，绝不发光或过曝。画一张横向3:2透明素材图（可3072×2048），3列×2行共六个独立格，但不画格线或标签；各格之间有宽100px从头到尾贯穿的纯透明切片带，四边至少40px透明留白，六件互不接触、完整不裁断。上排从左到右：1一个短横向标题顶饰，顶部小红绸中国结，下方两侧各一个克制哑金如意云卷，左右对称，中间大面积完全透明空白供日后UI标题文字，不画底板、不画文字；2一对独立的小朱红纸灯笼，暖金细边与短金流苏，左右并列、大小一致，纸面哑光低亮，没有内部灯光、光晕或地面影；3一张可挂UI角部的小红纸正方斗方旋转成菱形，细暖金边，中间只有一个准确正向金色汉字“福”（礻+畐，不能错成禧/富/囍，不能倒写），不含别的字。下排从左到右：4一对可分别贴在左上/右上UI角的小L形朱红绸角花，点缀小剪纸窗花，左右镜像，内部留透明，不画大整幅窗框；5小哑金元宝、三四枚方孔铜钱的钱串与小红绸结，紧凑完整组合，低反光、不画亮白高光，不生成额外堆积财宝；6一个窄短横向春节分隔饰，小簇朱红梅花配两侧细哑金云纹线条，轻盈线性，中央留白，不画粗底板。六格均是可直接透明叠加在原青玉象牙UI上的小饰物。全图背景必须Alpha0真正透明，禁止白底/纸底/透明棋盘烘焙/半透明雾、地面、影子、场景、人物、霓虹、密集光粒、夜景黄昏、过曝白边、大底板或其它文字。除第三格单个准确福字外，不允许任何汉字、英文、数字、签名或标签。",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png"
+    ],
+    "transparent_background": true
+  },
+  "actualCallCompleted": true,
+  "startedAtUtc": "2026-11-30T10:14:27.556Z",
+  "completedAtUtc": "2026-11-30T10:15:21.180Z",
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a22b6f-94f0-7f53-8631-87dd600f8fd3\\exec-420aadd6-fd75-4479-b446-ea8742e314d1.png",
+  "toolResultOutputHint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a22b6f-94f0-7f53-8631-87dd600f8fd3 as C:\\Users\\luyua\\.codex\\generated_images\\01a22b6f-94f0-7f53-8631-87dd600f8fd3\\exec-420aadd6-fd75-4479-b446-ea8742e314d1.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+  "output": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+    "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "nativeFileMtimeObservedUtc": "2026-11-30T10:15:20.621058+00:00"
+  }
+}

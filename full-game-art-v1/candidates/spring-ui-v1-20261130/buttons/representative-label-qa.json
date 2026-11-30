@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "status": "representative-label-check-passed",
+  "manifestFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\assets.json",
+  "manifestSha256": "2a9df9e3708ea2b4261abe45e6253448c50e0842686d5c139f3c153fb4f9cbc7",
+  "checks": [
+    {
+      "id": "assets/common/button_primary.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\assets\\common\\button_primary.png",
+      "sha256": "db0ece14ae25bb6ed4fba8e62b3874689e058b38d0b00d1444a9f2dbd120e2db",
+      "label": "开始修行",
+      "fontFile": "C:\\Windows\\Fonts\\msyh.ttc",
+      "fontSize": 24,
+      "actualInkBounds": [
+        140,
+        38,
+        236,
+        62
+      ],
+      "newDecoratedEndMaskOverlapPixels": 0,
+      "maskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted-masks\\assets\\common\\button_primary.png",
+      "maskSha256": "5906afc55382d05c3f1ffe59c8cbedf61ee08cf632ab123b9f86b09aee49a730",
+      "minimumCenterWidth": 212,
+      "actualInkWidth": 96
+    },
+    {
+      "id": "assets/common/button_primary_pressed.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\assets\\common\\button_primary_pressed.png",
+      "sha256": "ce258deb308f1399f15f7f79ba0925869485fb9b885f27d2320cff2822880899",
+      "label": "开始修行",
+      "fontFile": "C:\\Windows\\Fonts\\msyh.ttc",
+      "fontSize": 24,
+      "actualInkBounds": [
+        140,
+        38,
+        236,
+        62
+      ],
+      "newDecoratedEndMaskOverlapPixels": 0,
+      "maskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted-masks\\assets\\common\\button_primary_pressed.png",
+      "maskSha256": "f9ed277eee1136897cc3e33a357fe9ea980ebf6e0c994283cf696d29389f4bfe",
+      "minimumCenterWidth": 214,
+      "actualInkWidth": 96
+    },
+    {
+      "id": "assets/common/button_primary_disabled.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\assets\\common\\button_primary_disabled.png",
+      "sha256": "306da34f24a9f3c1ab72f7682f92d4d2d0ee55bfa0a2ed20ded13b79dc8486da",
+      "label": "暂无可用",
+      "fontFile": "C:\\Windows\\Fonts\\msyh.ttc",
+      "fontSize": 24,
+      "actualInkBounds": [
+        140,
+        38,
+        235,
+        61
+      ],
+      "newDecoratedEndMaskOverlapPixels": 0,
+      "maskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted-masks\\assets\\common\\button_primary_disabled.png",
+      "maskSha256": "241df9e354d0534c3272e19fc6dd2d96189349cea5f5aaf476cfe32b7bb52a14",
+      "minimumCenterWidth": 214,
+      "actualInkWidth": 95
+    },
+    {
+      "id": "assets/common/button_secondary.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\assets\\common\\button_secondary.png",
+      "sha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "label": "查看详情",
+      "fontFile": "C:\\Windows\\Fonts\\msyh.ttc",
+      "fontSize": 24,
+      "actualInkBounds": [
+        88,
+        31,
+        184,
+        54
+      ],
+      "newDecoratedEndMaskOverlapPixels": 0,
+      "maskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted-masks\\assets\\common\\button_secondary.png",
+      "maskSha256": "da12a5f9d278921892ada8ecc086e822c8af522c8361f7869eadb1bdcdfed7c2",
+      "minimumCenterWidth": 133,
+      "actualInkWidth": 96
+    },
+    {
+      "id": "assets/common/button_secondary_pressed.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\assets\\common\\button_secondary_pressed.png",
+      "sha256": "3b140da9e534d8e10a7444f4a3c422c644bf5f94c7b0dcf992385e59c23c6e25",
+      "label": "查看详情",
+      "fontFile": "C:\\Windows\\Fonts\\msyh.ttc",
+      "fontSize": 24,
+      "actualInkBounds": [
+        88,
+        31,
+        184,
+        54
+      ],
+      "newDecoratedEndMaskOverlapPixels": 0,
+      "maskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted-masks\\assets\\common\\button_secondary_pressed.png",
+      "maskSha256": "0187a24ac87d48e869ca3533a74febe1650414a9fd6a0795ea80b91ae01d8dd1",
+      "minimumCenterWidth": 133,
+      "actualInkWidth": 96
+    },
+    {
+      "id": "assets/common/button_secondary_disabled.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\assets\\common\\button_secondary_disabled.png",
+      "sha256": "66b624b122a4e6788c718d2830e81328a23bc75a207fb7be528f858c065dbf13",
+      "label": "暂无可用",
+      "fontFile": "C:\\Windows\\Fonts\\msyh.ttc",
+      "fontSize": 24,
+      "actualInkBounds": [
+        88,
+        31,
+        183,
+        54
+      ],
+      "newDecoratedEndMaskOverlapPixels": 0,
+      "maskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted-masks\\assets\\common\\button_secondary_disabled.png",
+      "maskSha256": "d9ad89aea86e1f891070a3fc0232728a156844646d560c90707a44b4811e895d",
+      "minimumCenterWidth": 133,
+      "actualInkWidth": 95
+    }
+  ],
+  "allSixStateRepresentativeInkChecksPassed": true,
+  "representsAll131Screens": false,
+  "previewFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\buttons-six-states-with-labels-light-dark.jpg",
+  "previewSha256": "50e29af13b897d7007867f29585c2c3ced7b005cbc8dd214952f638bf4b68852",
+  "fontBinaryCopied": false,
+  "note": "实际输出尺寸、四字24px代表文字与新端饰真实alpha不相交。全131页所有真实字符串/字号/绘制border仍由重放器逐实例检查，不据样例夸大。"
+}

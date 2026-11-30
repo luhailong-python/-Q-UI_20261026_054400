@@ -1,0 +1,1252 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-11-30T11:57:53.601894+00:00",
+  "scope": "春节道家Q版饰件六项与左右子片，共12；独立候选，不覆盖原UI",
+  "count": 12,
+  "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+  "nativeSha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+  "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+  "nativeGenerationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+  "actualNewAICalls": 0,
+  "actualNativeMotherAICalls": 1,
+  "inheritedActualNativeAICallReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+      "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+      "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+      "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+      "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+      "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+      "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+    }
+  ],
+  "technicalChecksPassed": true,
+  "visualReviewPassed": true,
+  "userVisualAccepted": false,
+  "assets": [
+    {
+      "id": "title_ribbon_cloud",
+      "name": "红绸金云标题顶饰",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\title_ribbon_cloud.png",
+      "sha256": "d633540215dc5ac8109ba2b68cab6fc751ef98dfacd90a47cdf80007c3550c43",
+      "size": [
+        582,
+        316
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        253
+      ],
+      "visibleBounds": [
+        8,
+        8,
+        574,
+        308
+      ],
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "usage": "标题顶部外侧，中央透明留字；不得覆盖标题文字",
+      "technicalInputImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本切片实际原生像素输入：红绸金云标题顶饰形制、颜色与Alpha"
+        }
+      ],
+      "sourceCropBox": [
+        0,
+        0,
+        620,
+        512
+      ],
+      "sourceCropConvention": "[left,top,right,bottom), native pixels",
+      "sourceCropEdgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "sourceBoundaryHasWeakAlpha": false,
+      "sourceBoundaryStrongAlphaOver16Clipped": false,
+      "nativeContentCropBox": [
+        44,
+        125,
+        610,
+        425
+      ],
+      "transparentPadding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "resampling": false,
+      "alphaOneTailPixelsClearedInSourceROI": 30204,
+      "sourcePixelsPreservedAfterAlphaAtMostOneTailClear": true,
+      "newAIGeneration": false,
+      "actualNewAICalls": 0,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "nativeGenerationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "inheritedActualNativeAICallReferences": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+          "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+          "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+          "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        }
+      ],
+      "referenceMeaning": "本次技术输入仅native.png；以上为母图过去一次真实AI调用输入，不是本次新增调用。",
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "visualReviewEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-light.jpg",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-dark.jpg"
+      ]
+    },
+    {
+      "id": "lantern_pair",
+      "name": "左右灯笼一对",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\lantern_pair.png",
+      "sha256": "9010ae454b11db83e1ce1095b6bcfec14c33d91c75fbc8312b1c6567818fe217",
+      "size": [
+        413,
+        437
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "visibleBounds": [
+        8,
+        8,
+        405,
+        429
+      ],
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "usage": "标题、面板两侧挂饰，成对保留完整弱透明外缘",
+      "technicalInputImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本切片实际原生像素输入：左右灯笼一对形制、颜色与Alpha"
+        }
+      ],
+      "sourceCropBox": [
+        620,
+        0,
+        1040,
+        512
+      ],
+      "sourceCropConvention": "[left,top,right,bottom), native pixels",
+      "sourceCropEdgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "sourceBoundaryHasWeakAlpha": false,
+      "sourceBoundaryStrongAlphaOver16Clipped": false,
+      "nativeContentCropBox": [
+        641,
+        35,
+        1038,
+        456
+      ],
+      "transparentPadding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "resampling": false,
+      "alphaOneTailPixelsClearedInSourceROI": 30357,
+      "sourcePixelsPreservedAfterAlphaAtMostOneTailClear": true,
+      "newAIGeneration": false,
+      "actualNewAICalls": 0,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "nativeGenerationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "inheritedActualNativeAICallReferences": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+          "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+          "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+          "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        }
+      ],
+      "referenceMeaning": "本次技术输入仅native.png；以上为母图过去一次真实AI调用输入，不是本次新增调用。",
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "visualReviewEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-light.jpg",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-dark.jpg"
+      ]
+    },
+    {
+      "id": "fu_diamond",
+      "name": "正向福字斗方",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\fu_diamond.png",
+      "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+      "size": [
+        353,
+        478
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "visibleBounds": [
+        8,
+        8,
+        345,
+        470
+      ],
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "usage": "面板外角或场景窗边，勿压文字与操作区",
+      "technicalInputImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本切片实际原生像素输入：正向福字斗方形制、颜色与Alpha"
+        }
+      ],
+      "sourceCropBox": [
+        1040,
+        0,
+        1536,
+        512
+      ],
+      "sourceCropConvention": "[left,top,right,bottom), native pixels",
+      "sourceCropEdgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "sourceBoundaryHasWeakAlpha": false,
+      "sourceBoundaryStrongAlphaOver16Clipped": false,
+      "nativeContentCropBox": [
+        1119,
+        48,
+        1456,
+        510
+      ],
+      "transparentPadding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "resampling": false,
+      "alphaOneTailPixelsClearedInSourceROI": 50330,
+      "sourcePixelsPreservedAfterAlphaAtMostOneTailClear": true,
+      "newAIGeneration": false,
+      "actualNewAICalls": 0,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "nativeGenerationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "inheritedActualNativeAICallReferences": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+          "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+          "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+          "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        }
+      ],
+      "referenceMeaning": "本次技术输入仅native.png；以上为母图过去一次真实AI调用输入，不是本次新增调用。",
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "visualReviewEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-light.jpg",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-dark.jpg"
+      ]
+    },
+    {
+      "id": "corner_pair",
+      "name": "左右红绸角花一对",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\corner_pair.png",
+      "sha256": "d0e0f5c37e3239bb78a2765f4845ad1a27e27bdc5b13271b4375feb18b882416",
+      "size": [
+        577,
+        333
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        253
+      ],
+      "visibleBounds": [
+        8,
+        8,
+        569,
+        325
+      ],
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "usage": "面板左上和右上外角，内部透明",
+      "technicalInputImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本切片实际原生像素输入：左右红绸角花一对形制、颜色与Alpha"
+        }
+      ],
+      "sourceCropBox": [
+        0,
+        512,
+        620,
+        1024
+      ],
+      "sourceCropConvention": "[left,top,right,bottom), native pixels",
+      "sourceCropEdgeAlphaMaximaTopBottomLeftRight": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sourceBoundaryHasWeakAlpha": false,
+      "sourceBoundaryStrongAlphaOver16Clipped": false,
+      "nativeContentCropBox": [
+        55,
+        591,
+        616,
+        908
+      ],
+      "transparentPadding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "resampling": false,
+      "alphaOneTailPixelsClearedInSourceROI": 39849,
+      "sourcePixelsPreservedAfterAlphaAtMostOneTailClear": true,
+      "newAIGeneration": false,
+      "actualNewAICalls": 0,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "nativeGenerationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "inheritedActualNativeAICallReferences": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+          "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+          "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+          "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        }
+      ],
+      "referenceMeaning": "本次技术输入仅native.png；以上为母图过去一次真实AI调用输入，不是本次新增调用。",
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "visualReviewEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-light.jpg",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-dark.jpg"
+      ]
+    },
+    {
+      "id": "ingot_coin_knot",
+      "name": "元宝钱串中国结",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\ingot_coin_knot.png",
+      "sha256": "e6806996279555c2664e0662e120958f7e21791ae9d046a8015c5c3cc6fe2f50",
+      "size": [
+        244,
+        452
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "visibleBounds": [
+        8,
+        8,
+        236,
+        444
+      ],
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "usage": "奖励标题或边角的小型招财挂饰，不作物品数值图标",
+      "technicalInputImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本切片实际原生像素输入：元宝钱串中国结形制、颜色与Alpha"
+        }
+      ],
+      "sourceCropBox": [
+        620,
+        512,
+        944,
+        1024
+      ],
+      "sourceCropConvention": "[left,top,right,bottom), native pixels",
+      "sourceCropEdgeAlphaMaximaTopBottomLeftRight": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sourceBoundaryHasWeakAlpha": false,
+      "sourceBoundaryStrongAlphaOver16Clipped": false,
+      "nativeContentCropBox": [
+        665,
+        542,
+        893,
+        978
+      ],
+      "transparentPadding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "resampling": false,
+      "alphaOneTailPixelsClearedInSourceROI": 14398,
+      "sourcePixelsPreservedAfterAlphaAtMostOneTailClear": true,
+      "newAIGeneration": false,
+      "actualNewAICalls": 0,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "nativeGenerationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "inheritedActualNativeAICallReferences": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+          "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+          "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+          "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        }
+      ],
+      "referenceMeaning": "本次技术输入仅native.png；以上为母图过去一次真实AI调用输入，不是本次新增调用。",
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "visualReviewEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-light.jpg",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-dark.jpg"
+      ]
+    },
+    {
+      "id": "divider_pair",
+      "name": "金云红梅分隔饰一对",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\divider_pair.png",
+      "sha256": "03da27943f0c4bcab977b69f61ca925853f9cc113fdae1ca8225d79bc39c897c",
+      "size": [
+        568,
+        201
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        253
+      ],
+      "visibleBounds": [
+        8,
+        8,
+        560,
+        193
+      ],
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "usage": "标题分隔线两侧，中央留字",
+      "technicalInputImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本切片实际原生像素输入：金云红梅分隔饰一对形制、颜色与Alpha"
+        }
+      ],
+      "sourceCropBox": [
+        944,
+        512,
+        1536,
+        1024
+      ],
+      "sourceCropConvention": "[left,top,right,bottom), native pixels",
+      "sourceCropEdgeAlphaMaximaTopBottomLeftRight": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "sourceBoundaryHasWeakAlpha": false,
+      "sourceBoundaryStrongAlphaOver16Clipped": false,
+      "nativeContentCropBox": [
+        966,
+        585,
+        1518,
+        770
+      ],
+      "transparentPadding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "resampling": false,
+      "alphaOneTailPixelsClearedInSourceROI": 19333,
+      "sourcePixelsPreservedAfterAlphaAtMostOneTailClear": true,
+      "newAIGeneration": false,
+      "actualNewAICalls": 0,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "nativeGenerationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "inheritedActualNativeAICallReferences": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+          "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+          "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+          "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        }
+      ],
+      "referenceMeaning": "本次技术输入仅native.png；以上为母图过去一次真实AI调用输入，不是本次新增调用。",
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "visualReviewEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-light.jpg",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-dark.jpg"
+      ]
+    },
+    {
+      "id": "lantern_left",
+      "name": "左灯笼",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\lantern_left.png",
+      "sha256": "7c214f738ff64982efafd8c614c4290577717e0127f1ff392edb05dafd194151",
+      "size": [
+        204,
+        368
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "visibleBounds": [
+        8,
+        8,
+        196,
+        360
+      ],
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "usage": "单独左侧挂饰；从成对母图透明间隙作矩形分开",
+      "technicalInputImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本切片实际原生像素输入：左灯笼形制、颜色与Alpha"
+        }
+      ],
+      "sourceCropBox": [
+        620,
+        0,
+        829,
+        512
+      ],
+      "sourceCropConvention": "[left,top,right,bottom), native pixels",
+      "sourceCropEdgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        1,
+        1,
+        5
+      ],
+      "sourceBoundaryHasWeakAlpha": true,
+      "sourceBoundaryStrongAlphaOver16Clipped": false,
+      "nativeContentCropBox": [
+        641,
+        98,
+        829,
+        450
+      ],
+      "transparentPadding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "resampling": false,
+      "alphaOneTailPixelsClearedInSourceROI": 14206,
+      "sourcePixelsPreservedAfterAlphaAtMostOneTailClear": true,
+      "newAIGeneration": false,
+      "actualNewAICalls": 0,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "nativeGenerationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "inheritedActualNativeAICallReferences": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+          "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+          "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+          "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        }
+      ],
+      "referenceMeaning": "本次技术输入仅native.png；以上为母图过去一次真实AI调用输入，不是本次新增调用。",
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "visualReviewEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-light.jpg",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-dark.jpg"
+      ]
+    },
+    {
+      "id": "lantern_right",
+      "name": "右灯笼",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\lantern_right.png",
+      "sha256": "0bd6bd6d3e802e39d628e18a1df3b0a39b7955f1a6cb38f8c6bab0f7fcd06e58",
+      "size": [
+        225,
+        437
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "visibleBounds": [
+        8,
+        8,
+        217,
+        429
+      ],
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "usage": "单独右侧挂饰；从成对母图透明间隙作矩形分开",
+      "technicalInputImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本切片实际原生像素输入：右灯笼形制、颜色与Alpha"
+        }
+      ],
+      "sourceCropBox": [
+        829,
+        0,
+        1040,
+        512
+      ],
+      "sourceCropConvention": "[left,top,right,bottom), native pixels",
+      "sourceCropEdgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        1,
+        6,
+        1
+      ],
+      "sourceBoundaryHasWeakAlpha": true,
+      "sourceBoundaryStrongAlphaOver16Clipped": false,
+      "nativeContentCropBox": [
+        829,
+        35,
+        1038,
+        456
+      ],
+      "transparentPadding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "resampling": false,
+      "alphaOneTailPixelsClearedInSourceROI": 16151,
+      "sourcePixelsPreservedAfterAlphaAtMostOneTailClear": true,
+      "newAIGeneration": false,
+      "actualNewAICalls": 0,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "nativeGenerationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "inheritedActualNativeAICallReferences": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+          "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+          "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+          "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        }
+      ],
+      "referenceMeaning": "本次技术输入仅native.png；以上为母图过去一次真实AI调用输入，不是本次新增调用。",
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "visualReviewEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-light.jpg",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-dark.jpg"
+      ]
+    },
+    {
+      "id": "corner_left",
+      "name": "左上红绸角花",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\corner_left.png",
+      "sha256": "a42b5ba468d4102dd16256c82367a753b2f041b285cfba005d599cf99527f207",
+      "size": [
+        236,
+        304
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        253
+      ],
+      "visibleBounds": [
+        8,
+        8,
+        228,
+        296
+      ],
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "usage": "面板左上外角，勿覆盖实际文字",
+      "technicalInputImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本切片实际原生像素输入：左上红绸角花形制、颜色与Alpha"
+        }
+      ],
+      "sourceCropBox": [
+        0,
+        512,
+        310,
+        1024
+      ],
+      "sourceCropConvention": "[left,top,right,bottom), native pixels",
+      "sourceCropEdgeAlphaMaximaTopBottomLeftRight": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sourceBoundaryHasWeakAlpha": false,
+      "sourceBoundaryStrongAlphaOver16Clipped": false,
+      "nativeContentCropBox": [
+        55,
+        615,
+        275,
+        903
+      ],
+      "transparentPadding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "resampling": false,
+      "alphaOneTailPixelsClearedInSourceROI": 16452,
+      "sourcePixelsPreservedAfterAlphaAtMostOneTailClear": true,
+      "newAIGeneration": false,
+      "actualNewAICalls": 0,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "nativeGenerationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "inheritedActualNativeAICallReferences": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+          "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+          "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+          "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        }
+      ],
+      "referenceMeaning": "本次技术输入仅native.png；以上为母图过去一次真实AI调用输入，不是本次新增调用。",
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "visualReviewEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-light.jpg",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-dark.jpg"
+      ]
+    },
+    {
+      "id": "corner_right",
+      "name": "右上红绸角花",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\corner_right.png",
+      "sha256": "550590c8631131baea4ae155741c119ebb9a5123ad3fde366910290b96519e0c",
+      "size": [
+        280,
+        333
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        253
+      ],
+      "visibleBounds": [
+        8,
+        8,
+        272,
+        325
+      ],
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "usage": "面板右上外角，勿覆盖实际文字",
+      "technicalInputImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本切片实际原生像素输入：右上红绸角花形制、颜色与Alpha"
+        }
+      ],
+      "sourceCropBox": [
+        310,
+        512,
+        620,
+        1024
+      ],
+      "sourceCropConvention": "[left,top,right,bottom), native pixels",
+      "sourceCropEdgeAlphaMaximaTopBottomLeftRight": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sourceBoundaryHasWeakAlpha": false,
+      "sourceBoundaryStrongAlphaOver16Clipped": false,
+      "nativeContentCropBox": [
+        352,
+        591,
+        616,
+        908
+      ],
+      "transparentPadding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "resampling": false,
+      "alphaOneTailPixelsClearedInSourceROI": 23397,
+      "sourcePixelsPreservedAfterAlphaAtMostOneTailClear": true,
+      "newAIGeneration": false,
+      "actualNewAICalls": 0,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "nativeGenerationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "inheritedActualNativeAICallReferences": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+          "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+          "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+          "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        }
+      ],
+      "referenceMeaning": "本次技术输入仅native.png；以上为母图过去一次真实AI调用输入，不是本次新增调用。",
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "visualReviewEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-light.jpg",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-dark.jpg"
+      ]
+    },
+    {
+      "id": "divider_left",
+      "name": "左金云红梅分隔饰",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\divider_left.png",
+      "sha256": "d0c3149b3cf6573981cb4cfbca0a377fbb110f77b2e6c9771fa93786ffc151fb",
+      "size": [
+        268,
+        89
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        253
+      ],
+      "visibleBounds": [
+        8,
+        8,
+        260,
+        81
+      ],
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "usage": "标题左侧细线饰，中央字区外",
+      "technicalInputImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本切片实际原生像素输入：左金云红梅分隔饰形制、颜色与Alpha"
+        }
+      ],
+      "sourceCropBox": [
+        944,
+        512,
+        1224,
+        1024
+      ],
+      "sourceCropConvention": "[left,top,right,bottom), native pixels",
+      "sourceCropEdgeAlphaMaximaTopBottomLeftRight": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sourceBoundaryHasWeakAlpha": false,
+      "sourceBoundaryStrongAlphaOver16Clipped": false,
+      "nativeContentCropBox": [
+        966,
+        697,
+        1218,
+        770
+      ],
+      "transparentPadding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "resampling": false,
+      "alphaOneTailPixelsClearedInSourceROI": 10604,
+      "sourcePixelsPreservedAfterAlphaAtMostOneTailClear": true,
+      "newAIGeneration": false,
+      "actualNewAICalls": 0,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "nativeGenerationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "inheritedActualNativeAICallReferences": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+          "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+          "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+          "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        }
+      ],
+      "referenceMeaning": "本次技术输入仅native.png；以上为母图过去一次真实AI调用输入，不是本次新增调用。",
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "visualReviewEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-light.jpg",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-dark.jpg"
+      ]
+    },
+    {
+      "id": "divider_right",
+      "name": "右金云红梅分隔饰",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\divider_right.png",
+      "sha256": "2689e5cf2ee97208480816b595658d4cd61167dc30a7a69524f49d3cb3d79300",
+      "size": [
+        301,
+        200
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        253
+      ],
+      "visibleBounds": [
+        8,
+        8,
+        293,
+        192
+      ],
+      "edgeAlphaMaximaTopBottomLeftRight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "usage": "标题右侧细线饰，中央字区外",
+      "technicalInputImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本切片实际原生像素输入：右金云红梅分隔饰形制、颜色与Alpha"
+        }
+      ],
+      "sourceCropBox": [
+        1224,
+        512,
+        1536,
+        1024
+      ],
+      "sourceCropConvention": "[left,top,right,bottom), native pixels",
+      "sourceCropEdgeAlphaMaximaTopBottomLeftRight": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "sourceBoundaryHasWeakAlpha": false,
+      "sourceBoundaryStrongAlphaOver16Clipped": false,
+      "nativeContentCropBox": [
+        1233,
+        585,
+        1518,
+        769
+      ],
+      "transparentPadding": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "resampling": false,
+      "alphaOneTailPixelsClearedInSourceROI": 8729,
+      "sourcePixelsPreservedAfterAlphaAtMostOneTailClear": true,
+      "newAIGeneration": false,
+      "actualNewAICalls": 0,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "nativeGenerationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "inheritedActualNativeAICallReferences": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+          "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+          "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+          "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        }
+      ],
+      "referenceMeaning": "本次技术输入仅native.png；以上为母图过去一次真实AI调用输入，不是本次新增调用。",
+      "technicalChecksPassed": true,
+      "visualReviewPassed": true,
+      "userVisualAccepted": false,
+      "visualReviewEvidence": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-light.jpg",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-dark.jpg"
+      ]
+    }
+  ],
+  "previews": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-light.jpg",
+      "sha256": "6b444a8cc9514151f1c98d75bcbcf4c7a961e483042faeeea9aa0d4d7a8f6dfb"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\slices-dark.jpg",
+      "sha256": "5f3a7fde8639106af6b92eec244bbdd2cbfd6e67b943287e46b7488a27e4cf5c"
+    }
+  ],
+  "visualReviewActuallyOpenedBy": "/root/portraits_decorations_finish",
+  "visualReviewAtUtc": "2026-11-30T11:58:25.677099+00:00"
+}

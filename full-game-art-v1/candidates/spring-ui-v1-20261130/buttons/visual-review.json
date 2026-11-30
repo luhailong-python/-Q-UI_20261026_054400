@@ -1,0 +1,44 @@
+{
+  "reviewedAtUtc": "2026-11-30T12:01:03.761293+00:00",
+  "reviewer": "Codex spring_buttons_finish; actual view_image inspection",
+  "imagesActuallyOpened": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\primary\\native.png",
+      "sha256": "145063393d98413ef2e5a1964624bcd7554a1d89942b1fdbdfeb9c6f44a9d898"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\secondary\\native.png",
+      "sha256": "feea7a58dcdb84a51997afea9bd6037b37956de50c02231a9abb5565ff810053"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\primary\\native-light-dark.jpg",
+      "sha256": "fbdef32702463bc4041aa4d02373c0919283e938b4c1978e74a30252ad63fad7"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\secondary\\native-light-dark.jpg",
+      "sha256": "c3ca40ea4270e2848ccff34b8bd16d54f26cb523e518ab95f4944f019bd68452"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\buttons-six-states-light-dark.jpg",
+      "sha256": "4c76589de3b60cdffb2beb2ce4b7e2e45ed939114960c426e4512d0dc8d2e411"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\buttons-six-states-with-labels-light-dark.jpg",
+      "sha256": "50e29af13b897d7007867f29585c2c3ced7b005cbc8dd214952f638bf4b68852"
+    }
+  ],
+  "technicalOutputCount": 8,
+  "candidateStatus": "awaiting-user-visual-adoption",
+  "visualFindings": [
+    "主/副按钮正常、按下、禁用六态颜色及内凹差异清楚",
+    "两端中国结/灯笼/元宝比例保留，边饰完整；中心无字材质区允许横向适配",
+    "实际明/暗底没有可见白边、纸色底或RGB彩雾；Alpha<=1数值尾部之外未语义移除背景",
+    "代表4字24px中文字清晰，6态实际文字ink与端饰mask重叠像素全0",
+    "其余23组件及mask在替换8按钮前后实际逐项SHA保持相同"
+  ],
+  "limits": [
+    "代表标签QA不是131页逐实例验证",
+    "新源端饰超出旧九宫格边范围时须按manifest推荐renderborder重放；不更改原layout或交互rect",
+    "历史原按钮母图缺失调用证据不补造，新按钮输入是实际JPEG拼图+饰件native，六张所含原图仅为拼图内容，不冒称逐张附入同一调用"
+  ]
+}
