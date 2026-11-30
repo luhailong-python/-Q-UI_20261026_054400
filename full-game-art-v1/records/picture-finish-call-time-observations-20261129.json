@@ -1,0 +1,23 @@
+{
+  "recordedAtUtc": "2026-11-30T03:39:45.492095+00:00",
+  "generationCalls": [
+    {
+      "image": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png",
+      "sha256": "c942b527bf569e4b0bcdecf0ea3bbc81aaaf2025455a6630dd67a74f81fbddff",
+      "nativeFileMtimeObservedUtc": "2026-11-30T03:26:38.011317+00:00",
+      "savedRequestFileMtimeObservedUtc": "2026-11-30T03:24:57.463108+00:00",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\generation.json",
+      "timeEvidenceLimit": "Filesystem times observed from unchanged copy2 native output and saved request; not claimed as exact remote generation time or tool-server timestamps."
+    },
+    {
+      "image": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-spaced-native.png",
+      "sha256": "5ad935d6c5a09741d81ec9b838f49b49538b044034e9957a38d145ef4dfd954e",
+      "nativeFileMtimeObservedUtc": "2026-11-30T03:30:51.121276+00:00",
+      "savedRequestFileMtimeObservedUtc": "2026-11-30T03:29:25.088061+00:00",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\spacing-generation.json",
+      "timeEvidenceLimit": "Filesystem times observed from unchanged copy2 native output and saved request; not claimed as exact remote generation time or tool-server timestamps."
+    }
+  ],
+  "actualToolCallsCompleted": 2,
+  "scope": "Additive timestamp observations; previous request/generation records and frozen supplement ZIP bytes unchanged."
+}
