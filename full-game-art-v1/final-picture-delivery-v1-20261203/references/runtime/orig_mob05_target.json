@@ -1,0 +1,349 @@
+{
+  "outputFile": "images/runtime/orig_mob05_target.png",
+  "outputSha256": "6f81ed9c11dd3a8b9382641d79f009e27b774d128f369dcbacaad90644fa106e",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\characters\\orig_mob05_target.png",
+  "sourceSha256": "6f81ed9c11dd3a8b9382641d79f009e27b774d128f369dcbacaad90644fa106e",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\characters\\orig_mob05_target.png",
+      "sha256": "6f81ed9c11dd3a8b9382641d79f009e27b774d128f369dcbacaad90644fa106e",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\orig_mob05.png",
+      "purpose": "桃木小傀旧母图：桃木头簇、木体、玉饰、云杖和红绳身份",
+      "sha256": "4a22ea7f76e17bccc3b21ab841ad33179b7c967cec4b48753337986e5a085ed0",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05.generation.json"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob05\\walk\\orig_mob05_walk_00.png",
+      "purpose": "已采用同角色行走首帧：核对原动画装备及朝向连续性",
+      "sha256": "dec97774bf980f4f9a3ec29872dc1b76afbcb177f7ddf57c090eba11db424388",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05.generation.json"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05.generation.json"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Selected approved referenced v3 replacement; not a new generation.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/ff4e6937c8733a1725ee913f11ca69012dfe27ac986143ad9924e69e746015fd.json",
+      "sha256": "ff4e6937c8733a1725ee913f11ca69012dfe27ac986143ad9924e69e746015fd",
+      "purpose": "用户已采用v3实际附图母图及技术归一来源",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "orig_mob05_target",
+    "name": "桃木小傀",
+    "purpose": "target",
+    "file": "runtime-overrides-v3/assets/characters/orig_mob05_target.png",
+    "sha256": "6f81ed9c11dd3a8b9382641d79f009e27b774d128f369dcbacaad90644fa106e",
+    "size": [
+      256,
+      256
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sourceAtlas": "assets/native/orig_mob05.png",
+    "sourceSha256": "673fd38d1afdaf798fe559e20863ad2afd1c69048fc1c31a2489964d899b0f7f",
+    "sourceGenerationRecord": "assets/native/orig_mob05.png.generation.json",
+    "sourceRectTopLeftXYWH": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "sourceMeasurements": {
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBBoxAlpha16": [
+        171,
+        41,
+        984,
+        1206
+      ],
+      "visibleMarginsLTRB": [
+        171,
+        41,
+        270,
+        48
+      ],
+      "edgeMaxAlphaLTRB": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "alphaExactly1Pixels": 10383
+    },
+    "transform": {
+      "requestedUniformScale": 0.16378899241699837,
+      "actualRasterScaleXY": [
+        0.1634768740031898,
+        0.1634768740031898
+      ],
+      "resizedWholeOwnershipCanvas": [
+        205,
+        205
+      ],
+      "offsetTopLeft": [
+        34,
+        26
+      ],
+      "sourceAnchorXY": [
+        577.5,
+        623.5
+      ],
+      "outputAnchorTopLeftXY": [
+        128,
+        128
+      ],
+      "sourceSubjectBBoxAlpha16": [
+        171,
+        41,
+        984,
+        1206
+      ],
+      "anchorDefinition": "Static visible-subject center",
+      "pivotBottomLeft": [
+        0.5,
+        0.5
+      ],
+      "resampling": "Premultiplied-alpha Pillow RGBa Lanczos, then unpremultiply; never upscale",
+      "wholeSourceOrOwnershipCanvasPlaced": true,
+      "perFrameBBoxScaling": false,
+      "sourcePixelsDeletedToCleanEdges": false,
+      "outsideOutput": {
+        "nonzeroAlphaPixels": 0,
+        "visibleAlpha16Pixels": 0,
+        "maxAlpha": 0
+      }
+    },
+    "measurements": {
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "visibleBBoxAlpha16": [
+        62,
+        32,
+        195,
+        224
+      ],
+      "visibleMarginsLTRB": [
+        62,
+        32,
+        61,
+        32
+      ],
+      "edgeMaxAlphaLTRB": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alphaExactly1Pixels": 230
+    },
+    "operation": "Technical ownership crop/one uniform downscale/transparent placement of existing same-project original art; no AI edit or newly drawn details",
+    "newAIGeneration": false,
+    "nativeDetailIncreased": false,
+    "staticOnly": true,
+    "animationClaimed": false,
+    "sourceArtFromFDrive": false,
+    "unityVerified": false,
+    "exportedAtUtc": "2026-10-28T08:16:27.972041+00:00",
+    "kind": "new-static",
+    "status": "art-reviewed",
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "approved-reference-refresh-v3",
+    "baselineFile": "assets/targets/orig_mob05.png",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05-candidate.png",
+    "adoptedNativeReplacement": {
+      "id": "orig_mob05_target",
+      "actor": "orig_mob05",
+      "file": "runtime-overrides-v3/assets/characters/orig_mob05_target.png",
+      "sha256": "6f81ed9c11dd3a8b9382641d79f009e27b774d128f369dcbacaad90644fa106e",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/targets/orig_mob05.png",
+      "baselineSha256": "8e722752e5ccfb36ea2bb045e0988d419b2e19a5bf4aeca92f806c31e5a1e277",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05-candidate.png",
+      "nativeCandidateSha256": "673fd38d1afdaf798fe559e20863ad2afd1c69048fc1c31a2489964d899b0f7f",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05.generation.json",
+      "nativeGenerationRecordSha256": "ff4e6937c8733a1725ee913f11ca69012dfe27ac986143ad9924e69e746015fd",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\orig_mob05.png",
+          "purpose": "桃木小傀旧母图：桃木头簇、木体、玉饰、云杖和红绳身份",
+          "sha256": "4a22ea7f76e17bccc3b21ab841ad33179b7c967cec4b48753337986e5a085ed0",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob05\\walk\\orig_mob05_walk_00.png",
+          "purpose": "已采用同角色行走首帧：核对原动画装备及朝向连续性",
+          "sha256": "dec97774bf980f4f9a3ec29872dc1b76afbcb177f7ddf57c090eba11db424388",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05.generation.json"
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28: user confirmed all26 candidate visual direction and authorized formal slicing, motion matching and Unity integration, as relayed by root.",
+      "operation": "Ownership-rectangle crop, premultiplied-alpha Lanczos uniform downscale, integer placement onto baseline-size canvas; no repaint, masking, alpha threshold cleanup, or detail upscaling.",
+      "sourceRectTopLeftXYWH": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "sourceAnchorXY": [
+        584.5,
+        625.5
+      ],
+      "outputAnchorTopLeftXY": [
+        128.5,
+        128.0
+      ],
+      "actualTransformedAnchorXY": [
+        128.2811004784689,
+        128.24521531100478
+      ],
+      "transform": {
+        "scale": 0.1698595146871009,
+        "actualRasterScaleXY": [
+          0.16985645933014354,
+          0.16985645933014354
+        ],
+        "resizedSize": [
+          213,
+          213
+        ],
+        "offsetTopLeft": [
+          29,
+          22
+        ],
+        "croppedNonzeroAlphaPixels": 0,
+        "croppedVisibleAlpha16Pixels": 0,
+        "nativeDetailIncreased": false,
+        "sizeRule": "Fit new alpha>=16 visible silhouette within prior visible width/height; align body physical root to unchanged baseline pivot or center UI portrait/target."
+      },
+      "measurements": {
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          61,
+          33,
+          195,
+          223
+        ],
+        "visibleMarginsLTRB": [
+          61,
+          33,
+          61,
+          33
+        ]
+      },
+      "runtimeSourceStatus": "adopted-user-approved-runtime-override",
+      "realCombatGameplayVerified": false,
+      "mode": "RGBA",
+      "sourceLayer": "approved-reference-refresh-v3",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\orig_mob05.png",
+          "purpose": "桃木小傀旧母图：桃木头簇、木体、玉饰、云杖和红绳身份",
+          "sha256": "4a22ea7f76e17bccc3b21ab841ad33179b7c967cec4b48753337986e5a085ed0",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob05\\walk\\orig_mob05_walk_00.png",
+          "purpose": "已采用同角色行走首帧：核对原动画装备及朝向连续性",
+          "sha256": "dec97774bf980f4f9a3ec29872dc1b76afbcb177f7ddf57c090eba11db424388",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob05.generation.json"
+        }
+      ]
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

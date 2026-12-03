@@ -1,0 +1,183 @@
+{
+  "outputFile": "images/runtime/abilities__ability_projectile_speed_upgrade.png",
+  "outputSha256": "67eebec8fa078693c36f8fcdf2a07fb4f83f4d000706fb69dca40d03cd7e8d80",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_projectile_speed_upgrade.png",
+  "sourceSha256": "67eebec8fa078693c36f8fcdf2a07fb4f83f4d000706fb69dca40d03cd7e8d80",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_projectile_speed_upgrade.png",
+      "sha256": "67eebec8fa078693c36f8fcdf2a07fb4f83f4d000706fb69dca40d03cd7e8d80",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_c.png",
+      "purpose": "五图标身份顺序与空第六格",
+      "sha256": "2ddae452c0fd20ffacf4e86bc80555eaedf2080fa2deeef938ead8cd6495f8fd",
+      "actualInputForNativeCandidate": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "已采用道童的材质色彩和手绘细节",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actualInputForNativeCandidate": true
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Selected approved referenced v3 replacement; not a new generation.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/f65021fd0f1bb583e5defa210047331ea3543a0461bc8da6a4e163a77bee2b6d.json",
+      "sha256": "f65021fd0f1bb583e5defa210047331ea3543a0461bc8da6a4e163a77bee2b6d",
+      "purpose": "用户已采用v3实际附图母图及技术归一来源",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "abilities__ability_projectile_speed_upgrade",
+    "name": "飞梭玉羽",
+    "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_projectile_speed_upgrade.png",
+    "kind": "abilities",
+    "size": [
+      384,
+      384
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "67eebec8fa078693c36f8fcdf2a07fb4f83f4d000706fb69dca40d03cd7e8d80",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.png",
+    "sourceSha256": "fe64c5b4b2c7a15b814374cc345d32fbb418e0ac4d2a953c97d84ffe60452d8b",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "art-reviewed",
+    "dynamicTextInArt": false,
+    "fixedDecorativeMarks": [],
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "approved-reference-refresh-v3",
+    "baselineFile": "assets/final/abilities/icons/ability_projectile_speed_upgrade.png",
+    "adoptedNativeReplacement": {
+      "id": "abilities__ability_projectile_speed_upgrade",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_projectile_speed_upgrade.png",
+      "sha256": "67eebec8fa078693c36f8fcdf2a07fb4f83f4d000706fb69dca40d03cd7e8d80",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_projectile_speed_upgrade.png",
+      "baselineSha256": "38bae1d04db3c3027f7f5a5058056a671087cf95581b09f3c07e9b92657e2f37",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.png",
+      "nativeCandidateSha256": "fe64c5b4b2c7a15b814374cc345d32fbb418e0ac4d2a953c97d84ffe60452d8b",
+      "sourceGroup": 3,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.generation.json",
+      "nativeGenerationRecordSha256": "f65021fd0f1bb583e5defa210047331ea3543a0461bc8da6a4e163a77bee2b6d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_c.png",
+          "purpose": "五图标身份顺序与空第六格",
+          "sha256": "2ddae452c0fd20ffacf4e86bc80555eaedf2080fa2deeef938ead8cd6495f8fd",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的材质色彩和手绘细节",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          1000,
+          0,
+          1536,
+          512
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          21,
+          168,
+          491,
+          400
+        ],
+        "fringeCropInRegion": [
+          13,
+          160,
+          499,
+          408
+        ],
+        "scale": 0.6120689655172413,
+        "resizedSize": [
+          297,
+          152
+        ],
+        "offsetTopLeft": [
+          43,
+          116
+        ],
+        "clearedAlpha1PixelCount": 54547,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          48,
+          121,
+          335,
+          263
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false,
+      "sourceLayer": "approved-reference-refresh-v3"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

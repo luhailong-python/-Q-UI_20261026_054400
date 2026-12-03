@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "group": 6,
+  "id": "particles-v2",
+  "status": "candidate-awaiting-user-visual-review",
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-v2-candidate.png",
+  "sha256": "fe16d992b20e986d046aec8f05921bd88e0e0b3d19901c98eb08afa8c09e6200",
+  "sourceGroup": "combat",
+  "oldSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\particles.png",
+  "oldSourceSha256": "a98972a2255b6874be0b98c9922ac22ae68e9191badc9e773c26f0f98b9cae1e",
+  "historicalSourceInputKind": "text-only-no-attached-image",
+  "historicalRecordsModified": false,
+  "formalDerivedAssets": [
+    {
+      "id": "combat__particle_ivory_cloud",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\particles\\particle_ivory_cloud.png",
+      "sha256": "955f0748155dc363e4f7f7f948a26c17bb9a1ee3715edf481ff7f71ec751f393",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\particles\\particle_ivory_cloud.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__particle_gold_spark",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\particles\\particle_gold_spark.png",
+      "sha256": "d2bceab20e0eb647b50261966c05d2c5e0a18ea8c3b9a89e2affa9f786629644",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\particles\\particle_gold_spark.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__particle_jade_leaf",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\particles\\particle_jade_leaf.png",
+      "sha256": "56e3c7fe5a458283fb5224171f3b4dcb3868f3902f47647774c9627c3fea671a",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\particles\\particle_jade_leaf.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__particle_cinnabar_flame",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\particles\\particle_cinnabar_flame.png",
+      "sha256": "c304ce97c0c7547a61b7b68529d2e82258d0ab74bfc56076f53c417c0842d23b",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\particles\\particle_cinnabar_flame.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__particle_jade_glow",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\particles\\particle_jade_glow.png",
+      "sha256": "4620e103b5368a4b64904520f6c630ede9565e2423ab5af1fb556d4aae174f86",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\particles\\particle_jade_glow.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__charge_warning_brush",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\particles\\charge_warning_brush.png",
+      "sha256": "ced4bd4dfb1608a2466b0bffc2a1fd64f2f813ee92b1eb01889cfd556d589534",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\particles\\charge_warning_brush.png.derived.json"
+      ]
+    }
+  ],
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "route": "builtin",
+    "operation": "image-reference-guided-edit",
+    "requestedConfig": {
+      "model": "gpt-image-2.5-sunburst",
+      "quality": "max"
+    },
+    "actualModel": null,
+    "actualQuality": null,
+    "unverifiedReason": "Builtin exposes no model/quality selector or metadata.",
+    "actualSubmittedToolArguments": {
+      "prompt": "Use case: precise-object-edit. Correct ONLY transparency/glow containment of the six-particle atlas in Image1, preserving six particle identities, size, shape, jade/ivory/gold/cinnabar colors, row-major order and 3x2 equal-cell layout. Image2 is approved Daoist chibi character for painted material consistency, do not draw character. The prior image has excessive white/gray/jade haze over the whole sheet: REMOVE ALL of that broad haze. Canvas background and ALL gutters must be fully transparent alpha0, not painted white, gray, black, gradient or checkerboard. Keep tight clean alpha along cloud curl, four-point gold star, jade leaf, cinnabar flame, and slim warning stroke; no diffuse glow at all around those five solid painted symbols. For the bottom-middle jade glow only, make one tightly localized small soft circle entirely inside central 30% of its cell, feather its alpha completely to0 before the cell boundary. Do not put the six symbols on separate rectangular translucent plates. Keep at least 20% completely clear transparent margins in every equal square cell, and entire outside boundary alpha0. Horizontal3:2 PNG. Hand-painted matte storybook cutout symbols with friendly round shapes as existing game. No grid, text, labels, floor, scene, hero, extra stars, frame or watermark. The purpose is a clean 6-sprite atlas that can be sliced without any fog rectangle.",
+      "referenced_image_paths": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-candidate.png",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+      ],
+      "transparent_background": true
+    },
+    "startedAtUtc": "2026-11-28T14:02:55.473Z",
+    "completedAtUtc": "2026-11-28T14:04:47.925Z",
+    "generatedOriginal": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-c330-7743-9ae1-6b6e3c9a2501\\exec-1fba8c68-25fd-43c0-9f37-6e31af50a361.png",
+    "originalOutputByteIdentical": true
+  },
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\particles-candidate.png",
+      "sha256": "0c1e7c22d3c17b9d9da43833463ab86c451bf572fb868b8d8301a14f4dc380ec",
+      "purpose": "实际打开的初版候选作为精确编辑目标，保留六粒子和布局、收紧光雾。初版有旧粒子母图及道童的真实输入链。",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "view_image tool image actually opened before corresponding builtin call",
+      "viewRecordedAfterAtUtc": "2026-11-28T14:02:55.473Z",
+      "actuallyAttached": true
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "view_image tool image actually opened before corresponding builtin call",
+      "viewRecordedAfterAtUtc": "2026-11-28T14:02:55.473Z",
+      "actuallyAttached": true
+    }
+  ],
+  "technicalReview": {
+    "nativeSize": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "fullyTransparentPixelPercent": 84.8823,
+    "outerEdgeAlphaMax": 1,
+    "outerEdgePixelsAlphaAbove16": 0,
+    "nativeGrid": [
+      3,
+      2
+    ],
+    "cells": [
+      {
+        "index": 0,
+        "expectedOccupied": true,
+        "rect": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "alpha16BoundsWithinCell": [
+          97,
+          130,
+          465,
+          395
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 58511
+      },
+      {
+        "index": 1,
+        "expectedOccupied": true,
+        "rect": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "alpha16BoundsWithinCell": [
+          114,
+          109,
+          398,
+          415
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 12435
+      },
+      {
+        "index": 2,
+        "expectedOccupied": true,
+        "rect": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "alpha16BoundsWithinCell": [
+          143,
+          112,
+          364,
+          414
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 35378
+      },
+      {
+        "index": 3,
+        "expectedOccupied": true,
+        "rect": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "alpha16BoundsWithinCell": [
+          164,
+          77,
+          363,
+          376
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 30314
+      },
+      {
+        "index": 4,
+        "expectedOccupied": true,
+        "rect": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "alpha16BoundsWithinCell": [
+          184,
+          163,
+          327,
+          306
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 9150
+      },
+      {
+        "index": 5,
+        "expectedOccupied": true,
+        "rect": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "alpha16BoundsWithinCell": [
+          37,
+          204,
+          439,
+          267
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 16601
+      }
+    ],
+    "trueAlpha": true,
+    "cellBoundaryAlphaAbove16": 0,
+    "interpretation": "Numerical evidence only; does not prove pivots, playback or game approval."
+  },
+  "visualReview": {
+    "reviewed": true,
+    "method": "actual generated image display, six slots checked against v1",
+    "finding": "Global gray haze removed, transparent gutters visibly improved. Local glows remain around sprites despite no-halo request; quantitative alpha and cell containment required before production. All six semantics/order retained."
+  },
+  "userVisualApproval": false,
+  "formalReplacement": false,
+  "unityImported": false,
+  "pivotRegistered": false,
+  "animationPlaybackVerified": false,
+  "previousCandidate": "particles-candidate.png",
+  "previousCandidateStatus": "rejected-broad-alpha-haze",
+  "candidateSameBytesAsOld": false,
+  "sameNativeSizeAsOld": true,
+  "changedPixelPercentFromOld": 97.6294
+}

@@ -1,0 +1,128 @@
+{
+  "outputFile": "images/library/wu-yong/fullbody.png",
+  "outputSha256": "e4b9b3994ce811f7e2b700eb02dfd5ced20e16047a585f1375e6cf8f06652978",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\wu-yong-candidate.png",
+  "sourceSha256": "e4b9b3994ce811f7e2b700eb02dfd5ced20e16047a585f1375e6cf8f06652978",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\wu-yong-candidate.png",
+      "sha256": "e4b9b3994ce811f7e2b700eb02dfd5ced20e16047a585f1375e6cf8f06652978",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+      "purpose": "本轮宋江/吴用/李逵原生原画的精确身份与服装武器，仅修复错误纸底/雾化背景为真实透明",
+      "sha256": "189cef0421f533cf3581568b747680f3198b5d385f669f4ef05f146accfd8df1"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "User-adopted literary-character picture library; inherited native inputs are not new AI calls for technical portraits/cards.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/edbcf4d70ad5d38667d874f2628a782659b8b9ff64e1aaa28660ac5da923f77e.json",
+      "sha256": "edbcf4d70ad5d38667d874f2628a782659b8b9ff64e1aaa28660ac5da923f77e",
+      "purpose": "该人物图片的技术来源与真实母图引用链；制作期待采用字段为历史快照",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\main-cast-manifest.json"
+    },
+    {
+      "file": "evidence/9307e623a7c6e49f045c1bf730efe69a1c4376323750c48a0a57fd5a1e329bc4.json",
+      "sha256": "9307e623a7c6e49f045c1bf730efe69a1c4376323750c48a0a57fd5a1e329bc4",
+      "purpose": "人物实际附参考母图／修复调用原记录",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repair-generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "wu-yong",
+    "name": "吴用",
+    "novelGroup": "water-margin",
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\wu-yong-candidate.png",
+    "relativeFile": "water-margin/wu-yong-candidate.png",
+    "sha256": "e4b9b3994ce811f7e2b700eb02dfd5ced20e16047a585f1375e6cf8f06652978",
+    "size": [
+      788,
+      788
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "edgeAlphaMax": 0,
+    "visibleBounds": [
+      111,
+      45,
+      640,
+      756
+    ],
+    "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repaired-native.png",
+    "nativeSha256": "6dddd249a21766fd2afcbe9fbaf547f4feb6d2b54482213aa82e974248ae13fa",
+    "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\alpha-repair-generation.json",
+    "generationRecordSha256": "9307e623a7c6e49f045c1bf730efe69a1c4376323750c48a0a57fd5a1e329bc4",
+    "actualReferenceImages": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+        "purpose": "本轮宋江/吴用/李逵原生原画的精确身份与服装武器，仅修复错误纸底/雾化背景为真实透明",
+        "sha256": "189cef0421f533cf3581568b747680f3198b5d385f669f4ef05f146accfd8df1"
+      }
+    ],
+    "normalization": {
+      "operation": "native-pixel rectangular extraction, transparent32px padding; no resampling or repaint",
+      "cropBox": [
+        724,
+        0,
+        1448,
+        724
+      ],
+      "paddingLeftTop": [
+        32,
+        32
+      ],
+      "alphaAtMostOneTailPixelsCleared": 17568
+    },
+    "technicalChecksPassed": true,
+    "visualReviewActuallyOpened": true,
+    "userVisualAccepted": false,
+    "inOriginal242RuntimeAssets": false,
+    "notAnAnimationSet": true,
+    "ancestralStyleReferencesNotSimultaneousLastInputs": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+        "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+        "purpose": "已确认英雄母图：2.5头身、大头短肢、玉绿象牙暖金色材与手绘衣纹",
+        "actuallyViewed": true,
+        "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+        "sha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+        "purpose": "本项目原创林冲/鲁智深/扈三娘：水浒人物衣料、武器材质、可爱体型与传统服饰",
+        "actuallyViewed": true,
+        "viewEvidence": "本轮生成前通过view_image实际完整打开原PNG；不是仅检查存在性"
+      }
+    ],
+    "originalGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\generation.json",
+    "originalNativeFailedAlpha": {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\water-margin\\batch-a\\native.png",
+      "alphaRange": [
+        20,
+        252
+      ],
+      "status": "preserved rejected native background, not selected export source"
+    },
+    "novel": "水浒传",
+    "newInThisBatch": true,
+    "inExistingRuntime242": false
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

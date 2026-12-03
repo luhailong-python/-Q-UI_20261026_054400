@@ -1,0 +1,2648 @@
+{
+  "screen": "11-encounter-boss",
+  "title": "首领交锋",
+  "orientation": "portrait",
+  "state": "boss_encounter",
+  "file": "designs/spring/preserved/portrait/11-encounter-boss.png",
+  "canvas": [
+    1080,
+    1920
+  ],
+  "operation": "static_composition",
+  "notNativeGeneratedScreen": true,
+  "assets": [
+    {
+      "asset": "assets/backgrounds/bg_courtyard_portrait.png",
+      "rectTopLeft": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "renderMode": "cover",
+      "sourceNativeSize": [
+        941,
+        1672
+      ],
+      "resampling": "Lanczos; display adaptation, not native detail"
+    },
+    {
+      "asset": "assets/common/card_paper.png",
+      "rectTopLeft": [
+        50,
+        70,
+        980,
+        200
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "alpha": 255
+    },
+    {
+      "asset": "assets/icons/badge_taiji.png",
+      "rectTopLeft": [
+        77,
+        97,
+        125,
+        125
+      ],
+      "renderMode": "contain",
+      "borderLeftBottomRightTop": null,
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/slider_track.png",
+      "rectTopLeft": [
+        225,
+        145,
+        730,
+        43
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/slider_fill.png",
+      "rectTopLeft": [
+        225,
+        145,
+        569,
+        43
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/slider_track.png",
+      "rectTopLeft": [
+        225,
+        205,
+        730,
+        34
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/slider_fill.png",
+      "rectTopLeft": [
+        225,
+        205,
+        489,
+        34
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/card_paper.png",
+      "rectTopLeft": [
+        300,
+        320,
+        480,
+        90
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "alpha": 255
+    },
+    {
+      "asset": "assets/characters/hero_demo.png",
+      "rectTopLeft": [
+        85,
+        1000,
+        360,
+        450
+      ],
+      "renderMode": "contain",
+      "borderLeftBottomRightTop": null,
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/button_secondary.png",
+      "rectTopLeft": [
+        740,
+        450,
+        270,
+        88
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "originalBorderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          69,
+          69
+        ],
+        "endUniformScale": 1.0731707317073171,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 64.0,
+        "originalTextAndInteractionRectUnchanged": true
+      }
+    },
+    {
+      "asset": "assets/common/portrait_ring.png",
+      "rectTopLeft": [
+        70,
+        1550,
+        250,
+        250
+      ],
+      "renderMode": "contain",
+      "borderLeftBottomRightTop": null,
+      "alpha": 255
+    },
+    {
+      "asset": "assets/icons/badge_compass.png",
+      "rectTopLeft": [
+        125,
+        1605,
+        140,
+        140
+      ],
+      "renderMode": "contain",
+      "borderLeftBottomRightTop": null,
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/card_paper.png",
+      "rectTopLeft": [
+        705,
+        1510,
+        140,
+        140
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "alpha": 255
+    },
+    {
+      "asset": "assets/icons/icon_sword.png",
+      "rectTopLeft": [
+        715,
+        1520,
+        120,
+        110
+      ],
+      "renderMode": "contain",
+      "borderLeftBottomRightTop": null,
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/card_paper.png",
+      "rectTopLeft": [
+        875,
+        1400,
+        140,
+        140
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "alpha": 255
+    },
+    {
+      "asset": "assets/icons/icon_talisman.png",
+      "rectTopLeft": [
+        885,
+        1410,
+        120,
+        110
+      ],
+      "renderMode": "contain",
+      "borderLeftBottomRightTop": null,
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/cooldown_mask.png",
+      "rectTopLeft": [
+        883,
+        1408,
+        124,
+        124
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/card_paper.png",
+      "rectTopLeft": [
+        875,
+        1610,
+        140,
+        140
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "alpha": 255
+    },
+    {
+      "asset": "assets/icons/icon_gourd.png",
+      "rectTopLeft": [
+        885,
+        1620,
+        120,
+        110
+      ],
+      "renderMode": "contain",
+      "borderLeftBottomRightTop": null,
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/card_paper.png",
+      "rectTopLeft": [
+        100,
+        590,
+        880,
+        102
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/slider_track.png",
+      "rectTopLeft": [
+        125,
+        650,
+        830,
+        28
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/slider_fill.png",
+      "rectTopLeft": [
+        125,
+        650,
+        681,
+        28
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "alpha": 255
+    },
+    {
+      "asset": "assets/monsters/boss01/boss01_E.png",
+      "rectTopLeft": [
+        420,
+        730,
+        590,
+        590
+      ],
+      "renderMode": "contain",
+      "borderLeftBottomRightTop": null,
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/card_paper.png",
+      "rectTopLeft": [
+        65,
+        420,
+        610,
+        145
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "alpha": 255
+    }
+  ],
+  "texts": [
+    {
+      "text": "无名道友  Lv.12",
+      "rectTopLeft": [
+        225,
+        85,
+        660,
+        50
+      ],
+      "fontPixels": 30,
+      "fontRole": "heading",
+      "color": "#153e34",
+      "align": "left",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "气血  998 / 1,280",
+      "rectTopLeft": [
+        225,
+        145,
+        730,
+        43
+      ],
+      "fontPixels": 22,
+      "fontRole": "body",
+      "color": "#fff2d0",
+      "align": "center",
+      "strokePixels": 2,
+      "strokeColor": "#153e34",
+      "dynamic": true
+    },
+    {
+      "text": "灵力  240 / 360",
+      "rectTopLeft": [
+        225,
+        205,
+        730,
+        34
+      ],
+      "fontPixels": 22,
+      "fontRole": "body",
+      "color": "#fff2d0",
+      "align": "center",
+      "strokePixels": 2,
+      "strokeColor": "#153e34",
+      "dynamic": true
+    },
+    {
+      "text": "山门试炼  ·  02:35",
+      "rectTopLeft": [
+        320,
+        336,
+        440,
+        55
+      ],
+      "fontPixels": 30,
+      "fontRole": "heading",
+      "color": "#153e34",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "暂停",
+      "rectTopLeft": [
+        765,
+        458,
+        220,
+        78
+      ],
+      "fontPixels": 32,
+      "fontRole": "heading",
+      "color": "#153e34",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "拖动移动",
+      "rectTopLeft": [
+        60,
+        1820,
+        290,
+        50
+      ],
+      "fontPixels": 25,
+      "fontRole": "body",
+      "color": "#fff2d0",
+      "align": "center",
+      "strokePixels": 1,
+      "strokeColor": "#153e34",
+      "dynamic": true
+    },
+    {
+      "text": "剑诀",
+      "rectTopLeft": [
+        705,
+        1654,
+        140,
+        46
+      ],
+      "fontPixels": 27,
+      "fontRole": "heading",
+      "color": "#fff2d0",
+      "align": "center",
+      "strokePixels": 1,
+      "strokeColor": "#153e34",
+      "dynamic": true
+    },
+    {
+      "text": "符术",
+      "rectTopLeft": [
+        875,
+        1544,
+        140,
+        46
+      ],
+      "fontPixels": 27,
+      "fontRole": "heading",
+      "color": "#fff2d0",
+      "align": "center",
+      "strokePixels": 1,
+      "strokeColor": "#153e34",
+      "dynamic": true
+    },
+    {
+      "text": "3",
+      "rectTopLeft": [
+        875,
+        1425,
+        140,
+        70
+      ],
+      "fontPixels": 43,
+      "fontRole": "body",
+      "color": "#fff2d0",
+      "align": "center",
+      "strokePixels": 1,
+      "strokeColor": "#153e34",
+      "dynamic": true
+    },
+    {
+      "text": "灵葫",
+      "rectTopLeft": [
+        875,
+        1754,
+        140,
+        46
+      ],
+      "fontPixels": 27,
+      "fontRole": "heading",
+      "color": "#fff2d0",
+      "align": "center",
+      "strokePixels": 1,
+      "strokeColor": "#153e34",
+      "dynamic": true
+    },
+    {
+      "text": "苍嶂麟 · 首领",
+      "rectTopLeft": [
+        125,
+        598,
+        830,
+        40
+      ],
+      "fontPixels": 29,
+      "fontRole": "heading",
+      "color": "#153e34",
+      "align": "left",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "气血 4,264 / 5,200",
+      "rectTopLeft": [
+        125,
+        650,
+        830,
+        28
+      ],
+      "fontPixels": 22,
+      "fontRole": "body",
+      "color": "#fff2d0",
+      "align": "center",
+      "strokePixels": 2,
+      "strokeColor": "#153e34",
+      "dynamic": true
+    },
+    {
+      "text": "试炼终章",
+      "rectTopLeft": [
+        90,
+        434,
+        560,
+        50
+      ],
+      "fontPixels": 31,
+      "fontRole": "heading",
+      "color": "#153e34",
+      "align": "left",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "击败苍嶂麟 0/1",
+      "rectTopLeft": [
+        90,
+        498,
+        560,
+        48
+      ],
+      "fontPixels": 28,
+      "fontRole": "body",
+      "color": "#153e34",
+      "align": "left",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    }
+  ],
+  "sha256": "41dbed2cf9ecd1b1bafc1786a6c74d44f309132e5116818b12383c7c2c4667f8",
+  "coordinateOrigin": "top-left",
+  "sampleData": true,
+  "unityValidated": false,
+  "springDecorations": [],
+  "springComponentDecorations": [
+    {
+      "logicalSource": "assets/common/card_paper.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "componentSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\card_paper.png",
+      "decorationMaskSha256": "72507f8cbac361aad5e3b341b65214f25b5a1a0d35c6df2c2c851a6bbe7b11d6",
+      "rectTopLeft": [
+        50,
+        70,
+        980,
+        200
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "placementsInNativeComponent": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/slider_track.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_track.png",
+      "componentSha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\slider_track.png",
+      "decorationMaskSha256": "a3e1805076531d2730a68a6700f090eefc588a6b817519c824f64b8fb15e14ab",
+      "rectTopLeft": [
+        225,
+        145,
+        730,
+        43
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "springTreatment": "inherited approved jade/ivory/gold micro-control; preserve recognition without decorative clutter",
+      "placementsInNativeComponent": [],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/slider_fill.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_fill.png",
+      "componentSha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\slider_fill.png",
+      "decorationMaskSha256": "8680a4a915e05cc5c298fc5fe8d9c0f4fddd78be5e6cfcec345af64dc9126b7e",
+      "rectTopLeft": [
+        225,
+        145,
+        569,
+        43
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "springTreatment": "inherited approved jade/ivory/gold micro-control; preserve recognition without decorative clutter",
+      "placementsInNativeComponent": [],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/slider_track.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_track.png",
+      "componentSha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\slider_track.png",
+      "decorationMaskSha256": "a3e1805076531d2730a68a6700f090eefc588a6b817519c824f64b8fb15e14ab",
+      "rectTopLeft": [
+        225,
+        205,
+        730,
+        34
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "springTreatment": "inherited approved jade/ivory/gold micro-control; preserve recognition without decorative clutter",
+      "placementsInNativeComponent": [],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/slider_fill.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_fill.png",
+      "componentSha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\slider_fill.png",
+      "decorationMaskSha256": "8680a4a915e05cc5c298fc5fe8d9c0f4fddd78be5e6cfcec345af64dc9126b7e",
+      "rectTopLeft": [
+        225,
+        205,
+        489,
+        34
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "springTreatment": "inherited approved jade/ivory/gold micro-control; preserve recognition without decorative clutter",
+      "placementsInNativeComponent": [],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/card_paper.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "componentSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\card_paper.png",
+      "decorationMaskSha256": "72507f8cbac361aad5e3b341b65214f25b5a1a0d35c6df2c2c851a6bbe7b11d6",
+      "rectTopLeft": [
+        300,
+        320,
+        480,
+        90
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "placementsInNativeComponent": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/button_secondary.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "componentSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\button_secondary.png",
+      "decorationMaskSha256": "da12a5f9d278921892ada8ecc086e822c8af522c8361f7869eadb1bdcdfed7c2",
+      "rectTopLeft": [
+        740,
+        450,
+        270,
+        88
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "springTreatment": "referenced native Spring secondary normal; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "placementsInNativeComponent": [],
+      "completeEndTransform": {
+        "nativeEndWidths": [
+          69,
+          69
+        ],
+        "endUniformScale": 1.0731707317073171,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 64.0,
+        "originalTextAndInteractionRectUnchanged": true
+      },
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/card_paper.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "componentSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\card_paper.png",
+      "decorationMaskSha256": "72507f8cbac361aad5e3b341b65214f25b5a1a0d35c6df2c2c851a6bbe7b11d6",
+      "rectTopLeft": [
+        705,
+        1510,
+        140,
+        140
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "placementsInNativeComponent": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/card_paper.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "componentSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\card_paper.png",
+      "decorationMaskSha256": "72507f8cbac361aad5e3b341b65214f25b5a1a0d35c6df2c2c851a6bbe7b11d6",
+      "rectTopLeft": [
+        875,
+        1400,
+        140,
+        140
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "placementsInNativeComponent": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/card_paper.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "componentSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\card_paper.png",
+      "decorationMaskSha256": "72507f8cbac361aad5e3b341b65214f25b5a1a0d35c6df2c2c851a6bbe7b11d6",
+      "rectTopLeft": [
+        875,
+        1610,
+        140,
+        140
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "placementsInNativeComponent": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/card_paper.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "componentSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\card_paper.png",
+      "decorationMaskSha256": "72507f8cbac361aad5e3b341b65214f25b5a1a0d35c6df2c2c851a6bbe7b11d6",
+      "rectTopLeft": [
+        100,
+        590,
+        880,
+        102
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "placementsInNativeComponent": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/slider_track.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_track.png",
+      "componentSha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\slider_track.png",
+      "decorationMaskSha256": "a3e1805076531d2730a68a6700f090eefc588a6b817519c824f64b8fb15e14ab",
+      "rectTopLeft": [
+        125,
+        650,
+        830,
+        28
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "springTreatment": "inherited approved jade/ivory/gold micro-control; preserve recognition without decorative clutter",
+      "placementsInNativeComponent": [],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/slider_fill.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_fill.png",
+      "componentSha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\slider_fill.png",
+      "decorationMaskSha256": "8680a4a915e05cc5c298fc5fe8d9c0f4fddd78be5e6cfcec345af64dc9126b7e",
+      "rectTopLeft": [
+        125,
+        650,
+        681,
+        28
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "springTreatment": "inherited approved jade/ivory/gold micro-control; preserve recognition without decorative clutter",
+      "placementsInNativeComponent": [],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/card_paper.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "componentSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\card_paper.png",
+      "decorationMaskSha256": "72507f8cbac361aad5e3b341b65214f25b5a1a0d35c6df2c2c851a6bbe7b11d6",
+      "rectTopLeft": [
+        65,
+        420,
+        610,
+        145
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "placementsInNativeComponent": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    }
+  ],
+  "inheritedSourceScreens": [],
+  "textProtection": {
+    "method": "Actual ImageDraw.text glyph ink with same font, position, stroke, anchor and spacing; decoration-only alpha transformed with actual contain/nine-slice/opacity",
+    "actualTextDrawCount": 14,
+    "textInkPixels": 21401,
+    "springDecorationInkOverlapPixels": 0,
+    "springDecorationInkOverlapBounds": null,
+    "passed": true,
+    "sourceBusinessTextFitGuardsExecuted": true,
+    "manualLegibilityAccepted": false
+  },
+  "metadata": {
+    "module": "encounter",
+    "monsterIds": [
+      "boss01"
+    ],
+    "snapshot": "quest_boss_active",
+    "trackedQuestId": "main04",
+    "objective": "击败苍嶂麟 0/1",
+    "artIsStatic": true,
+    "playableCombatImplemented": false,
+    "characterPoses": "Existing single static illustrations; not an animation demonstration."
+  },
+  "legacyFrozenLayout": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\designs\\preserved\\portrait\\11-encounter-boss.layout.json",
+  "legacyRecipeExecutedInShadow": true,
+  "notASeparateAIGeneration": true,
+  "orderedRenderEvents": [
+    {
+      "order": 0,
+      "kind": "begin-source-screen",
+      "group": "preserved",
+      "screen": "05-battle"
+    },
+    {
+      "order": 1,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\backgrounds\\bg_courtyard_portrait.png",
+      "readSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "actualInputSourceSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/backgrounds/bg_courtyard_portrait.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "recoverySha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 2,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 3,
+      "kind": "sprite",
+      "args": [
+        "card_paper",
+        [
+          50,
+          70,
+          980,
+          200
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          18,
+          18,
+          18,
+          18
+        ]
+      }
+    },
+    {
+      "order": 4,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 5,
+      "kind": "sprite",
+      "args": [
+        "badge_taiji",
+        [
+          77,
+          97,
+          125,
+          125
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 6,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\badge_taiji.png",
+      "readSha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_taiji.png",
+      "actualInputSourceSha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/icons/badge_taiji.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_taiji.png",
+      "recoverySha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 7,
+      "kind": "text",
+      "args": [
+        "无名道友  Lv.12",
+        [
+          225,
+          85,
+          660,
+          50
+        ],
+        30,
+        "#153e34"
+      ],
+      "kwargs": {
+        "heading": true
+      }
+    },
+    {
+      "order": 8,
+      "kind": "actual-text-ink",
+      "text": "无名道友  Lv.12",
+      "xy": [
+        225,
+        88
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "sprite",
+      "args": [
+        "slider_track",
+        [
+          225,
+          145,
+          730,
+          43
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          7,
+          7,
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "order": 10,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\slider_track.png",
+      "readSha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_track.png",
+      "actualInputSourceSha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/slider_track.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_track.png",
+      "recoverySha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 11,
+      "kind": "sprite",
+      "args": [
+        "slider_fill",
+        [
+          225,
+          145,
+          569,
+          43
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          7,
+          7,
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "order": 12,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\slider_fill.png",
+      "readSha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_fill.png",
+      "actualInputSourceSha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/slider_fill.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_fill.png",
+      "recoverySha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 13,
+      "kind": "text",
+      "args": [
+        "气血  998 / 1,280",
+        [
+          225,
+          145,
+          730,
+          43
+        ],
+        22,
+        "#fff2d0"
+      ],
+      "kwargs": {
+        "align": "center",
+        "stroke": 2
+      }
+    },
+    {
+      "order": 14,
+      "kind": "actual-text-ink",
+      "text": "气血  998 / 1,280",
+      "xy": [
+        502,
+        150
+      ],
+      "strokeWidth": 2
+    },
+    {
+      "order": 15,
+      "kind": "sprite",
+      "args": [
+        "slider_track",
+        [
+          225,
+          205,
+          730,
+          34
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          7,
+          7,
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "order": 16,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\slider_track.png",
+      "readSha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_track.png",
+      "actualInputSourceSha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/slider_track.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_track.png",
+      "recoverySha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 17,
+      "kind": "sprite",
+      "args": [
+        "slider_fill",
+        [
+          225,
+          205,
+          489,
+          34
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          7,
+          7,
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "order": 18,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\slider_fill.png",
+      "readSha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_fill.png",
+      "actualInputSourceSha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/slider_fill.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_fill.png",
+      "recoverySha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 19,
+      "kind": "text",
+      "args": [
+        "灵力  240 / 360",
+        [
+          225,
+          205,
+          730,
+          34
+        ],
+        22,
+        "#fff2d0"
+      ],
+      "kwargs": {
+        "align": "center",
+        "stroke": 2
+      }
+    },
+    {
+      "order": 20,
+      "kind": "actual-text-ink",
+      "text": "灵力  240 / 360",
+      "xy": [
+        510,
+        206
+      ],
+      "strokeWidth": 2
+    },
+    {
+      "order": 21,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 22,
+      "kind": "sprite",
+      "args": [
+        "card_paper",
+        [
+          300,
+          320,
+          480,
+          90
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          18,
+          18,
+          18,
+          18
+        ]
+      }
+    },
+    {
+      "order": 23,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 24,
+      "kind": "text",
+      "args": [
+        "山门试炼  ·  02:35",
+        [
+          320,
+          336,
+          440,
+          55
+        ],
+        30
+      ],
+      "kwargs": {
+        "heading": true,
+        "align": "center"
+      }
+    },
+    {
+      "order": 25,
+      "kind": "actual-text-ink",
+      "text": "山门试炼  ·  02:35",
+      "xy": [
+        418,
+        341
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 26,
+      "kind": "sprite",
+      "args": [
+        "hero_demo",
+        [
+          85,
+          1000,
+          360,
+          450
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 27,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\characters\\hero_demo.png",
+      "readSha256": "daa2ed747fc003ab41bc6c4de779916c2614b092ccfd9702e52b1e118b453712",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\characters\\hero_demo.png",
+      "actualInputSourceSha256": "daa2ed747fc003ab41bc6c4de779916c2614b092ccfd9702e52b1e118b453712",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/characters/hero_demo.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\characters\\hero_demo.png",
+      "recoverySha256": "daa2ed747fc003ab41bc6c4de779916c2614b092ccfd9702e52b1e118b453712",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 28,
+      "kind": "sprite",
+      "args": [
+        "button_secondary",
+        [
+          740,
+          450,
+          270,
+          88
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          30,
+          27,
+          30,
+          27
+        ]
+      }
+    },
+    {
+      "order": 29,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\button_secondary.png",
+      "readSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "actualInputSourceSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/button_secondary.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "recoverySha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 30,
+      "kind": "spring-complete-end-or-compact-transform",
+      "asset": "assets/common/button_secondary.png",
+      "rectTopLeft": [
+        740,
+        450,
+        270,
+        88
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "originalBorderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          69,
+          69
+        ],
+        "endUniformScale": 1.0731707317073171,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 64.0,
+        "originalTextAndInteractionRectUnchanged": true
+      }
+    },
+    {
+      "order": 31,
+      "kind": "spring-effective-render-border",
+      "asset": "assets/common/button_secondary.png",
+      "rectTopLeft": [
+        740,
+        450,
+        270,
+        88
+      ],
+      "originalBorderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "interactionRectUnchanged": true
+    },
+    {
+      "order": 32,
+      "kind": "text",
+      "args": [
+        "暂停",
+        [
+          765,
+          458,
+          220,
+          78
+        ],
+        32,
+        "#153e34",
+        true,
+        "center"
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 33,
+      "kind": "actual-text-ink",
+      "text": "暂停",
+      "xy": [
+        843,
+        474
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 34,
+      "kind": "sprite",
+      "args": [
+        "portrait_ring",
+        [
+          70,
+          1550,
+          250,
+          250
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 35,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\portrait_ring.png",
+      "readSha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\portrait_ring.png",
+      "actualInputSourceSha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/common/portrait_ring.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\portrait_ring.png",
+      "recoverySha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 36,
+      "kind": "sprite",
+      "args": [
+        "badge_compass",
+        [
+          125,
+          1605,
+          140,
+          140
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 37,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\badge_compass.png",
+      "readSha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_compass.png",
+      "actualInputSourceSha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/icons/badge_compass.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_compass.png",
+      "recoverySha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 38,
+      "kind": "text",
+      "args": [
+        "拖动移动",
+        [
+          60,
+          1820,
+          290,
+          50
+        ],
+        25,
+        "#fff2d0"
+      ],
+      "kwargs": {
+        "align": "center"
+      }
+    },
+    {
+      "order": 39,
+      "kind": "actual-text-ink",
+      "text": "拖动移动",
+      "xy": [
+        155,
+        1827
+      ],
+      "strokeWidth": 1
+    },
+    {
+      "order": 40,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 41,
+      "kind": "sprite",
+      "args": [
+        "card_paper",
+        [
+          705,
+          1510,
+          140,
+          140
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          18,
+          18,
+          18,
+          18
+        ]
+      }
+    },
+    {
+      "order": 42,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 43,
+      "kind": "sprite",
+      "args": [
+        "icon_sword",
+        [
+          715,
+          1520,
+          120,
+          110
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 44,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\icon_sword.png",
+      "readSha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_sword.png",
+      "actualInputSourceSha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/icons/icon_sword.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_sword.png",
+      "recoverySha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 45,
+      "kind": "text",
+      "args": [
+        "剑诀",
+        [
+          705,
+          1654,
+          140,
+          46
+        ],
+        27,
+        "#fff2d0",
+        true,
+        "center"
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 46,
+      "kind": "actual-text-ink",
+      "text": "剑诀",
+      "xy": [
+        748,
+        1657
+      ],
+      "strokeWidth": 1
+    },
+    {
+      "order": 47,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 48,
+      "kind": "sprite",
+      "args": [
+        "card_paper",
+        [
+          875,
+          1400,
+          140,
+          140
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          18,
+          18,
+          18,
+          18
+        ]
+      }
+    },
+    {
+      "order": 49,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 50,
+      "kind": "sprite",
+      "args": [
+        "icon_talisman",
+        [
+          885,
+          1410,
+          120,
+          110
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 51,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\icon_talisman.png",
+      "readSha256": "d37bacddf236139086ef718493ad9ea974c56a72957fc590dc37aa7fa7ee8107",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_talisman.png",
+      "actualInputSourceSha256": "d37bacddf236139086ef718493ad9ea974c56a72957fc590dc37aa7fa7ee8107",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/icons/icon_talisman.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_talisman.png",
+      "recoverySha256": "d37bacddf236139086ef718493ad9ea974c56a72957fc590dc37aa7fa7ee8107",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 52,
+      "kind": "text",
+      "args": [
+        "符术",
+        [
+          875,
+          1544,
+          140,
+          46
+        ],
+        27,
+        "#fff2d0",
+        true,
+        "center"
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 53,
+      "kind": "actual-text-ink",
+      "text": "符术",
+      "xy": [
+        918,
+        1547
+      ],
+      "strokeWidth": 1
+    },
+    {
+      "order": 54,
+      "kind": "sprite",
+      "args": [
+        "cooldown_mask",
+        [
+          883,
+          1408,
+          124,
+          124
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          16,
+          16,
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "order": 55,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\cooldown_mask.png",
+      "readSha256": "ce551906cc4d6de1f6caabbb71f154e2c444d28811a5a30e63388864ad66e7de",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\cooldown_mask.png",
+      "actualInputSourceSha256": "ce551906cc4d6de1f6caabbb71f154e2c444d28811a5a30e63388864ad66e7de",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/common/cooldown_mask.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\cooldown_mask.png",
+      "recoverySha256": "ce551906cc4d6de1f6caabbb71f154e2c444d28811a5a30e63388864ad66e7de",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 56,
+      "kind": "text",
+      "args": [
+        "3",
+        [
+          875,
+          1425,
+          140,
+          70
+        ],
+        43,
+        "#fff2d0"
+      ],
+      "kwargs": {
+        "align": "center"
+      }
+    },
+    {
+      "order": 57,
+      "kind": "actual-text-ink",
+      "text": "3",
+      "xy": [
+        932,
+        1429
+      ],
+      "strokeWidth": 1
+    },
+    {
+      "order": 58,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 59,
+      "kind": "sprite",
+      "args": [
+        "card_paper",
+        [
+          875,
+          1610,
+          140,
+          140
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          18,
+          18,
+          18,
+          18
+        ]
+      }
+    },
+    {
+      "order": 60,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 61,
+      "kind": "sprite",
+      "args": [
+        "icon_gourd",
+        [
+          885,
+          1620,
+          120,
+          110
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 62,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\icon_gourd.png",
+      "readSha256": "20eeab348181ca6dc8c24440f6ed8abddb6bf477e5055f74e79a72550088bb99",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_gourd.png",
+      "actualInputSourceSha256": "20eeab348181ca6dc8c24440f6ed8abddb6bf477e5055f74e79a72550088bb99",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/icons/icon_gourd.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_gourd.png",
+      "recoverySha256": "20eeab348181ca6dc8c24440f6ed8abddb6bf477e5055f74e79a72550088bb99",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 63,
+      "kind": "text",
+      "args": [
+        "灵葫",
+        [
+          875,
+          1754,
+          140,
+          46
+        ],
+        27,
+        "#fff2d0",
+        true,
+        "center"
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 64,
+      "kind": "actual-text-ink",
+      "text": "灵葫",
+      "xy": [
+        918,
+        1757
+      ],
+      "strokeWidth": 1
+    },
+    {
+      "order": 65,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 66,
+      "kind": "sprite",
+      "args": [
+        "card_paper",
+        [
+          100,
+          590,
+          880,
+          102
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          18,
+          18,
+          18,
+          18
+        ]
+      }
+    },
+    {
+      "order": 67,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 68,
+      "kind": "text",
+      "args": [
+        "苍嶂麟 · 首领",
+        [
+          125,
+          598,
+          830,
+          40
+        ],
+        29
+      ],
+      "kwargs": {
+        "heading": true
+      }
+    },
+    {
+      "order": 69,
+      "kind": "actual-text-ink",
+      "text": "苍嶂麟 · 首领",
+      "xy": [
+        125,
+        597
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 70,
+      "kind": "sprite",
+      "args": [
+        "slider_track",
+        [
+          125,
+          650,
+          830,
+          28
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          7,
+          7,
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "order": 71,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\slider_track.png",
+      "readSha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_track.png",
+      "actualInputSourceSha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/slider_track.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_track.png",
+      "recoverySha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 72,
+      "kind": "sprite",
+      "args": [
+        "slider_fill",
+        [
+          125,
+          650,
+          681,
+          28
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          7,
+          7,
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "order": 73,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\slider_fill.png",
+      "readSha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_fill.png",
+      "actualInputSourceSha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/slider_fill.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_fill.png",
+      "recoverySha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 74,
+      "kind": "text",
+      "args": [
+        "气血 4,264 / 5,200",
+        [
+          125,
+          650,
+          830,
+          28
+        ],
+        22,
+        "#fff2d0"
+      ],
+      "kwargs": {
+        "align": "center",
+        "stroke": 2
+      }
+    },
+    {
+      "order": 75,
+      "kind": "actual-text-ink",
+      "text": "气血 4,264 / 5,200",
+      "xy": [
+        446,
+        648
+      ],
+      "strokeWidth": 2
+    },
+    {
+      "order": 76,
+      "kind": "sprite",
+      "args": [
+        "boss01_E",
+        [
+          420,
+          730,
+          590,
+          590
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 77,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\monsters\\boss01\\boss01_E.png",
+      "readSha256": "ebcfc3acffcf5f4b54190e3954e3e16dc280c3829447d00e55c601cf2113bc4f",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\boss01\\boss01_E.png",
+      "actualInputSourceSha256": "ebcfc3acffcf5f4b54190e3954e3e16dc280c3829447d00e55c601cf2113bc4f",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/monsters/boss01/boss01_E.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\boss01\\boss01_E.png",
+      "recoverySha256": "ebcfc3acffcf5f4b54190e3954e3e16dc280c3829447d00e55c601cf2113bc4f",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 78,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 79,
+      "kind": "sprite",
+      "args": [
+        "card_paper",
+        [
+          65,
+          420,
+          610,
+          145
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          18,
+          18,
+          18,
+          18
+        ]
+      }
+    },
+    {
+      "order": 80,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 81,
+      "kind": "text",
+      "args": [
+        "试炼终章",
+        [
+          90,
+          434,
+          560,
+          50
+        ],
+        31
+      ],
+      "kwargs": {
+        "heading": true
+      }
+    },
+    {
+      "order": 82,
+      "kind": "actual-text-ink",
+      "text": "试炼终章",
+      "xy": [
+        90,
+        436
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 83,
+      "kind": "text",
+      "args": [
+        "击败苍嶂麟 0/1",
+        [
+          90,
+          498,
+          560,
+          48
+        ],
+        28
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 84,
+      "kind": "actual-text-ink",
+      "text": "击败苍嶂麟 0/1",
+      "xy": [
+        90,
+        501
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 85,
+      "kind": "save-new-composition",
+      "args": [
+        "boss_encounter"
+      ],
+      "kwargs": {}
+    }
+  ],
+  "originalBusinessTextSequencePreserved": true,
+  "phase": "spring",
+  "springThemeClaimed": true,
+  "technicalImageInputs": [
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\backgrounds\\bg_courtyard_portrait.png",
+      "readSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "actualInputSourceSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/backgrounds/bg_courtyard_portrait.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "recoverySha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\badge_taiji.png",
+      "readSha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_taiji.png",
+      "actualInputSourceSha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/icons/badge_taiji.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_taiji.png",
+      "recoverySha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\slider_track.png",
+      "readSha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_track.png",
+      "actualInputSourceSha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/slider_track.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_track.png",
+      "recoverySha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\slider_fill.png",
+      "readSha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_fill.png",
+      "actualInputSourceSha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/slider_fill.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_fill.png",
+      "recoverySha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\characters\\hero_demo.png",
+      "readSha256": "daa2ed747fc003ab41bc6c4de779916c2614b092ccfd9702e52b1e118b453712",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\characters\\hero_demo.png",
+      "actualInputSourceSha256": "daa2ed747fc003ab41bc6c4de779916c2614b092ccfd9702e52b1e118b453712",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/characters/hero_demo.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\characters\\hero_demo.png",
+      "recoverySha256": "daa2ed747fc003ab41bc6c4de779916c2614b092ccfd9702e52b1e118b453712",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\button_secondary.png",
+      "readSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "actualInputSourceSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/button_secondary.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "recoverySha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\portrait_ring.png",
+      "readSha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\portrait_ring.png",
+      "actualInputSourceSha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/common/portrait_ring.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\portrait_ring.png",
+      "recoverySha256": "920d271ede006157ef337f2467f666d5189f5ee9d7ec4d0cde9ac5626a35d945",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\badge_compass.png",
+      "readSha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_compass.png",
+      "actualInputSourceSha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/icons/badge_compass.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_compass.png",
+      "recoverySha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\icon_sword.png",
+      "readSha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_sword.png",
+      "actualInputSourceSha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/icons/icon_sword.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_sword.png",
+      "recoverySha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\icon_talisman.png",
+      "readSha256": "d37bacddf236139086ef718493ad9ea974c56a72957fc590dc37aa7fa7ee8107",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_talisman.png",
+      "actualInputSourceSha256": "d37bacddf236139086ef718493ad9ea974c56a72957fc590dc37aa7fa7ee8107",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/icons/icon_talisman.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_talisman.png",
+      "recoverySha256": "d37bacddf236139086ef718493ad9ea974c56a72957fc590dc37aa7fa7ee8107",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\cooldown_mask.png",
+      "readSha256": "ce551906cc4d6de1f6caabbb71f154e2c444d28811a5a30e63388864ad66e7de",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\cooldown_mask.png",
+      "actualInputSourceSha256": "ce551906cc4d6de1f6caabbb71f154e2c444d28811a5a30e63388864ad66e7de",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/common/cooldown_mask.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\cooldown_mask.png",
+      "recoverySha256": "ce551906cc4d6de1f6caabbb71f154e2c444d28811a5a30e63388864ad66e7de",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\icon_gourd.png",
+      "readSha256": "20eeab348181ca6dc8c24440f6ed8abddb6bf477e5055f74e79a72550088bb99",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_gourd.png",
+      "actualInputSourceSha256": "20eeab348181ca6dc8c24440f6ed8abddb6bf477e5055f74e79a72550088bb99",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/icons/icon_gourd.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_gourd.png",
+      "recoverySha256": "20eeab348181ca6dc8c24440f6ed8abddb6bf477e5055f74e79a72550088bb99",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\monsters\\boss01\\boss01_E.png",
+      "readSha256": "ebcfc3acffcf5f4b54190e3954e3e16dc280c3829447d00e55c601cf2113bc4f",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\boss01\\boss01_E.png",
+      "actualInputSourceSha256": "ebcfc3acffcf5f4b54190e3954e3e16dc280c3829447d00e55c601cf2113bc4f",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/monsters/boss01/boss01_E.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\boss01\\boss01_E.png",
+      "recoverySha256": "ebcfc3acffcf5f4b54190e3954e3e16dc280c3829447d00e55c601cf2113bc4f",
+      "recoveryFileExistsAtRender": true
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "outputFile": "images/runtime/orig_mob04_walk_00.png",
+  "outputSha256": "4627ea114ae5822c3e0f4d996106c2b4c461e1c6d5658cfb973d0e81953338fe",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob04\\walk\\orig_mob04_walk_00.png",
+  "sourceSha256": "4627ea114ae5822c3e0f4d996106c2b4c461e1c6d5658cfb973d0e81953338fe",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob04\\walk\\orig_mob04_walk_00.png",
+      "sha256": "4627ea114ae5822c3e0f4d996106c2b4c461e1c6d5658cfb973d0e81953338fe",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\runtime\\orig_mob04_runtime_E.png",
+      "sha256": "dbdfd25234153a928d16ec21e4b72dda01b5a85a2656ed7013923e88883e23b6",
+      "role": "identity/shape/costume master, actually viewed before AI edit",
+      "sameProjectOriginal": true
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Existing accepted art with unchanged native generation record; see actual arguments, not configured targets.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/f47802381852858e4bca62a49097313d67fed7ae496a88a643f54741dca24699.json",
+      "sha256": "f47802381852858e4bca62a49097313d67fed7ae496a88a643f54741dca24699",
+      "purpose": "已验素材的原始生成记录，字段原样保留",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion-native\\orig_mob04\\orig_mob04_walk_00.png.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "orig_mob04_walk_00",
+    "name": "竹甲小妖 行走1",
+    "file": "assets/motion/orig_mob04/walk/orig_mob04_walk_00.png",
+    "kind": "character-walk-frame",
+    "actor": "orig_mob04",
+    "action": "walk",
+    "phase": 0,
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion-native\\orig_mob04\\orig_mob04_walk_00.png",
+    "sourceSha256": "e573e0f2b1f26eb23dcc60553b210439ac4d8c724107a14632d27f12c6864d6c",
+    "sha256": "4627ea114ae5822c3e0f4d996106c2b4c461e1c6d5658cfb973d0e81953338fe",
+    "sourceAnchorXY": [
+      625,
+      1170
+    ],
+    "outputAnchorTopLeftXY": [
+      512,
+      896
+    ],
+    "sharedUniformScale": 0.6786500888099467,
+    "actualRasterScaleXY": [
+      0.6786283891547049,
+      0.6786283891547049
+    ],
+    "offsetTopLeft": [
+      88,
+      102
+    ],
+    "visibleMarginsLTRB": [
+      171,
+      132,
+      116,
+      119
+    ],
+    "durationMs": 150,
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "operation": "Distinct AI-painted pose, one common body scale and physical root registration; all resampling is downscale",
+    "perFrameBBoxScaling": false,
+    "nativeDetailIncreased": false,
+    "status": "art-and-playback-reviewed",
+    "nativeReview": "records/motion/orig_mob04-native-review.json",
+    "unityVerified": false,
+    "cameraCalibrationFactor": 1.0,
+    "actualUniformScale": 0.6786500888099467,
+    "cameraCalibrationMethod": "None adopted; NCC candidates are analysis-only pending actual visual approval",
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "preserved-baseline",
+    "sourceCallRecord": {
+      "file": "assets/motion-native/orig_mob04/orig_mob04_walk_00.png",
+      "sha256": "e573e0f2b1f26eb23dcc60553b210439ac4d8c724107a14632d27f12c6864d6c",
+      "operation": "AI individual pose edit from approved original master; not image-to-video and not transformed still animation",
+      "actor": "orig_mob04",
+      "action": "walk",
+      "phase": 0,
+      "phaseRole": "left-contact",
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "configSnapshot": {
+        "schema_version": 1,
+        "model": "gpt-image-2.5-sunburst",
+        "quality": "max",
+        "builtin_product": "ChatGPT Images 2.5",
+        "preferred_route": "builtin",
+        "verified_on": "2026-10-26",
+        "modelAndQualitySelectorsExposed": false,
+        "actualModel": null,
+        "actualQuality": null,
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+          "release": "https://openai.com/index/introducing-chatgpt-images-2-5/"
+        }
+      },
+      "prompt": "records/prompts/motion/orig_mob04_walk_00.txt",
+      "promptSha256": "85c75ad6270e346aef800a050bc7c8b384dbf9518529e978717f6251df142695",
+      "actualSubmittedToolArguments": {
+        "promptTextFile": "records/prompts/motion/orig_mob04_walk_00.txt",
+        "referenced_image_paths": [
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\runtime\\orig_mob04_runtime_E.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "selectorEvidence": "Tool exposes no model/quality selectors and returns no identifying metadata",
+      "references": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\runtime\\orig_mob04_runtime_E.png",
+          "sha256": "dbdfd25234153a928d16ec21e4b72dda01b5a85a2656ed7013923e88883e23b6",
+          "role": "identity/shape/costume master, actually viewed before AI edit",
+          "sameProjectOriginal": true
+        }
+      ],
+      "returnedInformation": {
+        "keys": [
+          "image_url",
+          "output_hint"
+        ],
+        "outputFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a181fb-9302-7cd3-ba7d-bd3491fed8da\\exec-25061ea3-fd4b-4562-9799-dd900381f63b.png",
+        "imageDataOmittedFromText": true
+      },
+      "generatedAtUtc": "2026-10-28T10:15:07.430988+00:00",
+      "generationTimeEvidence": "Output-file LastWriteTimeUtc; tool returned no time field",
+      "recordedAtUtc": "2026-10-28T10:15:18.092163+00:00",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "sourceArtFromFDrive": false,
+      "adoptedForPlayback": false,
+      "status": "native-pose-awaiting-registration-and-visual-review"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

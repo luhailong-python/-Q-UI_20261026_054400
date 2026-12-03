@@ -1,0 +1,234 @@
+{
+  "outputFile": "images/runtime/original-base__orig_boss_minor_portrait.png",
+  "outputSha256": "f93894a82330d1e8d8956aae8291d9e87cd1a26db242e8a283c9ee5905212582",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\characters\\original-base__orig_boss_minor_portrait.png",
+  "sourceSha256": "f93894a82330d1e8d8956aae8291d9e87cd1a26db242e8a283c9ee5905212582",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\characters\\original-base__orig_boss_minor_portrait.png",
+      "sha256": "f93894a82330d1e8d8956aae8291d9e87cd1a26db242e8a283c9ee5905212582",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss_minor\\orig_boss_minor_master_E.png",
+      "purpose": "铜铃卫旧母图：铃体、云纹、白腰带、锤盾与短肢身份",
+      "sha256": "8f07673716f4d36e367fa4beb05a3eab2e96fbc91eafb27e1aed825f9d42980c",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor.generation.json"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_boss_minor\\walk\\orig_boss_minor_walk_00.png",
+      "purpose": "已采用同角色行走首帧：对照原动画装备及朝向连续性",
+      "sha256": "2fdf695ed330076952876abd143c10526be18ccf31b23bc3feb2280ddfa37cbd",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor.generation.json"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "本项目道童：道家Q版手绘边缘与玉绿/象牙/暖金色材",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor.generation.json"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Selected approved referenced v3 replacement; not a new generation.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/d52726a14142d68494135b89941a8d596a71ec9ee8fb3b1bd4c114cf0fd707e6.json",
+      "sha256": "d52726a14142d68494135b89941a8d596a71ec9ee8fb3b1bd4c114cf0fd707e6",
+      "purpose": "用户已采用v3实际附图母图及技术归一来源",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "original-base__orig_boss_minor_portrait",
+    "name": "铜铃卫",
+    "file": "runtime-overrides-v3/assets/characters/original-base__orig_boss_minor_portrait.png",
+    "kind": "original-base",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "f93894a82330d1e8d8956aae8291d9e87cd1a26db242e8a283c9ee5905212582",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor-candidate.png",
+    "sourceSha256": "ef35f77dc96ef8d3be4fd9b5d2aa0e566fa718146cda1789d81aa638034a2ab1",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "art-reviewed",
+    "purpose": "portrait",
+    "monsterId": "orig_boss_minor",
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "approved-reference-refresh-v3",
+    "baselineFile": "assets/final/original-base/portraits/orig_boss_minor_portrait.png",
+    "adoptedNativeReplacement": {
+      "id": "original-base__orig_boss_minor_portrait",
+      "actor": "orig_boss_minor",
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_boss_minor_portrait.png",
+      "sha256": "f93894a82330d1e8d8956aae8291d9e87cd1a26db242e8a283c9ee5905212582",
+      "size": [
+        512,
+        512
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/portraits/orig_boss_minor_portrait.png",
+      "baselineSha256": "949c0d0bebba0c40b9e5a733ee541190b009b75742cc1305fee0aae5a7a66e82",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor-candidate.png",
+      "nativeCandidateSha256": "ef35f77dc96ef8d3be4fd9b5d2aa0e566fa718146cda1789d81aa638034a2ab1",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor.generation.json",
+      "nativeGenerationRecordSha256": "d52726a14142d68494135b89941a8d596a71ec9ee8fb3b1bd4c114cf0fd707e6",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss_minor\\orig_boss_minor_master_E.png",
+          "purpose": "铜铃卫旧母图：铃体、云纹、白腰带、锤盾与短肢身份",
+          "sha256": "8f07673716f4d36e367fa4beb05a3eab2e96fbc91eafb27e1aed825f9d42980c",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_boss_minor\\walk\\orig_boss_minor_walk_00.png",
+          "purpose": "已采用同角色行走首帧：对照原动画装备及朝向连续性",
+          "sha256": "2fdf695ed330076952876abd143c10526be18ccf31b23bc3feb2280ddfa37cbd",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "本项目道童：道家Q版手绘边缘与玉绿/象牙/暖金色材",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor.generation.json"
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28: user confirmed all26 candidate visual direction and authorized formal slicing, motion matching and Unity integration, as relayed by root.",
+      "operation": "Ownership-rectangle crop, premultiplied-alpha Lanczos uniform downscale, integer placement onto baseline-size canvas; no repaint, masking, alpha threshold cleanup, or detail upscaling.",
+      "sourceRectTopLeftXYWH": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "sourceAnchorXY": [
+        653.0,
+        617.0
+      ],
+      "outputAnchorTopLeftXY": [
+        256.5,
+        255.5
+      ],
+      "actualTransformedAnchorXY": [
+        256.93859649122805,
+        255.25438596491227
+      ],
+      "transform": {
+        "scale": 0.3243494423791822,
+        "actualRasterScaleXY": [
+          0.32456140350877194,
+          0.32456140350877194
+        ],
+        "resizedSize": [
+          407,
+          407
+        ],
+        "offsetTopLeft": [
+          45,
+          55
+        ],
+        "croppedNonzeroAlphaPixels": 0,
+        "croppedVisibleAlpha16Pixels": 0,
+        "nativeDetailIncreased": false,
+        "sizeRule": "Fit new alpha>=16 visible silhouette within prior visible width/height; align body physical root to unchanged baseline pivot or center UI portrait/target."
+      },
+      "measurements": {
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          80,
+          80,
+          435,
+          430
+        ],
+        "visibleMarginsLTRB": [
+          80,
+          80,
+          77,
+          82
+        ]
+      },
+      "runtimeSourceStatus": "adopted-user-approved-runtime-override",
+      "realCombatGameplayVerified": false,
+      "mode": "RGBA",
+      "sourceLayer": "approved-reference-refresh-v3",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss_minor\\orig_boss_minor_master_E.png",
+          "purpose": "铜铃卫旧母图：铃体、云纹、白腰带、锤盾与短肢身份",
+          "sha256": "8f07673716f4d36e367fa4beb05a3eab2e96fbc91eafb27e1aed825f9d42980c",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_boss_minor\\walk\\orig_boss_minor_walk_00.png",
+          "purpose": "已采用同角色行走首帧：对照原动画装备及朝向连续性",
+          "sha256": "2fdf695ed330076952876abd143c10526be18ccf31b23bc3feb2280ddfa37cbd",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "本项目道童：道家Q版手绘边缘与玉绿/象牙/暖金色材",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss_minor.generation.json"
+        }
+      ]
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

@@ -1,0 +1,98 @@
+{
+  "outputFile": "images/runtime/preserved-ui__overlay_dim.png",
+  "outputSha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\overlay_dim.png",
+  "sourceSha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\overlay_dim.png",
+      "sha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [],
+  "nativeReferenceEvidenceStatus": "procedural-ui-data-no-AI-call",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "preserved-ui__overlay_dim",
+    "name": "overlay_dim",
+    "file": "assets/final/preserved-ui/common/overlay_dim.png",
+    "kind": "preserved-ui",
+    "size": [
+      16,
+      16
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      255,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\overlay_dim.png",
+    "sourceSha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "preserved-user-approved-ui",
+    "state": "normal",
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "preserved-baseline",
+    "historicalInputEvidence": {
+      "id": "preserved-ui__overlay_dim",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\overlay_dim.png",
+      "expectedSha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "currentSha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "currentBytesMatch": true,
+      "previousStatus": "preserved-source-per-call-image-input-unverified",
+      "generationEvidence": [],
+      "derivationEvidence": [
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\records\\ui-auxiliary-assets.json",
+          "exists": true,
+          "sha256": "29f8d924102c22b0be5fbcdacf3adab81bab89f704e81afff01c6f16e6d0d52c"
+        },
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\source\\compose_ui.py",
+          "exists": true,
+          "sha256": "a983e3890c5e4c2c82e243a8cc02069ed861a44c66f69fa8e900d72795f238d5"
+        }
+      ],
+      "actualInputParameters": null,
+      "recordedReferenceIdentities": [],
+      "allAncestralCallsConfirmed": false,
+      "originalHistoricalRecordsChanged": false,
+      "status": "procedural-ui-data-no-AI-call",
+      "sourceGroup": "procedural:overlay_dim",
+      "sourceOperation": "procedural_ui_mask_or_outline",
+      "recipe": "uniform dark translucent quad"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

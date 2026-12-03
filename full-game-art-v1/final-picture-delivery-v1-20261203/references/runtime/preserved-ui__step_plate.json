@@ -1,0 +1,105 @@
+{
+  "outputFile": "images/runtime/preserved-ui__step_plate.png",
+  "outputSha256": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\step_plate.png",
+  "sourceSha256": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\step_plate.png",
+      "sha256": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [],
+  "nativeReferenceEvidenceStatus": "approved-technical-reuse-native-call-unverified",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "preserved-ui__step_plate",
+    "name": "step_plate",
+    "file": "assets/final/preserved-ui/common/step_plate.png",
+    "kind": "preserved-ui",
+    "size": [
+      66,
+      65
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      15,
+      15,
+      15,
+      15
+    ],
+    "imageType": "Sliced",
+    "sha256": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\step_plate.png",
+    "sourceSha256": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "preserved-user-approved-ui",
+    "state": "normal",
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "preserved-baseline",
+    "historicalInputEvidence": {
+      "id": "preserved-ui__step_plate",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\step_plate.png",
+      "expectedSha256": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033",
+      "currentSha256": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033",
+      "currentBytesMatch": true,
+      "previousStatus": "preserved-source-per-call-image-input-unverified",
+      "generationEvidence": [],
+      "derivationEvidence": [
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\records\\reused-assets.json",
+          "exists": true,
+          "sha256": "0437373f05e8d5cc8f7dbb4ad746e9600010674b49b3f7685626b549025520a9"
+        },
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\records\\reference-evidence\\designs\\attribute-panels\\v2-painted\\unity-slices\\manifest.json",
+          "exists": true,
+          "sha256": "01a41b75b4cb53dd2e6c7673e63a1f436703241b387c18606150d4fc24cbb708"
+        }
+      ],
+      "actualInputParameters": null,
+      "recordedReferenceIdentities": [],
+      "allAncestralCallsConfirmed": false,
+      "originalHistoricalRecordsChanged": false,
+      "sourceOperation": {
+        "type": "byte_copy",
+        "resampling": false
+      },
+      "approvedReusedSourceRelative": "designs/attribute-panels/v2-painted/unity-slices/png/step_plate.png",
+      "expectedReusedSourceSha": "e90a79a03cfc48f8716c57c39bfeb922e3d3f4c052642c8d1c1b90c5b5358033",
+      "technicalReferenceKnown": true,
+      "localReusedBytesMatch": true,
+      "status": "approved-technical-reuse-native-call-unverified",
+      "sourceGroup": "qdao_ui_style_recut_v10/source/06-attribute-fields.png",
+      "sourceGroupCountLimit": "Native artwork path is known, generation call evidence is absent in copied project snapshot."
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

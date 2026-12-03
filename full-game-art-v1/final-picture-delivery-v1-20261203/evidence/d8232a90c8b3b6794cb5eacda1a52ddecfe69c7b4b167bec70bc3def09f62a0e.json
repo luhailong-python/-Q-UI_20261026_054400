@@ -1,0 +1,2356 @@
+{
+  "count": 31,
+  "assets": [
+    {
+      "id": "assets/common/button_primary.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+      "sha256": "db0ece14ae25bb6ed4fba8e62b3874689e058b38d0b00d1444a9f2dbd120e2db",
+      "size": [
+        376,
+        97
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\button_primary.png",
+      "decorationMaskSha256": "5906afc55382d05c3f1ffe59c8cbedf61ee08cf632ab123b9f86b09aee49a730",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_primary.png",
+      "originalSha256": "e9e5ada2210d1f57741a3955b7166002c0a41142a92a40f089125678c1c5a24e",
+      "borderContract": [
+        [
+          66,
+          30,
+          66,
+          30
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": false,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "referenced native Spring primary normal; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "decorativePlacements": [],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\assets\\common\\button_primary.png",
+          "sha256": "db0ece14ae25bb6ed4fba8e62b3874689e058b38d0b00d1444a9f2dbd120e2db",
+          "purpose": "本轮实际附参考春节按钮母图的真实切片/三段适配成图；按字节作为界面控件输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false,
+      "newReferencedNativeButtonVariant": true,
+      "buttonNormalizationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\assets.json",
+      "buttonNormalizationRecordSha256": "2a9df9e3708ea2b4261abe45e6253448c50e0842686d5c139f3c153fb4f9cbc7",
+      "actualNativeAIReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-states.jpg",
+          "sha256": "174c1a037497c50da91699836e0dad2bce8e7bec96fcfeb2cb843b87e23550e0",
+          "purpose": "本项目同类按钮框型/材质/三状态拼图；本次实际输入为该拼图",
+          "actuallyViewed": true,
+          "inspectionPreview": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-inspection.jpg",
+          "includedOriginalImages": [
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary.png",
+              "sha256": "7dba28ed4f98d53eee1ca7bdfb64fc039982181c5f2fd5096ed6a1eb984a1fe8",
+              "purpose": "primary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_pressed.png",
+              "sha256": "d1e63aaa2b386b7ff846a18ebc44f387df86c480bf616ba557a9f7251248030e",
+              "purpose": "primary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_disabled.png",
+              "sha256": "513e7b3938f64bb0fecab2f249257a03b161899bbbed4a98b6c2dd7a2d6e8ebf",
+              "purpose": "primary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary.png",
+              "sha256": "f7cdde49b3e54b64c767ae72cf97cf9a3d443eaabc2f89caa64cb2a24a47bf1e",
+              "purpose": "secondary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_pressed.png",
+              "sha256": "c98058405cdef95dd9ed8d1614160de1d24c7e632f09dd0e6874bfdf1a618e0c",
+              "purpose": "secondary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_disabled.png",
+              "sha256": "eca47b4ad306b0fde3edc2a4ab1b2c830bed0bca2d096f079e5d149d879a65d0",
+              "purpose": "secondary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            }
+          ]
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本轮实际附图春节母图的哑红绸/灯笼/元宝钱串/福斗方/金云；仅取节庆元素与色材，不取透明底RGB光晕",
+          "actuallyViewed": true
+        }
+      ],
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\primary\\generation.json",
+      "nativeGenerationRecordSha256": "86ebeb0a4d3da343cf4d49d122725ec97d8953d651525071cf040e9a098820e6",
+      "nativeNormalization": {
+        "operation": "rectangular-band, alpha<=1 tail-only cleanup, trim transparent bounds, premultiplied Lanczos horizontal-three-segment adaptation, transparent padding",
+        "sourceContentSize": [
+          1094,
+          198
+        ],
+        "targetContentSize": [
+          372,
+          93
+        ],
+        "threeSegments": {
+          "sourceEndWidth": 170,
+          "targetEndWidth": 80,
+          "sourceCenterWidth": 754,
+          "targetCenterWidth": 212,
+          "endScaleXY": [
+            0.47058823529411764,
+            0.4696969696969697
+          ],
+          "centerScaleXY": [
+            0.28116710875331563,
+            0.4696969696969697
+          ],
+          "endAspectErrorDueToIntegerRounding": 0.0008912655971479166
+        },
+        "decoratedEndsPreserveAspectRatioExceptPixelRounding": true,
+        "onlyBlankCenterHasNonUniformResize": true,
+        "outputPadding": 2,
+        "semanticBackgroundEditing": false
+      },
+      "decorationMaskMethod": "actual output alpha inside complete native decorated end segments only; rectangular end selection, no full-frame mask, no semantic/color extraction",
+      "conservativeFrameGuardWidths": [
+        82,
+        0,
+        82,
+        0
+      ],
+      "recommendedRenderBorder": [
+        82,
+        30,
+        82,
+        30
+      ],
+      "recommendedRenderBorderOrder": "left,top,right,bottom",
+      "recommendedBorderChangesOnlyRenderingNotLayoutOrHitArea": true,
+      "minimumCenterWidthAtNativeCanvas": 212,
+      "originalNineSliceBorderIsOnlyTargetContractNotProofOfNewOrnamentContainment": true
+    },
+    {
+      "id": "assets/common/button_primary_disabled.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+      "sha256": "306da34f24a9f3c1ab72f7682f92d4d2d0ee55bfa0a2ed20ded13b79dc8486da",
+      "size": [
+        376,
+        97
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\button_primary_disabled.png",
+      "decorationMaskSha256": "241df9e354d0534c3272e19fc6dd2d96189349cea5f5aaf476cfe32b7bb52a14",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_primary_disabled.png",
+      "originalSha256": "6b619c6c38adb5bee52f66d2854f950a9e760d9242ed628c935d1c0c5e4c1489",
+      "borderContract": [
+        [
+          66,
+          30,
+          66,
+          30
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": false,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "referenced native Spring primary disabled; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "decorativePlacements": [],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\assets\\common\\button_primary_disabled.png",
+          "sha256": "306da34f24a9f3c1ab72f7682f92d4d2d0ee55bfa0a2ed20ded13b79dc8486da",
+          "purpose": "本轮实际附参考春节按钮母图的真实切片/三段适配成图；按字节作为界面控件输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false,
+      "newReferencedNativeButtonVariant": true,
+      "buttonNormalizationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\assets.json",
+      "buttonNormalizationRecordSha256": "2a9df9e3708ea2b4261abe45e6253448c50e0842686d5c139f3c153fb4f9cbc7",
+      "actualNativeAIReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-states.jpg",
+          "sha256": "174c1a037497c50da91699836e0dad2bce8e7bec96fcfeb2cb843b87e23550e0",
+          "purpose": "本项目同类按钮框型/材质/三状态拼图；本次实际输入为该拼图",
+          "actuallyViewed": true,
+          "inspectionPreview": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-inspection.jpg",
+          "includedOriginalImages": [
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary.png",
+              "sha256": "7dba28ed4f98d53eee1ca7bdfb64fc039982181c5f2fd5096ed6a1eb984a1fe8",
+              "purpose": "primary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_pressed.png",
+              "sha256": "d1e63aaa2b386b7ff846a18ebc44f387df86c480bf616ba557a9f7251248030e",
+              "purpose": "primary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_disabled.png",
+              "sha256": "513e7b3938f64bb0fecab2f249257a03b161899bbbed4a98b6c2dd7a2d6e8ebf",
+              "purpose": "primary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary.png",
+              "sha256": "f7cdde49b3e54b64c767ae72cf97cf9a3d443eaabc2f89caa64cb2a24a47bf1e",
+              "purpose": "secondary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_pressed.png",
+              "sha256": "c98058405cdef95dd9ed8d1614160de1d24c7e632f09dd0e6874bfdf1a618e0c",
+              "purpose": "secondary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_disabled.png",
+              "sha256": "eca47b4ad306b0fde3edc2a4ab1b2c830bed0bca2d096f079e5d149d879a65d0",
+              "purpose": "secondary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            }
+          ]
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本轮实际附图春节母图的哑红绸/灯笼/元宝钱串/福斗方/金云；仅取节庆元素与色材，不取透明底RGB光晕",
+          "actuallyViewed": true
+        }
+      ],
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\primary\\generation.json",
+      "nativeGenerationRecordSha256": "86ebeb0a4d3da343cf4d49d122725ec97d8953d651525071cf040e9a098820e6",
+      "nativeNormalization": {
+        "operation": "rectangular-band, alpha<=1 tail-only cleanup, trim transparent bounds, premultiplied Lanczos horizontal-three-segment adaptation, transparent padding",
+        "sourceContentSize": [
+          1094,
+          200
+        ],
+        "targetContentSize": [
+          372,
+          93
+        ],
+        "threeSegments": {
+          "sourceEndWidth": 170,
+          "targetEndWidth": 79,
+          "sourceCenterWidth": 754,
+          "targetCenterWidth": 214,
+          "endScaleXY": [
+            0.4647058823529412,
+            0.465
+          ],
+          "centerScaleXY": [
+            0.2838196286472148,
+            0.465
+          ],
+          "endAspectErrorDueToIntegerRounding": 0.0002941176470588336
+        },
+        "decoratedEndsPreserveAspectRatioExceptPixelRounding": true,
+        "onlyBlankCenterHasNonUniformResize": true,
+        "outputPadding": 2,
+        "semanticBackgroundEditing": false
+      },
+      "decorationMaskMethod": "actual output alpha inside complete native decorated end segments only; rectangular end selection, no full-frame mask, no semantic/color extraction",
+      "conservativeFrameGuardWidths": [
+        81,
+        0,
+        81,
+        0
+      ],
+      "recommendedRenderBorder": [
+        81,
+        30,
+        81,
+        30
+      ],
+      "recommendedRenderBorderOrder": "left,top,right,bottom",
+      "recommendedBorderChangesOnlyRenderingNotLayoutOrHitArea": true,
+      "minimumCenterWidthAtNativeCanvas": 214,
+      "originalNineSliceBorderIsOnlyTargetContractNotProofOfNewOrnamentContainment": true
+    },
+    {
+      "id": "assets/common/button_primary_pressed.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_pressed.png",
+      "sha256": "ce258deb308f1399f15f7f79ba0925869485fb9b885f27d2320cff2822880899",
+      "size": [
+        376,
+        97
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\button_primary_pressed.png",
+      "decorationMaskSha256": "f9ed277eee1136897cc3e33a357fe9ea980ebf6e0c994283cf696d29389f4bfe",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_primary_pressed.png",
+      "originalSha256": "c9f154c822ee5c3d9f8522ad3c35e3f7964752824a3c44a28f3a32b8d922f6ea",
+      "borderContract": [],
+      "originalBoundaryPixelsPreserved": false,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "referenced native Spring primary pressed; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "decorativePlacements": [],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\assets\\common\\button_primary_pressed.png",
+          "sha256": "ce258deb308f1399f15f7f79ba0925869485fb9b885f27d2320cff2822880899",
+          "purpose": "本轮实际附参考春节按钮母图的真实切片/三段适配成图；按字节作为界面控件输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false,
+      "newReferencedNativeButtonVariant": true,
+      "buttonNormalizationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\assets.json",
+      "buttonNormalizationRecordSha256": "2a9df9e3708ea2b4261abe45e6253448c50e0842686d5c139f3c153fb4f9cbc7",
+      "actualNativeAIReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-states.jpg",
+          "sha256": "174c1a037497c50da91699836e0dad2bce8e7bec96fcfeb2cb843b87e23550e0",
+          "purpose": "本项目同类按钮框型/材质/三状态拼图；本次实际输入为该拼图",
+          "actuallyViewed": true,
+          "inspectionPreview": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-inspection.jpg",
+          "includedOriginalImages": [
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary.png",
+              "sha256": "7dba28ed4f98d53eee1ca7bdfb64fc039982181c5f2fd5096ed6a1eb984a1fe8",
+              "purpose": "primary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_pressed.png",
+              "sha256": "d1e63aaa2b386b7ff846a18ebc44f387df86c480bf616ba557a9f7251248030e",
+              "purpose": "primary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_disabled.png",
+              "sha256": "513e7b3938f64bb0fecab2f249257a03b161899bbbed4a98b6c2dd7a2d6e8ebf",
+              "purpose": "primary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary.png",
+              "sha256": "f7cdde49b3e54b64c767ae72cf97cf9a3d443eaabc2f89caa64cb2a24a47bf1e",
+              "purpose": "secondary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_pressed.png",
+              "sha256": "c98058405cdef95dd9ed8d1614160de1d24c7e632f09dd0e6874bfdf1a618e0c",
+              "purpose": "secondary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_disabled.png",
+              "sha256": "eca47b4ad306b0fde3edc2a4ab1b2c830bed0bca2d096f079e5d149d879a65d0",
+              "purpose": "secondary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            }
+          ]
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本轮实际附图春节母图的哑红绸/灯笼/元宝钱串/福斗方/金云；仅取节庆元素与色材，不取透明底RGB光晕",
+          "actuallyViewed": true
+        }
+      ],
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\primary\\generation.json",
+      "nativeGenerationRecordSha256": "86ebeb0a4d3da343cf4d49d122725ec97d8953d651525071cf040e9a098820e6",
+      "nativeNormalization": {
+        "operation": "rectangular-band, alpha<=1 tail-only cleanup, trim transparent bounds, premultiplied Lanczos horizontal-three-segment adaptation, transparent padding",
+        "sourceContentSize": [
+          1094,
+          200
+        ],
+        "targetContentSize": [
+          372,
+          93
+        ],
+        "threeSegments": {
+          "sourceEndWidth": 170,
+          "targetEndWidth": 79,
+          "sourceCenterWidth": 754,
+          "targetCenterWidth": 214,
+          "endScaleXY": [
+            0.4647058823529412,
+            0.465
+          ],
+          "centerScaleXY": [
+            0.2838196286472148,
+            0.465
+          ],
+          "endAspectErrorDueToIntegerRounding": 0.0002941176470588336
+        },
+        "decoratedEndsPreserveAspectRatioExceptPixelRounding": true,
+        "onlyBlankCenterHasNonUniformResize": true,
+        "outputPadding": 2,
+        "semanticBackgroundEditing": false
+      },
+      "decorationMaskMethod": "actual output alpha inside complete native decorated end segments only; rectangular end selection, no full-frame mask, no semantic/color extraction",
+      "conservativeFrameGuardWidths": [
+        81,
+        0,
+        81,
+        0
+      ],
+      "recommendedRenderBorder": [
+        81,
+        30,
+        81,
+        30
+      ],
+      "recommendedRenderBorderOrder": "left,top,right,bottom",
+      "recommendedBorderChangesOnlyRenderingNotLayoutOrHitArea": true,
+      "minimumCenterWidthAtNativeCanvas": 214,
+      "originalNineSliceBorderIsOnlyTargetContractNotProofOfNewOrnamentContainment": true
+    },
+    {
+      "id": "assets/common/button_secondary.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "sha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "size": [
+        271,
+        82
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\button_secondary.png",
+      "decorationMaskSha256": "da12a5f9d278921892ada8ecc086e822c8af522c8361f7869eadb1bdcdfed7c2",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_secondary.png",
+      "originalSha256": "96fe5fe53fb30def6e5ee8931179911cfd6a21be1d092359f69d5941cb2999f5",
+      "borderContract": [
+        [
+          30,
+          27,
+          30,
+          27
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": false,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "referenced native Spring secondary normal; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "decorativePlacements": [],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\assets\\common\\button_secondary.png",
+          "sha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+          "purpose": "本轮实际附参考春节按钮母图的真实切片/三段适配成图；按字节作为界面控件输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false,
+      "newReferencedNativeButtonVariant": true,
+      "buttonNormalizationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\assets.json",
+      "buttonNormalizationRecordSha256": "2a9df9e3708ea2b4261abe45e6253448c50e0842686d5c139f3c153fb4f9cbc7",
+      "actualNativeAIReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-states.jpg",
+          "sha256": "174c1a037497c50da91699836e0dad2bce8e7bec96fcfeb2cb843b87e23550e0",
+          "purpose": "本项目同类按钮框型/材质/三状态拼图；本次实际输入为该拼图",
+          "actuallyViewed": true,
+          "inspectionPreview": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-inspection.jpg",
+          "includedOriginalImages": [
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary.png",
+              "sha256": "7dba28ed4f98d53eee1ca7bdfb64fc039982181c5f2fd5096ed6a1eb984a1fe8",
+              "purpose": "primary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_pressed.png",
+              "sha256": "d1e63aaa2b386b7ff846a18ebc44f387df86c480bf616ba557a9f7251248030e",
+              "purpose": "primary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_disabled.png",
+              "sha256": "513e7b3938f64bb0fecab2f249257a03b161899bbbed4a98b6c2dd7a2d6e8ebf",
+              "purpose": "primary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary.png",
+              "sha256": "f7cdde49b3e54b64c767ae72cf97cf9a3d443eaabc2f89caa64cb2a24a47bf1e",
+              "purpose": "secondary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_pressed.png",
+              "sha256": "c98058405cdef95dd9ed8d1614160de1d24c7e632f09dd0e6874bfdf1a618e0c",
+              "purpose": "secondary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_disabled.png",
+              "sha256": "eca47b4ad306b0fde3edc2a4ab1b2c830bed0bca2d096f079e5d149d879a65d0",
+              "purpose": "secondary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            }
+          ]
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本轮实际附图春节母图的哑红绸/灯笼/元宝钱串/福斗方/金云；仅取节庆元素与色材，不取透明底RGB光晕",
+          "actuallyViewed": true
+        }
+      ],
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\secondary\\generation.json",
+      "nativeGenerationRecordSha256": "6bc1b8dbc7204ed2fa7b3fc727f77efe126af7d1258c6252dd103e1c9dd9d37a",
+      "nativeNormalization": {
+        "operation": "rectangular-band, alpha<=1 tail-only cleanup, trim transparent bounds, premultiplied Lanczos horizontal-three-segment adaptation, transparent padding",
+        "sourceContentSize": [
+          949,
+          198
+        ],
+        "targetContentSize": [
+          267,
+          78
+        ],
+        "threeSegments": {
+          "sourceEndWidth": 170,
+          "targetEndWidth": 67,
+          "sourceCenterWidth": 609,
+          "targetCenterWidth": 133,
+          "endScaleXY": [
+            0.3941176470588235,
+            0.3939393939393939
+          ],
+          "centerScaleXY": [
+            0.21839080459770116,
+            0.3939393939393939
+          ],
+          "endAspectErrorDueToIntegerRounding": 0.00017825311942959443
+        },
+        "decoratedEndsPreserveAspectRatioExceptPixelRounding": true,
+        "onlyBlankCenterHasNonUniformResize": true,
+        "outputPadding": 2,
+        "semanticBackgroundEditing": false
+      },
+      "decorationMaskMethod": "actual output alpha inside complete native decorated end segments only; rectangular end selection, no full-frame mask, no semantic/color extraction",
+      "conservativeFrameGuardWidths": [
+        69,
+        0,
+        69,
+        0
+      ],
+      "recommendedRenderBorder": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "recommendedRenderBorderOrder": "left,top,right,bottom",
+      "recommendedBorderChangesOnlyRenderingNotLayoutOrHitArea": true,
+      "minimumCenterWidthAtNativeCanvas": 133,
+      "originalNineSliceBorderIsOnlyTargetContractNotProofOfNewOrnamentContainment": true
+    },
+    {
+      "id": "assets/common/button_secondary_disabled.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_disabled.png",
+      "sha256": "66b624b122a4e6788c718d2830e81328a23bc75a207fb7be528f858c065dbf13",
+      "size": [
+        271,
+        82
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\button_secondary_disabled.png",
+      "decorationMaskSha256": "d9ad89aea86e1f891070a3fc0232728a156844646d560c90707a44b4811e895d",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_secondary_disabled.png",
+      "originalSha256": "05fac93dd91faf4fca5cf4e759eee0c6536b57da250e2ab149ce557bae32476f",
+      "borderContract": [
+        [
+          30,
+          27,
+          30,
+          27
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": false,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "referenced native Spring secondary disabled; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "decorativePlacements": [],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\assets\\common\\button_secondary_disabled.png",
+          "sha256": "66b624b122a4e6788c718d2830e81328a23bc75a207fb7be528f858c065dbf13",
+          "purpose": "本轮实际附参考春节按钮母图的真实切片/三段适配成图；按字节作为界面控件输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false,
+      "newReferencedNativeButtonVariant": true,
+      "buttonNormalizationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\assets.json",
+      "buttonNormalizationRecordSha256": "2a9df9e3708ea2b4261abe45e6253448c50e0842686d5c139f3c153fb4f9cbc7",
+      "actualNativeAIReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-states.jpg",
+          "sha256": "174c1a037497c50da91699836e0dad2bce8e7bec96fcfeb2cb843b87e23550e0",
+          "purpose": "本项目同类按钮框型/材质/三状态拼图；本次实际输入为该拼图",
+          "actuallyViewed": true,
+          "inspectionPreview": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-inspection.jpg",
+          "includedOriginalImages": [
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary.png",
+              "sha256": "7dba28ed4f98d53eee1ca7bdfb64fc039982181c5f2fd5096ed6a1eb984a1fe8",
+              "purpose": "primary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_pressed.png",
+              "sha256": "d1e63aaa2b386b7ff846a18ebc44f387df86c480bf616ba557a9f7251248030e",
+              "purpose": "primary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_disabled.png",
+              "sha256": "513e7b3938f64bb0fecab2f249257a03b161899bbbed4a98b6c2dd7a2d6e8ebf",
+              "purpose": "primary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary.png",
+              "sha256": "f7cdde49b3e54b64c767ae72cf97cf9a3d443eaabc2f89caa64cb2a24a47bf1e",
+              "purpose": "secondary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_pressed.png",
+              "sha256": "c98058405cdef95dd9ed8d1614160de1d24c7e632f09dd0e6874bfdf1a618e0c",
+              "purpose": "secondary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_disabled.png",
+              "sha256": "eca47b4ad306b0fde3edc2a4ab1b2c830bed0bca2d096f079e5d149d879a65d0",
+              "purpose": "secondary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            }
+          ]
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本轮实际附图春节母图的哑红绸/灯笼/元宝钱串/福斗方/金云；仅取节庆元素与色材，不取透明底RGB光晕",
+          "actuallyViewed": true
+        }
+      ],
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\secondary\\generation.json",
+      "nativeGenerationRecordSha256": "6bc1b8dbc7204ed2fa7b3fc727f77efe126af7d1258c6252dd103e1c9dd9d37a",
+      "nativeNormalization": {
+        "operation": "rectangular-band, alpha<=1 tail-only cleanup, trim transparent bounds, premultiplied Lanczos horizontal-three-segment adaptation, transparent padding",
+        "sourceContentSize": [
+          950,
+          199
+        ],
+        "targetContentSize": [
+          267,
+          78
+        ],
+        "threeSegments": {
+          "sourceEndWidth": 170,
+          "targetEndWidth": 67,
+          "sourceCenterWidth": 610,
+          "targetCenterWidth": 133,
+          "endScaleXY": [
+            0.3941176470588235,
+            0.39195979899497485
+          ],
+          "centerScaleXY": [
+            0.2180327868852459,
+            0.39195979899497485
+          ],
+          "endAspectErrorDueToIntegerRounding": 0.0021578480638486663
+        },
+        "decoratedEndsPreserveAspectRatioExceptPixelRounding": true,
+        "onlyBlankCenterHasNonUniformResize": true,
+        "outputPadding": 2,
+        "semanticBackgroundEditing": false
+      },
+      "decorationMaskMethod": "actual output alpha inside complete native decorated end segments only; rectangular end selection, no full-frame mask, no semantic/color extraction",
+      "conservativeFrameGuardWidths": [
+        69,
+        0,
+        69,
+        0
+      ],
+      "recommendedRenderBorder": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "recommendedRenderBorderOrder": "left,top,right,bottom",
+      "recommendedBorderChangesOnlyRenderingNotLayoutOrHitArea": true,
+      "minimumCenterWidthAtNativeCanvas": 133,
+      "originalNineSliceBorderIsOnlyTargetContractNotProofOfNewOrnamentContainment": true
+    },
+    {
+      "id": "assets/common/button_secondary_pressed.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_pressed.png",
+      "sha256": "3b140da9e534d8e10a7444f4a3c422c644bf5f94c7b0dcf992385e59c23c6e25",
+      "size": [
+        271,
+        82
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\button_secondary_pressed.png",
+      "decorationMaskSha256": "0187a24ac87d48e869ca3533a74febe1650414a9fd6a0795ea80b91ae01d8dd1",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\button_secondary_pressed.png",
+      "originalSha256": "a7c713d6e494e173609751a35b8932565e0e85561378d67d5f18d02e8ad65199",
+      "borderContract": [],
+      "originalBoundaryPixelsPreserved": false,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "referenced native Spring secondary pressed; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "decorativePlacements": [],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\assets\\common\\button_secondary_pressed.png",
+          "sha256": "3b140da9e534d8e10a7444f4a3c422c644bf5f94c7b0dcf992385e59c23c6e25",
+          "purpose": "本轮实际附参考春节按钮母图的真实切片/三段适配成图；按字节作为界面控件输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false,
+      "newReferencedNativeButtonVariant": true,
+      "buttonNormalizationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\assets.json",
+      "buttonNormalizationRecordSha256": "2a9df9e3708ea2b4261abe45e6253448c50e0842686d5c139f3c153fb4f9cbc7",
+      "actualNativeAIReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-states.jpg",
+          "sha256": "174c1a037497c50da91699836e0dad2bce8e7bec96fcfeb2cb843b87e23550e0",
+          "purpose": "本项目同类按钮框型/材质/三状态拼图；本次实际输入为该拼图",
+          "actuallyViewed": true,
+          "inspectionPreview": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-inspection.jpg",
+          "includedOriginalImages": [
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary.png",
+              "sha256": "7dba28ed4f98d53eee1ca7bdfb64fc039982181c5f2fd5096ed6a1eb984a1fe8",
+              "purpose": "primary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_pressed.png",
+              "sha256": "d1e63aaa2b386b7ff846a18ebc44f387df86c480bf616ba557a9f7251248030e",
+              "purpose": "primary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_disabled.png",
+              "sha256": "513e7b3938f64bb0fecab2f249257a03b161899bbbed4a98b6c2dd7a2d6e8ebf",
+              "purpose": "primary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary.png",
+              "sha256": "f7cdde49b3e54b64c767ae72cf97cf9a3d443eaabc2f89caa64cb2a24a47bf1e",
+              "purpose": "secondary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_pressed.png",
+              "sha256": "c98058405cdef95dd9ed8d1614160de1d24c7e632f09dd0e6874bfdf1a618e0c",
+              "purpose": "secondary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_disabled.png",
+              "sha256": "eca47b4ad306b0fde3edc2a4ab1b2c830bed0bca2d096f079e5d149d879a65d0",
+              "purpose": "secondary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            }
+          ]
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本轮实际附图春节母图的哑红绸/灯笼/元宝钱串/福斗方/金云；仅取节庆元素与色材，不取透明底RGB光晕",
+          "actuallyViewed": true
+        }
+      ],
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\secondary\\generation.json",
+      "nativeGenerationRecordSha256": "6bc1b8dbc7204ed2fa7b3fc727f77efe126af7d1258c6252dd103e1c9dd9d37a",
+      "nativeNormalization": {
+        "operation": "rectangular-band, alpha<=1 tail-only cleanup, trim transparent bounds, premultiplied Lanczos horizontal-three-segment adaptation, transparent padding",
+        "sourceContentSize": [
+          949,
+          198
+        ],
+        "targetContentSize": [
+          267,
+          78
+        ],
+        "threeSegments": {
+          "sourceEndWidth": 170,
+          "targetEndWidth": 67,
+          "sourceCenterWidth": 609,
+          "targetCenterWidth": 133,
+          "endScaleXY": [
+            0.3941176470588235,
+            0.3939393939393939
+          ],
+          "centerScaleXY": [
+            0.21839080459770116,
+            0.3939393939393939
+          ],
+          "endAspectErrorDueToIntegerRounding": 0.00017825311942959443
+        },
+        "decoratedEndsPreserveAspectRatioExceptPixelRounding": true,
+        "onlyBlankCenterHasNonUniformResize": true,
+        "outputPadding": 2,
+        "semanticBackgroundEditing": false
+      },
+      "decorationMaskMethod": "actual output alpha inside complete native decorated end segments only; rectangular end selection, no full-frame mask, no semantic/color extraction",
+      "conservativeFrameGuardWidths": [
+        69,
+        0,
+        69,
+        0
+      ],
+      "recommendedRenderBorder": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "recommendedRenderBorderOrder": "left,top,right,bottom",
+      "recommendedBorderChangesOnlyRenderingNotLayoutOrHitArea": true,
+      "minimumCenterWidthAtNativeCanvas": 133,
+      "originalNineSliceBorderIsOnlyTargetContractNotProofOfNewOrnamentContainment": true
+    },
+    {
+      "id": "assets/common/card_normal.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_normal.png",
+      "sha256": "da1f414fe8c99259e6209d0bdcafba21e0f9bbcd9ad37b1920237129c67ca93b",
+      "size": [
+        419,
+        135
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\card_normal.png",
+      "decorationMaskSha256": "2eb15712939b8f5014ee885f74326e0e6d644587ead7b9719871f36cef4157fd",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\card_normal.png",
+      "originalSha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+      "borderContract": [
+        [
+          21,
+          21,
+          21,
+          21
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "decorativePlacements": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/card_paper.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "sha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "size": [
+        631,
+        198
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\card_paper.png",
+      "decorationMaskSha256": "72507f8cbac361aad5e3b341b65214f25b5a1a0d35c6df2c2c851a6bbe7b11d6",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\card_paper.png",
+      "originalSha256": "3296c51cee62208be6f4af16d5009999384edb2dacaa6ef88f52eda2192e6d2e",
+      "borderContract": [
+        [
+          27.0,
+          24.0,
+          27.0,
+          24.0
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "decorativePlacements": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\card_paper.png",
+          "sha256": "3296c51cee62208be6f4af16d5009999384edb2dacaa6ef88f52eda2192e6d2e",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/card_selected.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_selected.png",
+      "sha256": "824905793358dfab98da5ad566132e7928daafbd777baffaa17214559b5fb0ab",
+      "size": [
+        419,
+        135
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\card_selected.png",
+      "decorationMaskSha256": "2eb15712939b8f5014ee885f74326e0e6d644587ead7b9719871f36cef4157fd",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\card_selected.png",
+      "originalSha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+      "borderContract": [
+        [
+          21,
+          21,
+          21,
+          21
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "decorativePlacements": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\card_selected.png",
+          "sha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/checkbox_off.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\checkbox_off.png",
+      "sha256": "76b6c9f4246d3e979010fe65002dc5566f816f4008892e2a6ef541a747f49407",
+      "size": [
+        98,
+        98
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\checkbox_off.png",
+      "decorationMaskSha256": "fa87a911b576fbd0bca371c98485cc6d216fc0adf54dc0555e94825af49dd861",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\checkbox_off.png",
+      "originalSha256": "76b6c9f4246d3e979010fe65002dc5566f816f4008892e2a6ef541a747f49407",
+      "borderContract": [],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "inherited approved jade/ivory/gold micro-control; preserve recognition without decorative clutter",
+      "decorativePlacements": [],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\checkbox_off.png",
+          "sha256": "76b6c9f4246d3e979010fe65002dc5566f816f4008892e2a6ef541a747f49407",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/checkbox_on.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\checkbox_on.png",
+      "sha256": "35cf5de473b3a6273b1e81113bf4f26852950f9057d1e15382ced690e6af250c",
+      "size": [
+        98,
+        98
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\checkbox_on.png",
+      "decorationMaskSha256": "fa87a911b576fbd0bca371c98485cc6d216fc0adf54dc0555e94825af49dd861",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\checkbox_on.png",
+      "originalSha256": "35cf5de473b3a6273b1e81113bf4f26852950f9057d1e15382ced690e6af250c",
+      "borderContract": [],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "inherited approved jade/ivory/gold micro-control; preserve recognition without decorative clutter",
+      "decorativePlacements": [],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\checkbox_on.png",
+          "sha256": "35cf5de473b3a6273b1e81113bf4f26852950f9057d1e15382ced690e6af250c",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/close.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\close.png",
+      "sha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "size": [
+        82,
+        82
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\close.png",
+      "decorationMaskSha256": "3777fb0fa978481d81245d38e6778b656ca0370f2e292007b2959ac8a05eba51",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\close.png",
+      "originalSha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "borderContract": [],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "inherited approved jade/ivory/gold micro-control; preserve recognition without decorative clutter",
+      "decorativePlacements": [],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\close.png",
+          "sha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/item_slot_tile.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\item_slot_tile.png",
+      "sha256": "51e54914773973869b0eafa23cc0bcd6940e14fc653d3b86bf00eb336241b9e2",
+      "size": [
+        116,
+        98
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\item_slot_tile.png",
+      "decorationMaskSha256": "9afbf2c9186b4983ace1070af31a1c4bc4df7a5ffdf81956fd387482c1101068",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\item_slot_tile.png",
+      "originalSha256": "e169239dce633412d6bfddfb91fd7a337d67f2efb27d9b9ade6ae1e496c306e0",
+      "borderContract": [
+        [
+          12,
+          12,
+          12,
+          12
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "decorativePlacements": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\item_slot_tile.png",
+          "sha256": "e169239dce633412d6bfddfb91fd7a337d67f2efb27d9b9ade6ae1e496c306e0",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/notice_icon.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\notice_icon.png",
+      "sha256": "cbf6754ffe44bbbbf2c6fc31e27153e22b07debcd9072ac55188ed388aff510b",
+      "size": [
+        47,
+        47
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\notice_icon.png",
+      "decorationMaskSha256": "7b40c441572eedd3bf866e9c88b85b5adb858fcd82f4a814b6d594e0ea2da3d6",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\notice_icon.png",
+      "originalSha256": "cbf6754ffe44bbbbf2c6fc31e27153e22b07debcd9072ac55188ed388aff510b",
+      "borderContract": [],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "inherited approved jade/ivory/gold micro-control; preserve recognition without decorative clutter",
+      "decorativePlacements": [],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\notice_icon.png",
+          "sha256": "cbf6754ffe44bbbbf2c6fc31e27153e22b07debcd9072ac55188ed388aff510b",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/panel_main.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\panel_main.png",
+      "sha256": "e1b72a857fc2a1f3e0169b3acd73280b13247bd21d5ee781183817b653858b00",
+      "size": [
+        1546,
+        743
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\panel_main.png",
+      "decorationMaskSha256": "787828d24f7fb08cf460d3add4f4db58f48f41d57391b65176088e96bb0b272b",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\panel_main.png",
+      "originalSha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663",
+      "borderContract": [
+        [
+          97,
+          74,
+          97,
+          99
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "Spring Fu panel corner, leaving central content unchanged",
+      "decorativePlacements": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            4,
+            4,
+            22,
+            30
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/section_plate.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\section_plate.png",
+      "sha256": "3dc73fe1932f86dbe2ee02378ddd923a31df7e10481e7d1b8beed98f8b6b90cb",
+      "size": [
+        433,
+        72
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\section_plate.png",
+      "decorationMaskSha256": "727ef1dd89aab76a05fd8ef3cb33ac8ddd9f819f52440c05b410d2a8e348f8ee",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\section_plate.png",
+      "originalSha256": "0233d6e1ba16bd2b4b7c11a5a4680ef61fae9b1c6b161c3f3d28f047d23c305f",
+      "borderContract": [
+        [
+          76.0,
+          16.0,
+          72.0,
+          21.0
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "decorativePlacements": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\section_plate.png",
+          "sha256": "0233d6e1ba16bd2b4b7c11a5a4680ef61fae9b1c6b161c3f3d28f047d23c305f",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/slider_fill.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_fill.png",
+      "sha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "size": [
+        60,
+        23
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\slider_fill.png",
+      "decorationMaskSha256": "8680a4a915e05cc5c298fc5fe8d9c0f4fddd78be5e6cfcec345af64dc9126b7e",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slider_fill.png",
+      "originalSha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+      "borderContract": [
+        [
+          7,
+          7,
+          7,
+          7
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "inherited approved jade/ivory/gold micro-control; preserve recognition without decorative clutter",
+      "decorativePlacements": [],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slider_fill.png",
+          "sha256": "6613b6f5a4ac1d03e1e92082efc92fd61c339b98d04523ac2a289bdac75acf0f",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/slider_thumb.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_thumb.png",
+      "sha256": "9cab35f55f601663f5f0020600e5815b81de09e303262ddda4be2571207d2aef",
+      "size": [
+        51,
+        51
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\slider_thumb.png",
+      "decorationMaskSha256": "f5a9abc9f7d7e38423c6fb105adcedbc5c4ff46fe007c393407e636dbf98df89",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slider_thumb.png",
+      "originalSha256": "9cab35f55f601663f5f0020600e5815b81de09e303262ddda4be2571207d2aef",
+      "borderContract": [],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "inherited approved jade/ivory/gold micro-control; preserve recognition without decorative clutter",
+      "decorativePlacements": [],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slider_thumb.png",
+          "sha256": "9cab35f55f601663f5f0020600e5815b81de09e303262ddda4be2571207d2aef",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/slider_track.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slider_track.png",
+      "sha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "size": [
+        324,
+        23
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\slider_track.png",
+      "decorationMaskSha256": "a3e1805076531d2730a68a6700f090eefc588a6b817519c824f64b8fb15e14ab",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slider_track.png",
+      "originalSha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+      "borderContract": [
+        [
+          7,
+          7,
+          7,
+          7
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "inherited approved jade/ivory/gold micro-control; preserve recognition without decorative clutter",
+      "decorativePlacements": [],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slider_track.png",
+          "sha256": "f35d337bd76d4481db6636aba64172c0d86621fbddc043f3af1c6f7e1ae9697f",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/slot_selection.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\slot_selection.png",
+      "sha256": "5cafc97936892aa2c72c66aad227241529ad3448aca696c181f6a9f2c8f42da9",
+      "size": [
+        128,
+        128
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\slot_selection.png",
+      "decorationMaskSha256": "dcd0877d879d262b596100b9c11f62e74d0619ff3aa9184bdb821e0500fac2be",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slot_selection.png",
+      "originalSha256": "b2b403c507f3e51ab3f07499f07df566f007f269a261065b55b68e507c03da37",
+      "borderContract": [
+        [
+          20,
+          20,
+          20,
+          20
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "decorativePlacements": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\slot_selection.png",
+          "sha256": "b2b403c507f3e51ab3f07499f07df566f007f269a261065b55b68e507c03da37",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/tab_vertical_normal.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\tab_vertical_normal.png",
+      "sha256": "1f38589b74c051cd5649af9300c8a2cf9b64142d21dcfdd94f26246d0b3460f6",
+      "size": [
+        97,
+        127
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\tab_vertical_normal.png",
+      "decorationMaskSha256": "60e60b93bf0f4616f10ad550cd6c52c88d998757ee290cbd1ee5a1f723ba340a",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\tab_vertical_normal.png",
+      "originalSha256": "6e25333add80f2325ec87c6f58022444453eb7373f4483c817a55ff165b985cc",
+      "borderContract": [],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "decorativePlacements": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\tab_vertical_normal.png",
+          "sha256": "6e25333add80f2325ec87c6f58022444453eb7373f4483c817a55ff165b985cc",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/tab_vertical_selected.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\tab_vertical_selected.png",
+      "sha256": "07c05d1a89ebd021757bcc50e108a5a30ac2f294d0e089b94887fe8ddf7f6fdb",
+      "size": [
+        97,
+        127
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\tab_vertical_selected.png",
+      "decorationMaskSha256": "60e60b93bf0f4616f10ad550cd6c52c88d998757ee290cbd1ee5a1f723ba340a",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\tab_vertical_selected.png",
+      "originalSha256": "67ac18f09129d07a0b52aabdf90e34ae62f3c16e7fb7b8730f10713d2f5f5fb9",
+      "borderContract": [],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "decorativePlacements": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\tab_vertical_selected.png",
+          "sha256": "67ac18f09129d07a0b52aabdf90e34ae62f3c16e7fb7b8730f10713d2f5f5fb9",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "assets/common/title_plate.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\title_plate.png",
+      "sha256": "751c0a41f684e8b5da39065724cefde17ad28cbf6574b9be1d5bd6070b0d12ea",
+      "size": [
+        655,
+        110
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\assets\\common\\title_plate.png",
+      "decorationMaskSha256": "07b6958c8010c6dc6df8170e85e02f9175ca469fb33aa659f3531428a06230c9",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\title_plate.png",
+      "originalSha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+      "borderContract": [],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "left red lantern + right Fu corner outside centered title field",
+      "decorativePlacements": [
+        {
+          "part": "lantern-left",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\lantern-left.png",
+          "inputSha256": "98e7f509e995f38af67bb0a127b8a17ea403cf3d9f5abec780adfb4955acb6f8",
+          "rectTopLeft": [
+            6,
+            4,
+            48,
+            87
+          ],
+          "opacity": 255
+        },
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            597,
+            4,
+            52,
+            70
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\lantern-left.png",
+          "sha256": "98e7f509e995f38af67bb0a127b8a17ea403cf3d9f5abec780adfb4955acb6f8",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "original-monsters-v1/assets/ui-kit/button_primary.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\button_primary.png",
+      "sha256": "ab0166d0708a1ebb3e849da83e9fddd557fd20b277cef6d8654cf9853569c9db",
+      "size": [
+        435,
+        142
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\original-monsters-v1\\assets\\ui-kit\\button_primary.png",
+      "decorationMaskSha256": "b9c7ae91bc44fadfba3742872c7cece64ed9f3b5687d257d8bd5d64884b66e91",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\button_primary.png",
+      "originalSha256": "381d4f6e95e5da37446fe41411160aaa71ae05423abc4e3c548526332bb39ee9",
+      "borderContract": [
+        [
+          50,
+          34,
+          50,
+          34
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": false,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "referenced native Spring primary normal; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "decorativePlacements": [],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\original-monsters-v1\\assets\\ui-kit\\button_primary.png",
+          "sha256": "ab0166d0708a1ebb3e849da83e9fddd557fd20b277cef6d8654cf9853569c9db",
+          "purpose": "本轮实际附参考春节按钮母图的真实切片/三段适配成图；按字节作为界面控件输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false,
+      "newReferencedNativeButtonVariant": true,
+      "buttonNormalizationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\assets.json",
+      "buttonNormalizationRecordSha256": "2a9df9e3708ea2b4261abe45e6253448c50e0842686d5c139f3c153fb4f9cbc7",
+      "actualNativeAIReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-states.jpg",
+          "sha256": "174c1a037497c50da91699836e0dad2bce8e7bec96fcfeb2cb843b87e23550e0",
+          "purpose": "本项目同类按钮框型/材质/三状态拼图；本次实际输入为该拼图",
+          "actuallyViewed": true,
+          "inspectionPreview": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-inspection.jpg",
+          "includedOriginalImages": [
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary.png",
+              "sha256": "7dba28ed4f98d53eee1ca7bdfb64fc039982181c5f2fd5096ed6a1eb984a1fe8",
+              "purpose": "primary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_pressed.png",
+              "sha256": "d1e63aaa2b386b7ff846a18ebc44f387df86c480bf616ba557a9f7251248030e",
+              "purpose": "primary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_disabled.png",
+              "sha256": "513e7b3938f64bb0fecab2f249257a03b161899bbbed4a98b6c2dd7a2d6e8ebf",
+              "purpose": "primary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary.png",
+              "sha256": "f7cdde49b3e54b64c767ae72cf97cf9a3d443eaabc2f89caa64cb2a24a47bf1e",
+              "purpose": "secondary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_pressed.png",
+              "sha256": "c98058405cdef95dd9ed8d1614160de1d24c7e632f09dd0e6874bfdf1a618e0c",
+              "purpose": "secondary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_disabled.png",
+              "sha256": "eca47b4ad306b0fde3edc2a4ab1b2c830bed0bca2d096f079e5d149d879a65d0",
+              "purpose": "secondary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            }
+          ]
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本轮实际附图春节母图的哑红绸/灯笼/元宝钱串/福斗方/金云；仅取节庆元素与色材，不取透明底RGB光晕",
+          "actuallyViewed": true
+        }
+      ],
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\primary\\generation.json",
+      "nativeGenerationRecordSha256": "86ebeb0a4d3da343cf4d49d122725ec97d8953d651525071cf040e9a098820e6",
+      "nativeNormalization": {
+        "operation": "rectangular-band, alpha<=1 tail-only cleanup, trim transparent bounds, premultiplied Lanczos horizontal-three-segment adaptation, transparent padding",
+        "sourceContentSize": [
+          1094,
+          198
+        ],
+        "targetContentSize": [
+          431,
+          138
+        ],
+        "threeSegments": {
+          "sourceEndWidth": 170,
+          "targetEndWidth": 118,
+          "sourceCenterWidth": 754,
+          "targetCenterWidth": 195,
+          "endScaleXY": [
+            0.6941176470588235,
+            0.696969696969697
+          ],
+          "centerScaleXY": [
+            0.25862068965517243,
+            0.696969696969697
+          ],
+          "endAspectErrorDueToIntegerRounding": 0.002852049910873511
+        },
+        "decoratedEndsPreserveAspectRatioExceptPixelRounding": true,
+        "onlyBlankCenterHasNonUniformResize": true,
+        "outputPadding": 2,
+        "semanticBackgroundEditing": false
+      },
+      "decorationMaskMethod": "actual output alpha inside complete native decorated end segments only; rectangular end selection, no full-frame mask, no semantic/color extraction",
+      "conservativeFrameGuardWidths": [
+        120,
+        0,
+        120,
+        0
+      ],
+      "recommendedRenderBorder": [
+        120,
+        34,
+        120,
+        34
+      ],
+      "recommendedRenderBorderOrder": "left,top,right,bottom",
+      "recommendedBorderChangesOnlyRenderingNotLayoutOrHitArea": true,
+      "minimumCenterWidthAtNativeCanvas": 195,
+      "originalNineSliceBorderIsOnlyTargetContractNotProofOfNewOrnamentContainment": true
+    },
+    {
+      "id": "original-monsters-v1/assets/ui-kit/button_secondary.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\button_secondary.png",
+      "sha256": "52fc60c63a5f97b04c3748614d970afbf9667f9b207c779fcf21f7620ebf3471",
+      "size": [
+        446,
+        141
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\original-monsters-v1\\assets\\ui-kit\\button_secondary.png",
+      "decorationMaskSha256": "0287a7c553501023adea8b9f9511658c86c6c0fb38342b20921c895771e3fa53",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\button_secondary.png",
+      "originalSha256": "fa30c922cd8194ee30ba14614e2625a68d2a37f24058f142d055218e639a1da2",
+      "borderContract": [
+        [
+          50,
+          34,
+          50,
+          34
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": false,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "referenced native Spring secondary normal; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "decorativePlacements": [],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\original-monsters-v1\\assets\\ui-kit\\button_secondary.png",
+          "sha256": "52fc60c63a5f97b04c3748614d970afbf9667f9b207c779fcf21f7620ebf3471",
+          "purpose": "本轮实际附参考春节按钮母图的真实切片/三段适配成图；按字节作为界面控件输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false,
+      "newReferencedNativeButtonVariant": true,
+      "buttonNormalizationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\assets.json",
+      "buttonNormalizationRecordSha256": "2a9df9e3708ea2b4261abe45e6253448c50e0842686d5c139f3c153fb4f9cbc7",
+      "actualNativeAIReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-states.jpg",
+          "sha256": "174c1a037497c50da91699836e0dad2bce8e7bec96fcfeb2cb843b87e23550e0",
+          "purpose": "本项目同类按钮框型/材质/三状态拼图；本次实际输入为该拼图",
+          "actuallyViewed": true,
+          "inspectionPreview": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-inspection.jpg",
+          "includedOriginalImages": [
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary.png",
+              "sha256": "7dba28ed4f98d53eee1ca7bdfb64fc039982181c5f2fd5096ed6a1eb984a1fe8",
+              "purpose": "primary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_pressed.png",
+              "sha256": "d1e63aaa2b386b7ff846a18ebc44f387df86c480bf616ba557a9f7251248030e",
+              "purpose": "primary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_disabled.png",
+              "sha256": "513e7b3938f64bb0fecab2f249257a03b161899bbbed4a98b6c2dd7a2d6e8ebf",
+              "purpose": "primary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary.png",
+              "sha256": "f7cdde49b3e54b64c767ae72cf97cf9a3d443eaabc2f89caa64cb2a24a47bf1e",
+              "purpose": "secondary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_pressed.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_pressed.png",
+              "sha256": "c98058405cdef95dd9ed8d1614160de1d24c7e632f09dd0e6874bfdf1a618e0c",
+              "purpose": "secondary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            },
+            {
+              "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_disabled.png",
+              "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_disabled.png",
+              "sha256": "eca47b4ad306b0fde3edc2a4ab1b2c830bed0bca2d096f079e5d149d879a65d0",
+              "purpose": "secondary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传"
+            }
+          ]
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+          "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+          "purpose": "本轮实际附图春节母图的哑红绸/灯笼/元宝钱串/福斗方/金云；仅取节庆元素与色材，不取透明底RGB光晕",
+          "actuallyViewed": true
+        }
+      ],
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\secondary\\generation.json",
+      "nativeGenerationRecordSha256": "6bc1b8dbc7204ed2fa7b3fc727f77efe126af7d1258c6252dd103e1c9dd9d37a",
+      "nativeNormalization": {
+        "operation": "rectangular-band, alpha<=1 tail-only cleanup, trim transparent bounds, premultiplied Lanczos horizontal-three-segment adaptation, transparent padding",
+        "sourceContentSize": [
+          949,
+          198
+        ],
+        "targetContentSize": [
+          442,
+          137
+        ],
+        "threeSegments": {
+          "sourceEndWidth": 170,
+          "targetEndWidth": 118,
+          "sourceCenterWidth": 609,
+          "targetCenterWidth": 206,
+          "endScaleXY": [
+            0.6941176470588235,
+            0.6919191919191919
+          ],
+          "centerScaleXY": [
+            0.33825944170771755,
+            0.6919191919191919
+          ],
+          "endAspectErrorDueToIntegerRounding": 0.002198455139631572
+        },
+        "decoratedEndsPreserveAspectRatioExceptPixelRounding": true,
+        "onlyBlankCenterHasNonUniformResize": true,
+        "outputPadding": 2,
+        "semanticBackgroundEditing": false
+      },
+      "decorationMaskMethod": "actual output alpha inside complete native decorated end segments only; rectangular end selection, no full-frame mask, no semantic/color extraction",
+      "conservativeFrameGuardWidths": [
+        120,
+        0,
+        120,
+        0
+      ],
+      "recommendedRenderBorder": [
+        120,
+        34,
+        120,
+        34
+      ],
+      "recommendedRenderBorderOrder": "left,top,right,bottom",
+      "recommendedBorderChangesOnlyRenderingNotLayoutOrHitArea": true,
+      "minimumCenterWidthAtNativeCanvas": 206,
+      "originalNineSliceBorderIsOnlyTargetContractNotProofOfNewOrnamentContainment": true
+    },
+    {
+      "id": "original-monsters-v1/assets/ui-kit/card_normal.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+      "sha256": "c48adb92b1ec9c27bee7152b032811d15f6a768577f97be061505290f0fc33c1",
+      "size": [
+        475,
+        704
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+      "decorationMaskSha256": "c5be0b943121d24c44a27cac5d0ab61054f2388fa3666564b20dfe6271a97855",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+      "originalSha256": "67142fc5227eedc474c31c5afa05ff61041e970db8f6a85bac05f42496026deb",
+      "borderContract": [
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "decorativePlacements": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+          "sha256": "67142fc5227eedc474c31c5afa05ff61041e970db8f6a85bac05f42496026deb",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "original-monsters-v1/assets/ui-kit/card_selected.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\card_selected.png",
+      "sha256": "e47ba89773bd7148daa338fc03241d5a46120dbed9ec13c36dfaca81e8e05a1a",
+      "size": [
+        475,
+        704
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\original-monsters-v1\\assets\\ui-kit\\card_selected.png",
+      "decorationMaskSha256": "c5be0b943121d24c44a27cac5d0ab61054f2388fa3666564b20dfe6271a97855",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\card_selected.png",
+      "originalSha256": "8976ed85831ffb503181aef04285409bedfb5a5ae6dfd1c9a6cc0098ab184bd0",
+      "borderContract": [
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "decorativePlacements": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\card_selected.png",
+          "sha256": "8976ed85831ffb503181aef04285409bedfb5a5ae6dfd1c9a6cc0098ab184bd0",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "original-monsters-v1/assets/ui-kit/panel_main.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "sha256": "547d0901a952ecdcaba4ab4563522ff11f5e31238a13150f83cd13dd510048fa",
+      "size": [
+        604,
+        627
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "decorationMaskSha256": "d4f5cd56bbe5a8f7e17e748a63f17d8b05b91fa5eafb0a0d9c68d649fe9b82d2",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "originalSha256": "d97f410d20a07a1e06b43d6890dcf7d98f4b36b06d6e8a6662932c464e13267c",
+      "borderContract": [
+        [
+          100,
+          100,
+          100,
+          100
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "Spring Fu panel corner, leaving central content unchanged",
+      "decorativePlacements": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            4,
+            4,
+            22,
+            30
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+          "sha256": "d97f410d20a07a1e06b43d6890dcf7d98f4b36b06d6e8a6662932c464e13267c",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "original-monsters-v1/assets/ui-kit/panel_small.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "sha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "size": [
+        359,
+        188
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "decorationMaskSha256": "378377a90e350071c583a52e36fe13e4fc732c7e9973d84e143a0e180f292470",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "originalSha256": "d98b10756f20121447a5ae9c7fe7129f70ecf9e515b4480e9a98714b74a84cc3",
+      "borderContract": [
+        [
+          45,
+          45,
+          45,
+          45
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "Spring Fu panel corner, leaving central content unchanged",
+      "decorativePlacements": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            4,
+            4,
+            10,
+            14
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+          "sha256": "d98b10756f20121447a5ae9c7fe7129f70ecf9e515b4480e9a98714b74a84cc3",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "original-monsters-v1/assets/ui-kit/panel_surface.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_surface.png",
+      "sha256": "0904aaef8ebe5ad10fb21f8d353058cc53ce9661c7f13b983e296fc85f952591",
+      "size": [
+        718,
+        376
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\original-monsters-v1\\assets\\ui-kit\\panel_surface.png",
+      "decorationMaskSha256": "73726302d20e1cc7b5aa00ecd7f9e5e9b241eb85a0d0df7bb2369dc7c7199a74",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\panel_surface.png",
+      "originalSha256": "c8694f59ff5562c71d58b61f7fd1619e662afbc103b7adaecd3d4831193a47cb",
+      "borderContract": [
+        [
+          90,
+          90,
+          90,
+          90
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "Spring Fu panel corner, leaving central content unchanged",
+      "decorativePlacements": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            4,
+            4,
+            10,
+            14
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\panel_surface.png",
+          "sha256": "c8694f59ff5562c71d58b61f7fd1619e662afbc103b7adaecd3d4831193a47cb",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    {
+      "id": "original-monsters-v1/assets/ui-kit/title_plate.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "sha256": "c36cff001aed4edf7c99b44c93d191b757c50f67047527783f1c8530a327d7a2",
+      "size": [
+        562,
+        152
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "decorationMaskSha256": "a22f18ea807fa452d0a35bc4a1d920af0ca3347217922f372ffe2f2bd117517e",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "originalSha256": "adc27cb8bdb50b39e78413a4b1e9f19d50ec0cff07be80b6b1277bd6385e8a2c",
+      "borderContract": [
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "left red lantern + right Fu corner outside centered title field",
+      "decorativePlacements": [
+        {
+          "part": "lantern-left",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\lantern-left.png",
+          "inputSha256": "98e7f509e995f38af67bb0a127b8a17ea403cf3d9f5abec780adfb4955acb6f8",
+          "rectTopLeft": [
+            6,
+            4,
+            48,
+            87
+          ],
+          "opacity": 255
+        },
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            504,
+            4,
+            52,
+            70
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+          "sha256": "adc27cb8bdb50b39e78413a4b1e9f19d50ec0cff07be80b6b1277bd6385e8a2c",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\lantern-left.png",
+          "sha256": "98e7f509e995f38af67bb0a127b8a17ea403cf3d9f5abec780adfb4955acb6f8",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    }
+  ],
+  "ingredientCrops": [
+    {
+      "id": "fu",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+      "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+      "sourceSha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+      "cropBox": [
+        1040,
+        0,
+        1536,
+        512
+      ],
+      "trimBoxWithinCrop": [
+        79,
+        48,
+        416,
+        510
+      ],
+      "padding": 8,
+      "weakSourceCutEdgeAlphaMax": 1,
+      "alphaOneTailPixelsCleared": 50330,
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "generationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "actualNativeImageReferences": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+          "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+          "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+          "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        }
+      ],
+      "newAIGeneration": false
+    },
+    {
+      "id": "lantern-left",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\lantern-left.png",
+      "sha256": "98e7f509e995f38af67bb0a127b8a17ea403cf3d9f5abec780adfb4955acb6f8",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+      "sourceSha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+      "cropBox": [
+        620,
+        0,
+        828,
+        512
+      ],
+      "trimBoxWithinCrop": [
+        21,
+        98,
+        208,
+        450
+      ],
+      "padding": 8,
+      "weakSourceCutEdgeAlphaMax": 5,
+      "alphaOneTailPixelsCleared": 14184,
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "generationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "actualNativeImageReferences": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+          "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+          "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+          "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        }
+      ],
+      "newAIGeneration": false
+    },
+    {
+      "id": "lantern-right",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\lantern-right.png",
+      "sha256": "c41ba9c96b9e55b0e4b93e4c4047634575c9534093e9d1221c9ddcb9d1b4f150",
+      "source": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+      "sourceSha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+      "cropBox": [
+        828,
+        0,
+        1040,
+        512
+      ],
+      "trimBoxWithinCrop": [
+        0,
+        35,
+        210,
+        456
+      ],
+      "padding": 8,
+      "weakSourceCutEdgeAlphaMax": 5,
+      "alphaOneTailPixelsCleared": 16173,
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "generationRecordSha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "actualNativeImageReferences": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+          "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+          "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+          "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+          "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+          "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+          "actuallyViewed": true,
+          "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+        }
+      ],
+      "newAIGeneration": false
+    }
+  ],
+  "actualSpringDecorationNativeGeneration": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+  "actualDecorationNativeReferenceImages": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+      "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+      "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+      "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+      "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+      "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+      "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+    }
+  ],
+  "newAICallsForComponentAssembly": 0,
+  "originalBoundaryChecksPassedForUnreplacedFrames": true,
+  "newReferencedButtonVariantCount": 8,
+  "allOriginalBoundaryPixelsPreserved": false
+}

@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "group": 9,
+  "id": "projectiles_b",
+  "status": "candidate-awaiting-user-visual-review",
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_b-candidate.png",
+  "sha256": "4e87b1ca7c32b659ab1ab8a74381031eb581bf44847a9cb9475f1260b86f25d2",
+  "sourceGroup": "combat",
+  "oldSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png",
+  "oldSourceSha256": "3c3325a7d474553e231b4ef8ef3853951c2ed8f9348353b852531a2854c80d9b",
+  "historicalSourceInputKind": "text-only-no-attached-image",
+  "historicalRecordsModified": false,
+  "formalDerivedAssets": [
+    {
+      "id": "combat__boom_jade_ring",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\boom_jade_ring.png",
+      "sha256": "46120a2bc276579e129e52993c78583005584e9b010738795ea14e338500fa99",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\boom_jade_ring.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__boom_flying_knife",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\boom_flying_knife.png",
+      "sha256": "d1cf30f89a09dc6c585857687419b6f8b6e2674e003ae3f39117915a99731c1b",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\boom_flying_knife.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__orbit_dao_book",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\orbit_dao_book.png",
+      "sha256": "d28f06925fd7212399d361d0bbc9936b9cd3c25954ce20ebbcd6a2eb26fe962d",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\orbit_dao_book.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__enemy_paper_dart",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\enemy_paper_dart.png",
+      "sha256": "ec72a292d897263b2e050c2198cc85d0e3f6addb9049d650347db0531d78fdfd",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\enemy_paper_dart.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__enemy_return_disc",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\enemy_return_disc.png",
+      "sha256": "c3b63ea6d2a28d6315a89680a6ea4ba84d2df0ab171a079ea77ed0c36548a55f",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\enemy_return_disc.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__enemy_lob_orb_pending",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\projectiles\\enemy_lob_orb_pending.png",
+      "sha256": "c3048216d96c064ac0f4a68605dc88c3fc1eb1d2650580b09f1e6c86f9502200",
+      "status": "art-ready-binding-pending",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\projectiles\\enemy_lob_orb_pending.png.derived.json"
+      ]
+    }
+  ],
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "route": "builtin",
+    "operation": "image-reference-guided-edit",
+    "requestedConfig": {
+      "model": "gpt-image-2.5-sunburst",
+      "quality": "max"
+    },
+    "actualModel": null,
+    "actualQuality": null,
+    "unverifiedReason": "Builtin exposes no model/quality selector or metadata.",
+    "actualSubmittedToolArguments": {
+      "prompt": "Use case: style-transfer. Production reference-guided candidate sprite atlas for Daoist chibi game 一符镇万妖. Image 1 is old atlas, preserve six object identities, their exact 3-column x 2-row row-major positions and pointing directions. Image 2 is approved hero, solely the hand-painted soft jade/ivory/warm-gold style reference; no character. Redraw on genuine transparent background. Top row: LEFT a round jade/ivory returning blade-ring with three curved ivory blades, warm-gold cloud filigree and three jade jewels, transparent central hole; CENTER one horizontal curved ivory/jade flying knife, hilt LEFT blade tip RIGHT, jade-wrapped hilt and jade tassel; RIGHT an OPEN floating ivory Daoist scroll/book, jade roller ends and jade cloud decoration, no writing. Bottom row: LEFT a horizontal cinnabar-red folded paper dart, tail LEFT and ivory point RIGHT with tiny gold collar; CENTER one bronze/cinnabar-red enemy returning three-blade disc with a red center jewel, clearly distinct from friendly jade ring; RIGHT one round ivory enemy lobbed orb wrapped in cinnabar-red ribbon with tiny warm-gold bead, jade-free enemy color cue. Compact rounded chibi-prop shapes and clean illustrated highlights like the hero. Every item wholly inside one equal cell, at least 10% transparent padding, no touching adjacent effects. Landscape3:2 atlas, genuine alpha, very restrained local glow only. No floor, opaque/black background, grid, lettering, icons overlaid on objects, extra objects, duplicate frames, watermark or scenery. Retain red enemy versus jade friendly readability.",
+      "referenced_image_paths": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+      ],
+      "transparent_background": true
+    },
+    "startedAtUtc": "2026-11-28T13:57:55.855Z",
+    "completedAtUtc": "2026-11-28T13:59:08.672Z",
+    "generatedOriginal": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-c330-7743-9ae1-6b6e3c9a2501\\exec-b113c305-7532-467b-ae70-abaaba8b66ec.png",
+    "originalOutputByteIdentical": true
+  },
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_b.png",
+      "sha256": "3c3325a7d474553e231b4ef8ef3853951c2ed8f9348353b852531a2854c80d9b",
+      "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "view_image tool image actually opened before corresponding builtin call",
+      "viewRecordedAfterAtUtc": "2026-11-28T13:57:55.855Z",
+      "actuallyAttached": true
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "view_image tool image actually opened before corresponding builtin call",
+      "viewRecordedAfterAtUtc": "2026-11-28T13:57:55.855Z",
+      "actuallyAttached": true
+    }
+  ],
+  "technicalReview": {
+    "nativeSize": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "fullyTransparentPixelPercent": 48.8132,
+    "outerEdgeAlphaMax": 1,
+    "outerEdgePixelsAlphaAbove16": 0,
+    "nativeGrid": [
+      3,
+      2
+    ],
+    "cells": [
+      {
+        "index": 0,
+        "expectedOccupied": true,
+        "rect": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "alpha16BoundsWithinCell": [
+          58,
+          57,
+          467,
+          448
+        ],
+        "edgeAlphaMax": 2,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 77689
+      },
+      {
+        "index": 1,
+        "expectedOccupied": true,
+        "rect": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "alpha16BoundsWithinCell": [
+          36,
+          189,
+          488,
+          416
+        ],
+        "edgeAlphaMax": 2,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 39102
+      },
+      {
+        "index": 2,
+        "expectedOccupied": true,
+        "rect": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "alpha16BoundsWithinCell": [
+          47,
+          86,
+          462,
+          462
+        ],
+        "edgeAlphaMax": 2,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 89429
+      },
+      {
+        "index": 3,
+        "expectedOccupied": true,
+        "rect": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "alpha16BoundsWithinCell": [
+          33,
+          125,
+          483,
+          333
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 40632
+      },
+      {
+        "index": 4,
+        "expectedOccupied": true,
+        "rect": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "alpha16BoundsWithinCell": [
+          47,
+          27,
+          457,
+          389
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 81896
+      },
+      {
+        "index": 5,
+        "expectedOccupied": true,
+        "rect": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "alpha16BoundsWithinCell": [
+          32,
+          98,
+          466,
+          374
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 72806
+      }
+    ],
+    "trueAlpha": true,
+    "cellBoundaryAlphaAbove16": 0,
+    "interpretation": "Numerical evidence only; does not prove pivots, playback or game approval."
+  },
+  "visualReview": {
+    "reviewed": true,
+    "method": "actual generated image display, all six identities and friend/enemy colors reviewed",
+    "finding": "Jade friendly blade ring, right-facing flying knife, open scroll, red right-facing paper dart, red enemy disc and red-ribbon orb present in expected cells. Real gameplay pivot and glow edge crop still pending."
+  },
+  "userVisualApproval": false,
+  "formalReplacement": false,
+  "unityImported": false,
+  "pivotRegistered": false,
+  "animationPlaybackVerified": false,
+  "candidateSameBytesAsOld": false,
+  "sameNativeSizeAsOld": true,
+  "changedPixelPercentFromOld": 99.9565
+}

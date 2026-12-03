@@ -1,0 +1,218 @@
+{
+  "outputFile": "images/runtime/combat__weapon_mace.png",
+  "outputSha256": "607670e893d5f626f97270f7b6b04bf39a838ccb7e2c309b82a880390352f7dc",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\combat\\weapon_mace.png",
+  "sourceSha256": "607670e893d5f626f97270f7b6b04bf39a838ccb7e2c309b82a880390352f7dc",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\combat\\weapon_mace.png",
+      "sha256": "607670e893d5f626f97270f7b6b04bf39a838ccb7e2c309b82a880390352f7dc",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png",
+      "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+      "sha256": "bdc018345a918c0af8375ae2d23badf7a7c879cf5082684c2f89f37c0773f5b8",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\dagger-horizontal-v2-candidate.png",
+      "purpose": "用户已确认的象牙缠柄、玉绿云护手、朱砂刃槽匕首设计；覆盖旧母图匕首身份。",
+      "sha256": "ac0451ec535852bcf79634668d4ba393761ec0f4d3bd55fc0345f563b50295ea",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Selected approved referenced v3 replacement; not a new generation.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/c1dd3e5b5f214167a66d30a65a16c884f90abc257c3a1f8983c35209c20c321c.json",
+      "sha256": "c1dd3e5b5f214167a66d30a65a16c884f90abc257c3a1f8983c35209c20c321c",
+      "purpose": "用户已采用v3实际附图母图及技术归一来源",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "combat__weapon_mace",
+    "name": "木锏实体",
+    "file": "runtime-overrides-v3/assets/combat/weapon_mace.png",
+    "kind": "combat",
+    "size": [
+      512,
+      256
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.203125,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "607670e893d5f626f97270f7b6b04bf39a838ccb7e2c309b82a880390352f7dc",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons-candidate.png",
+    "sourceSha256": "734fc8eaeea7588c1fa2adf2739272827d51f735cfc2ea77823b28b4bbb621fa",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "art-reviewed",
+    "function": "bat",
+    "sourceAnchorXY": [
+      112,
+      253
+    ],
+    "outputAnchorTopLeftXY": [
+      104,
+      128
+    ],
+    "uniformScale": 0.8605301204819277,
+    "dynamicTextInArt": false,
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "approved-reference-refresh-v3",
+    "baselineFile": "assets/final/combat/weapons/weapon_mace.png",
+    "adoptedNativeReplacement": {
+      "id": "combat__weapon_mace",
+      "file": "runtime-overrides-v3/assets/combat/weapon_mace.png",
+      "sha256": "607670e893d5f626f97270f7b6b04bf39a838ccb7e2c309b82a880390352f7dc",
+      "size": [
+        512,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.203125,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/weapons/weapon_mace.png",
+      "baselineSha256": "1040446925a3c73236c3c42fabd48ce2e71deb28543e6703cc98dece06a5b4a0",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons-candidate.png",
+      "nativeCandidateSha256": "734fc8eaeea7588c1fa2adf2739272827d51f735cfc2ea77823b28b4bbb621fa",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json",
+      "nativeGenerationRecordSha256": "c1dd3e5b5f214167a66d30a65a16c884f90abc257c3a1f8983c35209c20c321c",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\weapons.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "bdc018345a918c0af8375ae2d23badf7a7c879cf5082684c2f89f37c0773f5b8",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-20261128\\dagger-horizontal-v2-candidate.png",
+          "purpose": "用户已确认的象牙缠柄、玉绿云护手、朱砂刃槽匕首设计；覆盖旧母图匕首身份。",
+          "sha256": "ac0451ec535852bcf79634668d4ba393761ec0f4d3bd55fc0345f563b50295ea",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\weapons.generation.json"
+        }
+      ],
+      "sourceGroup": 10,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          514,
+          0,
+          1024,
+          512
+        ],
+        "fringeCropInRegion": [
+          48,
+          163,
+          474,
+          372
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          56,
+          171,
+          466,
+          364
+        ],
+        "uniformScale": 0.8439024390243902,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          360,
+          176
+        ],
+        "sourceAnchorXY": [
+          113.4,
+          267.5
+        ],
+        "outputAnchorTopLeftXY": [
+          104.0,
+          128.0
+        ],
+        "offsetTopLeft": [
+          49,
+          40
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          55,
+          47,
+          403,
+          209
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false,
+      "sourceLayer": "approved-reference-refresh-v3"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

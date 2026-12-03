@@ -1,0 +1,59 @@
+{
+  "checkedAtUtc": "2026-12-03T09:02:49.909934+00:00",
+  "status": "approved-picture-final-unified-package-verified",
+  "currentConfiguredPictureScopeFinalAccepted": true,
+  "missingRequiredPictures": [],
+  "pendingUserVisualReview": [],
+  "counts": {
+    "runtime": 242,
+    "ui": 131,
+    "library": 90,
+    "totalImages": 463,
+    "actors": 11,
+    "locomotionFrames": 44,
+    "literaryCharacters": 30,
+    "fontFamilies": 2
+  },
+  "newAICalls": 0,
+  "imagePixelsChanged": false,
+  "newPlayableCharactersConfigured": 0,
+  "actualWorkCompletedThisRevision": [
+    "Unified all463 approved logical picture outputs into directly usable relative paths",
+    "Included11 clips and44 frame references, pivots and timing",
+    "Included2 font families with OFL licenses and notices",
+    "Per-image reference and local evidence records",
+    "Single ZIP restore and offline gallery verified independently"
+  ],
+  "sourceSelection": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json",
+    "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49"
+  },
+  "approvalReceipt": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\visual-adoption-20261130.json",
+    "sha256": "804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04"
+  },
+  "unifiedManifest": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\final-picture-delivery-v1-20261203\\manifest.json",
+    "sha256": "d2f547b42f7bd94472b39c4ededef723631b541b107cd880cc651f0cbec78ce3"
+  },
+  "packageRecord": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\unified-final-package-20261203.json",
+    "sha256": "e831ee3c0ad4def35b6a914a918200293babe46e0d9cb12f90656b0fc4a56696"
+  },
+  "independentQa": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\unified-final-qa-20261203.json",
+    "sha256": "c27314a443391dcf6abadbf556c8e4dbfce06aaf464366ec91282bd69238b04d"
+  },
+  "package": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\delivery\\yifu_zhen_wanyao_complete_approved_pictures_v1_20261203.zip",
+    "sha256": "e9bc78b66d3641b4d1276ca62c82e379053de6d6970cad42bf8b7da10b068824",
+    "bytes": 479024088,
+    "entries": 1323,
+    "priorArchiveLayersRequired": false
+  },
+  "originalHistoricalInputRecordsUnchanged": true,
+  "historical242ReferenceAudit": "188 explicit /8 conversation-only /41 native-call-unverified /5 procedural; historical scope, not recomputed after35 current Spring overrides.",
+  "wholeGameSoftwareReleaseAccepted": false,
+  "newCharacterBattleAnimationSetsClaimed": false,
+  "gitAction": "Normal checkpoint and normal public-art branch push; remote SHA and LFS checked in save-status report after publication."
+}

@@ -1,0 +1,183 @@
+{
+  "outputFile": "images/runtime/abilities__ability_ice_skate.png",
+  "outputSha256": "d20f34ecb3afbc4854638ad1c30c85626e389ad7fbe8faff503ecd0ae73d9ed7",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_ice_skate.png",
+  "sourceSha256": "d20f34ecb3afbc4854638ad1c30c85626e389ad7fbe8faff503ecd0ae73d9ed7",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_ice_skate.png",
+      "sha256": "d20f34ecb3afbc4854638ad1c30c85626e389ad7fbe8faff503ecd0ae73d9ed7",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_b.png",
+      "purpose": "原六图标身份、顺序和道具结构",
+      "sha256": "469d938e53c21eaa33aab341bca78b0cb59e451a16ad63e542e317c13c2b46f5",
+      "actualInputForNativeCandidate": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "已采用道童的材质、色彩与手绘轮廓",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actualInputForNativeCandidate": true
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Selected approved referenced v3 replacement; not a new generation.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/1ca67477f14e011cd78ca0713d9d59a5d2b0fb6df5131e4c75bfd57aed34221a.json",
+      "sha256": "1ca67477f14e011cd78ca0713d9d59a5d2b0fb6df5131e4c75bfd57aed34221a",
+      "purpose": "用户已采用v3实际附图母图及技术归一来源",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "abilities__ability_ice_skate",
+    "name": "逐风履",
+    "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_ice_skate.png",
+    "kind": "abilities",
+    "size": [
+      384,
+      384
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "d20f34ecb3afbc4854638ad1c30c85626e389ad7fbe8faff503ecd0ae73d9ed7",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.png",
+    "sourceSha256": "857def692df8c3b68696883db14c50e9d42969dfb17bfdf4d46bf2883df9cee2",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "art-reviewed",
+    "dynamicTextInArt": false,
+    "fixedDecorativeMarks": [],
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "approved-reference-refresh-v3",
+    "baselineFile": "assets/final/abilities/icons/ability_ice_skate.png",
+    "adoptedNativeReplacement": {
+      "id": "abilities__ability_ice_skate",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_ice_skate.png",
+      "sha256": "d20f34ecb3afbc4854638ad1c30c85626e389ad7fbe8faff503ecd0ae73d9ed7",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_ice_skate.png",
+      "baselineSha256": "4478fd1e67885d90297c6fb4f8cbbbbcf55c075d1dfeb9942c74b59640ce1e20",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.png",
+      "nativeCandidateSha256": "857def692df8c3b68696883db14c50e9d42969dfb17bfdf4d46bf2883df9cee2",
+      "sourceGroup": 2,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\02-ability-pack-b.generation.json",
+      "nativeGenerationRecordSha256": "1ca67477f14e011cd78ca0713d9d59a5d2b0fb6df5131e4c75bfd57aed34221a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_b.png",
+          "purpose": "原六图标身份、顺序和道具结构",
+          "sha256": "469d938e53c21eaa33aab341bca78b0cb59e451a16ad63e542e317c13c2b46f5",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的材质、色彩与手绘轮廓",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          38,
+          48,
+          480,
+          443
+        ],
+        "fringeCropInRegion": [
+          30,
+          40,
+          488,
+          451
+        ],
+        "scale": 0.7194570135746606,
+        "resizedSize": [
+          330,
+          296
+        ],
+        "offsetTopLeft": [
+          27,
+          45
+        ],
+        "clearedAlpha1PixelCount": 6022,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          33,
+          50,
+          352,
+          335
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false,
+      "sourceLayer": "approved-reference-refresh-v3"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

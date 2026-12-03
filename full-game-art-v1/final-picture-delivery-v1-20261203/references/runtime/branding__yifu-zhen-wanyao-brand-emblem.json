@@ -1,0 +1,158 @@
+{
+  "outputFile": "images/runtime/branding__yifu-zhen-wanyao-brand-emblem.png",
+  "outputSha256": "115da8c9d1efea40b59887dbc4e07e8d7e15e1b4b33bb8abc78c387f35bc4299",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\branding-v1\\assets\\yifu-zhen-wanyao-brand-emblem.png",
+  "sourceSha256": "115da8c9d1efea40b59887dbc4e07e8d7e15e1b4b33bb8abc78c387f35bc4299",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\branding-v1\\assets\\yifu-zhen-wanyao-brand-emblem.png",
+      "sha256": "115da8c9d1efea40b59887dbc4e07e8d7e15e1b4b33bb8abc78c387f35bc4299",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\branding-v1\\assets\\native\\yifu-zhen-wanyao-logo-primary.png",
+      "sha256": "9a38bb4f5ac6850890f239ed7036dada8ae9ae928d5c7d4eca25aee6c6711c5f",
+      "role": "actually viewed same-project original style/reference image",
+      "fromFDrive": false
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Existing accepted art with unchanged native generation record; see actual arguments, not configured targets.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/061afd50db947d51674028814f39f571f9cf5aa12427a0058498866e6dbc2c59.json",
+      "sha256": "061afd50db947d51674028814f39f571f9cf5aa12427a0058498866e6dbc2c59",
+      "purpose": "已验素材的原始生成记录，字段原样保留",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\branding-v1\\assets\\native\\yifu-zhen-wanyao-brand-emblem.png.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "file": "branding-v1/assets/yifu-zhen-wanyao-brand-emblem.png",
+    "sha256": "115da8c9d1efea40b59887dbc4e07e8d7e15e1b4b33bb8abc78c387f35bc4299",
+    "source": "branding-v1/assets/native/yifu-zhen-wanyao-brand-emblem.png",
+    "sourceSha256": "9d98c987b5bb91977ef0e837c11d578f43e3ed7314d611876a29857de78fc389",
+    "size": [
+      1392,
+      1392
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "visibleMarginsLTRB": [
+      105,
+      132,
+      85,
+      122
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "operation": "Native artwork placed at1:1 pixel scale on a larger transparent safety canvas; no painted content changed",
+    "nativeDetailIncreased": false,
+    "unityVerified": false,
+    "nativeScale": 1,
+    "offsetTopLeft": [
+      69,
+      69
+    ],
+    "id": "branding__yifu-zhen-wanyao-brand-emblem",
+    "name": "一符镇万妖 符印徽记",
+    "deliveryGroup": "branding",
+    "status": "art-and-alpha-reviewed",
+    "sourceLayer": "preserved-baseline",
+    "sourceCallRecord": {
+      "file": "assets/native/yifu-zhen-wanyao-brand-emblem.png",
+      "sha256": "9d98c987b5bb91977ef0e837c11d578f43e3ed7314d611876a29857de78fc389",
+      "operation": "Native AI image output copied byte-identically; no artificial upscale or code-drawn replacement",
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "configSnapshot": {
+        "schema_version": 1,
+        "model": "gpt-image-2.5-sunburst",
+        "quality": "max",
+        "builtin_product": "ChatGPT Images 2.5",
+        "preferred_route": "builtin",
+        "verified_on": "2026-10-26",
+        "modelAndQualitySelectorsExposed": false,
+        "actualModel": null,
+        "actualQuality": null,
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+          "release": "https://openai.com/index/introducing-chatgpt-images-2-5/"
+        }
+      },
+      "actualSubmittedToolArguments": {
+        "prompt": "Use case: precise-object-edit / logo-brand.\nCreate ONE standalone simplified brand emblem for the same original Daoist chibi game 「一符镇万妖」, using the attached accepted logo as the exact design and painted-material reference. The result is a square transparent PNG with NO lettering at all.\nThe emblem must derive from the single ivory paper talisman charm at the upper-left of image1: same warm-ivory parchment, dark-jade edge shading, small round jade-and-gold cap, braided jade loop, small ivory-and-jade ribbon tails and the ONE recognizable cinnabar flowing abstract flame/swirling mark on the paper. Keep that red flowing symbol as a simple broad pictogram, never a readable Chinese character. Make the talisman angled gently from upper-left toward lower-right, rounded and chunky. Simplify fine cords and tassel threads into a few confident larger painted forms so it works at64px. Add one compact jade/ivory ruyi-cloud crescent sweeping under and around the lower half, like the cloud swoosh in image1, with a thin warm-gold edge. Two or three tiny warm-gold spark accents maximum.\nComposition: single compact iconic silhouette, talisman dominates at roughly70percent height, centered in a SQUARE canvas with at least9percent clear transparent margin on every side. Match the accepted logo's precise jade green/celadon, warm ivory, cinnabar and fine warm-gold palette; same elegant HD2D hand-painted brush texture and soft dimensional paint shading. Cute and adventurous, not dark or scary. No outer app tile, no badge shield, no enclosing circle or frame, no rectangular panel.\nREMOVE / OMIT every Chinese and Latin letter, all five large title glyphs, background color, background glow rectangle, characters, creatures, weapons, scenery and floor. This is the small symbol that belongs to the accepted title logo, not a second wordmark or a contact sheet. Real transparent RGBA background and clear holes inside loop/cord/cloud; no checkerboard backdrop or ground shadow. Return only ONE complete emblem at the highest native square resolution available, no size labels or captions.",
+        "referenced_image_paths": [
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\branding-v1\\assets\\native\\yifu-zhen-wanyao-logo-primary.png"
+        ],
+        "transparent_background": true
+      },
+      "actualReturnedInformation": {
+        "returnedKeys": [
+          "image_url",
+          "output_hint"
+        ],
+        "output_hint": "Generated images are saved to C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-1d1a-7e70-a40d-92378e616268 as C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-1d1a-7e70-a40d-92378e616268\\exec-f6412ced-fb1b-4ef3-80f9-034eb5e72076.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+        "sourceFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-1d1a-7e70-a40d-92378e616268\\exec-f6412ced-fb1b-4ef3-80f9-034eb5e72076.png",
+        "actualModel": null,
+        "actualQuality": null,
+        "toolDataOmitted": true
+      },
+      "promptFile": "prompts/brand-emblem.txt",
+      "promptSha256": "33cf3be189fc6da666b7d4efdfc598964f6d49967041cccc07368d3e1803c7e6",
+      "references": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\branding-v1\\assets\\native\\yifu-zhen-wanyao-logo-primary.png",
+          "sha256": "9a38bb4f5ac6850890f239ed7036dada8ae9ae928d5c7d4eca25aee6c6711c5f",
+          "role": "actually viewed same-project original style/reference image",
+          "fromFDrive": false
+        }
+      ],
+      "actualModel": null,
+      "actualQuality": null,
+      "undisclosedFields": "Exposed tool has no model/quality controls and no identifying model/quality return metadata",
+      "generatedAtUtc": "2026-10-29T03:09:09.605827+00:00",
+      "generationTimeEvidence": "actual output file LastWriteTimeUtc; tool returns no timestamp field",
+      "recordedAtUtc": "2026-10-29T03:12:41.172713+00:00",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "sourceArtFromFDrive": false,
+      "unityVerified": false
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

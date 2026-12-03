@@ -1,0 +1,234 @@
+{
+  "outputFile": "images/runtime/original-base__orig_mob03_target.png",
+  "outputSha256": "9ef3e095b52dc15495b806d14a3b2811910356cccf812a5a13dd65f6d306b9fe",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\characters\\original-base__orig_mob03_target.png",
+  "sourceSha256": "9ef3e095b52dc15495b806d14a3b2811910356cccf812a5a13dd65f6d306b9fe",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\characters\\original-base__orig_mob03_target.png",
+      "sha256": "9ef3e095b52dc15495b806d14a3b2811910356cccf812a5a13dd65f6d306b9fe",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob03\\orig_mob03_master_E.png",
+      "purpose": "灯芯小魅旧母图：圆灯体、玉檐、双飘带、三金穗及表情身份",
+      "sha256": "286cfd3fcc4e8e8f235521b00e6a95856f73320ab5734151de11ab1a52993926",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03.generation.json"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob03\\walk\\orig_mob03_walk_00.png",
+      "purpose": "已采用同角色漂浮首帧：对照三穗数量、系点及朝向连续性",
+      "sha256": "860b1f49cacd8563129f65894c291006b063f2b3d674b5a3c6c62891d539a331",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03.generation.json"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03.generation.json"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Selected approved referenced v3 replacement; not a new generation.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/d23a78dfd5c11798a380acf2eb33b1e74df4185f5d84c998bcf2115ba932acb6.json",
+      "sha256": "d23a78dfd5c11798a380acf2eb33b1e74df4185f5d84c998bcf2115ba932acb6",
+      "purpose": "用户已采用v3实际附图母图及技术归一来源",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "original-base__orig_mob03_target",
+    "name": "灯芯小魅",
+    "file": "runtime-overrides-v3/assets/characters/original-base__orig_mob03_target.png",
+    "kind": "original-base",
+    "size": [
+      256,
+      256
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "9ef3e095b52dc15495b806d14a3b2811910356cccf812a5a13dd65f6d306b9fe",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03-candidate.png",
+    "sourceSha256": "1027d679a736717ed13a15d894ae894e74a4c004d00151c513eb4a7b805025ab",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "art-reviewed",
+    "purpose": "target",
+    "monsterId": "orig_mob03",
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "approved-reference-refresh-v3",
+    "baselineFile": "assets/final/original-base/targets/orig_mob03_target.png",
+    "adoptedNativeReplacement": {
+      "id": "original-base__orig_mob03_target",
+      "actor": "orig_mob03",
+      "file": "runtime-overrides-v3/assets/characters/original-base__orig_mob03_target.png",
+      "sha256": "9ef3e095b52dc15495b806d14a3b2811910356cccf812a5a13dd65f6d306b9fe",
+      "size": [
+        256,
+        256
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/targets/orig_mob03_target.png",
+      "baselineSha256": "fd37b6979b44848455341e385bf478bb10d7b0c99afa99cab9c861991b315939",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03-candidate.png",
+      "nativeCandidateSha256": "1027d679a736717ed13a15d894ae894e74a4c004d00151c513eb4a7b805025ab",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03.generation.json",
+      "nativeGenerationRecordSha256": "d23a78dfd5c11798a380acf2eb33b1e74df4185f5d84c998bcf2115ba932acb6",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob03\\orig_mob03_master_E.png",
+          "purpose": "灯芯小魅旧母图：圆灯体、玉檐、双飘带、三金穗及表情身份",
+          "sha256": "286cfd3fcc4e8e8f235521b00e6a95856f73320ab5734151de11ab1a52993926",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob03\\walk\\orig_mob03_walk_00.png",
+          "purpose": "已采用同角色漂浮首帧：对照三穗数量、系点及朝向连续性",
+          "sha256": "860b1f49cacd8563129f65894c291006b063f2b3d674b5a3c6c62891d539a331",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03.generation.json"
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28: user confirmed all26 candidate visual direction and authorized formal slicing, motion matching and Unity integration, as relayed by root.",
+      "operation": "Ownership-rectangle crop, premultiplied-alpha Lanczos uniform downscale, integer placement onto baseline-size canvas; no repaint, masking, alpha threshold cleanup, or detail upscaling.",
+      "sourceRectTopLeftXYWH": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "sourceAnchorXY": [
+        627.0,
+        620.5
+      ],
+      "outputAnchorTopLeftXY": [
+        128.0,
+        128.5
+      ],
+      "actualTransformedAnchorXY": [
+        127.5,
+        128.44776714513557
+      ],
+      "transform": {
+        "scale": 0.16151202749140894,
+        "actualRasterScaleXY": [
+          0.16188197767145135,
+          0.16188197767145135
+        ],
+        "resizedSize": [
+          203,
+          203
+        ],
+        "offsetTopLeft": [
+          26,
+          28
+        ],
+        "croppedNonzeroAlphaPixels": 0,
+        "croppedVisibleAlpha16Pixels": 0,
+        "nativeDetailIncreased": false,
+        "sizeRule": "Fit new alpha>=16 visible silhouette within prior visible width/height; align body physical root to unchanged baseline pivot or center UI portrait/target."
+      },
+      "measurements": {
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          33,
+          37,
+          222,
+          220
+        ],
+        "visibleMarginsLTRB": [
+          33,
+          37,
+          34,
+          36
+        ]
+      },
+      "runtimeSourceStatus": "adopted-user-approved-runtime-override",
+      "realCombatGameplayVerified": false,
+      "mode": "RGBA",
+      "sourceLayer": "approved-reference-refresh-v3",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob03\\orig_mob03_master_E.png",
+          "purpose": "灯芯小魅旧母图：圆灯体、玉檐、双飘带、三金穗及表情身份",
+          "sha256": "286cfd3fcc4e8e8f235521b00e6a95856f73320ab5734151de11ab1a52993926",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob03\\walk\\orig_mob03_walk_00.png",
+          "purpose": "已采用同角色漂浮首帧：对照三穗数量、系点及朝向连续性",
+          "sha256": "860b1f49cacd8563129f65894c291006b063f2b3d674b5a3c6c62891d539a331",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob03.generation.json"
+        }
+      ]
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

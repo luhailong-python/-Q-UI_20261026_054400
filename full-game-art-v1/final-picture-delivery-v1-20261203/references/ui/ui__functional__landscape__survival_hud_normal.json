@@ -1,0 +1,51 @@
+{
+  "outputFile": "images/ui/functional/landscape/survival_hud_normal.png",
+  "outputSha256": "9c1623b5305649d6752bc9ca7afcbdaea7ad2cc6adfc87c65bda7cdee8b8f5ff",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\survival_hud_normal.png",
+  "sourceSha256": "9c1623b5305649d6752bc9ca7afcbdaea7ad2cc6adfc87c65bda7cdee8b8f5ff",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\survival_hud_normal.png",
+      "sha256": "9c1623b5305649d6752bc9ca7afcbdaea7ad2cc6adfc87c65bda7cdee8b8f5ff",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [],
+  "nativeReferenceEvidenceStatus": "Deterministic UI composition; exact real image dependencies and inherited native references in local evidence.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/b7ae410cf678aed5087d6de63382ce433207bf3071f1319b12c5fe05ba5d67c8.json",
+      "sha256": "b7ae410cf678aed5087d6de63382ce433207bf3071f1319b12c5fe05ba5d67c8",
+      "purpose": "该春节界面的逐图实际输入、母图参考、拼图原图及历史证据状态",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\survival_hud_normal.references.json"
+    },
+    {
+      "file": "evidence/c35696860772271b99a245cde3762e846f79e50f106a0a5c8546e48c95b14e43.json",
+      "sha256": "c35696860772271b99a245cde3762e846f79e50f106a0a5c8546e48c95b14e43",
+      "purpose": "界面原始文字、状态、尺寸、绘制次序和实际ink保护检查",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\survival_hud_normal.layout.json"
+    }
+  ],
+  "sourceMetadata": {
+    "screen": "survival_hud_normal",
+    "group": "functional",
+    "state": "normal",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "layoutEvidenceFile": "evidence/c35696860772271b99a245cde3762e846f79e50f106a0a5c8546e48c95b14e43.json",
+    "originalUiReferenceEvidenceFile": "evidence/b7ae410cf678aed5087d6de63382ce433207bf3071f1319b12c5fe05ba5d67c8.json"
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

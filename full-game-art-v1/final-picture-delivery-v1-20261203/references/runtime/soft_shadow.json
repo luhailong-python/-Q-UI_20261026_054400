@@ -1,0 +1,306 @@
+{
+  "outputFile": "images/runtime/soft_shadow.png",
+  "outputSha256": "1069810ad4935eea9a3054400e08428304bae3f3d9e853b86d160e2d98add435",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\environment-utility\\soft_shadow.png",
+  "sourceSha256": "1069810ad4935eea9a3054400e08428304bae3f3d9e853b86d160e2d98add435",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\environment-utility\\soft_shadow.png",
+      "sha256": "1069810ad4935eea9a3054400e08428304bae3f3d9e853b86d160e2d98add435",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects-rejected-haze.png",
+      "purpose": "编辑目标：原三件道家Q版效果与色材，收紧占格和透明边缘",
+      "recordedSha256": "37ba9f4cb9defd6621e011738d2eb12c7a332cd89cd496956a622306ca508095",
+      "currentSha256": "37ba9f4cb9defd6621e011738d2eb12c7a332cd89cd496956a622306ca508095",
+      "hashMatches": true,
+      "viewingEvidenceInNativeCall": "2026-11-28T14:31:55.079594+00:00"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\utility_effects.png",
+      "purpose": "原始同类母图：中空引力圈、右箭头方向圈、软影身份与2x2三件布局",
+      "recordedSha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e",
+      "currentSha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e",
+      "hashMatches": true,
+      "viewingEvidenceInNativeCall": "2026-11-28T14:31:55.079594+00:00"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Selected approved referenced v3 replacement; not a new generation.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/eb090c042aa544b639c39561ff51e708675acc8360507478475b659011855cff.json",
+      "sha256": "eb090c042aa544b639c39561ff51e708675acc8360507478475b659011855cff",
+      "purpose": "用户已采用v3实际附图母图及技术归一来源",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-retry-tight.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "soft_shadow",
+    "name": "通用接地阴影",
+    "purpose": "utility",
+    "file": "runtime-overrides-v3/assets/environment-utility/soft_shadow.png",
+    "sha256": "1069810ad4935eea9a3054400e08428304bae3f3d9e853b86d160e2d98add435",
+    "size": [
+      512,
+      256
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      133
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sourceAtlas": "assets/native/utility_effects.png",
+    "sourceSha256": "a29297ec2df1e57085b73c10c1da0262d0ba50bb5e226f92e4d1fc7b6c780465",
+    "sourceGenerationRecord": "assets/native/utility_effects.png.generation.json",
+    "sourceRectTopLeftXYWH": [
+      0,
+      825,
+      724,
+      429
+    ],
+    "sourceMeasurements": {
+      "size": [
+        724,
+        429
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        133
+      ],
+      "visibleBBoxAlpha16": [
+        111,
+        142,
+        586,
+        267
+      ],
+      "visibleMarginsLTRB": [
+        111,
+        142,
+        138,
+        162
+      ],
+      "edgeMaxAlphaLTRB": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "alphaExactly1Pixels": 11888
+    },
+    "transform": {
+      "requestedUniformScale": 0.9431578947368421,
+      "actualRasterScaleXY": [
+        0.9433701657458563,
+        0.9440559440559441
+      ],
+      "resizedWholeOwnershipCanvas": [
+        683,
+        405
+      ],
+      "offsetTopLeft": [
+        -73,
+        -65
+      ],
+      "sourceAnchorXY": [
+        348.5,
+        204.5
+      ],
+      "outputAnchorTopLeftXY": [
+        256,
+        128
+      ],
+      "sourceSubjectBBoxAlpha16": [
+        111,
+        142,
+        586,
+        267
+      ],
+      "anchorDefinition": "Static visible-subject center",
+      "pivotBottomLeft": [
+        0.5,
+        0.5
+      ],
+      "resampling": "Premultiplied-alpha Pillow RGBa Lanczos, then unpremultiply; never upscale",
+      "wholeSourceOrOwnershipCanvasPlaced": true,
+      "perFrameBBoxScaling": false,
+      "sourcePixelsDeletedToCleanEdges": false,
+      "outsideOutput": {
+        "nonzeroAlphaPixels": 3916,
+        "visibleAlpha16Pixels": 0,
+        "maxAlpha": 2
+      }
+    },
+    "measurements": {
+      "size": [
+        512,
+        256
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        133
+      ],
+      "visibleBBoxAlpha16": [
+        32,
+        69,
+        480,
+        187
+      ],
+      "visibleMarginsLTRB": [
+        32,
+        69,
+        32,
+        69
+      ],
+      "edgeMaxAlphaLTRB": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "alphaExactly1Pixels": 6876
+    },
+    "operation": "Technical ownership crop/one uniform downscale/transparent placement of existing same-project original art; no AI edit or newly drawn details",
+    "newAIGeneration": false,
+    "nativeDetailIncreased": false,
+    "staticOnly": true,
+    "animationClaimed": false,
+    "sourceArtFromFDrive": false,
+    "unityVerified": false,
+    "exportedAtUtc": "2026-10-28T08:16:28.289980+00:00",
+    "kind": "new-static",
+    "status": "art-reviewed",
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "approved-reference-refresh-v3",
+    "baselineFile": "assets/utility/soft_shadow.png",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects.png",
+    "adoptedNativeReplacement": {
+      "id": "soft_shadow",
+      "file": "runtime-overrides-v3/assets/environment-utility/soft_shadow.png",
+      "sha256": "1069810ad4935eea9a3054400e08428304bae3f3d9e853b86d160e2d98add435",
+      "size": [
+        512,
+        256
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        133
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/utility/soft_shadow.png",
+      "baselineSha256": "d01216ac22db74fde4d0c72d6e4d60711a9d5a9f7e7775bc5ce62cf107fcfdd0",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects.png",
+      "nativeCandidateSha256": "a29297ec2df1e57085b73c10c1da0262d0ba50bb5e226f92e4d1fc7b6c780465",
+      "sourceGroup": 25,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "Root relayed explicit user approval of26candidate visual direction and utility technical normalization.",
+      "normalizationEvidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\environment-utility-qa\\utility-normalization.json",
+      "normalizationComplete": true,
+      "realCombatGameplayVerified": false,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-retry-tight.generation.json",
+      "nativeGenerationRecordSha256": "eb090c042aa544b639c39561ff51e708675acc8360507478475b659011855cff",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\25-utility-effects-rejected-haze.png",
+          "purpose": "编辑目标：原三件道家Q版效果与色材，收紧占格和透明边缘",
+          "recordedSha256": "37ba9f4cb9defd6621e011738d2eb12c7a332cd89cd496956a622306ca508095",
+          "currentSha256": "37ba9f4cb9defd6621e011738d2eb12c7a332cd89cd496956a622306ca508095",
+          "hashMatches": true,
+          "viewingEvidenceInNativeCall": "2026-11-28T14:31:55.079594+00:00"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\utility_effects.png",
+          "purpose": "原始同类母图：中空引力圈、右箭头方向圈、软影身份与2x2三件布局",
+          "recordedSha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e",
+          "currentSha256": "d6f600fb14a06a933fe9c9cb6da9c2612e07a4a57b4c3a134e02606e3732a91e",
+          "hashMatches": true,
+          "viewingEvidenceInNativeCall": "2026-11-28T14:31:55.079594+00:00"
+        }
+      ],
+      "normalizationIntroducesNewAICall": false,
+      "normalizationScript": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\environment-utility-normalize.py",
+      "normalizationScriptSha256": "c2e4e9dd2f6859b57ecfb0495984d4c89956df485e588eefafffb2bf601f675a",
+      "technicalImageChecksPassed": true,
+      "visualContextReviewComplete": true,
+      "visualReviewedAtUtc": "2026-11-28T16:09:47.986818+00:00",
+      "measurements": {
+        "size": [
+          512,
+          256
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          133
+        ],
+        "visibleBBoxAlpha16": [
+          32,
+          75,
+          480,
+          181
+        ],
+        "edgeMaxAlphaLTRB": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "centerAlpha": 132,
+      "nativeDetailIncreased": false,
+      "upscaleApplied": true,
+      "semanticVisibleWidthMatchesBaseline": true,
+      "targetSemanticVisibleWidthAlpha16": 448,
+      "opacityNormalization": {
+        "applied": true,
+        "nativeCandidatePeakAlpha": 253,
+        "targetBaselinePeakAlpha": 133,
+        "alphaMultiplier": 0.525691699604743,
+        "operation": "After premultiplied-alpha Lanczos resampling, round eachalpha times133/nativePeak253and clamp to133to guard interpolation overshoot; preserves RGB. Not unmodified rawAIalpha."
+      },
+      "runtimeEffectRadiusVerifiedInGameplay": false,
+      "sourceLayer": "approved-reference-refresh-v3"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

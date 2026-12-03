@@ -1,0 +1,365 @@
+{
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\levelup_three.png",
+  "sha256": "918855d6b3e109b714333abe0abeff4f3fac97df303a1516a50691d51468c93e",
+  "operation": "Deterministic technical composition by copied production functions; not a new AI generation.",
+  "actualPixelInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "sha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "original-monsters-v1/assets/context/bg_courtyard_portrait.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\context\\bg_courtyard_portrait.png",
+      "actualReadSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "actualInputSourceSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "recoverySha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\portrait-generation.json"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "sha256": "547d0901a952ecdcaba4ab4563522ff11f5e31238a13150f83cd13dd510048fa",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "original-monsters-v1/assets/ui-kit/panel_main.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "actualReadSha256": "547d0901a952ecdcaba4ab4563522ff11f5e31238a13150f83cd13dd510048fa",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "actualInputSourceSha256": "547d0901a952ecdcaba4ab4563522ff11f5e31238a13150f83cd13dd510048fa",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "recoverySha256": "547d0901a952ecdcaba4ab4563522ff11f5e31238a13150f83cd13dd510048fa",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "componentManifestFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\components-manifest.json",
+      "componentTechnicalInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+          "sha256": "d97f410d20a07a1e06b43d6890dcf7d98f4b36b06d6e8a6662932c464e13267c",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "springTreatment": "Spring Fu panel corner, leaving central content unchanged",
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "sha256": "c36cff001aed4edf7c99b44c93d191b757c50f67047527783f1c8530a327d7a2",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "original-monsters-v1/assets/ui-kit/title_plate.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "actualReadSha256": "c36cff001aed4edf7c99b44c93d191b757c50f67047527783f1c8530a327d7a2",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "actualInputSourceSha256": "c36cff001aed4edf7c99b44c93d191b757c50f67047527783f1c8530a327d7a2",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "recoverySha256": "c36cff001aed4edf7c99b44c93d191b757c50f67047527783f1c8530a327d7a2",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "componentManifestFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\components-manifest.json",
+      "componentTechnicalInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+          "sha256": "adc27cb8bdb50b39e78413a4b1e9f19d50ec0cff07be80b6b1277bd6385e8a2c",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\lantern-left.png",
+          "sha256": "98e7f509e995f38af67bb0a127b8a17ea403cf3d9f5abec780adfb4955acb6f8",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "springTreatment": "left red lantern + right Fu corner outside centered title field",
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+      "sha256": "c48adb92b1ec9c27bee7152b032811d15f6a768577f97be061505290f0fc33c1",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "original-monsters-v1/assets/ui-kit/card_normal.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+      "actualReadSha256": "c48adb92b1ec9c27bee7152b032811d15f6a768577f97be061505290f0fc33c1",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+      "actualInputSourceSha256": "c48adb92b1ec9c27bee7152b032811d15f6a768577f97be061505290f0fc33c1",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+      "recoverySha256": "c48adb92b1ec9c27bee7152b032811d15f6a768577f97be061505290f0fc33c1",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "componentManifestFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\components-manifest.json",
+      "componentTechnicalInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+          "sha256": "67142fc5227eedc474c31c5afa05ff61041e970db8f6a85bac05f42496026deb",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\selected-runtime-inputs\\original-monsters-v1\\assets\\icons\\icon_sword.png",
+      "sha256": "fa68ba9179e4af7a6d352066d59dd3c5a2199b49be8f5fede189fd7dac4bc259",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "original-monsters-v1/assets/icons/icon_sword.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\icons\\icon_sword.png",
+      "actualReadSha256": "fa68ba9179e4af7a6d352066d59dd3c5a2199b49be8f5fede189fd7dac4bc259",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\selected-runtime-inputs\\original-monsters-v1\\assets\\icons\\icon_sword.png",
+      "actualInputSourceSha256": "fa68ba9179e4af7a6d352066d59dd3c5a2199b49be8f5fede189fd7dac4bc259",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\selected-runtime-inputs\\original-monsters-v1\\assets\\icons\\icon_sword.png",
+      "recoverySha256": "fa68ba9179e4af7a6d352066d59dd3c5a2199b49be8f5fede189fd7dac4bc259",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "adoptedRuntimeId": "original-base__icon_sword",
+      "sourceRuntimeFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__icon_sword.png",
+      "sourceRuntimeSha256": "fa68ba9179e4af7a6d352066d59dd3c5a2199b49be8f5fede189fd7dac4bc259",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.png",
+      "nativeCandidateSha256": "c975e0f8cdb808e7b3eb85c3b681db41af23e007f0b4eb3931dfbede81e5a98f",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.generation.json",
+      "nativeGenerationRecordSha256": "9cb8afa6ce5e15546682e256ed7b56a3b8c487140f8d60dc9c32d70808e237c5"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\selected-runtime-inputs\\original-monsters-v1\\assets\\icons\\icon_protection.png",
+      "sha256": "b8f388cd374ddd300c81b398173a244b492809cb2728526e879502dbf66bdaa0",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "original-monsters-v1/assets/icons/icon_protection.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\icons\\icon_protection.png",
+      "actualReadSha256": "b8f388cd374ddd300c81b398173a244b492809cb2728526e879502dbf66bdaa0",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\selected-runtime-inputs\\original-monsters-v1\\assets\\icons\\icon_protection.png",
+      "actualInputSourceSha256": "b8f388cd374ddd300c81b398173a244b492809cb2728526e879502dbf66bdaa0",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\selected-runtime-inputs\\original-monsters-v1\\assets\\icons\\icon_protection.png",
+      "recoverySha256": "b8f388cd374ddd300c81b398173a244b492809cb2728526e879502dbf66bdaa0",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "adoptedRuntimeId": "original-base__icon_protection",
+      "sourceRuntimeFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__icon_protection.png",
+      "sourceRuntimeSha256": "b8f388cd374ddd300c81b398173a244b492809cb2728526e879502dbf66bdaa0",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.png",
+      "nativeCandidateSha256": "c975e0f8cdb808e7b3eb85c3b681db41af23e007f0b4eb3931dfbede81e5a98f",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.generation.json",
+      "nativeGenerationRecordSha256": "9cb8afa6ce5e15546682e256ed7b56a3b8c487140f8d60dc9c32d70808e237c5"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\selected-runtime-inputs\\original-monsters-v1\\assets\\icons\\icon_gourd.png",
+      "sha256": "9f07b73fea559fdb3e24b267296bc11ef698f6c3f828e63f4bf7c130539db013",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "original-monsters-v1/assets/icons/icon_gourd.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\icons\\icon_gourd.png",
+      "actualReadSha256": "9f07b73fea559fdb3e24b267296bc11ef698f6c3f828e63f4bf7c130539db013",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\selected-runtime-inputs\\original-monsters-v1\\assets\\icons\\icon_gourd.png",
+      "actualInputSourceSha256": "9f07b73fea559fdb3e24b267296bc11ef698f6c3f828e63f4bf7c130539db013",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\selected-runtime-inputs\\original-monsters-v1\\assets\\icons\\icon_gourd.png",
+      "recoverySha256": "9f07b73fea559fdb3e24b267296bc11ef698f6c3f828e63f4bf7c130539db013",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "adoptedRuntimeId": "original-base__icon_gourd",
+      "sourceRuntimeFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__icon_gourd.png",
+      "sourceRuntimeSha256": "9f07b73fea559fdb3e24b267296bc11ef698f6c3f828e63f4bf7c130539db013",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.png",
+      "nativeCandidateSha256": "c975e0f8cdb808e7b3eb85c3b681db41af23e007f0b4eb3931dfbede81e5a98f",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.generation.json",
+      "nativeGenerationRecordSha256": "9cb8afa6ce5e15546682e256ed7b56a3b8c487140f8d60dc9c32d70808e237c5"
+    }
+  ],
+  "inheritedActualAIReferenceImages": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\backgrounds\\bg_courtyard_portrait.png",
+      "purpose": "本项目已验同类庭院：精确镜头/建筑道路位置、道家Q版环境画法和青玉象牙暖金材质；仅新增春节物件并压制不合新口径的过亮灯笼",
+      "sha256": "7270768f412aef435fc2e7799bfd8ac527a2ca8d89f0312709eb6f33663256dd",
+      "actuallyViewed": true,
+      "inheritedVia": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\portrait-generation.json",
+      "directAICallForThisUIScreen": false,
+      "currentInputFileSha256Verified": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+      "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+      "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入",
+      "inheritedVia": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "directAICallForThisUIScreen": false,
+      "currentInputFileSha256Verified": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+      "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+      "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入",
+      "inheritedVia": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "directAICallForThisUIScreen": false,
+      "currentInputFileSha256Verified": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+      "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+      "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入",
+      "inheritedVia": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "directAICallForThisUIScreen": false,
+      "currentInputFileSha256Verified": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\ability_icons_atlas.png",
+      "purpose": "四基础图标身份、位置与材质细节",
+      "sha256": "65189866ae6f00df20ba819fb09764363d5e25a33fe80f32314ac808b07b7dec",
+      "actualInputForNativeCandidate": true,
+      "inheritedVia": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.generation.json",
+      "directAICallForThisUIScreen": false,
+      "currentInputFileSha256Verified": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "已采用道童的色材与细腻Q版手绘风格",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actualInputForNativeCandidate": true,
+      "inheritedVia": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.generation.json",
+      "directAICallForThisUIScreen": false,
+      "currentInputFileSha256Verified": true
+    }
+  ],
+  "inheritedNativeGenerationRecords": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.generation.json",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\portrait-generation.json",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json"
+  ],
+  "inheritedNativeGenerationEvidence": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\17-base-ability-icons.generation.json",
+      "sha256": "9cb8afa6ce5e15546682e256ed7b56a3b8c487140f8d60dc9c32d70808e237c5",
+      "fileExistsAndSha256Recorded": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\portrait-generation.json",
+      "sha256": "b3b6d3f4dbf125e327e8338b8a8823463a76784095332af76b48678ecda4d153",
+      "fileExistsAndSha256Recorded": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "sha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "fileExistsAndSha256Recorded": true
+    }
+  ],
+  "executedWorkerFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\replay_worker.executed-b1bb32be3a69c6d0.py",
+  "executedWorkerSha256": "b1bb32be3a69c6d0677880ea7f5488c3cfd2e5baf48d3693e8e2f063d065f5e4",
+  "sourceFunctionSnapshots": [
+    {
+      "logicalProjectRelative": "source/compose_ui.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\source\\compose_ui.py",
+      "sourceSha256": "a983e3890c5e4c2c82e243a8cc02069ed861a44c66f69fa8e900d72795f238d5",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\source\\compose_ui.py",
+      "category": "legacy-python",
+      "selectedSha256": "a983e3890c5e4c2c82e243a8cc02069ed861a44c66f69fa8e900d72795f238d5"
+    },
+    {
+      "logicalProjectRelative": "source/complete_ui.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\source\\complete_ui.py",
+      "sourceSha256": "a5d23fdca8dc5f1bb1b5480c53c07d6feeb7736b6be697346b743a3f8189d219",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\source\\complete_ui.py",
+      "category": "legacy-python",
+      "selectedSha256": "a5d23fdca8dc5f1bb1b5480c53c07d6feeb7736b6be697346b743a3f8189d219"
+    },
+    {
+      "logicalProjectRelative": "source/complete_all_art.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\source\\complete_all_art.py",
+      "sourceSha256": "24e2e61f3f3016d172f1a357338c2c502f92575757119934a7b1003efe7a06a7",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\source\\complete_all_art.py",
+      "category": "legacy-python",
+      "selectedSha256": "24e2e61f3f3016d172f1a357338c2c502f92575757119934a7b1003efe7a06a7"
+    },
+    {
+      "logicalProjectRelative": "source/ui_character_extension.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\source\\ui_character_extension.py",
+      "sourceSha256": "b8e5bbaa1c2331dc4f413306df41984ee39351129f2450a9534faa36439a3241",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\source\\ui_character_extension.py",
+      "category": "legacy-python",
+      "selectedSha256": "b8e5bbaa1c2331dc4f413306df41984ee39351129f2450a9534faa36439a3241"
+    },
+    {
+      "logicalProjectRelative": "source/ui_inventory_extension.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\source\\ui_inventory_extension.py",
+      "sourceSha256": "45aa6b8db0f5f718f2be2a72bbdf374c47ba8629dafc39dc10d8053cf92e5745",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\source\\ui_inventory_extension.py",
+      "category": "legacy-python",
+      "selectedSha256": "45aa6b8db0f5f718f2be2a72bbdf374c47ba8629dafc39dc10d8053cf92e5745"
+    },
+    {
+      "logicalProjectRelative": "source/ui_quests_extension.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\source\\ui_quests_extension.py",
+      "sourceSha256": "593225957b44fa6c1991d1014d8ae49e7dada24b679a4ebc03e3219009f929a6",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\source\\ui_quests_extension.py",
+      "category": "legacy-python",
+      "selectedSha256": "593225957b44fa6c1991d1014d8ae49e7dada24b679a4ebc03e3219009f929a6"
+    },
+    {
+      "logicalProjectRelative": "source/ui_bestiary_extension.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\source\\ui_bestiary_extension.py",
+      "sourceSha256": "a072b5322133b2ab42d504cd56b57a2671dbee4215c79238400834d426fac6d7",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\source\\ui_bestiary_extension.py",
+      "category": "legacy-python",
+      "selectedSha256": "a072b5322133b2ab42d504cd56b57a2671dbee4215c79238400834d426fac6d7"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/source/compose_levelup.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\original-monsters-v1\\source\\compose_levelup.py",
+      "sourceSha256": "3dfcb0d0398edb0c9dd01e5d33d5d833ff6cf08e2c7cd75d315be6031462fb25",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\source\\compose_levelup.py",
+      "category": "legacy-python",
+      "selectedSha256": "3dfcb0d0398edb0c9dd01e5d33d5d833ff6cf08e2c7cd75d315be6031462fb25"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/source/compose_functional_ui.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\original-monsters-v1\\source\\compose_functional_ui.py",
+      "sourceSha256": "3519456946f2f91942235c3b59dca52aa3714307ce4cf920797a3bcfd9e6013f",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\source\\compose_functional_ui.py",
+      "category": "legacy-python",
+      "selectedSha256": "3519456946f2f91942235c3b59dca52aa3714307ce4cf920797a3bcfd9e6013f"
+    }
+  ],
+  "referenceCompositeCaveat": "如实际AI输入为拼图，所含原图保留在该条includedOriginalImages中；不能把原图误记成与拼图同时直接上传。",
+  "historicalAIInputMissingEvidenceRetained": true,
+  "newAICallsForThisImage": 0,
+  "userVisualAccepted": false,
+  "unityVerified": false,
+  "textProtection": {
+    "method": "Actual ImageDraw.text glyph ink with same font, position, stroke, anchor and spacing; decoration-only alpha transformed with actual contain/nine-slice/opacity",
+    "actualTextDrawCount": 12,
+    "textInkPixels": 26262,
+    "springDecorationInkOverlapPixels": 0,
+    "springDecorationInkOverlapBounds": null,
+    "passed": true,
+    "sourceBusinessTextFitGuardsExecuted": true,
+    "manualLegibilityAccepted": false
+  },
+  "originalAssetRectsModesAndTextDefinitionsPreserved": true,
+  "inheritedSourceScreens": []
+}

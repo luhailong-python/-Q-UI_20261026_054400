@@ -1,0 +1,2410 @@
+{
+  "screen": "quest_state_empty",
+  "title": "任务",
+  "orientation": "portrait",
+  "state": "quest_state_empty",
+  "file": "designs/spring/preserved/portrait/quest_state_empty.png",
+  "canvas": [
+    1080,
+    1920
+  ],
+  "operation": "static_composition",
+  "notNativeGeneratedScreen": true,
+  "assets": [
+    {
+      "asset": "assets/backgrounds/bg_courtyard_portrait.png",
+      "rectTopLeft": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "renderMode": "cover",
+      "sourceNativeSize": [
+        941,
+        1672
+      ],
+      "resampling": "Lanczos; display adaptation, not native detail"
+    },
+    {
+      "asset": "assets/common/overlay_dim.png",
+      "rectTopLeft": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "renderMode": "stretch",
+      "borderLeftBottomRightTop": null,
+      "alpha": 70
+    },
+    {
+      "asset": "assets/common/panel_main.png",
+      "rectTopLeft": [
+        50,
+        102,
+        980,
+        1758
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        97,
+        74,
+        97,
+        99
+      ],
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/title_plate.png",
+      "rectTopLeft": [
+        215,
+        30,
+        650,
+        128
+      ],
+      "renderMode": "contain",
+      "borderLeftBottomRightTop": null,
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/close.png",
+      "rectTopLeft": [
+        916,
+        72,
+        76,
+        76
+      ],
+      "renderMode": "contain",
+      "borderLeftBottomRightTop": null,
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/button_secondary.png",
+      "rectTopLeft": [
+        125,
+        205,
+        269,
+        75
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "originalBorderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          69,
+          69
+        ],
+        "endUniformScale": 0.9146341463414634,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 58.0,
+        "originalTextAndInteractionRectUnchanged": true
+      }
+    },
+    {
+      "asset": "assets/common/button_primary.png",
+      "rectTopLeft": [
+        406,
+        205,
+        269,
+        75
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        66,
+        30,
+        66,
+        30
+      ],
+      "originalBorderLeftBottomRightTop": [
+        66,
+        30,
+        66,
+        30
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        82,
+        30,
+        82,
+        30
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          82,
+          82
+        ],
+        "endUniformScale": 0.7731958762886598,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 58.0,
+        "originalTextAndInteractionRectUnchanged": true
+      }
+    },
+    {
+      "asset": "assets/common/button_secondary.png",
+      "rectTopLeft": [
+        686,
+        205,
+        269,
+        75
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "originalBorderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          69,
+          69
+        ],
+        "endUniformScale": 0.9146341463414634,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 58.0,
+        "originalTextAndInteractionRectUnchanged": true
+      }
+    },
+    {
+      "asset": "assets/icons/icon_scroll.png",
+      "rectTopLeft": [
+        480,
+        400,
+        120,
+        120
+      ],
+      "renderMode": "contain",
+      "borderLeftBottomRightTop": null,
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/card_paper.png",
+      "rectTopLeft": [
+        120,
+        850,
+        840,
+        740
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "alpha": 255
+    },
+    {
+      "asset": "assets/icons/badge_compass.png",
+      "rectTopLeft": [
+        472,
+        950,
+        135,
+        135
+      ],
+      "renderMode": "contain",
+      "borderLeftBottomRightTop": null,
+      "alpha": 255
+    },
+    {
+      "asset": "assets/common/button_secondary.png",
+      "rectTopLeft": [
+        135,
+        1670,
+        380,
+        100
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "originalBorderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          69,
+          69
+        ],
+        "endUniformScale": 1.2195121951219512,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 128.0,
+        "originalTextAndInteractionRectUnchanged": true
+      }
+    },
+    {
+      "asset": "assets/common/button_primary_disabled.png",
+      "rectTopLeft": [
+        565,
+        1670,
+        380,
+        100
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        66,
+        30,
+        66,
+        30
+      ],
+      "originalBorderLeftBottomRightTop": [
+        66,
+        30,
+        66,
+        30
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        81,
+        30,
+        81,
+        30
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          81,
+          81
+        ],
+        "endUniformScale": 1.0309278350515463,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 128.0,
+        "originalTextAndInteractionRectUnchanged": true
+      }
+    }
+  ],
+  "texts": [
+    {
+      "text": "任务",
+      "rectTopLeft": [
+        295,
+        50,
+        490,
+        80
+      ],
+      "fontPixels": 57,
+      "fontRole": "heading",
+      "color": "#fff2d0",
+      "align": "center",
+      "strokePixels": 1,
+      "strokeColor": "#153e34",
+      "dynamic": true
+    },
+    {
+      "text": "主线",
+      "rectTopLeft": [
+        133,
+        209,
+        253,
+        71
+      ],
+      "fontPixels": 29,
+      "fontRole": "heading",
+      "color": "#153e34",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "支线",
+      "rectTopLeft": [
+        414,
+        209,
+        253,
+        71
+      ],
+      "fontPixels": 29,
+      "fontRole": "heading",
+      "color": "#fff2d0",
+      "align": "center",
+      "strokePixels": 1,
+      "strokeColor": "#153e34",
+      "dynamic": true
+    },
+    {
+      "text": "日常",
+      "rectTopLeft": [
+        694,
+        209,
+        253,
+        71
+      ],
+      "fontPixels": 29,
+      "fontRole": "heading",
+      "color": "#153e34",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "山门试炼",
+      "rectTopLeft": [
+        140,
+        295,
+        430,
+        48
+      ],
+      "fontPixels": 31,
+      "fontRole": "heading",
+      "color": "#153e34",
+      "align": "left",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "可领取 2",
+      "rectTopLeft": [
+        600,
+        295,
+        340,
+        48
+      ],
+      "fontPixels": 26,
+      "fontRole": "body",
+      "color": "#a84c3f",
+      "align": "right",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "暂无符合条件的任务",
+      "rectTopLeft": [
+        145,
+        540,
+        790,
+        60
+      ],
+      "fontPixels": 31,
+      "fontRole": "heading",
+      "color": "#153e34",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "调整分类或返回任务列表。",
+      "rectTopLeft": [
+        145,
+        615,
+        790,
+        50
+      ],
+      "fontPixels": 25,
+      "fontRole": "body",
+      "color": "#627163",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "从列表选择一项任务",
+      "rectTopLeft": [
+        160,
+        1130,
+        760,
+        70
+      ],
+      "fontPixels": 35,
+      "fontRole": "heading",
+      "color": "#153e34",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "目标与奖励将在这里展示。",
+      "rectTopLeft": [
+        160,
+        1230,
+        760,
+        60
+      ],
+      "fontPixels": 27,
+      "fontRole": "body",
+      "color": "#627163",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "返回游历",
+      "rectTopLeft": [
+        160,
+        1678,
+        330,
+        90
+      ],
+      "fontPixels": 32,
+      "fontRole": "heading",
+      "color": "#153e34",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "选择任务",
+      "rectTopLeft": [
+        590,
+        1678,
+        330,
+        90
+      ],
+      "fontPixels": 32,
+      "fontRole": "heading",
+      "color": "#153e34",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "主线 4 · 支线 3 · 日常 3",
+      "rectTopLeft": [
+        145,
+        1790,
+        790,
+        45
+      ],
+      "fontPixels": 24,
+      "fontRole": "body",
+      "color": "#627163",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    }
+  ],
+  "sha256": "79af813f29dbdcacc2e5044def98c924c5d2728cd8adeebc02dcb75e2cfdca57",
+  "coordinateOrigin": "top-left",
+  "sampleData": true,
+  "unityValidated": false,
+  "springDecorations": [],
+  "springComponentDecorations": [
+    {
+      "logicalSource": "assets/common/panel_main.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\panel_main.png",
+      "componentSha256": "e1b72a857fc2a1f3e0169b3acd73280b13247bd21d5ee781183817b653858b00",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\panel_main.png",
+      "decorationMaskSha256": "787828d24f7fb08cf460d3add4f4db58f48f41d57391b65176088e96bb0b272b",
+      "rectTopLeft": [
+        50,
+        102,
+        980,
+        1758
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        97,
+        74,
+        97,
+        99
+      ],
+      "springTreatment": "Spring Fu panel corner, leaving central content unchanged",
+      "placementsInNativeComponent": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            4,
+            4,
+            22,
+            30
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/title_plate.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\title_plate.png",
+      "componentSha256": "751c0a41f684e8b5da39065724cefde17ad28cbf6574b9be1d5bd6070b0d12ea",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\title_plate.png",
+      "decorationMaskSha256": "07b6958c8010c6dc6df8170e85e02f9175ca469fb33aa659f3531428a06230c9",
+      "rectTopLeft": [
+        215,
+        39,
+        650,
+        109
+      ],
+      "renderMode": "contain",
+      "borderLeftBottomRightTop": null,
+      "springTreatment": "left red lantern + right Fu corner outside centered title field",
+      "placementsInNativeComponent": [
+        {
+          "part": "lantern-left",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\lantern-left.png",
+          "inputSha256": "98e7f509e995f38af67bb0a127b8a17ea403cf3d9f5abec780adfb4955acb6f8",
+          "rectTopLeft": [
+            6,
+            4,
+            48,
+            87
+          ],
+          "opacity": 255
+        },
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            597,
+            4,
+            52,
+            70
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/close.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\close.png",
+      "componentSha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\close.png",
+      "decorationMaskSha256": "3777fb0fa978481d81245d38e6778b656ca0370f2e292007b2959ac8a05eba51",
+      "rectTopLeft": [
+        916,
+        72,
+        76,
+        76
+      ],
+      "renderMode": "contain",
+      "borderLeftBottomRightTop": null,
+      "springTreatment": "inherited approved jade/ivory/gold micro-control; preserve recognition without decorative clutter",
+      "placementsInNativeComponent": [],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/button_secondary.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "componentSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\button_secondary.png",
+      "decorationMaskSha256": "da12a5f9d278921892ada8ecc086e822c8af522c8361f7869eadb1bdcdfed7c2",
+      "rectTopLeft": [
+        125,
+        205,
+        269,
+        75
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "springTreatment": "referenced native Spring secondary normal; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "placementsInNativeComponent": [],
+      "completeEndTransform": {
+        "nativeEndWidths": [
+          69,
+          69
+        ],
+        "endUniformScale": 0.9146341463414634,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 58.0,
+        "originalTextAndInteractionRectUnchanged": true
+      },
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/button_primary.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+      "componentSha256": "db0ece14ae25bb6ed4fba8e62b3874689e058b38d0b00d1444a9f2dbd120e2db",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\button_primary.png",
+      "decorationMaskSha256": "5906afc55382d05c3f1ffe59c8cbedf61ee08cf632ab123b9f86b09aee49a730",
+      "rectTopLeft": [
+        406,
+        205,
+        269,
+        75
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        82,
+        30,
+        82,
+        30
+      ],
+      "springTreatment": "referenced native Spring primary normal; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "placementsInNativeComponent": [],
+      "completeEndTransform": {
+        "nativeEndWidths": [
+          82,
+          82
+        ],
+        "endUniformScale": 0.7731958762886598,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 58.0,
+        "originalTextAndInteractionRectUnchanged": true
+      },
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/button_secondary.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "componentSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\button_secondary.png",
+      "decorationMaskSha256": "da12a5f9d278921892ada8ecc086e822c8af522c8361f7869eadb1bdcdfed7c2",
+      "rectTopLeft": [
+        686,
+        205,
+        269,
+        75
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "springTreatment": "referenced native Spring secondary normal; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "placementsInNativeComponent": [],
+      "completeEndTransform": {
+        "nativeEndWidths": [
+          69,
+          69
+        ],
+        "endUniformScale": 0.9146341463414634,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 58.0,
+        "originalTextAndInteractionRectUnchanged": true
+      },
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/card_paper.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "componentSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\card_paper.png",
+      "decorationMaskSha256": "72507f8cbac361aad5e3b341b65214f25b5a1a0d35c6df2c2c851a6bbe7b11d6",
+      "rectTopLeft": [
+        120,
+        850,
+        840,
+        740
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        27.0,
+        24.0,
+        27.0,
+        24.0
+      ],
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "placementsInNativeComponent": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/button_secondary.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "componentSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\button_secondary.png",
+      "decorationMaskSha256": "da12a5f9d278921892ada8ecc086e822c8af522c8361f7869eadb1bdcdfed7c2",
+      "rectTopLeft": [
+        135,
+        1670,
+        380,
+        100
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "springTreatment": "referenced native Spring secondary normal; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "placementsInNativeComponent": [],
+      "completeEndTransform": {
+        "nativeEndWidths": [
+          69,
+          69
+        ],
+        "endUniformScale": 1.2195121951219512,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 128.0,
+        "originalTextAndInteractionRectUnchanged": true
+      },
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "assets/common/button_primary_disabled.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+      "componentSha256": "306da34f24a9f3c1ab72f7682f92d4d2d0ee55bfa0a2ed20ded13b79dc8486da",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\assets\\common\\button_primary_disabled.png",
+      "decorationMaskSha256": "241df9e354d0534c3272e19fc6dd2d96189349cea5f5aaf476cfe32b7bb52a14",
+      "rectTopLeft": [
+        565,
+        1670,
+        380,
+        100
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        81,
+        30,
+        81,
+        30
+      ],
+      "springTreatment": "referenced native Spring primary disabled; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "placementsInNativeComponent": [],
+      "completeEndTransform": {
+        "nativeEndWidths": [
+          81,
+          81
+        ],
+        "endUniformScale": 1.0309278350515463,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 128.0,
+        "originalTextAndInteractionRectUnchanged": true
+      },
+      "compactSourceSnapshot": null
+    }
+  ],
+  "inheritedSourceScreens": [],
+  "textProtection": {
+    "method": "Actual ImageDraw.text glyph ink with same font, position, stroke, anchor and spacing; decoration-only alpha transformed with actual contain/nine-slice/opacity",
+    "actualTextDrawCount": 13,
+    "textInkPixels": 21634,
+    "springDecorationInkOverlapPixels": 0,
+    "springDecorationInkOverlapBounds": null,
+    "passed": true,
+    "sourceBusinessTextFitGuardsExecuted": true,
+    "manualLegibilityAccepted": false
+  },
+  "quest": {
+    "id": "quest_empty",
+    "selectedQuestId": null,
+    "category": "side",
+    "trackedQuestId": "main02",
+    "visibleQuestIds": [],
+    "claimableCount": 2,
+    "claimableQuestIds": [
+      "side01",
+      "daily01"
+    ],
+    "quests": [
+      {
+        "id": "main01",
+        "category": "main",
+        "state": "claimed",
+        "progress": 1,
+        "displayProgress": 1,
+        "targetCount": 1,
+        "targetMonsterId": null,
+        "targetItemId": null,
+        "tracked": false,
+        "actionLabel": "已领取",
+        "actionEnabled": false,
+        "rewards": [
+          {
+            "rewardId": "currency_copper",
+            "count": 60
+          },
+          {
+            "rewardId": "progress_cultivation",
+            "count": 40
+          }
+        ]
+      },
+      {
+        "id": "main02",
+        "category": "main",
+        "state": "active",
+        "progress": 3,
+        "displayProgress": 3,
+        "targetCount": 8,
+        "targetMonsterId": "mob01",
+        "targetItemId": null,
+        "tracked": true,
+        "actionLabel": "取消追踪",
+        "actionEnabled": true,
+        "rewards": [
+          {
+            "rewardId": "currency_copper",
+            "count": 100
+          },
+          {
+            "rewardId": "progress_cultivation",
+            "count": 80
+          },
+          {
+            "rewardId": "item_m10",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "id": "main03",
+        "category": "main",
+        "state": "locked",
+        "progress": 0,
+        "displayProgress": 0,
+        "targetCount": 1,
+        "targetMonsterId": "elite01",
+        "targetItemId": null,
+        "tracked": false,
+        "actionLabel": "未解锁",
+        "actionEnabled": false,
+        "rewards": [
+          {
+            "rewardId": "currency_copper",
+            "count": 160
+          },
+          {
+            "rewardId": "progress_cultivation",
+            "count": 120
+          },
+          {
+            "rewardId": "item_m06",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "id": "main04",
+        "category": "main",
+        "state": "locked",
+        "progress": 0,
+        "displayProgress": 0,
+        "targetCount": 1,
+        "targetMonsterId": "boss01",
+        "targetItemId": null,
+        "tracked": false,
+        "actionLabel": "未解锁",
+        "actionEnabled": false,
+        "rewards": [
+          {
+            "rewardId": "currency_copper",
+            "count": 280
+          },
+          {
+            "rewardId": "progress_cultivation",
+            "count": 240
+          },
+          {
+            "rewardId": "item_m06",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "id": "side01",
+        "category": "side",
+        "state": "claimable",
+        "progress": 6,
+        "displayProgress": 6,
+        "targetCount": 6,
+        "targetMonsterId": "mob02",
+        "targetItemId": null,
+        "tracked": false,
+        "actionLabel": "领取奖励",
+        "actionEnabled": true,
+        "rewards": [
+          {
+            "rewardId": "currency_copper",
+            "count": 90
+          },
+          {
+            "rewardId": "progress_cultivation",
+            "count": 60
+          },
+          {
+            "rewardId": "item_c01",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "id": "side02",
+        "category": "side",
+        "state": "active",
+        "progress": 2,
+        "displayProgress": 2,
+        "targetCount": 5,
+        "targetMonsterId": null,
+        "targetItemId": "m10",
+        "tracked": false,
+        "actionLabel": "追踪任务",
+        "actionEnabled": true,
+        "rewards": [
+          {
+            "rewardId": "currency_copper",
+            "count": 80
+          },
+          {
+            "rewardId": "progress_cultivation",
+            "count": 60
+          },
+          {
+            "rewardId": "item_m06",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "id": "side03",
+        "category": "side",
+        "state": "claimed",
+        "progress": 1,
+        "displayProgress": 1,
+        "targetCount": 1,
+        "targetMonsterId": null,
+        "targetItemId": "c01",
+        "tracked": false,
+        "actionLabel": "已领取",
+        "actionEnabled": false,
+        "rewards": [
+          {
+            "rewardId": "currency_copper",
+            "count": 70
+          },
+          {
+            "rewardId": "progress_cultivation",
+            "count": 50
+          }
+        ]
+      },
+      {
+        "id": "daily01",
+        "category": "daily",
+        "state": "claimable",
+        "progress": 6,
+        "displayProgress": 6,
+        "targetCount": 6,
+        "targetMonsterId": "mob03",
+        "targetItemId": null,
+        "tracked": false,
+        "actionLabel": "领取奖励",
+        "actionEnabled": true,
+        "rewards": [
+          {
+            "rewardId": "currency_copper",
+            "count": 80
+          },
+          {
+            "rewardId": "progress_cultivation",
+            "count": 50
+          },
+          {
+            "rewardId": "item_m10",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "id": "daily02",
+        "category": "daily",
+        "state": "daily_completed",
+        "progress": 4,
+        "displayProgress": 4,
+        "targetCount": 4,
+        "targetMonsterId": "mob04",
+        "targetItemId": null,
+        "tracked": false,
+        "actionLabel": "今日已完成",
+        "actionEnabled": false,
+        "rewards": [
+          {
+            "rewardId": "currency_copper",
+            "count": 80
+          },
+          {
+            "rewardId": "progress_cultivation",
+            "count": 50
+          },
+          {
+            "rewardId": "item_m06",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "id": "daily03",
+        "category": "daily",
+        "state": "active",
+        "progress": 0,
+        "displayProgress": 0,
+        "targetCount": 1,
+        "targetMonsterId": null,
+        "targetItemId": null,
+        "tracked": false,
+        "actionLabel": "追踪任务",
+        "actionEnabled": true,
+        "rewards": [
+          {
+            "rewardId": "currency_copper",
+            "count": 100
+          },
+          {
+            "rewardId": "progress_cultivation",
+            "count": 80
+          },
+          {
+            "rewardId": "item_c01",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "legacyFrozenLayout": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\designs\\preserved\\portrait\\quest_state_empty.layout.json",
+  "legacyRecipeExecutedInShadow": true,
+  "notASeparateAIGeneration": true,
+  "orderedRenderEvents": [
+    {
+      "order": 0,
+      "kind": "begin-source-screen",
+      "group": "preserved",
+      "screen": "quest_state_empty"
+    },
+    {
+      "order": 1,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\backgrounds\\bg_courtyard_portrait.png",
+      "readSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "actualInputSourceSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/backgrounds/bg_courtyard_portrait.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "recoverySha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 2,
+      "kind": "sprite",
+      "args": [
+        "overlay_dim",
+        [
+          0,
+          0,
+          1080,
+          1920
+        ]
+      ],
+      "kwargs": {
+        "mode": "stretch",
+        "opacity": 70
+      }
+    },
+    {
+      "order": 3,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\overlay_dim.png",
+      "readSha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\overlay_dim.png",
+      "actualInputSourceSha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/common/overlay_dim.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\overlay_dim.png",
+      "recoverySha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 4,
+      "kind": "sprite",
+      "args": [
+        "panel_main",
+        [
+          50,
+          102,
+          980,
+          1758
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          76,
+          79,
+          76,
+          79
+        ]
+      }
+    },
+    {
+      "order": 5,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\panel_main.png",
+      "readSha256": "e1b72a857fc2a1f3e0169b3acd73280b13247bd21d5ee781183817b653858b00",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\panel_main.png",
+      "actualInputSourceSha256": "e1b72a857fc2a1f3e0169b3acd73280b13247bd21d5ee781183817b653858b00",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/panel_main.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\panel_main.png",
+      "recoverySha256": "e1b72a857fc2a1f3e0169b3acd73280b13247bd21d5ee781183817b653858b00",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 6,
+      "kind": "sprite",
+      "args": [
+        "title_plate",
+        [
+          215,
+          30,
+          650,
+          128
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 7,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\title_plate.png",
+      "readSha256": "751c0a41f684e8b5da39065724cefde17ad28cbf6574b9be1d5bd6070b0d12ea",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\title_plate.png",
+      "actualInputSourceSha256": "751c0a41f684e8b5da39065724cefde17ad28cbf6574b9be1d5bd6070b0d12ea",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/title_plate.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\title_plate.png",
+      "recoverySha256": "751c0a41f684e8b5da39065724cefde17ad28cbf6574b9be1d5bd6070b0d12ea",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 8,
+      "kind": "text",
+      "args": [
+        "任务",
+        [
+          295,
+          50,
+          490,
+          80
+        ],
+        57,
+        "#fff2d0",
+        true,
+        "center"
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 9,
+      "kind": "actual-text-ink",
+      "text": "任务",
+      "xy": [
+        483,
+        48
+      ],
+      "strokeWidth": 1
+    },
+    {
+      "order": 10,
+      "kind": "sprite",
+      "args": [
+        "close",
+        [
+          916,
+          72,
+          76,
+          76
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 11,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\close.png",
+      "readSha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\close.png",
+      "actualInputSourceSha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/close.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\close.png",
+      "recoverySha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 12,
+      "kind": "sprite",
+      "args": [
+        "button_secondary",
+        [
+          125.0,
+          205,
+          268.6666666666667,
+          75
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          30,
+          24,
+          30,
+          24
+        ]
+      }
+    },
+    {
+      "order": 13,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\button_secondary.png",
+      "readSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "actualInputSourceSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/button_secondary.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "recoverySha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 14,
+      "kind": "spring-complete-end-or-compact-transform",
+      "asset": "assets/common/button_secondary.png",
+      "rectTopLeft": [
+        125,
+        205,
+        269,
+        75
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "originalBorderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          69,
+          69
+        ],
+        "endUniformScale": 0.9146341463414634,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 58.0,
+        "originalTextAndInteractionRectUnchanged": true
+      }
+    },
+    {
+      "order": 15,
+      "kind": "spring-effective-render-border",
+      "asset": "assets/common/button_secondary.png",
+      "rectTopLeft": [
+        125,
+        205,
+        269,
+        75
+      ],
+      "originalBorderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "interactionRectUnchanged": true
+    },
+    {
+      "order": 16,
+      "kind": "text",
+      "args": [
+        "主线",
+        [
+          133.0,
+          209,
+          252.66666666666669,
+          71
+        ],
+        29,
+        "#153e34",
+        true,
+        "center"
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 17,
+      "kind": "actual-text-ink",
+      "text": "主线",
+      "xy": [
+        230,
+        223
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "sprite",
+      "args": [
+        "button_primary",
+        [
+          405.6666666666667,
+          205,
+          268.6666666666667,
+          75
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          30,
+          24,
+          30,
+          24
+        ]
+      }
+    },
+    {
+      "order": 19,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\button_primary.png",
+      "readSha256": "db0ece14ae25bb6ed4fba8e62b3874689e058b38d0b00d1444a9f2dbd120e2db",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+      "actualInputSourceSha256": "db0ece14ae25bb6ed4fba8e62b3874689e058b38d0b00d1444a9f2dbd120e2db",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/button_primary.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+      "recoverySha256": "db0ece14ae25bb6ed4fba8e62b3874689e058b38d0b00d1444a9f2dbd120e2db",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 20,
+      "kind": "spring-complete-end-or-compact-transform",
+      "asset": "assets/common/button_primary.png",
+      "rectTopLeft": [
+        406,
+        205,
+        269,
+        75
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        66,
+        30,
+        66,
+        30
+      ],
+      "originalBorderLeftBottomRightTop": [
+        66,
+        30,
+        66,
+        30
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        82,
+        30,
+        82,
+        30
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          82,
+          82
+        ],
+        "endUniformScale": 0.7731958762886598,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 58.0,
+        "originalTextAndInteractionRectUnchanged": true
+      }
+    },
+    {
+      "order": 21,
+      "kind": "spring-effective-render-border",
+      "asset": "assets/common/button_primary.png",
+      "rectTopLeft": [
+        406,
+        205,
+        269,
+        75
+      ],
+      "originalBorderLeftBottomRightTop": [
+        66,
+        30,
+        66,
+        30
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        82,
+        30,
+        82,
+        30
+      ],
+      "interactionRectUnchanged": true
+    },
+    {
+      "order": 22,
+      "kind": "text",
+      "args": [
+        "支线",
+        [
+          413.6666666666667,
+          209,
+          252.66666666666669,
+          71
+        ],
+        29,
+        "#fff2d0",
+        true,
+        "center"
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 23,
+      "kind": "actual-text-ink",
+      "text": "支线",
+      "xy": [
+        512,
+        223
+      ],
+      "strokeWidth": 1
+    },
+    {
+      "order": 24,
+      "kind": "sprite",
+      "args": [
+        "button_secondary",
+        [
+          686.3333333333334,
+          205,
+          268.6666666666667,
+          75
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          30,
+          24,
+          30,
+          24
+        ]
+      }
+    },
+    {
+      "order": 25,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\button_secondary.png",
+      "readSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "actualInputSourceSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/button_secondary.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "recoverySha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 26,
+      "kind": "spring-complete-end-or-compact-transform",
+      "asset": "assets/common/button_secondary.png",
+      "rectTopLeft": [
+        686,
+        205,
+        269,
+        75
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "originalBorderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          69,
+          69
+        ],
+        "endUniformScale": 0.9146341463414634,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 58.0,
+        "originalTextAndInteractionRectUnchanged": true
+      }
+    },
+    {
+      "order": 27,
+      "kind": "spring-effective-render-border",
+      "asset": "assets/common/button_secondary.png",
+      "rectTopLeft": [
+        686,
+        205,
+        269,
+        75
+      ],
+      "originalBorderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "interactionRectUnchanged": true
+    },
+    {
+      "order": 28,
+      "kind": "text",
+      "args": [
+        "日常",
+        [
+          694.3333333333334,
+          209,
+          252.66666666666669,
+          71
+        ],
+        29,
+        "#153e34",
+        true,
+        "center"
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 29,
+      "kind": "actual-text-ink",
+      "text": "日常",
+      "xy": [
+        792,
+        223
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 30,
+      "kind": "text",
+      "args": [
+        "山门试炼",
+        [
+          140,
+          295,
+          430,
+          48
+        ],
+        31
+      ],
+      "kwargs": {
+        "heading": true
+      }
+    },
+    {
+      "order": 31,
+      "kind": "actual-text-ink",
+      "text": "山门试炼",
+      "xy": [
+        140,
+        296
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 32,
+      "kind": "text",
+      "args": [
+        "可领取 2",
+        [
+          600,
+          295,
+          340,
+          48
+        ],
+        26,
+        "#a84c3f"
+      ],
+      "kwargs": {
+        "align": "right"
+      }
+    },
+    {
+      "order": 33,
+      "kind": "actual-text-ink",
+      "text": "可领取 2",
+      "xy": [
+        839,
+        300
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 34,
+      "kind": "sprite",
+      "args": [
+        "icon_scroll",
+        [
+          480.0,
+          400,
+          120,
+          120
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 35,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\icon_scroll.png",
+      "readSha256": "dac54bf8263f566c4f35d837fd02b5d08eb3deb7db7aecb87df31ad337da6232",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_scroll.png",
+      "actualInputSourceSha256": "dac54bf8263f566c4f35d837fd02b5d08eb3deb7db7aecb87df31ad337da6232",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/icons/icon_scroll.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_scroll.png",
+      "recoverySha256": "dac54bf8263f566c4f35d837fd02b5d08eb3deb7db7aecb87df31ad337da6232",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 36,
+      "kind": "text",
+      "args": [
+        "暂无符合条件的任务",
+        [
+          145,
+          540,
+          790,
+          60
+        ],
+        31
+      ],
+      "kwargs": {
+        "heading": true,
+        "align": "center"
+      }
+    },
+    {
+      "order": 37,
+      "kind": "actual-text-ink",
+      "text": "暂无符合条件的任务",
+      "xy": [
+        400,
+        547
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 38,
+      "kind": "text",
+      "args": [
+        "调整分类或返回任务列表。",
+        [
+          145,
+          615,
+          790,
+          50
+        ],
+        25,
+        "#627163"
+      ],
+      "kwargs": {
+        "align": "center"
+      }
+    },
+    {
+      "order": 39,
+      "kind": "actual-text-ink",
+      "text": "调整分类或返回任务列表。",
+      "xy": [
+        390,
+        622
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 40,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 41,
+      "kind": "sprite",
+      "args": [
+        "card_paper",
+        [
+          120,
+          850,
+          840,
+          740
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          18,
+          18,
+          18,
+          18
+        ]
+      }
+    },
+    {
+      "order": 42,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 43,
+      "kind": "sprite",
+      "args": [
+        "badge_compass",
+        [
+          472.5,
+          950,
+          135,
+          135
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 44,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\badge_compass.png",
+      "readSha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_compass.png",
+      "actualInputSourceSha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/icons/badge_compass.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_compass.png",
+      "recoverySha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 45,
+      "kind": "text",
+      "args": [
+        "从列表选择一项任务",
+        [
+          160,
+          1130,
+          760,
+          70
+        ],
+        35
+      ],
+      "kwargs": {
+        "heading": true,
+        "align": "center"
+      }
+    },
+    {
+      "order": 46,
+      "kind": "actual-text-ink",
+      "text": "从列表选择一项任务",
+      "xy": [
+        382,
+        1139
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 47,
+      "kind": "text",
+      "args": [
+        "目标与奖励将在这里展示。",
+        [
+          160,
+          1230,
+          760,
+          60
+        ],
+        27,
+        "#627163"
+      ],
+      "kwargs": {
+        "align": "center"
+      }
+    },
+    {
+      "order": 48,
+      "kind": "actual-text-ink",
+      "text": "目标与奖励将在这里展示。",
+      "xy": [
+        378,
+        1240
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 49,
+      "kind": "sprite",
+      "args": [
+        "button_secondary",
+        [
+          135,
+          1670,
+          380,
+          100
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          30,
+          27,
+          30,
+          27
+        ]
+      }
+    },
+    {
+      "order": 50,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\button_secondary.png",
+      "readSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "actualInputSourceSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/button_secondary.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "recoverySha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 51,
+      "kind": "spring-complete-end-or-compact-transform",
+      "asset": "assets/common/button_secondary.png",
+      "rectTopLeft": [
+        135,
+        1670,
+        380,
+        100
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "originalBorderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          69,
+          69
+        ],
+        "endUniformScale": 1.2195121951219512,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 128.0,
+        "originalTextAndInteractionRectUnchanged": true
+      }
+    },
+    {
+      "order": 52,
+      "kind": "spring-effective-render-border",
+      "asset": "assets/common/button_secondary.png",
+      "rectTopLeft": [
+        135,
+        1670,
+        380,
+        100
+      ],
+      "originalBorderLeftBottomRightTop": [
+        30,
+        27,
+        30,
+        27
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        69,
+        27,
+        69,
+        27
+      ],
+      "interactionRectUnchanged": true
+    },
+    {
+      "order": 53,
+      "kind": "text",
+      "args": [
+        "返回游历",
+        [
+          160,
+          1678,
+          330,
+          90
+        ],
+        32,
+        "#153e34",
+        true,
+        "center"
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 54,
+      "kind": "actual-text-ink",
+      "text": "返回游历",
+      "xy": [
+        261,
+        1700
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 55,
+      "kind": "sprite",
+      "args": [
+        "button_primary_disabled",
+        [
+          565,
+          1670,
+          380,
+          100
+        ]
+      ],
+      "kwargs": {
+        "border": [
+          66,
+          30,
+          66,
+          30
+        ]
+      }
+    },
+    {
+      "order": 56,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\button_primary_disabled.png",
+      "readSha256": "306da34f24a9f3c1ab72f7682f92d4d2d0ee55bfa0a2ed20ded13b79dc8486da",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+      "actualInputSourceSha256": "306da34f24a9f3c1ab72f7682f92d4d2d0ee55bfa0a2ed20ded13b79dc8486da",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/button_primary_disabled.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+      "recoverySha256": "306da34f24a9f3c1ab72f7682f92d4d2d0ee55bfa0a2ed20ded13b79dc8486da",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 57,
+      "kind": "spring-complete-end-or-compact-transform",
+      "asset": "assets/common/button_primary_disabled.png",
+      "rectTopLeft": [
+        565,
+        1670,
+        380,
+        100
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        66,
+        30,
+        66,
+        30
+      ],
+      "originalBorderLeftBottomRightTop": [
+        66,
+        30,
+        66,
+        30
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        81,
+        30,
+        81,
+        30
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          81,
+          81
+        ],
+        "endUniformScale": 1.0309278350515463,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 128.0,
+        "originalTextAndInteractionRectUnchanged": true
+      }
+    },
+    {
+      "order": 58,
+      "kind": "spring-effective-render-border",
+      "asset": "assets/common/button_primary_disabled.png",
+      "rectTopLeft": [
+        565,
+        1670,
+        380,
+        100
+      ],
+      "originalBorderLeftBottomRightTop": [
+        66,
+        30,
+        66,
+        30
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        81,
+        30,
+        81,
+        30
+      ],
+      "interactionRectUnchanged": true
+    },
+    {
+      "order": 59,
+      "kind": "text",
+      "args": [
+        "选择任务",
+        [
+          590,
+          1678,
+          330,
+          90
+        ],
+        32,
+        "#153e34",
+        true,
+        "center"
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 60,
+      "kind": "actual-text-ink",
+      "text": "选择任务",
+      "xy": [
+        691,
+        1700
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 61,
+      "kind": "text",
+      "args": [
+        "主线 4 · 支线 3 · 日常 3",
+        [
+          145,
+          1790,
+          790,
+          45
+        ],
+        24,
+        "#627163"
+      ],
+      "kwargs": {
+        "align": "center"
+      }
+    },
+    {
+      "order": 62,
+      "kind": "actual-text-ink",
+      "text": "主线 4 · 支线 3 · 日常 3",
+      "xy": [
+        416,
+        1795
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 63,
+      "kind": "save-new-composition",
+      "args": [
+        "quest_state_empty"
+      ],
+      "kwargs": {}
+    }
+  ],
+  "originalBusinessTextSequencePreserved": true,
+  "phase": "spring",
+  "springThemeClaimed": true,
+  "technicalImageInputs": [
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\backgrounds\\bg_courtyard_portrait.png",
+      "readSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "actualInputSourceSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/backgrounds/bg_courtyard_portrait.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "recoverySha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\overlay_dim.png",
+      "readSha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\overlay_dim.png",
+      "actualInputSourceSha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/common/overlay_dim.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\overlay_dim.png",
+      "recoverySha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\panel_main.png",
+      "readSha256": "e1b72a857fc2a1f3e0169b3acd73280b13247bd21d5ee781183817b653858b00",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\panel_main.png",
+      "actualInputSourceSha256": "e1b72a857fc2a1f3e0169b3acd73280b13247bd21d5ee781183817b653858b00",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/panel_main.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\panel_main.png",
+      "recoverySha256": "e1b72a857fc2a1f3e0169b3acd73280b13247bd21d5ee781183817b653858b00",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\title_plate.png",
+      "readSha256": "751c0a41f684e8b5da39065724cefde17ad28cbf6574b9be1d5bd6070b0d12ea",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\title_plate.png",
+      "actualInputSourceSha256": "751c0a41f684e8b5da39065724cefde17ad28cbf6574b9be1d5bd6070b0d12ea",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/title_plate.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\title_plate.png",
+      "recoverySha256": "751c0a41f684e8b5da39065724cefde17ad28cbf6574b9be1d5bd6070b0d12ea",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\close.png",
+      "readSha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\close.png",
+      "actualInputSourceSha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/close.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\close.png",
+      "recoverySha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\button_secondary.png",
+      "readSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "actualInputSourceSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/button_secondary.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "recoverySha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\button_primary.png",
+      "readSha256": "db0ece14ae25bb6ed4fba8e62b3874689e058b38d0b00d1444a9f2dbd120e2db",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+      "actualInputSourceSha256": "db0ece14ae25bb6ed4fba8e62b3874689e058b38d0b00d1444a9f2dbd120e2db",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/button_primary.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+      "recoverySha256": "db0ece14ae25bb6ed4fba8e62b3874689e058b38d0b00d1444a9f2dbd120e2db",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\icon_scroll.png",
+      "readSha256": "dac54bf8263f566c4f35d837fd02b5d08eb3deb7db7aecb87df31ad337da6232",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_scroll.png",
+      "actualInputSourceSha256": "dac54bf8263f566c4f35d837fd02b5d08eb3deb7db7aecb87df31ad337da6232",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/icons/icon_scroll.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_scroll.png",
+      "recoverySha256": "dac54bf8263f566c4f35d837fd02b5d08eb3deb7db7aecb87df31ad337da6232",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "readSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/card_paper.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\badge_compass.png",
+      "readSha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_compass.png",
+      "actualInputSourceSha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": false,
+      "logicalProjectRelative": "assets/icons/badge_compass.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_compass.png",
+      "recoverySha256": "1b415e8aaf92a22801e2413d6312648445140d3d399e73de60b89f17a0ad1b5c",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\button_primary_disabled.png",
+      "readSha256": "306da34f24a9f3c1ab72f7682f92d4d2d0ee55bfa0a2ed20ded13b79dc8486da",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+      "actualInputSourceSha256": "306da34f24a9f3c1ab72f7682f92d4d2d0ee55bfa0a2ed20ded13b79dc8486da",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "assets/common/button_primary_disabled.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+      "recoverySha256": "306da34f24a9f3c1ab72f7682f92d4d2d0ee55bfa0a2ed20ded13b79dc8486da",
+      "recoveryFileExistsAtRender": true
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "outputFile": "images/library/guan-yu/fullbody.png",
+  "outputSha256": "3eb24dcc969eab783ad17afc05aaddb99a27f74291d6561d564e545421e9bd15",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\guan-yu-candidate.png",
+  "sourceSha256": "3eb24dcc969eab783ad17afc05aaddb99a27f74291d6561d564e545421e9bd15",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\guan-yu-candidate.png",
+      "sha256": "3eb24dcc969eab783ad17afc05aaddb99a27f74291d6561d564e545421e9bd15",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png",
+      "purpose": "本轮原创关羽/武松/孙悟空的准确身份与道家Q版画法；仅调整空间布局",
+      "sha256": "c942b527bf569e4b0bcdecf0ea3bbc81aaaf2025455a6630dd67a74f81fbddff"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "User-adopted literary-character picture library; inherited native inputs are not new AI calls for technical portraits/cards.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/edbcf4d70ad5d38667d874f2628a782659b8b9ff64e1aaa28660ac5da923f77e.json",
+      "sha256": "edbcf4d70ad5d38667d874f2628a782659b8b9ff64e1aaa28660ac5da923f77e",
+      "purpose": "该人物图片的技术来源与真实母图引用链；制作期待采用字段为历史快照",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\main-cast-manifest.json"
+    },
+    {
+      "file": "evidence/f535cb0dba17c894498497f9fe5cca4abaf8f1374da3b446b59f1276cf67b108.json",
+      "sha256": "f535cb0dba17c894498497f9fe5cca4abaf8f1374da3b446b59f1276cf67b108",
+      "purpose": "人物实际附参考母图／修复调用原记录",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\spacing-generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "name": "关羽",
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\guan-yu-candidate.png",
+    "sha256": "3eb24dcc969eab783ad17afc05aaddb99a27f74291d6561d564e545421e9bd15",
+    "size": [
+      648,
+      809
+    ],
+    "alphaRange": [
+      0,
+      255
+    ],
+    "visibleBounds": [
+      143,
+      98,
+      546,
+      713
+    ],
+    "cropBox": [
+      0,
+      0,
+      648,
+      809
+    ],
+    "alphaOneTailPixelsCleared": 11196,
+    "operation": "Native-pixel rectangular extraction; alpha<=1 tails set to0; no resampling or repaint.",
+    "generationEvidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\spacing-generation.json",
+    "actualInputForLastAICall": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png",
+    "ancestralStyleInputForFirstAICall": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+    "userVisualAccepted": false,
+    "inExistingRuntime242": false,
+    "id": "guan-yu",
+    "byteIdenticalReuse": true,
+    "relativeFile": "../classic-heroes-v1-20261129/guan-yu-candidate.png",
+    "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-spaced-native.png",
+    "nativeSha256": "5ad935d6c5a09741d81ec9b838f49b49538b044034e9957a38d145ef4dfd954e",
+    "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\spacing-generation.json",
+    "generationRecordSha256": "f535cb0dba17c894498497f9fe5cca4abaf8f1374da3b446b59f1276cf67b108",
+    "actualReferenceImages": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\classic-heroes-native.png",
+        "purpose": "本轮原创关羽/武松/孙悟空的准确身份与道家Q版画法；仅调整空间布局",
+        "sha256": "c942b527bf569e4b0bcdecf0ea3bbc81aaaf2025455a6630dd67a74f81fbddff"
+      }
+    ],
+    "novelGroup": "three-kingdoms",
+    "novel": "三国演义",
+    "newInThisBatch": false,
+    "technicalChecksPassed": true
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

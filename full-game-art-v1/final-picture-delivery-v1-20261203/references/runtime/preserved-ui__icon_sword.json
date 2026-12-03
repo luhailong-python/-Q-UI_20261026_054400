@@ -1,0 +1,132 @@
+{
+  "outputFile": "images/runtime/preserved-ui__icon_sword.png",
+  "outputSha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\icons\\icon_sword.png",
+  "sourceSha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\icons\\icon_sword.png",
+      "sha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:/work/image/designs/gameplay-ui/02-inventory.png",
+      "purpose": "primary style",
+      "recordedPath": "E:/work/image/designs/gameplay-ui/02-inventory.png",
+      "currentInputBytesChecked": false,
+      "inputBytesLimit": "Historical external path or conversation thumbnail; not read outside this project."
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "reference-declared-transport-unverified",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/6c9c4faafc3a69fb50dd6fce09a392e256f6390f193337f115f01e4523803fb5.json",
+      "sha256": "6c9c4faafc3a69fb50dd6fce09a392e256f6390f193337f115f01e4523803fb5",
+      "purpose": "历史原调用证据原样保存，不补记参考",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\records\\reference-evidence\\designs\\equipment-ui-20261008\\equipment-icons.png.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "preserved-ui__icon_sword",
+    "name": "icon_sword",
+    "file": "assets/final/preserved-ui/icons/icon_sword.png",
+    "kind": "preserved-ui",
+    "size": [
+      600,
+      600
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\icons\\icon_sword.png",
+    "sourceSha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "preserved-user-approved-ui",
+    "state": "normal",
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "preserved-baseline",
+    "historicalInputEvidence": {
+      "id": "preserved-ui__icon_sword",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\icons\\icon_sword.png",
+      "expectedSha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+      "currentSha256": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+      "currentBytesMatch": true,
+      "previousStatus": "preserved-source-per-call-image-input-unverified",
+      "generationEvidence": [
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\records\\reference-evidence\\designs\\equipment-ui-20261008\\equipment-icons.png.generation.json",
+          "exists": true,
+          "sha256": "6c9c4faafc3a69fb50dd6fce09a392e256f6390f193337f115f01e4523803fb5"
+        }
+      ],
+      "derivationEvidence": [
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\records\\reused-assets.json",
+          "exists": true,
+          "sha256": "0437373f05e8d5cc8f7dbb4ad746e9600010674b49b3f7685626b549025520a9"
+        }
+      ],
+      "actualInputParameters": {
+        "model": null,
+        "quality": null,
+        "transparent_background": true
+      },
+      "recordedReferenceIdentities": [
+        {
+          "file": "E:/work/image/designs/gameplay-ui/02-inventory.png",
+          "purpose": "primary style",
+          "recordedPath": "E:/work/image/designs/gameplay-ui/02-inventory.png",
+          "currentInputBytesChecked": false,
+          "inputBytesLimit": "Historical external path or conversation thumbnail; not read outside this project."
+        }
+      ],
+      "allAncestralCallsConfirmed": false,
+      "originalHistoricalRecordsChanged": false,
+      "sourceOperation": {
+        "type": "byte_copy",
+        "resampling": false
+      },
+      "approvedReusedSourceRelative": "designs/equipment-ui-20261008/sprites/icon_sword.png",
+      "expectedReusedSourceSha": "4f10322dbfced9be6135fb37b07e20ee101df3b05a8954d448aeecd488be2c7f",
+      "technicalReferenceKnown": true,
+      "localReusedBytesMatch": true,
+      "status": "reference-declared-transport-unverified",
+      "sourceGroup": "designs/equipment-ui-20261008/equipment-icons.png",
+      "inputEvidenceStrength": "References list names a style image, but submittedParameters has neither referenced_image_paths nor num_last_images_to_include. No saved call receipt supplies them."
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

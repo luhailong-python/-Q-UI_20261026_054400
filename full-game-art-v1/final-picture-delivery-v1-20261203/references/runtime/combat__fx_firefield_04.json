@@ -1,0 +1,204 @@
+{
+  "outputFile": "images/runtime/combat__fx_firefield_04.png",
+  "outputSha256": "18f11cd8c0519a0468687deffdd761ea3eab2f2a52a0768bd87ee147de155e58",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\combat\\fx_firefield_04.png",
+  "sourceSha256": "18f11cd8c0519a0468687deffdd761ea3eab2f2a52a0768bd87ee147de155e58",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\combat\\fx_firefield_04.png",
+      "sha256": "18f11cd8c0519a0468687deffdd761ea3eab2f2a52a0768bd87ee147de155e58",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+      "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+      "sha256": "b08ad6c9ea2c10e39d459f68bdbd589f4d7a0859a7ae2dd0490c6891fa49c01f",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Selected approved referenced v3 replacement; not a new generation.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/c5c5da3994274942bb589f9afbff0a729e11d43ced55ba668503a8214bdea523.json",
+      "sha256": "c5c5da3994274942bb589f9afbff0a729e11d43ced55ba668503a8214bdea523",
+      "purpose": "用户已采用v3实际附图母图及技术归一来源",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "combat__fx_firefield_04",
+    "name": "流火 · 阶段5",
+    "file": "runtime-overrides-v3/assets/combat/fx_firefield_04.png",
+    "kind": "combat",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "pivot": [
+      0.5,
+      0.3125
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "18f11cd8c0519a0468687deffdd761ea3eab2f2a52a0768bd87ee147de155e58",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield-candidate.png",
+    "sourceSha256": "e4bf43f80d4232261f58852e3779ca224cd4ded70cacff2b9dc5cdfc9128309d",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "art-reviewed",
+    "function": "molotov persistent-fire visual replacement",
+    "durationMs": 110,
+    "sourceAnchorXY": [
+      257.0,
+      280.0
+    ],
+    "outputAnchorTopLeftXY": [
+      256,
+      352
+    ],
+    "sharedUniformScale": 0.9455659574468085,
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "approved-reference-refresh-v3",
+    "baselineFile": "assets/final/combat/effects/fx_firefield/fx_firefield_04.png",
+    "adoptedNativeReplacement": {
+      "id": "combat__fx_firefield_04",
+      "file": "runtime-overrides-v3/assets/combat/fx_firefield_04.png",
+      "sha256": "18f11cd8c0519a0468687deffdd761ea3eab2f2a52a0768bd87ee147de155e58",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.3125
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/effects/fx_firefield/fx_firefield_04.png",
+      "baselineSha256": "7622700343fa42e39be7655d509ca828202a5fedaa063bfea14182c98462a0d0",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield-candidate.png",
+      "nativeCandidateSha256": "e4bf43f80d4232261f58852e3779ca224cd4ded70cacff2b9dc5cdfc9128309d",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json",
+      "nativeGenerationRecordSha256": "c5c5da3994274942bb589f9afbff0a729e11d43ced55ba668503a8214bdea523",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_firefield.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "b08ad6c9ea2c10e39d459f68bdbd589f4d7a0859a7ae2dd0490c6891fa49c01f",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_firefield.generation.json"
+        }
+      ],
+      "sourceGroup": 5,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "fringeCropInRegion": [
+          13,
+          55,
+          502,
+          375
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          21,
+          63,
+          494,
+          367
+        ],
+        "uniformScale": 0.9326315789473684,
+        "sharedAnimationScale": 0.9326315789473684,
+        "resizedSize": [
+          456,
+          298
+        ],
+        "sourceAnchorXY": [
+          257.5,
+          367
+        ],
+        "outputAnchorTopLeftXY": [
+          256,
+          434
+        ],
+        "offsetTopLeft": [
+          28,
+          143
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          35,
+          150,
+          477,
+          433
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false,
+      "sourceLayer": "approved-reference-refresh-v3"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

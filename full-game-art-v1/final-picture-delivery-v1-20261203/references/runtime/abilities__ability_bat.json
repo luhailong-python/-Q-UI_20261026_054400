@@ -1,0 +1,183 @@
+{
+  "outputFile": "images/runtime/abilities__ability_bat.png",
+  "outputSha256": "771c430fb76f7f4b7eb401a6162081b3d23282f0b9d3bbda3a735d81326c40b4",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_bat.png",
+  "sourceSha256": "771c430fb76f7f4b7eb401a6162081b3d23282f0b9d3bbda3a735d81326c40b4",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_bat.png",
+      "sha256": "771c430fb76f7f4b7eb401a6162081b3d23282f0b9d3bbda3a735d81326c40b4",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+      "purpose": "原六物件身份、顺序与构图",
+      "sha256": "3ab5d1dd391cc511a74a77e3f43e43ed4038164a101118bafbc86cdb00b48364",
+      "actualInputForNativeCandidate": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "已采用道童的玉绿/象牙/暖金材质与手绘笔触",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actualInputForNativeCandidate": true
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Selected approved referenced v3 replacement; not a new generation.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/20ffd3995bf9819016d951dbf95c9384c488de4ce05cca0759f89ee463f34c0a.json",
+      "sha256": "20ffd3995bf9819016d951dbf95c9384c488de4ce05cca0759f89ee463f34c0a",
+      "purpose": "用户已采用v3实际附图母图及技术归一来源",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "abilities__ability_bat",
+    "name": "破邪木锏",
+    "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_bat.png",
+    "kind": "abilities",
+    "size": [
+      384,
+      384
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "771c430fb76f7f4b7eb401a6162081b3d23282f0b9d3bbda3a735d81326c40b4",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.png",
+    "sourceSha256": "e8f3826866233ac027e2a5b23f78a96c8dd69db6e0db9f2f9d33a76114d57d5c",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "art-reviewed",
+    "dynamicTextInArt": false,
+    "fixedDecorativeMarks": [],
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "approved-reference-refresh-v3",
+    "baselineFile": "assets/final/abilities/icons/ability_bat.png",
+    "adoptedNativeReplacement": {
+      "id": "abilities__ability_bat",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_bat.png",
+      "sha256": "771c430fb76f7f4b7eb401a6162081b3d23282f0b9d3bbda3a735d81326c40b4",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_bat.png",
+      "baselineSha256": "8bbc7172586350f0b80870c82c25dab0d8febbcedbe348da951052755bc274da",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.png",
+      "nativeCandidateSha256": "e8f3826866233ac027e2a5b23f78a96c8dd69db6e0db9f2f9d33a76114d57d5c",
+      "sourceGroup": 1,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.generation.json",
+      "nativeGenerationRecordSha256": "20ffd3995bf9819016d951dbf95c9384c488de4ce05cca0759f89ee463f34c0a",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+          "purpose": "原六物件身份、顺序与构图",
+          "sha256": "3ab5d1dd391cc511a74a77e3f43e43ed4038164a101118bafbc86cdb00b48364",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金材质与手绘笔触",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          54,
+          27,
+          490,
+          477
+        ],
+        "fringeCropInRegion": [
+          46,
+          19,
+          498,
+          485
+        ],
+        "scale": 0.694954128440367,
+        "resizedSize": [
+          314,
+          324
+        ],
+        "offsetTopLeft": [
+          34,
+          31
+        ],
+        "clearedAlpha1PixelCount": 6594,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          40,
+          36,
+          343,
+          350
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false,
+      "sourceLayer": "approved-reference-refresh-v3"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

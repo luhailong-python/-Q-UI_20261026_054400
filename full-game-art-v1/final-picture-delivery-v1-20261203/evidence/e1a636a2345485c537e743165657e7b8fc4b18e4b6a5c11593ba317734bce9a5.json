@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "group": 4,
+  "id": "fx_explosion",
+  "status": "candidate-awaiting-user-visual-review",
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\fx_explosion-candidate.png",
+  "sha256": "ca374b2ef45f3230a1fb06ea968def95c6663a9f5b07b3dc61904d9370efbe1a",
+  "sourceGroup": "combat",
+  "oldSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+  "oldSourceSha256": "356a3b324ea126f4b4581a2bba08009ae04170ead1a397addee66db690e593b3",
+  "historicalSourceInputKind": "text-only-no-attached-image",
+  "historicalRecordsModified": false,
+  "formalDerivedAssets": [
+    {
+      "id": "combat__fx_explosion_00",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_explosion\\fx_explosion_00.png",
+      "sha256": "bf40c8af6a134bf2fe4d9139c5b9ce74f1fcc689ebc10ae84df00b0939e05458",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_explosion\\fx_explosion_00.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__fx_explosion_01",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_explosion\\fx_explosion_01.png",
+      "sha256": "c8ab6acd8136490ec0a3553b4f0ae5014b467398a5d205002a399ba48d76ca75",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_explosion\\fx_explosion_01.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__fx_explosion_02",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_explosion\\fx_explosion_02.png",
+      "sha256": "ce5063ce4a131ff1b47c31575de4ac82908b2e69c9bef6a97d1f591891d3a4b2",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_explosion\\fx_explosion_02.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__fx_explosion_03",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_explosion\\fx_explosion_03.png",
+      "sha256": "661274f016cc3a000e0e8ee335138f6b4a7119f52788ac3c98421affe6da6e0b",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_explosion\\fx_explosion_03.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__fx_explosion_04",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_explosion\\fx_explosion_04.png",
+      "sha256": "7a84cd4d2312ab13147564f817de994af529a28651abd32a7f74e27ab73a2d2b",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_explosion\\fx_explosion_04.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__fx_explosion_05",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\effects\\fx_explosion\\fx_explosion_05.png",
+      "sha256": "79e45111d3aa88d54d85b1fef973d4827b7a9c045f4e66061d2f59855f6a6e49",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\effects\\fx_explosion\\fx_explosion_05.png.derived.json"
+      ]
+    }
+  ],
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "route": "builtin",
+    "operation": "image-reference-guided-edit",
+    "requestedConfig": {
+      "model": "gpt-image-2.5-sunburst",
+      "quality": "max"
+    },
+    "actualModel": null,
+    "actualQuality": null,
+    "unverifiedReason": "Builtin exposes no model/quality selector or metadata.",
+    "actualSubmittedToolArguments": {
+      "prompt": "Use case: style-transfer. Production candidate sprite atlas for the Chinese Daoist chibi game 一符镇万妖. Image 1 is the exact existing explosion atlas: preserve six separated frames, their row-major order and relative sizes. Image 2 is the approved hero: use its hand-painted jade-green, ivory cloud, warm-gold edge and tiny cinnabar accents; do not draw the hero. Redraw a clean 3 columns × 2 rows atlas on genuine transparent background, landscape 3:2. Six equally sized cells: top-left tiny cinnabar ignition spark; top-middle ivory/jade cloud burst expanding; top-right maximum round jade cloud explosion; bottom-left expanding hollow broken cloud ring with jade chips; bottom-middle dissipating few cloud curls and gold sparks; bottom-right only a tiny last spark. Preserve this time progression and fixed center in each cell. Clean storybook gouache shading, compact friendly rounded cloud shapes, restrained gold sparkle, readable silhouettes at game scale. Each frame fully inside its own equal cell with at least 10% clear padding; all pixels outside effects fully transparent including the gutters; soft glow alpha allowed but no rectangular painted matte. No text, captions, grid lines, black background, borders, watermark, floor, scene, extra frames or characters. New image-reference-guided candidate; not a screenshot.",
+      "referenced_image_paths": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+      ],
+      "transparent_background": true
+    },
+    "startedAtUtc": "2026-11-28T13:38:27.361Z",
+    "completedAtUtc": "2026-11-28T13:40:20.541Z",
+    "generatedOriginal": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-c330-7743-9ae1-6b6e3c9a2501\\exec-5d3f0592-fc3d-406c-865c-ed736d4e9aef.png",
+    "originalOutputByteIdentical": true
+  },
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\fx_explosion.png",
+      "sha256": "356a3b324ea126f4b4581a2bba08009ae04170ead1a397addee66db690e593b3",
+      "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "view_image tool image actually opened before corresponding builtin call",
+      "viewRecordedAfterAtUtc": "2026-11-28T13:38:27.361Z",
+      "actuallyAttached": true
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "view_image tool image actually opened before corresponding builtin call",
+      "viewRecordedAfterAtUtc": "2026-11-28T13:38:27.361Z",
+      "actuallyAttached": true
+    }
+  ],
+  "technicalReview": {
+    "nativeSize": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      253
+    ],
+    "fullyTransparentPixelPercent": 53.1778,
+    "outerEdgeAlphaMax": 1,
+    "outerEdgePixelsAlphaAbove16": 0,
+    "nativeGrid": [
+      3,
+      2
+    ],
+    "cells": [
+      {
+        "index": 0,
+        "expectedOccupied": true,
+        "rect": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "alpha16BoundsWithinCell": [
+          249,
+          214,
+          341,
+          338
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 3229
+      },
+      {
+        "index": 1,
+        "expectedOccupied": true,
+        "rect": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "alpha16BoundsWithinCell": [
+          126,
+          141,
+          383,
+          381
+        ],
+        "edgeAlphaMax": 3,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 33381
+      },
+      {
+        "index": 2,
+        "expectedOccupied": true,
+        "rect": [
+          1024,
+          0,
+          1536,
+          512
+        ],
+        "alpha16BoundsWithinCell": [
+          28,
+          54,
+          447,
+          472
+        ],
+        "edgeAlphaMax": 2,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 100220
+      },
+      {
+        "index": 3,
+        "expectedOccupied": true,
+        "rect": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "alpha16BoundsWithinCell": [
+          69,
+          41,
+          507,
+          446
+        ],
+        "edgeAlphaMax": 7,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 80846
+      },
+      {
+        "index": 4,
+        "expectedOccupied": true,
+        "rect": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "alpha16BoundsWithinCell": [
+          101,
+          113,
+          414,
+          388
+        ],
+        "edgeAlphaMax": 5,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 15512
+      },
+      {
+        "index": 5,
+        "expectedOccupied": true,
+        "rect": [
+          1024,
+          512,
+          1536,
+          1024
+        ],
+        "alpha16BoundsWithinCell": [
+          215,
+          207,
+          290,
+          300
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 698
+      }
+    ],
+    "trueAlpha": true,
+    "cellBoundaryAlphaAbove16": 0,
+    "interpretation": "Numerical evidence only; does not prove pivots, playback or game approval."
+  },
+  "visualReview": {
+    "reviewed": true,
+    "method": "actual image generated tool display, six cells checked in row-major order",
+    "finding": "Six stages retain ignition, expansion, maximum burst, broken ring, dispersal and last spark; Daoist palette coherent. Formal slicing/pivot and engine playback still pending."
+  },
+  "userVisualApproval": false,
+  "formalReplacement": false,
+  "unityImported": false,
+  "pivotRegistered": false,
+  "animationPlaybackVerified": false,
+  "candidateSameBytesAsOld": false,
+  "sameNativeSizeAsOld": true,
+  "changedPixelPercentFromOld": 98.1576
+}

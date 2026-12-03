@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "checkedAtUtc": "2026-12-03T08:51:15.257Z",
+  "method": "Package-local SHA256/IHDR/reference/animation/font checks; optional real file:// Chrome decode and interaction checks.",
+  "sourceRoot": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\final-picture-delivery-v1-20261203",
+  "passed": true,
+  "technicalChecks": [
+    {
+      "name": "selected-image-hash-dimensions-and-acceptance",
+      "passed": true,
+      "count": 463,
+      "categoryCounts": {
+        "runtime": 242,
+        "ui": 131,
+        "library": 90
+      },
+      "pngValidation": "SHA256, PNG signature and IHDR; full pixel decoding is checked separately in real Chrome."
+    },
+    {
+      "name": "per-image-reference-records-and-local-evidence",
+      "passed": true,
+      "imageReferenceRecords": 463,
+      "localEvidenceLinks": 1372,
+      "historicalAbsolutePathsTreatedAsRuntimeDependencies": false,
+      "originalReferenceInputsRetroactivelyClaimed": false
+    },
+    {
+      "name": "animation-clip-identity-and-selected-frame-references",
+      "passed": true,
+      "clips": 11,
+      "actors": 11,
+      "uniqueFrames": 44,
+      "framesAlreadyIncludedInRuntimeCount": true
+    },
+    {
+      "name": "bundled-fonts-and-complete-OFL-notices",
+      "passed": true,
+      "fontFamilies": 2,
+      "licenseFiles": 2,
+      "noticeFiles": 2,
+      "fontInstallationPerformed": false
+    }
+  ],
+  "browserChecks": [],
+  "newVisualApprovalClaimed": false,
+  "gameplayVerified": false,
+  "physicalDevicesVerified": false,
+  "fullPngDecodeChecked": false,
+  "browserChecksRequested": false,
+  "uniqueHashedPackageFiles": 840
+}

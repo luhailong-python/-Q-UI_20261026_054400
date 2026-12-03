@@ -1,0 +1,204 @@
+{
+  "outputFile": "images/runtime/combat__proj_jade_fragment.png",
+  "outputSha256": "9889e361d99fa445d57ef4b9c4d8d3b54ae2e0cfbdc57889f9801209ee185bb6",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\combat\\proj_jade_fragment.png",
+  "sourceSha256": "9889e361d99fa445d57ef4b9c4d8d3b54ae2e0cfbdc57889f9801209ee185bb6",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\combat\\proj_jade_fragment.png",
+      "sha256": "9889e361d99fa445d57ef4b9c4d8d3b54ae2e0cfbdc57889f9801209ee185bb6",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_a.png",
+      "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+      "sha256": "89b3a2e198382c27eb7e87b094a0aea1fc8b1c8983bb1b276ac0b3e4298e108c",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actualInputForNativeCandidate": true,
+      "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Selected approved referenced v3 replacement; not a new generation.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/0913f945c7f349d9e40c97e10fccc1efff42ff5afd493f5f9933d31a02ea8f0d.json",
+      "sha256": "0913f945c7f349d9e40c97e10fccc1efff42ff5afd493f5f9933d31a02ea8f0d",
+      "purpose": "用户已采用v3实际附图母图及技术归一来源",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "combat__proj_jade_fragment",
+    "name": "丹珠碎片",
+    "file": "runtime-overrides-v3/assets/combat/proj_jade_fragment.png",
+    "kind": "combat",
+    "size": [
+      256,
+      256
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "9889e361d99fa445d57ef4b9c4d8d3b54ae2e0cfbdc57889f9801209ee185bb6",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a-candidate.png",
+    "sourceSha256": "885a4baab5526b07dff3b25adf0134f46d4adbedee1f75bbf5665cb88ce2583b",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "art-reviewed",
+    "function": "grenade",
+    "sourceAnchorXY": [
+      247.5,
+      251.5
+    ],
+    "outputAnchorTopLeftXY": [
+      128,
+      128
+    ],
+    "uniformScale": 0.7241977186311788,
+    "dynamicTextInArt": false,
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "approved-reference-refresh-v3",
+    "baselineFile": "assets/final/combat/projectiles/proj_jade_fragment.png",
+    "adoptedNativeReplacement": {
+      "id": "combat__proj_jade_fragment",
+      "file": "runtime-overrides-v3/assets/combat/proj_jade_fragment.png",
+      "sha256": "9889e361d99fa445d57ef4b9c4d8d3b54ae2e0cfbdc57889f9801209ee185bb6",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/combat/projectiles/proj_jade_fragment.png",
+      "baselineSha256": "512bd57baff1636a54d6605ae3ab08eab11920e1b0a55fb2a2eb23bc1ad4f320",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a-candidate.png",
+      "nativeCandidateSha256": "885a4baab5526b07dff3b25adf0134f46d4adbedee1f75bbf5665cb88ce2583b",
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json",
+      "nativeGenerationRecordSha256": "0913f945c7f349d9e40c97e10fccc1efff42ff5afd493f5f9933d31a02ea8f0d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\projectiles_a.png",
+          "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+          "sha256": "89b3a2e198382c27eb7e87b094a0aea1fc8b1c8983bb1b276ac0b3e4298e108c",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true,
+          "evidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\projectiles_a.generation.json"
+        }
+      ],
+      "sourceGroup": 8,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "User explicitly confirmed26 visual directions and requested formal slicing/integration on2026-11-28.",
+      "operation": "Measured low-alpha gutters, semantic cells, uniform premultiplied-alpha Lanczos sampling, registered center/ground-base/grip. Alpha<=1 numerical tail cleanup. FX share one scale per animation.",
+      "transform": {
+        "sourceAtlasRegion": [
+          512,
+          494,
+          1024,
+          1024
+        ],
+        "fringeCropInRegion": [
+          114,
+          133,
+          394,
+          371
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          122,
+          141,
+          386,
+          363
+        ],
+        "uniformScale": 0.6756756756756757,
+        "sharedAnimationScale": null,
+        "resizedSize": [
+          189,
+          161
+        ],
+        "sourceAnchorXY": [
+          254.0,
+          252.0
+        ],
+        "outputAnchorTopLeftXY": [
+          128.5,
+          128.0
+        ],
+        "offsetTopLeft": [
+          34,
+          48
+        ],
+        "nativeDetailIncreased": false
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          39,
+          53,
+          218,
+          204
+        ],
+        "sourceVisibleEdgeCount": 0,
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false,
+      "sourceLayer": "approved-reference-refresh-v3"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

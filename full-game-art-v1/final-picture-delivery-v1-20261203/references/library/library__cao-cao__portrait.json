@@ -1,0 +1,154 @@
+{
+  "outputFile": "images/library/cao-cao/portrait.png",
+  "outputSha256": "957de81de7b90c45f53cd06ae8573e7a965327c805d2cc6a4b593a08ac2ad729",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\cao-cao-portrait-512.png",
+  "sourceSha256": "957de81de7b90c45f53cd06ae8573e7a965327c805d2cc6a4b593a08ac2ad729",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\cao-cao-portrait-512.png",
+      "sha256": "957de81de7b90c45f53cd06ae8573e7a965327c805d2cc6a4b593a08ac2ad729",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+      "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+      "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+      "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "User-adopted literary-character picture library; inherited native inputs are not new AI calls for technical portraits/cards.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/420e3e8b029c3bf23b4b6c97eb769ba021efb480b06598bd4d6251407bd23e8b.json",
+      "sha256": "420e3e8b029c3bf23b4b6c97eb769ba021efb480b06598bd4d6251407bd23e8b",
+      "purpose": "该人物图片的技术来源与真实母图引用链；制作期待采用字段为历史快照",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\manifest.json"
+    },
+    {
+      "file": "evidence/e9db4e27e1aa8af2afd7c69c4222e320f7f4c1d518fc5867fb3a8927e533b4a3.json",
+      "sha256": "e9db4e27e1aa8af2afd7c69c4222e320f7f4c1d518fc5867fb3a8927e533b4a3",
+      "purpose": "人物实际附参考母图／修复调用原记录",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "cao-cao",
+    "name": "曹操",
+    "novel": "三国演义",
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\cao-cao-portrait-512.png",
+    "sha256": "957de81de7b90c45f53cd06ae8573e7a965327c805d2cc6a4b593a08ac2ad729",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA",
+    "sourceFullBodyImage": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\cao-cao-candidate.png",
+    "sourceFullBodySha256": "0235d27713b3e49888f0d89ac207faefaa17251392e03ee1dc7b7e1f6eef3e49",
+    "sourceSize": [
+      788,
+      788
+    ],
+    "technicalInputImages": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\cao-cao-candidate.png",
+        "sha256": "0235d27713b3e49888f0d89ac207faefaa17251392e03ee1dc7b7e1f6eef3e49",
+        "purpose": "本头像的实际像素输入；保留该角色原画身份、头面、冠饰和肩胸。"
+      }
+    ],
+    "operation": "普通矩形裁切；预乘Alpha等比Lanczos缩放；透明留白；仅Alpha<=1尾值清零；无语义抠图、无重绘。",
+    "cropBox": [
+      78,
+      24,
+      691,
+      481
+    ],
+    "cropCoordinateConvention": "[left,top,right,bottom), source pixels",
+    "croppedSize": [
+      613,
+      457
+    ],
+    "resizedSize": [
+      480,
+      358
+    ],
+    "scaleFactorTarget": 0.7830342577487766,
+    "scaleFactorActual": [
+      0.7830342577487766,
+      0.7833698030634574
+    ],
+    "pasteXY": [
+      16,
+      77
+    ],
+    "transparentCanvasSize": [
+      512,
+      512
+    ],
+    "alphaOneTailPixelsCleared": 854,
+    "alphaRange": [
+      0,
+      255
+    ],
+    "visibleBounds": [
+      85,
+      83,
+      444,
+      435
+    ],
+    "edgeAlphaMaximaTopBottomLeftRight": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "portraitFraming": "上半身头像取景，兵器、长发或衣袖下部可在矩形取景线有意截断；不是完整全身图。",
+    "framingNote": "已逐人查看明底与暗底总览：头面、冠饰及角完整；肩胸与道具下端为有意矩形头像取景。",
+    "newAIGeneration": false,
+    "actualNewAICalls": 0,
+    "upscalingCreatesNoNewNativeDetail": false,
+    "ancestralNativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\native.png",
+    "ancestralNativeSha256": "f02de64c11e3ab2ecbab5a179a3f211398d9db295b62f322c31cde55c051c813",
+    "ancestralGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-a\\generation.json",
+    "ancestralGenerationRecordSha256": "e9db4e27e1aa8af2afd7c69c4222e320f7f4c1d518fc5867fb3a8927e533b4a3",
+    "inheritedActualLastAICallReferenceImages": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+        "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+        "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+        "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+        "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b"
+      }
+    ],
+    "referenceRecordMeaning": "以上AI参考为原画祖先真实调用记录的继承，未在本次同时调用AI；本次没有AI调用。",
+    "technicalChecksPassed": true,
+    "visualReviewPassed": true,
+    "userVisualAccepted": false,
+    "inExistingRuntime242": false,
+    "inheritedFirstAICallStyleReferences": [],
+    "inheritedOriginalGenerationRecord": null,
+    "visualReviewEvidence": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\overview-light.jpg",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\portraits-v1\\overview-dark.jpg"
+    ]
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

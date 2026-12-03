@@ -1,0 +1,51 @@
+{
+  "outputFile": "images/ui/functional/landscape/levelup_one.png",
+  "outputSha256": "50ba642479d0d5e3a303825a9015749c0c90d2369b8df51079307f0f0eae26d4",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\levelup_one.png",
+  "sourceSha256": "50ba642479d0d5e3a303825a9015749c0c90d2369b8df51079307f0f0eae26d4",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\levelup_one.png",
+      "sha256": "50ba642479d0d5e3a303825a9015749c0c90d2369b8df51079307f0f0eae26d4",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [],
+  "nativeReferenceEvidenceStatus": "Deterministic UI composition; exact real image dependencies and inherited native references in local evidence.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/c22d465964dd940613aad555617bb0d195df99bea6148a06f060cc835c1bf183.json",
+      "sha256": "c22d465964dd940613aad555617bb0d195df99bea6148a06f060cc835c1bf183",
+      "purpose": "该春节界面的逐图实际输入、母图参考、拼图原图及历史证据状态",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\levelup_one.references.json"
+    },
+    {
+      "file": "evidence/485c55c20495699e0d7ffb16a02f2541a7853109de9eba22a0fec4fec55f66bd.json",
+      "sha256": "485c55c20495699e0d7ffb16a02f2541a7853109de9eba22a0fec4fec55f66bd",
+      "purpose": "界面原始文字、状态、尺寸、绘制次序和实际ink保护检查",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\landscape\\levelup_one.layout.json"
+    }
+  ],
+  "sourceMetadata": {
+    "screen": "levelup_one",
+    "group": "functional",
+    "state": "one",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "layoutEvidenceFile": "evidence/485c55c20495699e0d7ffb16a02f2541a7853109de9eba22a0fec4fec55f66bd.json",
+    "originalUiReferenceEvidenceFile": "evidence/c22d465964dd940613aad555617bb0d195df99bea6148a06f060cc835c1bf183.json"
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

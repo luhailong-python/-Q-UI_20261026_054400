@@ -1,0 +1,181 @@
+{
+  "outputFile": "images/runtime/original-base__item_heal.png",
+  "outputSha256": "790fdb3c0ca1673622ff258d2a7a47454b974531a2343470d54fa1313a8ecb34",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__item_heal.png",
+  "sourceSha256": "790fdb3c0ca1673622ff258d2a7a47454b974531a2343470d54fa1313a8ecb34",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__item_heal.png",
+      "sha256": "790fdb3c0ca1673622ff258d2a7a47454b974531a2343470d54fa1313a8ecb34",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\consumable_icons_atlas.png",
+      "purpose": "四种消耗品身份、顺序及道具造型",
+      "sha256": "c19c8a2b34818c1ff510488fc84e20e2f47fd698f75decdce7006ac8b3c9acf7",
+      "actualInputForNativeCandidate": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "已采用道童配色材质与Q版手绘风格",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actualInputForNativeCandidate": true
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Selected approved referenced v3 replacement; not a new generation.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/4182c34b97c5cdde482fe938245258ecc319cb777a39ac3d013cd28931b923fe.json",
+      "sha256": "4182c34b97c5cdde482fe938245258ecc319cb777a39ac3d013cd28931b923fe",
+      "purpose": "用户已采用v3实际附图母图及技术归一来源",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\20-consumable-icons.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "original-base__item_heal",
+    "name": "item_heal",
+    "file": "runtime-overrides-v3/assets/ui-icons/original-base__item_heal.png",
+    "kind": "original-base",
+    "size": [
+      384,
+      384
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "790fdb3c0ca1673622ff258d2a7a47454b974531a2343470d54fa1313a8ecb34",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\20-consumable-icons.png",
+    "sourceSha256": "ab0e2036e98c6fabd125bd072ea2785797ad21fa93beffa6e242b04a917de242",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "art-reviewed",
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "approved-reference-refresh-v3",
+    "baselineFile": "assets/final/original-base/icons/item_heal.png",
+    "adoptedNativeReplacement": {
+      "id": "original-base__item_heal",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__item_heal.png",
+      "sha256": "790fdb3c0ca1673622ff258d2a7a47454b974531a2343470d54fa1313a8ecb34",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/icons/item_heal.png",
+      "baselineSha256": "9d41a40cfd6eebd110c32b9aad799553fdb5e334f9aa8c762604e148dc37eefe",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\20-consumable-icons.png",
+      "nativeCandidateSha256": "ab0e2036e98c6fabd125bd072ea2785797ad21fa93beffa6e242b04a917de242",
+      "sourceGroup": 20,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\20-consumable-icons.generation.json",
+      "nativeGenerationRecordSha256": "4182c34b97c5cdde482fe938245258ecc319cb777a39ac3d013cd28931b923fe",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\consumable_icons_atlas.png",
+          "purpose": "四种消耗品身份、顺序及道具造型",
+          "sha256": "c19c8a2b34818c1ff510488fc84e20e2f47fd698f75decdce7006ac8b3c9acf7",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童配色材质与Q版手绘风格",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          627,
+          627,
+          1254
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          95,
+          57,
+          562,
+          537
+        ],
+        "fringeCropInRegion": [
+          87,
+          49,
+          570,
+          545
+        ],
+        "scale": 0.64375,
+        "resizedSize": [
+          311,
+          319
+        ],
+        "offsetTopLeft": [
+          37,
+          33
+        ],
+        "clearedAlpha1PixelCount": 3680,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          42,
+          38,
+          343,
+          347
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false,
+      "sourceLayer": "approved-reference-refresh-v3"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

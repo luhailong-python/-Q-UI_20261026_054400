@@ -1,0 +1,183 @@
+{
+  "outputFile": "images/runtime/abilities__ability_lightsaber.png",
+  "outputSha256": "1bde4a42aefdc7a0c603eb93536c8731e827426b34507389007eebe1f17a75ce",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_lightsaber.png",
+  "sourceSha256": "1bde4a42aefdc7a0c603eb93536c8731e827426b34507389007eebe1f17a75ce",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\abilities__ability_lightsaber.png",
+      "sha256": "1bde4a42aefdc7a0c603eb93536c8731e827426b34507389007eebe1f17a75ce",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_c.png",
+      "purpose": "五图标身份顺序与空第六格",
+      "sha256": "2ddae452c0fd20ffacf4e86bc80555eaedf2080fa2deeef938ead8cd6495f8fd",
+      "actualInputForNativeCandidate": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "已采用道童的材质色彩和手绘细节",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actualInputForNativeCandidate": true
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Selected approved referenced v3 replacement; not a new generation.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/f65021fd0f1bb583e5defa210047331ea3543a0461bc8da6a4e163a77bee2b6d.json",
+      "sha256": "f65021fd0f1bb583e5defa210047331ea3543a0461bc8da6a4e163a77bee2b6d",
+      "purpose": "用户已采用v3实际附图母图及技术归一来源",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "abilities__ability_lightsaber",
+    "name": "回旋玉轮",
+    "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_lightsaber.png",
+    "kind": "abilities",
+    "size": [
+      384,
+      384
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "1bde4a42aefdc7a0c603eb93536c8731e827426b34507389007eebe1f17a75ce",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.png",
+    "sourceSha256": "fe64c5b4b2c7a15b814374cc345d32fbb418e0ac4d2a953c97d84ffe60452d8b",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "art-reviewed",
+    "dynamicTextInArt": false,
+    "fixedDecorativeMarks": [],
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "approved-reference-refresh-v3",
+    "baselineFile": "assets/final/abilities/icons/ability_lightsaber.png",
+    "adoptedNativeReplacement": {
+      "id": "abilities__ability_lightsaber",
+      "file": "runtime-overrides-v3/assets/ui-icons/abilities__ability_lightsaber.png",
+      "sha256": "1bde4a42aefdc7a0c603eb93536c8731e827426b34507389007eebe1f17a75ce",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/abilities/icons/ability_lightsaber.png",
+      "baselineSha256": "6f37d05caafbe4ac3ca8dec2b89462222d8c7eb345cec451c347f405fb6e52f8",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.png",
+      "nativeCandidateSha256": "fe64c5b4b2c7a15b814374cc345d32fbb418e0ac4d2a953c97d84ffe60452d8b",
+      "sourceGroup": 3,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\03-ability-pack-c.generation.json",
+      "nativeGenerationRecordSha256": "f65021fd0f1bb583e5defa210047331ea3543a0461bc8da6a4e163a77bee2b6d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_c.png",
+          "purpose": "五图标身份顺序与空第六格",
+          "sha256": "2ddae452c0fd20ffacf4e86bc80555eaedf2080fa2deeef938ead8cd6495f8fd",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用道童的材质色彩和手绘细节",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          35,
+          46,
+          464,
+          432
+        ],
+        "fringeCropInRegion": [
+          27,
+          38,
+          472,
+          440
+        ],
+        "scale": 0.7305699481865285,
+        "resizedSize": [
+          325,
+          294
+        ],
+        "offsetTopLeft": [
+          29,
+          45
+        ],
+        "clearedAlpha1PixelCount": 47607,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          35,
+          51,
+          348,
+          333
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false,
+      "sourceLayer": "approved-reference-refresh-v3"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

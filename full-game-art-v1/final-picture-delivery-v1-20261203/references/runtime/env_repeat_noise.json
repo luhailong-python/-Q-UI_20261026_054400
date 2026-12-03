@@ -1,0 +1,78 @@
+{
+  "outputFile": "images/runtime/env_repeat_noise.png",
+  "outputSha256": "68d8906fdf2a973487c9a872d54ef5fc0be917ed746ed896b1a795bda036e4b3",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\technical\\env_repeat_noise.png",
+  "sourceSha256": "68d8906fdf2a973487c9a872d54ef5fc0be917ed746ed896b1a795bda036e4b3",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\technical\\env_repeat_noise.png",
+      "sha256": "68d8906fdf2a973487c9a872d54ef5fc0be917ed746ed896b1a795bda036e4b3",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [],
+  "nativeReferenceEvidenceStatus": "See unchanged source evidence; no retroactive input assertion.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "env_repeat_noise",
+    "name": "确定性灰度噪声数据",
+    "file": "assets/technical/env_repeat_noise.png",
+    "sha256": "68d8906fdf2a973487c9a872d54ef5fc0be917ed746ed896b1a795bda036e4b3",
+    "size": [
+      256,
+      256
+    ],
+    "mode": "L",
+    "alpha": false,
+    "category": "technical_data_not_handpainted_art",
+    "source": "Explicitly authorized deterministic technical data generation",
+    "newAIGeneration": false,
+    "nativePaintingClaimed": false,
+    "algorithm": {
+      "library": "numpy",
+      "version": "2.4.4",
+      "generator": "Generator(PCG64)",
+      "seed": 2026102801,
+      "call": "integers(low=0, high=256, size=(256,256), dtype=uint8)",
+      "rangeInclusive": [
+        0,
+        255
+      ]
+    },
+    "sourceScript": "source/export_new_statics.py",
+    "sourceScriptSha256": "82c68b680a8a764271cb9491f7d4b9fd3c52d4377578f7d126cbaa12d2608d5b",
+    "purpose": "Source infinite-background shader noise texture slot; contains random scalar data rather than level art",
+    "unityImportSuggestions": {
+      "textureType": "Default",
+      "sRGB": false,
+      "wrapMode": "Repeat",
+      "filterMode": "Bilinear",
+      "maxSize": 256,
+      "compression": "None for initial verification",
+      "mipmaps": "Review with shader scale and platform; not Unity-verified"
+    },
+    "unityVerified": false,
+    "kind": "technical-data",
+    "status": "technical-source-documented",
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "preserved-baseline"
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "01-ability-pack-a",
+  "sourceGroup": 1,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+  "sourceSha256": "3ab5d1dd391cc511a74a77e3f43e43ed4038164a101118bafbc86cdb00b48364",
+  "historicalInputFactsPreserved": true,
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Builtin tool exposes no model/quality selector or returned model identity.",
+  "actualSubmittedToolArguments": {
+    "prompt": "Use case: precise-object-edit. Production reference refresh candidate for the Daoist chibi game 一符镇万妖. Image 1 is the approved six-object ability atlas and is the identity/layout authority. Image 2 is the approved hero and is the painted material/palette authority only. Repaint this six-object atlas as fresh high-definition hand-painted Daoist Q-style art, retaining EXACT six objects and 3-column x 2-row reading order: top left ivory-and-jade fire flask with cinnabar flame; top middle round jade cloud-pattern grenade with lit red fuse; top right jade/ivory lotus holding a cinnabar fiery orb; bottom left short round wooden-and-jade gold-bound mace; bottom middle ivory wrapped dagger with jade cloud guard, ivory blade and small tassel; bottom right jade and ivory three-bladed shuriken with round jade center. Preserve rounded compact toy-like silhouette, jade green/ivory/mellow gold/cinnabar highlights and the delicate painted brush texture of references. No new objects or characters. Each object fully fits within 74% of its equal cell with wide transparent separation. Output landscape 3:2 atlas, genuinely transparent RGBA background, no sheet-wide haze, no brown background, no checkerboard, no text, no labels, no border. Keep effects isolated to their own cell. Original new referenced candidate; do not merge the hero into the art.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\abilities\\assets\\native\\ability_pack_a.png",
+      "purpose": "原六物件身份、顺序与构图",
+      "sha256": "3ab5d1dd391cc511a74a77e3f43e43ed4038164a101118bafbc86cdb00b48364",
+      "actuallyViewed": true,
+      "viewedAtUtc": "2026-11-28T13:38:32.020Z",
+      "viewMethod": "original opened; actual image visually inspected directly or via a faithful full-image reduced inspection preview",
+      "inspectionPreview": null
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "已采用道童的玉绿/象牙/暖金材质与手绘笔触",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actuallyViewed": true,
+      "viewedAtUtc": "2026-11-28T13:38:32.020Z",
+      "viewMethod": "original opened; actual image visually inspected directly or via a faithful full-image reduced inspection preview",
+      "inspectionPreview": null
+    }
+  ],
+  "actualCallCompleted": true,
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-1d1a-7e70-a40d-92378e616268\\exec-053721d4-b9f2-43a9-b4fc-67c1ada64ea1.png",
+  "toolResultRecordedAtUtc": "2026-11-28T14:32:27.954513+00:00",
+  "nativeFileMtimeObservedUtc": "2026-11-28T13:41:05.389758+00:00",
+  "timeEvidence": "Native file mtime observed; not claimed as exact remote generation time.",
+  "output": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\01-ability-pack-a.png",
+    "width": 1536,
+    "height": 1024,
+    "mode": "RGBA",
+    "sha256": "e8f3826866233ac027e2a5b23f78a96c8dd69db6e0db9f2f9d33a76114d57d5c",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "alphaZeroFraction": 0.6368643442789713,
+    "outerBorderAlphaMax": 1,
+    "byteIdenticalToToolSavedNative": true
+  },
+  "formalReplacement": false,
+  "userVisualApproval": false,
+  "visualReview": {
+    "viewed": true,
+    "method": "Tool result and actual local light/dark alpha composite contact sheet",
+    "note": "六物件身份与3x2顺序保持，玉绿象牙暖金材质统一；尚待逐件切片、游戏尺寸和目验。",
+    "style": "Daoist chibi jade/ivory/mellow gold hand-painted",
+    "normalizationCompleted": false,
+    "animationCompatibilityVerified": false,
+    "unityVerified": false
+  },
+  "candidateStatus": "pending-user-visual-review-and-production-normalization"
+}

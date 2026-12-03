@@ -1,0 +1,149 @@
+{
+  "outputFile": "images/runtime/env_battle_ground_01.png",
+  "outputSha256": "f65dc74881217b8eed8448759a28aed77a48d7eedfedad8230cba415842283eb",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\environment-utility\\env_battle_ground_01.png",
+  "sourceSha256": "f65dc74881217b8eed8448759a28aed77a48d7eedfedad8230cba415842283eb",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\environment-utility\\env_battle_ground_01.png",
+      "sha256": "f65dc74881217b8eed8448759a28aed77a48d7eedfedad8230cba415842283eb",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\env_battle_ground_01.png",
+      "purpose": "已采用战斗地面的小石块尺度、俯视角度、低对比环境基调",
+      "recordedSha256": "1ed2d2eae867411ecf1a6688554392e4794c416ad8e002b689f382d4c8b88c5b",
+      "currentSha256": "1ed2d2eae867411ecf1a6688554392e4794c416ad8e002b689f382d4c8b88c5b",
+      "hashMatches": true,
+      "viewingEvidenceInNativeCall": "2026-11-28T14:27:19.631Z"
+    },
+    {
+      "file": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png",
+      "purpose": "用户指定道家Q地图的自然环境画法与环境色，不复制地图建筑/UI",
+      "recordedSha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "currentSha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "hashMatches": true,
+      "viewingEvidenceInNativeCall": "2026-11-28T14:27:19.631Z"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Selected approved referenced v3 replacement; not a new generation.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/54553cd75f7049a27c3e572e32a6dc10af9673dc4a1610d04232d9aa3e8b55c0.json",
+      "sha256": "54553cd75f7049a27c3e572e32a6dc10af9673dc4a1610d04232d9aa3e8b55c0",
+      "purpose": "用户已采用v3实际附图母图及技术归一来源",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\26-battle-ground.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "env_battle_ground_01",
+    "name": "连续战斗地面",
+    "file": "runtime-overrides-v3/assets/environment-utility/env_battle_ground_01.png",
+    "kind": "environment",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGB",
+    "sha256": "f65dc74881217b8eed8448759a28aed77a48d7eedfedad8230cba415842283eb",
+    "wrap": "Repeat U/V",
+    "sprite": false,
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\26-battle-ground.png",
+    "operation": "Byte-identical native original; no upscale",
+    "status": "visual-tiling-reviewed",
+    "review": "records/ground-tile-review.json",
+    "unityVerified": false,
+    "deliveryGroup": "core-game-art",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "sourceLayer": "approved-reference-refresh-v3",
+    "baselineFile": "assets/environment/env_battle_ground_01.png",
+    "sourceSha256": "718f3c428fe14e125ef6e75cdeb888a757df9a54e9fb83c5de14fa46f9dd6dfc",
+    "adoptedNativeReplacement": {
+      "id": "env_battle_ground_01",
+      "file": "runtime-overrides-v3/assets/environment-utility/env_battle_ground_01.png",
+      "sha256": "f65dc74881217b8eed8448759a28aed77a48d7eedfedad8230cba415842283eb",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGB",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "textureOnly": true,
+      "wrap": "Repeat U/V",
+      "baselineFile": "assets/environment/env_battle_ground_01.png",
+      "baselineSha256": "1ed2d2eae867411ecf1a6688554392e4794c416ad8e002b689f382d4c8b88c5b",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\26-battle-ground.png",
+      "nativeCandidateSha256": "718f3c428fe14e125ef6e75cdeb888a757df9a54e9fb83c5de14fa46f9dd6dfc",
+      "sourceGroup": 26,
+      "userAdoptionApproved": true,
+      "approvalEvidence": "Root relayed explicit user approval of26candidate visual direction and technical seam normalization before formal integration.",
+      "normalizationEvidence": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\environment-utility-qa\\ground-normalization.json",
+      "normalizationComplete": true,
+      "realCombatGameplayVerified": false,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\26-battle-ground.generation.json",
+      "nativeGenerationRecordSha256": "54553cd75f7049a27c3e572e32a6dc10af9673dc4a1610d04232d9aa3e8b55c0",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\native\\env_battle_ground_01.png",
+          "purpose": "已采用战斗地面的小石块尺度、俯视角度、低对比环境基调",
+          "recordedSha256": "1ed2d2eae867411ecf1a6688554392e4794c416ad8e002b689f382d4c8b88c5b",
+          "currentSha256": "1ed2d2eae867411ecf1a6688554392e4794c416ad8e002b689f382d4c8b88c5b",
+          "hashMatches": true,
+          "viewingEvidenceInNativeCall": "2026-11-28T14:27:19.631Z"
+        },
+        {
+          "file": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png",
+          "purpose": "用户指定道家Q地图的自然环境画法与环境色，不复制地图建筑/UI",
+          "recordedSha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "currentSha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+          "hashMatches": true,
+          "viewingEvidenceInNativeCall": "2026-11-28T14:27:19.631Z"
+        }
+      ],
+      "normalizationIntroducesNewAICall": false,
+      "normalizationScript": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\environment-utility-normalize.py",
+      "normalizationScriptSha256": "c2e4e9dd2f6859b57ecfb0495984d4c89956df485e588eefafffb2bf601f675a",
+      "technicalImageChecksPassed": true,
+      "visualContextReviewComplete": true,
+      "visualReviewedAtUtc": "2026-11-28T16:09:47.986818+00:00",
+      "sourceLayer": "approved-reference-refresh-v3"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

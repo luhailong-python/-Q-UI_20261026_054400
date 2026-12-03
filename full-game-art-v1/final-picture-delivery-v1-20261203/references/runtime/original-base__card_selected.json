@@ -1,0 +1,180 @@
+{
+  "outputFile": "images/runtime/original-base__card_selected.png",
+  "outputSha256": "e47ba89773bd7148daa338fc03241d5a46120dbed9ec13c36dfaca81e8e05a1a",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\card_selected.png",
+  "sourceSha256": "e47ba89773bd7148daa338fc03241d5a46120dbed9ec13c36dfaca81e8e05a1a",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\card_selected.png",
+      "sha256": "e47ba89773bd7148daa338fc03241d5a46120dbed9ec13c36dfaca81e8e05a1a",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+      "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+      "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+      "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+      "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+      "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+      "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Current referenced Spring component; source base ancestry remains separately recorded.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/d8232a90c8b3b6794cb5eacda1a52ddecfe69c7b4b167bec70bc3def09f62a0e.json",
+      "sha256": "d8232a90c8b3b6794cb5eacda1a52ddecfe69c7b4b167bec70bc3def09f62a0e",
+      "purpose": "本轮春节控件的实际技术输入与母图来源",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\components-manifest.json"
+    },
+    {
+      "file": "evidence/d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796.json",
+      "sha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "purpose": "实际附图春节饰件母图调用记录",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "original-base__card_selected",
+    "name": "card_selected",
+    "file": "runtime-overrides-v3/assets/ui-icons/original-base__card_selected.png",
+    "kind": "original-base",
+    "size": [
+      475,
+      704
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      254
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "e138133f12c1c36d47cb0e689e586aba8ee281ccf286539d2395f958bfc03418",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\22-ui-kit.png",
+    "sourceSha256": "6b6da251fdbf1ee58e6d619e83697d157d9fc69bfaf832428ffd54b087a63e17",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "art-reviewed",
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "approved-reference-refresh-v3",
+    "baselineFile": "assets/final/original-base/ui-kit/card_selected.png",
+    "currentApprovedPictureSelection": {
+      "id": "original-base__card_selected",
+      "logicalSource": "original-monsters-v1/assets/ui-kit/card_selected.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\card_selected.png",
+      "sha256": "e47ba89773bd7148daa338fc03241d5a46120dbed9ec13c36dfaca81e8e05a1a",
+      "size": [
+        475,
+        704
+      ],
+      "source": "approved Spring UI component selection",
+      "componentManifest": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\components-manifest.json",
+      "recommendedRenderBorder": null,
+      "originalBorderContract": [
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "unityVerifiedForThisNewSelection": false
+    },
+    "oldMetadataIsHistorical": true,
+    "springComponent": {
+      "id": "original-monsters-v1/assets/ui-kit/card_selected.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\card_selected.png",
+      "sha256": "e47ba89773bd7148daa338fc03241d5a46120dbed9ec13c36dfaca81e8e05a1a",
+      "size": [
+        475,
+        704
+      ],
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\decoration-masks\\original-monsters-v1\\assets\\ui-kit\\card_selected.png",
+      "decorationMaskSha256": "c5be0b943121d24c44a27cac5d0ab61054f2388fa3666564b20dfe6271a97855",
+      "originalInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\card_selected.png",
+      "originalSha256": "8976ed85831ffb503181aef04285409bedfb5a5ae6dfd1c9a6cc0098ab184bd0",
+      "borderContract": [
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "originalBoundaryPixelsPreserved": true,
+      "sameDimensionsAndNineSliceContract": true,
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "decorativePlacements": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            2,
+            2,
+            7,
+            9
+          ],
+          "opacity": 255
+        }
+      ],
+      "actualTechnicalImageInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\ui-kit\\card_selected.png",
+          "sha256": "8976ed85831ffb503181aef04285409bedfb5a5ae6dfd1c9a6cc0098ab184bd0",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "newAIGeneration": false,
+      "historicalBaseMotherCallEvidenceNotRetroactivelyAsserted": true,
+      "userVisualAccepted": false
+    },
+    "effectiveRenderBorderOrder": "left,top,right,bottom (recommended source border); old layout border separately retained"
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

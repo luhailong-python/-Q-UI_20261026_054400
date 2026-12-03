@@ -1,0 +1,51 @@
+{
+  "outputFile": "images/ui/preserved/landscape/10-bestiary-detail-elite01.png",
+  "outputSha256": "c49761baefbf1ca1e27e971b55a5193b4c7d5b18c7f078253d98d92a0846ef01",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\10-bestiary-detail-elite01.png",
+  "sourceSha256": "c49761baefbf1ca1e27e971b55a5193b4c7d5b18c7f078253d98d92a0846ef01",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\10-bestiary-detail-elite01.png",
+      "sha256": "c49761baefbf1ca1e27e971b55a5193b4c7d5b18c7f078253d98d92a0846ef01",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [],
+  "nativeReferenceEvidenceStatus": "Deterministic UI composition; exact real image dependencies and inherited native references in local evidence.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/38bf13c93e55d6275630a194092cdb96621801d19630973ca75e6a501d77ad03.json",
+      "sha256": "38bf13c93e55d6275630a194092cdb96621801d19630973ca75e6a501d77ad03",
+      "purpose": "该春节界面的逐图实际输入、母图参考、拼图原图及历史证据状态",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\10-bestiary-detail-elite01.references.json"
+    },
+    {
+      "file": "evidence/9cc8b8605e470526ce043a401b0d1d8a2d72cbcfba4352543d7ca685db6c7812.json",
+      "sha256": "9cc8b8605e470526ce043a401b0d1d8a2d72cbcfba4352543d7ca685db6c7812",
+      "purpose": "界面原始文字、状态、尺寸、绘制次序和实际ink保护检查",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\landscape\\10-bestiary-detail-elite01.layout.json"
+    }
+  ],
+  "sourceMetadata": {
+    "screen": "10-bestiary-detail-elite01",
+    "group": "preserved",
+    "state": "monster_detail_elite",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "layoutEvidenceFile": "evidence/9cc8b8605e470526ce043a401b0d1d8a2d72cbcfba4352543d7ca685db6c7812.json",
+    "originalUiReferenceEvidenceFile": "evidence/38bf13c93e55d6275630a194092cdb96621801d19630973ca75e6a501d77ad03.json"
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

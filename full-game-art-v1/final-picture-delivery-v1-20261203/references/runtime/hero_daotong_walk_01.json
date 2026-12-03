@@ -1,0 +1,182 @@
+{
+  "outputFile": "images/runtime/hero_daotong_walk_01.png",
+  "outputSha256": "6156c0c7f9e476a3b58fe1f9eb8fc8b1cf9e6c68f46784f4b1f59e1dff88226b",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\hero_daotong\\walk\\hero_daotong_walk_01.png",
+  "sourceSha256": "6156c0c7f9e476a3b58fe1f9eb8fc8b1cf9e6c68f46784f4b1f59e1dff88226b",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\hero_daotong\\walk\\hero_daotong_walk_01.png",
+      "sha256": "6156c0c7f9e476a3b58fe1f9eb8fc8b1cf9e6c68f46784f4b1f59e1dff88226b",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "role": "identity/shape/costume master, actually viewed before AI edit",
+      "sameProjectOriginal": true
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Existing accepted art with unchanged native generation record; see actual arguments, not configured targets.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/c183e349084ff2da84162fbd7167e357e94301fddaf21474d818ff37558586e6.json",
+      "sha256": "c183e349084ff2da84162fbd7167e357e94301fddaf21474d818ff37558586e6",
+      "purpose": "已验素材的原始生成记录，字段原样保留",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion-native\\hero_daotong\\hero_daotong_walk_01.png.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "hero_daotong_walk_01",
+    "name": "青云道童 行走2",
+    "file": "assets/motion/hero_daotong/walk/hero_daotong_walk_01.png",
+    "kind": "character-walk-frame",
+    "actor": "hero_daotong",
+    "action": "walk",
+    "phase": 1,
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion-native\\hero_daotong\\hero_daotong_walk_01.png",
+    "sourceSha256": "45e0d407eb5cf1632930c0818dbbc9cc81651bb814df88a2c80ad26a2c8e3d4a",
+    "sha256": "6156c0c7f9e476a3b58fe1f9eb8fc8b1cf9e6c68f46784f4b1f59e1dff88226b",
+    "sourceAnchorXY": [
+      730,
+      1142
+    ],
+    "outputAnchorTopLeftXY": [
+      512,
+      896
+    ],
+    "sharedUniformScale": 0.7121714818266542,
+    "actualRasterScaleXY": [
+      0.7121212121212122,
+      0.7121212121212122
+    ],
+    "offsetTopLeft": [
+      -8,
+      83
+    ],
+    "visibleMarginsLTRB": [
+      187,
+      148,
+      338,
+      128
+    ],
+    "durationMs": 100,
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "operation": "Distinct AI-painted pose, one common body scale and physical root registration; all resampling is downscale",
+    "perFrameBBoxScaling": false,
+    "nativeDetailIncreased": false,
+    "status": "art-and-playback-reviewed",
+    "nativeReview": "records/motion/hero_daotong-native-review.json",
+    "unityVerified": false,
+    "cameraCalibrationFactor": 1.0,
+    "actualUniformScale": 0.7121714818266542,
+    "cameraCalibrationMethod": "None adopted; NCC candidates are analysis-only pending actual visual approval",
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "preserved-baseline",
+    "sourceCallRecord": {
+      "file": "assets/motion-native/hero_daotong/hero_daotong_walk_01.png",
+      "sha256": "45e0d407eb5cf1632930c0818dbbc9cc81651bb814df88a2c80ad26a2c8e3d4a",
+      "operation": "AI individual pose edit from approved original master; not image-to-video and not transformed still animation",
+      "actor": "hero_daotong",
+      "action": "walk",
+      "phase": 1,
+      "phaseRole": "right-passing",
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "configSnapshot": {
+        "schema_version": 1,
+        "model": "gpt-image-2.5-sunburst",
+        "quality": "max",
+        "builtin_product": "ChatGPT Images 2.5",
+        "preferred_route": "builtin",
+        "verified_on": "2026-10-26",
+        "modelAndQualitySelectorsExposed": false,
+        "actualModel": null,
+        "actualQuality": null,
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+          "release": "https://openai.com/index/introducing-chatgpt-images-2-5/"
+        }
+      },
+      "prompt": "records/prompts/motion/hero_daotong_walk_01.txt",
+      "promptSha256": "7de69fab137a0db11c0b899cbb2cdf28ef2e4e99a0521176730fba58a36254d6",
+      "actualSubmittedToolArguments": {
+        "promptTextFile": "records/prompts/motion/hero_daotong_walk_01.txt",
+        "referenced_image_paths": [
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\heroes\\hero_daotong.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "selectorEvidence": "Tool exposes no model/quality selectors and returns no identifying metadata",
+      "references": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\heroes\\hero_daotong.png",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "role": "identity/shape/costume master, actually viewed before AI edit",
+          "sameProjectOriginal": true
+        }
+      ],
+      "returnedInformation": {
+        "keys": [
+          "image_url",
+          "output_hint"
+        ],
+        "outputFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a18162-3d41-74b3-9822-1b45218ee8dc\\exec-ec5fd828-83f2-4119-9c22-943b946b15a5.png",
+        "imageDataOmittedFromText": true
+      },
+      "generatedAtUtc": "2026-10-28T08:21:57.547198+00:00",
+      "generationTimeEvidence": "Output-file LastWriteTimeUtc; tool returned no time field",
+      "recordedAtUtc": "2026-10-28T08:23:44.757769+00:00",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "sourceArtFromFDrive": false,
+      "adoptedForPlayback": false,
+      "status": "native-pose-awaiting-registration-and-visual-review"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

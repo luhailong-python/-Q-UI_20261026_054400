@@ -1,0 +1,105 @@
+{
+  "outputFile": "images/library/zhang-fei/fullbody.png",
+  "outputSha256": "31980702a3eda0a9a62ca4715caa142ba65a32da8179979a9e4cc948c94b7553",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\zhang-fei-candidate.png",
+  "sourceSha256": "31980702a3eda0a9a62ca4715caa142ba65a32da8179979a9e4cc948c94b7553",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\zhang-fei-candidate.png",
+      "sha256": "31980702a3eda0a9a62ca4715caa142ba65a32da8179979a9e4cc948c94b7553",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+      "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "User-adopted literary-character picture library; inherited native inputs are not new AI calls for technical portraits/cards.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/edbcf4d70ad5d38667d874f2628a782659b8b9ff64e1aaa28660ac5da923f77e.json",
+      "sha256": "edbcf4d70ad5d38667d874f2628a782659b8b9ff64e1aaa28660ac5da923f77e",
+      "purpose": "该人物图片的技术来源与真实母图引用链；制作期待采用字段为历史快照",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\main-cast-manifest.json"
+    },
+    {
+      "file": "evidence/690c2a76f7869b5add10483fae93676fb25f9ec1edd95e0439c046b23a9bdc7b.json",
+      "sha256": "690c2a76f7869b5add10483fae93676fb25f9ec1edd95e0439c046b23a9bdc7b",
+      "purpose": "人物实际附参考母图／修复调用原记录",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "zhang-fei",
+    "name": "张飞",
+    "novelGroup": "three-kingdoms",
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\zhang-fei-candidate.png",
+    "relativeFile": "../classic-heroes-expansion-20261130/three-kingdoms/zhang-fei-candidate.png",
+    "sha256": "31980702a3eda0a9a62ca4715caa142ba65a32da8179979a9e4cc948c94b7553",
+    "size": [
+      788,
+      788
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "visibleBounds": [
+      143,
+      32,
+      676,
+      732
+    ],
+    "alphaOneTailPixelsCleared": 22773,
+    "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+    "nativeSha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b",
+    "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\generation.json",
+    "nativeGenerationRecordSha256": "690c2a76f7869b5add10483fae93676fb25f9ec1edd95e0439c046b23a9bdc7b",
+    "actualReferenceImagesForLastNativeAICall": [
+      {
+        "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+        "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+        "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+        "actuallyViewed": true
+      }
+    ],
+    "normalization": {
+      "type": "Native-pixel rectangular extraction, 32px transparent padding; no resampling or repaint",
+      "cropBox": [
+        1448,
+        0,
+        2172,
+        724
+      ]
+    },
+    "technicalChecksPassed": true,
+    "userVisualAccepted": false,
+    "inExistingRuntime242": false,
+    "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\generation.json",
+    "generationRecordSha256": "690c2a76f7869b5add10483fae93676fb25f9ec1edd95e0439c046b23a9bdc7b",
+    "actualReferenceImages": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+        "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+        "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+      }
+    ],
+    "novel": "三国演义",
+    "newInThisBatch": false
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

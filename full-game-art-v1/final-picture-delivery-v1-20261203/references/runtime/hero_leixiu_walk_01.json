@@ -1,0 +1,182 @@
+{
+  "outputFile": "images/runtime/hero_leixiu_walk_01.png",
+  "outputSha256": "cc37d7dfb3b2af1db0372f5b69e4db84be64d9e5ad80c70795e84963295c36a4",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\hero_leixiu\\walk\\hero_leixiu_walk_01.png",
+  "sourceSha256": "cc37d7dfb3b2af1db0372f5b69e4db84be64d9e5ad80c70795e84963295c36a4",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\hero_leixiu\\walk\\hero_leixiu_walk_01.png",
+      "sha256": "cc37d7dfb3b2af1db0372f5b69e4db84be64d9e5ad80c70795e84963295c36a4",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\heroes\\hero_leixiu.png",
+      "sha256": "442ea1aa1cfc11a275b209eeb6e458608609b04f327cf00953341b19205213bd",
+      "role": "identity/shape/costume master, actually viewed before AI edit",
+      "sameProjectOriginal": true
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Existing accepted art with unchanged native generation record; see actual arguments, not configured targets.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/dedf876f1398d01d61603e7bf8485945b155c0518cbdaf73d27c001eb7e85755.json",
+      "sha256": "dedf876f1398d01d61603e7bf8485945b155c0518cbdaf73d27c001eb7e85755",
+      "purpose": "已验素材的原始生成记录，字段原样保留",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion-native\\hero_leixiu\\hero_leixiu_walk_01.png.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "hero_leixiu_walk_01",
+    "name": "玄霆道人 行走2",
+    "file": "assets/motion/hero_leixiu/walk/hero_leixiu_walk_01.png",
+    "kind": "character-walk-frame",
+    "actor": "hero_leixiu",
+    "action": "walk",
+    "phase": 1,
+    "size": [
+      1024,
+      1024
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion-native\\hero_leixiu\\hero_leixiu_walk_01.png",
+    "sourceSha256": "92ba95a6836ec5ca26b3f51829dc1b6dabd0e548209399a39fe2cee76da8149f",
+    "sha256": "cc37d7dfb3b2af1db0372f5b69e4db84be64d9e5ad80c70795e84963295c36a4",
+    "sourceAnchorXY": [
+      720,
+      1180
+    ],
+    "outputAnchorTopLeftXY": [
+      512,
+      896
+    ],
+    "sharedUniformScale": 0.6668062827225131,
+    "actualRasterScaleXY": [
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "offsetTopLeft": [
+      32,
+      109
+    ],
+    "visibleMarginsLTRB": [
+      237,
+      157,
+      330,
+      128
+    ],
+    "durationMs": 100,
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "operation": "Distinct AI-painted pose, one common body scale and physical root registration; all resampling is downscale",
+    "perFrameBBoxScaling": false,
+    "nativeDetailIncreased": false,
+    "status": "art-and-playback-reviewed",
+    "nativeReview": "records/motion/hero_leixiu-native-review.json",
+    "unityVerified": false,
+    "cameraCalibrationFactor": 1.0,
+    "actualUniformScale": 0.6668062827225131,
+    "cameraCalibrationMethod": "None adopted; NCC candidates are analysis-only pending actual visual approval",
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "preserved-baseline",
+    "sourceCallRecord": {
+      "file": "assets/motion-native/hero_leixiu/hero_leixiu_walk_01.png",
+      "sha256": "92ba95a6836ec5ca26b3f51829dc1b6dabd0e548209399a39fe2cee76da8149f",
+      "operation": "AI individual pose edit from approved original master; not image-to-video and not transformed still animation",
+      "actor": "hero_leixiu",
+      "action": "walk",
+      "phase": 1,
+      "phaseRole": "right-passing",
+      "tool": "image_gen.imagegen",
+      "route": "builtin",
+      "configSnapshot": {
+        "schema_version": 1,
+        "model": "gpt-image-2.5-sunburst",
+        "quality": "max",
+        "builtin_product": "ChatGPT Images 2.5",
+        "preferred_route": "builtin",
+        "verified_on": "2026-10-26",
+        "modelAndQualitySelectorsExposed": false,
+        "actualModel": null,
+        "actualQuality": null,
+        "sources": {
+          "model": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst",
+          "release": "https://openai.com/index/introducing-chatgpt-images-2-5/"
+        }
+      },
+      "prompt": "records/prompts/motion/hero_leixiu_walk_01.txt",
+      "promptSha256": "d5458704f02202db6f99ab10f5d1f8365b2e9ce8b57fda841d840a65e8c98f5f",
+      "actualSubmittedToolArguments": {
+        "promptTextFile": "records/prompts/motion/hero_leixiu_walk_01.txt",
+        "referenced_image_paths": [
+          "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\heroes\\hero_leixiu.png"
+        ],
+        "transparent_background": true
+      },
+      "actualModel": null,
+      "actualQuality": null,
+      "selectorEvidence": "Tool exposes no model/quality selectors and returns no identifying metadata",
+      "references": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\original-monsters-v1\\assets\\heroes\\hero_leixiu.png",
+          "sha256": "442ea1aa1cfc11a275b209eeb6e458608609b04f327cf00953341b19205213bd",
+          "role": "identity/shape/costume master, actually viewed before AI edit",
+          "sameProjectOriginal": true
+        }
+      ],
+      "returnedInformation": {
+        "keys": [
+          "image_url",
+          "output_hint"
+        ],
+        "outputFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a18162-3d41-74b3-9822-1b45218ee8dc\\exec-cb957e29-d072-4e87-8f0f-136c83b27a62.png",
+        "imageDataOmittedFromText": true
+      },
+      "generatedAtUtc": "2026-10-28T08:46:42.276655+00:00",
+      "generationTimeEvidence": "Output-file LastWriteTimeUtc; tool returned no time field",
+      "recordedAtUtc": "2026-10-28T08:47:29.956899+00:00",
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alphaRange": [
+        0,
+        255
+      ],
+      "sourceArtFromFDrive": false,
+      "adoptedForPlayback": false,
+      "status": "native-pose-awaiting-registration-and-visual-review"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

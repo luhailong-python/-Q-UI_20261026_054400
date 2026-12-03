@@ -1,0 +1,115 @@
+{
+  "key": "orig_boss01",
+  "historicalGroup": 11,
+  "args": {
+    "prompt": "Use case: identity-preserve. Asset type: full-body boss master candidate for the Daoist chibi 2D game 一符镇万妖. Repaint one clean new version of the stone guardian using the attached images. Image 1 locks identity: stocky ivory stone guardian, jade cloud eyebrows and shoulder plates, glowing green eyes, warm gold halo with three jade stones, jade-and-ivory yin-yang chest, jade mallet on viewer-left, round stone cloud shield on viewer-right, short chunky feet, vermilion tassels. Image 2 locks continuity with the approved four-frame walk loop and three-quarter facing right. Image 3 supplies accepted hand-painted contour and jade/ivory/warm gold materials only; do not add human features or clothing. Preserve all equipment, shape proportions and stern but cute expression. Neutral ready stance as image 1, complete halo, hammer, shield, fingers and both feet. Polished hand-painted 2D sprite, crisp contour, simplified large forms, controlled interior detail, soft upper-left lighting; no photorealism or 3D toy gloss. Square canvas, at least 7% transparent margin all around. Exactly one character, true transparent background and clean alpha, no ground plane, scene, frame, lettering or watermark. This is a new candidate; preserve identity closely for comparison to existing animation.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss01\\orig_boss01_master_E.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_boss01\\walk\\orig_boss01_walk_00.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "viewedBeforeCallUtc": "2026-11-28 13:41:14 UTC",
+  "referencePurposes": [
+    "石尊旧母图：身份、装备、比例和朝向",
+    "已采用同行走首帧：对照原四帧动作身份连续性",
+    "本项目道童：道家Q版玉绿/象牙/暖金色材与手绘边缘"
+  ],
+  "schemaVersion": 1,
+  "phase": "generated-candidate-pending-review",
+  "route": "builtin-image_gen",
+  "historicalSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss01\\orig_boss01_master_E.png",
+  "historicalSourceSha256": "c50d48f1fcc80eb01b6b7ce0334141dccbbe013c988be5be6b96fab63fdd5ce1",
+  "oldHistoricalInputRecordUnmodified": true,
+  "existingFormalDerivatives": [
+    {
+      "id": "original-base__orig_boss01_runtime_E",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\runtime\\orig_boss01_runtime_E.png",
+      "sha256": "fa41e00123dd9a02b394c26298f347b3f6a3519d8d6535f1a220e99c07a41559",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\runtime\\orig_boss01_runtime_E.png.derived.json"
+      ]
+    },
+    {
+      "id": "original-base__orig_boss01_portrait",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\portraits\\orig_boss01_portrait.png",
+      "sha256": "42c5495479f4f247e6ff07a6ca2ec99c47c3832cc765ccf26fcafa8cdeea6a96",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\portraits\\orig_boss01_portrait.png.derived.json"
+      ]
+    },
+    {
+      "id": "original-base__orig_boss01_target",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\targets\\orig_boss01_target.png",
+      "sha256": "073adca34d55aa964a0bbbc3e065c8a1003bb2053ea41c101252557c5802feea",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\targets\\orig_boss01_target.png.derived.json"
+      ]
+    }
+  ],
+  "modelAndQualitySelectorsExposed": false,
+  "actualSubmittedModel": null,
+  "actualSubmittedQuality": null,
+  "actualReturnedModel": null,
+  "actualReturnedQuality": null,
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_boss01\\orig_boss01_master_E.png",
+      "sha256": "c50d48f1fcc80eb01b6b7ce0334141dccbbe013c988be5be6b96fab63fdd5ce1",
+      "purpose": "石尊旧母图：身份、装备、比例和朝向",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 13:41:14 UTC"
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_boss01\\walk\\orig_boss01_walk_00.png",
+      "sha256": "2547f49d530beef6ec7290b3a1ced90f4257d0423754fbdd55df69454663a514",
+      "purpose": "已采用同行走首帧：对照原四帧动作身份连续性",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 13:41:14 UTC"
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "purpose": "本项目道童：道家Q版玉绿/象牙/暖金色材与手绘边缘",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 13:41:14 UTC"
+    }
+  ],
+  "formalReplacement": false,
+  "userVisualApproval": false,
+  "animationCompatibilityVerified": false,
+  "generatedAtUtc": "2026-11-28T13:44:35.952895+00:00",
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-9512-7901-8ee3-6d16c658dd07\\exec-a1afdd0d-f8c8-4668-8596-2436f790fb2e.png",
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_boss01-candidate.png",
+  "sha256": "f890f5c7268e251c2a7433eac47b8b8f2069273c51107f6bee63acb304fb6b8f",
+  "rawCopyByteIdentical": true,
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alphaRange": [
+    0,
+    255
+  ],
+  "visibleBBoxAlpha16": [
+    64,
+    95,
+    1192,
+    1149
+  ],
+  "visibleMarginsLTRB": [
+    64,
+    95,
+    62,
+    105
+  ],
+  "trueTransparency": true,
+  "technicalNormalizationDone": false,
+  "engineImported": false,
+  "currentReview": "已实际查看本次成图：石尊锤/盾、玉云肩甲、太极胸饰、三玉金环与既有行走首帧身份一致；新图线条更圆整，腿部站姿稍变，仍需与旧四帧作换帧审查。没有直接替换正式图。"
+}

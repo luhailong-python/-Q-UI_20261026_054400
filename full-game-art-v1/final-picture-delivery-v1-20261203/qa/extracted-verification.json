@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "checkedAtUtc": "2026-12-03T08:59:33.123Z",
+  "method": "Package-local SHA256/IHDR/reference/animation/font checks; optional real file:// Chrome decode and interaction checks.",
+  "sourceRoot": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\unified-final-extracted-rwxi7jbc\\yifu_zhen_wanyao_art",
+  "passed": true,
+  "technicalChecks": [
+    {
+      "name": "all-archive-payload-sha256-and-bytes",
+      "passed": true,
+      "entries": 1323,
+      "totalUncompressedBytes": 508658574,
+      "archiveRecordFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\unified-final-package-20261203.json",
+      "archiveByteValidation": "The caller must also validate ZIP SHA256/CRC before extraction."
+    },
+    {
+      "name": "selected-image-hash-dimensions-and-acceptance",
+      "passed": true,
+      "count": 463,
+      "categoryCounts": {
+        "runtime": 242,
+        "ui": 131,
+        "library": 90
+      },
+      "pngValidation": "SHA256, PNG signature and IHDR; full pixel decoding is checked separately in real Chrome."
+    },
+    {
+      "name": "per-image-reference-records-and-local-evidence",
+      "passed": true,
+      "imageReferenceRecords": 463,
+      "localEvidenceLinks": 1372,
+      "historicalAbsolutePathsTreatedAsRuntimeDependencies": false,
+      "originalReferenceInputsRetroactivelyClaimed": false
+    },
+    {
+      "name": "animation-clip-identity-and-selected-frame-references",
+      "passed": true,
+      "clips": 11,
+      "actors": 11,
+      "uniqueFrames": 44,
+      "framesAlreadyIncludedInRuntimeCount": true
+    },
+    {
+      "name": "bundled-fonts-and-complete-OFL-notices",
+      "passed": true,
+      "fontFamilies": 2,
+      "licenseFiles": 2,
+      "noticeFiles": 2,
+      "fontInstallationPerformed": false
+    }
+  ],
+  "browserChecks": [
+    {
+      "name": "all-selected-pngs-browser-decoded",
+      "passed": true,
+      "decoded": 463
+    },
+    {
+      "name": "both-bundled-fonts-browser-loaded",
+      "passed": true,
+      "families": [
+        "马善政",
+        "Noto Sans CJK SC"
+      ]
+    },
+    {
+      "name": "category-filter",
+      "value": "runtime",
+      "passed": true,
+      "visible": 242
+    },
+    {
+      "name": "category-filter",
+      "value": "ui",
+      "passed": true,
+      "visible": 131
+    },
+    {
+      "name": "category-filter",
+      "value": "library",
+      "passed": true,
+      "visible": 90
+    },
+    {
+      "name": "category-filter",
+      "value": "all",
+      "passed": true,
+      "visible": 463
+    },
+    {
+      "name": "id-and-no-result-search",
+      "passed": true
+    },
+    {
+      "name": "background-control",
+      "passed": true,
+      "states": [
+        {
+          "value": "light",
+          "state": {
+            "body": "",
+            "grid": "gallery-grid",
+            "bg": "rgb(255, 255, 255) none repeat scroll 0% 0% / auto padding-box border-box",
+            "imageBg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+            "rootBg": ""
+          }
+        },
+        {
+          "value": "dark",
+          "state": {
+            "body": "",
+            "grid": "gallery-grid",
+            "bg": "rgb(38, 61, 54) none repeat scroll 0% 0% / auto padding-box border-box",
+            "imageBg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+            "rootBg": ""
+          }
+        },
+        {
+          "value": "checker",
+          "state": {
+            "body": "",
+            "grid": "gallery-grid",
+            "bg": "rgb(240, 241, 233) conic-gradient(rgb(226, 230, 218) 25%, rgba(0, 0, 0, 0) 0deg, rgba(0, 0, 0, 0) 50%, rgb(226, 230, 218) 0deg, rgb(226, 230, 218) 75%, rgba(0, 0, 0, 0) 0deg) repeat scroll 0px 0px / 20px 20px padding-box border-box",
+            "imageBg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+            "rootBg": ""
+          }
+        }
+      ]
+    },
+    {
+      "name": "eleven-clip-play-pause-frame-reference-and-mirror",
+      "passed": true
+    },
+    {
+      "name": "responsive-layout",
+      "passed": true,
+      "checks": [
+        {
+          "width": 390,
+          "height": 960,
+          "overflow": {
+            "viewport": 390,
+            "document": 390,
+            "body": 390,
+            "grid": {
+              "x": 18,
+              "y": 705.6875,
+              "width": 354,
+              "height": 208512.859375,
+              "top": 705.6875,
+              "right": 372,
+              "bottom": 209218.546875,
+              "left": 18
+            }
+          },
+          "screenshot": "gallery-390.png"
+        },
+        {
+          "width": 1440,
+          "height": 960,
+          "overflow": {
+            "viewport": 1440,
+            "document": 1440,
+            "body": 1440,
+            "grid": {
+              "x": 80,
+              "y": 582.859375,
+              "width": 1280,
+              "height": 45504.375,
+              "top": 582.859375,
+              "right": 1360,
+              "bottom": 46087.234375,
+              "left": 80
+            }
+          },
+          "screenshot": "gallery-1440.png"
+        }
+      ]
+    },
+    {
+      "name": "browser-page-and-console-errors",
+      "passed": true,
+      "errors": []
+    }
+  ],
+  "newVisualApprovalClaimed": false,
+  "gameplayVerified": false,
+  "physicalDevicesVerified": false,
+  "packageZipSha256": "e9bc78b66d3641b4d1276ca62c82e379053de6d6970cad42bf8b7da10b068824",
+  "browserRuntime": "158.0.8127.37",
+  "renderingDependenciesOutsidePackage": false,
+  "fullPngDecodeChecked": true,
+  "browserChecksRequested": true,
+  "uniqueHashedPackageFiles": 1323
+}

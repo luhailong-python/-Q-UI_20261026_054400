@@ -1,0 +1,182 @@
+{
+  "outputFile": "images/runtime/original-base__chest_closed.png",
+  "outputSha256": "9c3c3983516ea59a6e7736e03be262c2c77703185b172898ceb8506a05169578",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__chest_closed.png",
+  "sourceSha256": "9c3c3983516ea59a6e7736e03be262c2c77703185b172898ceb8506a05169578",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\runtime-overrides-v3\\assets\\ui-icons\\original-base__chest_closed.png",
+      "sha256": "9c3c3983516ea59a6e7736e03be262c2c77703185b172898ceb8506a05169578",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\chest_states_atlas.png",
+      "purpose": "宝箱三态身份、铰链与状态顺序",
+      "sha256": "23d8f6e1bf34c9f5e21986383de3fb03d1270c4cc2090ba63a3ae04209d12ffe",
+      "actualInputForNativeCandidate": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "已采用Q版道童的配色与手绘材质",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actualInputForNativeCandidate": true
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Selected approved referenced v3 replacement; not a new generation.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/2c2db231e809842b85a3222c4c83aa9e84faa7e1ac0790119a16f27e89c5f11d.json",
+      "sha256": "2c2db231e809842b85a3222c4c83aa9e84faa7e1ac0790119a16f27e89c5f11d",
+      "purpose": "用户已采用v3实际附图母图及技术归一来源",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\18-chest-states.generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "original-base__chest_closed",
+    "name": "chest_closed",
+    "file": "runtime-overrides-v3/assets/ui-icons/original-base__chest_closed.png",
+    "kind": "original-base",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.125
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "9c3c3983516ea59a6e7736e03be262c2c77703185b172898ceb8506a05169578",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\18-chest-states.png",
+    "sourceSha256": "cbd458db7b6333de60d92e21c21d171eb48ecfad97c8eff6b43f5e5d45c2ca6a",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "art-reviewed",
+    "state": "closed",
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "approved-reference-refresh-v3",
+    "baselineFile": "assets/final/original-base/props/chest_closed.png",
+    "adoptedNativeReplacement": {
+      "id": "original-base__chest_closed",
+      "file": "runtime-overrides-v3/assets/ui-icons/original-base__chest_closed.png",
+      "sha256": "9c3c3983516ea59a6e7736e03be262c2c77703185b172898ceb8506a05169578",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "pivot": [
+        0.5,
+        0.125
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baselineFile": "assets/final/original-base/props/chest_closed.png",
+      "baselineSha256": "e6ea6057fe8369fc53e19cf7ab70e47b2cb4cd23291545f31339f20fcbe72682",
+      "nativeCandidate": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\18-chest-states.png",
+      "nativeCandidateSha256": "cbd458db7b6333de60d92e21c21d171eb48ecfad97c8eff6b43f5e5d45c2ca6a",
+      "sourceGroup": 18,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\18-chest-states.generation.json",
+      "nativeGenerationRecordSha256": "2c2db231e809842b85a3222c4c83aa9e84faa7e1ac0790119a16f27e89c5f11d",
+      "actualReferenceImagesForNativeCandidate": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\chest_states_atlas.png",
+          "purpose": "宝箱三态身份、铰链与状态顺序",
+          "sha256": "23d8f6e1bf34c9f5e21986383de3fb03d1270c4cc2090ba63a3ae04209d12ffe",
+          "actualInputForNativeCandidate": true
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+          "purpose": "已采用Q版道童的配色与手绘材质",
+          "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+          "actualInputForNativeCandidate": true
+        }
+      ],
+      "userAdoptionApproved": true,
+      "approvalEvidence": "2026-11-28 explicit user reply confirming26candidate visual direction and formal integration.",
+      "operation": "Measured semantic crop; uniform premultiplied-alpha Lanczos sampling; prior visible center/foot baseline registration; alpha<=1 numerical tails cleared.",
+      "transform": {
+        "atlasRegion": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "visibleBBoxAlpha16InRegion": [
+          83,
+          156,
+          650,
+          659
+        ],
+        "fringeCropInRegion": [
+          75,
+          148,
+          658,
+          667
+        ],
+        "scale": 0.6278659611992945,
+        "resizedSize": [
+          366,
+          326
+        ],
+        "offsetTopLeft": [
+          73,
+          127
+        ],
+        "clearedAlpha1PixelCount": 2819,
+        "nativeDetailIncreased": false,
+        "sourceRegionEdgeAlpha16Count": 0
+      },
+      "measurements": {
+        "alphaRange": [
+          0,
+          255
+        ],
+        "visibleBBoxAlpha16": [
+          78,
+          132,
+          434,
+          448
+        ],
+        "outerEdgeAlphaMax": 0
+      },
+      "normalizationComplete": true,
+      "runtimeSourceStatus": "adopted-user-approved-reference-refresh",
+      "realCombatGameplayVerified": false,
+      "sourceLayer": "approved-reference-refresh-v3"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

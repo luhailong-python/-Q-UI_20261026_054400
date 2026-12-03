@@ -1,0 +1,112 @@
+{
+  "outputFile": "images/library/zhu-bajie/fullbody.png",
+  "outputSha256": "e76fd867b6242df5021b467026ad7bd5d009a87e2b77745c431ca6eee75224e4",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\zhu-bajie-candidate.png",
+  "sourceSha256": "e76fd867b6242df5021b467026ad7bd5d009a87e2b77745c431ca6eee75224e4",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\zhu-bajie-candidate.png",
+      "sha256": "e76fd867b6242df5021b467026ad7bd5d009a87e2b77745c431ca6eee75224e4",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\zhu-bajie-before-rake-repair.png",
+      "purpose": "本轮猪八戒实际原画的独立透明切片；锁定身份、服饰、站姿和持耙位置，仅把错误八齿修成九齿",
+      "sha256": "745833da65e7c0ad28ff5b4d1027fde74b10826304bfbe9e308739d547681dbb"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "User-adopted literary-character picture library; inherited native inputs are not new AI calls for technical portraits/cards.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/edbcf4d70ad5d38667d874f2628a782659b8b9ff64e1aaa28660ac5da923f77e.json",
+      "sha256": "edbcf4d70ad5d38667d874f2628a782659b8b9ff64e1aaa28660ac5da923f77e",
+      "purpose": "该人物图片的技术来源与真实母图引用链；制作期待采用字段为历史快照",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\main-cast-manifest.json"
+    },
+    {
+      "file": "evidence/6801f0d15d65bd43e6e43d18f458adb579eef775abe4195b11f34bdd92d302bb.json",
+      "sha256": "6801f0d15d65bd43e6e43d18f458adb579eef775abe4195b11f34bdd92d302bb",
+      "purpose": "人物实际附参考母图／修复调用原记录",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\rake-repair-generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "zhu-bajie",
+    "name": "猪八戒",
+    "novelGroup": "journey-west",
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\zhu-bajie-candidate.png",
+    "relativeFile": "../classic-heroes-expansion-20261130/journey-west/zhu-bajie-candidate.png",
+    "sha256": "e76fd867b6242df5021b467026ad7bd5d009a87e2b77745c431ca6eee75224e4",
+    "size": [
+      788,
+      788
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "visibleBounds": [
+      121,
+      50,
+      666,
+      750
+    ],
+    "alphaOneTailPixelsCleared": 12230,
+    "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\zhu-bajie-nine-teeth-native.png",
+    "nativeSha256": "a3c6796e4ce0eae92df0d0fca66459f56f747014984a94f99a00fa6c92d40060",
+    "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\rake-repair-generation.json",
+    "nativeGenerationRecordSha256": "6801f0d15d65bd43e6e43d18f458adb579eef775abe4195b11f34bdd92d302bb",
+    "actualReferenceImagesForLastNativeAICall": [
+      {
+        "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\zhu-bajie-before-rake-repair.png",
+        "sha256": "745833da65e7c0ad28ff5b4d1027fde74b10826304bfbe9e308739d547681dbb",
+        "purpose": "本轮猪八戒实际原画的独立透明切片；锁定身份、服饰、站姿和持耙位置，仅把错误八齿修成九齿",
+        "actuallyViewed": true
+      }
+    ],
+    "normalization": {
+      "type": "Corrected native tight crop, premultiplied-alpha Lanczos downsample and transparent registration",
+      "nativeVisibleBox": [
+        205,
+        76,
+        1060,
+        1174
+      ],
+      "scale": 0.6375227686703097,
+      "paste": [
+        121,
+        50
+      ],
+      "oldEightToothAtlasVersionNotSelected": true,
+      "nineToothCountActuallyReviewed": true
+    },
+    "technicalChecksPassed": true,
+    "userVisualAccepted": false,
+    "inExistingRuntime242": false,
+    "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\rake-repair-generation.json",
+    "generationRecordSha256": "6801f0d15d65bd43e6e43d18f458adb579eef775abe4195b11f34bdd92d302bb",
+    "actualReferenceImages": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\journey-west\\zhu-bajie-before-rake-repair.png",
+        "purpose": "本轮猪八戒实际原画的独立透明切片；锁定身份、服饰、站姿和持耙位置，仅把错误八齿修成九齿",
+        "sha256": "745833da65e7c0ad28ff5b4d1027fde74b10826304bfbe9e308739d547681dbb"
+      }
+    ],
+    "novel": "西游记",
+    "newInThisBatch": false
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

@@ -1,0 +1,113 @@
+{
+  "outputFile": "images/library/diao-chan/fullbody.png",
+  "outputSha256": "bf5ea2f85400d4c0b5c88b0fef4066d29b4b033e9f4862dd9a7f6b6e65a713df",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\diao-chan-candidate.png",
+  "sourceSha256": "bf5ea2f85400d4c0b5c88b0fef4066d29b4b033e9f4862dd9a7f6b6e65a713df",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\diao-chan-candidate.png",
+      "sha256": "bf5ea2f85400d4c0b5c88b0fef4066d29b4b033e9f4862dd9a7f6b6e65a713df",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+      "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+      "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+      "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+      "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "User-adopted literary-character picture library; inherited native inputs are not new AI calls for technical portraits/cards.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/edbcf4d70ad5d38667d874f2628a782659b8b9ff64e1aaa28660ac5da923f77e.json",
+      "sha256": "edbcf4d70ad5d38667d874f2628a782659b8b9ff64e1aaa28660ac5da923f77e",
+      "purpose": "该人物图片的技术来源与真实母图引用链；制作期待采用字段为历史快照",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\main-cast-manifest.json"
+    },
+    {
+      "file": "evidence/a0897d21d5d8dd46a15a0f9f0e78ac0644717680515a6aa72a34847bf688aca5.json",
+      "sha256": "a0897d21d5d8dd46a15a0f9f0e78ac0644717680515a6aa72a34847bf688aca5",
+      "purpose": "人物实际附参考母图／修复调用原记录",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "diao-chan",
+    "name": "貂蝉",
+    "novel": "三国演义",
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\diao-chan-candidate.png",
+    "sha256": "bf5ea2f85400d4c0b5c88b0fef4066d29b4b033e9f4862dd9a7f6b6e65a713df",
+    "size": [
+      788,
+      788
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "visibleBounds": [
+      111,
+      32,
+      606,
+      756
+    ],
+    "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\native.png",
+    "nativeSha256": "b403300440d525f3de270f407151061b8a567dc9168e8db44e18156a499a3fa1",
+    "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\three-kingdoms\\batch-b\\generation.json",
+    "generationRecordSha256": "a0897d21d5d8dd46a15a0f9f0e78ac0644717680515a6aa72a34847bf688aca5",
+    "actualReferenceImages": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+        "purpose": "已确认同类英雄2.5头身、玉绿象牙暖金配色、高清手绘衣纹",
+        "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\three-kingdoms\\native.png",
+        "purpose": "本项目原创军师和武将的铠甲、头饰、兵器材质与Q版轮廓",
+        "sha256": "ce125832e103333f3c702a79951bd44ea14bbcbdf5f62d71d52aa9f2467fbf9b"
+      }
+    ],
+    "normalization": {
+      "type": "native-pixel rectangular extraction,32px transparent padding; no resampling/repaint",
+      "cropBox": [
+        1448,
+        0,
+        2172,
+        724
+      ],
+      "padding": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "alphaOneTailPixelsCleared": 25628,
+      "strongSourceSilhouetteClipped": false
+    },
+    "technicalChecksPassed": true,
+    "visualReviewPassed": true,
+    "userVisualAccepted": false,
+    "inExistingRuntime242": false,
+    "novelGroup": "three-kingdoms",
+    "relativeFile": "three-kingdoms/diao-chan-candidate.png",
+    "newInThisBatch": true
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

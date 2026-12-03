@@ -1,0 +1,112 @@
+{
+  "outputFile": "images/runtime/preserved-ui__bg_courtyard_landscape.png",
+  "outputSha256": "049e8d5a54b89e83c2c243733c37429479f927c819ebda33a5327adc5675d8b2",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_landscape-spring-native.png",
+  "sourceSha256": "049e8d5a54b89e83c2c243733c37429479f927c819ebda33a5327adc5675d8b2",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_landscape-spring-native.png",
+      "sha256": "049e8d5a54b89e83c2c243733c37429479f927c819ebda33a5327adc5675d8b2",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\backgrounds\\bg_courtyard_landscape.png",
+      "purpose": "本项目已验同类庭院：精确镜头/建筑道路位置、道家Q版环境画法和青玉象牙暖金材质；仅新增春节物件并压制不合新口径的过亮灯笼",
+      "sha256": "86b72a2c6dd4fdac1e04d58feff5839bcd0f445143955800b388a4df16524fe3",
+      "actuallyViewed": true
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "Current referenced Spring courtyard edit; actual input image identity recorded.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/0152f88005b12fa351ac4092d5565c651574856cce23438bf729d0bcf06b60db.json",
+      "sha256": "0152f88005b12fa351ac4092d5565c651574856cce23438bf729d0bcf06b60db",
+      "purpose": "实际附图春节庭院母图调用记录",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\landscape-generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "preserved-ui__bg_courtyard_landscape",
+    "name": "bg_courtyard_landscape",
+    "file": "assets/final/preserved-ui/backgrounds/bg_courtyard_landscape.png",
+    "kind": "preserved-ui",
+    "size": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "alphaRange": null,
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "86b72a2c6dd4fdac1e04d58feff5839bcd0f445143955800b388a4df16524fe3",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\backgrounds\\bg_courtyard_landscape.png",
+    "sourceSha256": "86b72a2c6dd4fdac1e04d58feff5839bcd0f445143955800b388a4df16524fe3",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "preserved-user-approved-ui",
+    "state": "normal",
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "preserved-baseline",
+    "currentApprovedPictureSelection": {
+      "id": "preserved-ui__bg_courtyard_landscape",
+      "logicalSource": "assets/backgrounds/bg_courtyard_landscape.png",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_landscape-spring-native.png",
+      "sha256": "049e8d5a54b89e83c2c243733c37429479f927c819ebda33a5327adc5675d8b2",
+      "source": "approved Spring courtyard",
+      "unityVerifiedForThisNewSelection": false
+    },
+    "oldMetadataIsHistorical": true,
+    "springBackground": {
+      "id": "bg_courtyard_landscape",
+      "orientation": "landscape",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_landscape-spring-native.png",
+      "sha256": "049e8d5a54b89e83c2c243733c37429479f927c819ebda33a5327adc5675d8b2",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\landscape-generation.json",
+      "generationRecordSha256": "0152f88005b12fa351ac4092d5565c651574856cce23438bf729d0bcf06b60db",
+      "actualReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\backgrounds\\bg_courtyard_landscape.png",
+          "purpose": "本项目已验同类庭院：精确镜头/建筑道路位置、道家Q版环境画法和青玉象牙暖金材质；仅新增春节物件并压制不合新口径的过亮灯笼",
+          "sha256": "86b72a2c6dd4fdac1e04d58feff5839bcd0f445143955800b388a4df16524fe3",
+          "actuallyViewed": true
+        }
+      ],
+      "userVisualAccepted": false,
+      "technicalChecksPassed": true,
+      "normalization": "byte-identical copy of native RGB output; no resize/crop"
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

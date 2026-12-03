@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "18-chest-states",
+  "sourceGroup": 18,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\chest_states_atlas.png",
+  "sourceSha256": "23d8f6e1bf34c9f5e21986383de3fb03d1270c4cc2090ba63a3ae04209d12ffe",
+  "historicalInputFactsPreserved": true,
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "actualModel": null,
+  "actualQuality": null,
+  "modelQualityDisclosure": "Builtin tool exposes no model/quality selector or returned model identity.",
+  "actualSubmittedToolArguments": {
+    "prompt": "Use case: precise-object-edit. Repaint one clean THREE-state chest strip as a new reference-guided candidate for 一符镇万妖 Daoist chibi game. Image 1 is the exact SAME chest identity across all three states, camera/hinge authority. Image 2 is fine hand-painted jade/ivory/mellow gold material/style authority only, no character to draw. Wide 3:1 strip, EXACT three isolated sprites in three equal horizontal cells, left CLOSED, middle lid 35 degrees OPENING, right lid 75 degrees OPEN. Chest has soft rounded jade cloud-panel faces, ivory structural rim, narrow mellow gold corner fittings, green cloud clasp and four rounded feet. Same chest base scale, position, angle, shading and identity in every cell; lid rotates around rear hinge and stays attached, small warm interior light for middle and right without spilling to other cells. Fully fit every chest including lid and feet in central 72% of cell, wide transparent gutters and outer margins. High-definition hand-painted Daoist Q aesthetic, readable at 128px, no realistic rendering or plastic. TRUE transparent background, no floor shadow, no backdrop, no words, labels, coins, additional objects, UI frames, grid or checkerboard. Preserve exact 3-state count and sequence.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\chest_states_atlas.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\ui-kit\\chest_states_atlas.png",
+      "purpose": "宝箱三态身份、铰链与状态顺序",
+      "sha256": "23d8f6e1bf34c9f5e21986383de3fb03d1270c4cc2090ba63a3ae04209d12ffe",
+      "actuallyViewed": true,
+      "viewedAtUtc": "2026-11-28T13:51:10.783Z",
+      "viewMethod": "original opened; actual image visually inspected directly or via a faithful full-image reduced inspection preview",
+      "inspectionPreview": null
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "purpose": "已采用Q版道童的配色与手绘材质",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "actuallyViewed": true,
+      "viewedAtUtc": "2026-11-28T13:51:10.783Z",
+      "viewMethod": "original opened; actual image visually inspected directly or via a faithful full-image reduced inspection preview",
+      "inspectionPreview": null
+    }
+  ],
+  "actualCallCompleted": true,
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a181fa-1d1a-7e70-a40d-92378e616268\\exec-73f9ff10-382f-44f6-ace1-1289c286fa10.png",
+  "toolResultRecordedAtUtc": "2026-11-28T14:32:28.166262+00:00",
+  "nativeFileMtimeObservedUtc": "2026-11-28T13:52:39.376998+00:00",
+  "timeEvidence": "Native file mtime observed; not claimed as exact remote generation time.",
+  "output": {
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\18-chest-states.png",
+    "width": 2172,
+    "height": 724,
+    "mode": "RGBA",
+    "sha256": "cbd458db7b6333de60d92e21c21d171eb48ecfad97c8eff6b43f5e5d45c2ca6a",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "alphaZeroFraction": 0.5604822298871626,
+    "outerBorderAlphaMax": 0,
+    "byteIdenticalToToolSavedNative": true
+  },
+  "formalReplacement": false,
+  "userVisualApproval": false,
+  "visualReview": {
+    "viewed": true,
+    "method": "Tool result and actual local light/dark alpha composite contact sheet",
+    "note": "闭合、开启中、打开三态身份保持；盖角与基座须在实际切片注册后验连播，当前仅静态候选。",
+    "style": "Daoist chibi jade/ivory/mellow gold hand-painted",
+    "normalizationCompleted": false,
+    "animationCompatibilityVerified": false,
+    "unityVerified": false
+  },
+  "candidateStatus": "pending-user-visual-review-and-production-normalization"
+}

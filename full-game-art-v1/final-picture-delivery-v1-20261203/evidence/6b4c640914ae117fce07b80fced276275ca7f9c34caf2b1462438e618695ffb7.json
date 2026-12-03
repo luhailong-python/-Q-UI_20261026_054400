@@ -1,0 +1,1625 @@
+{
+  "screen": "survival_results_loss",
+  "title": "暂歇再战",
+  "orientation": "portrait",
+  "state": "loss",
+  "file": "designs/spring/functional/portrait/survival_results_loss.png",
+  "canvas": [
+    1080,
+    1920
+  ],
+  "assets": [
+    {
+      "asset": "assets/context/bg_courtyard_portrait.png",
+      "rectTopLeft": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "renderMode": "cover",
+      "springDefaultBackground": true
+    },
+    {
+      "asset": "assets/ui-kit/panel_main.png",
+      "rectTopLeft": [
+        44,
+        80,
+        992,
+        1760
+      ],
+      "borderLeftBottomRightTop": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "renderMode": "Sliced"
+    },
+    {
+      "asset": "assets/ui-kit/title_plate.png",
+      "rectTopLeft": [
+        180,
+        48,
+        720,
+        150
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "renderMode": "contain"
+    },
+    {
+      "asset": "assets/heroes/hero_daotong.png",
+      "rectTopLeft": [
+        345,
+        240,
+        390,
+        510
+      ],
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "renderMode": "contain"
+    },
+    {
+      "asset": "assets/ui-kit/panel_small.png",
+      "rectTopLeft": [
+        130,
+        890,
+        390,
+        200
+      ],
+      "borderLeftBottomRightTop": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "renderMode": "Sliced"
+    },
+    {
+      "asset": "assets/ui-kit/panel_small.png",
+      "rectTopLeft": [
+        560,
+        890,
+        390,
+        200
+      ],
+      "borderLeftBottomRightTop": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "renderMode": "Sliced"
+    },
+    {
+      "asset": "assets/ui-kit/panel_small.png",
+      "rectTopLeft": [
+        130,
+        1135,
+        390,
+        200
+      ],
+      "borderLeftBottomRightTop": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "renderMode": "Sliced"
+    },
+    {
+      "asset": "assets/ui-kit/panel_small.png",
+      "rectTopLeft": [
+        560,
+        1135,
+        390,
+        200
+      ],
+      "borderLeftBottomRightTop": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "renderMode": "Sliced"
+    },
+    {
+      "asset": "assets/ui-kit/button_secondary.png",
+      "rectTopLeft": [
+        145,
+        1530,
+        790,
+        100
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        50,
+        34,
+        50,
+        34
+      ],
+      "originalBorderLeftBottomRightTop": [
+        50,
+        34,
+        50,
+        34
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        120,
+        34,
+        120,
+        34
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          120,
+          120
+        ],
+        "endUniformScale": 0.7092198581560284,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 120.0,
+        "originalTextAndInteractionRectUnchanged": true
+      },
+      "interactableSuggested": true
+    },
+    {
+      "asset": "assets/ui-kit/button_primary.png",
+      "rectTopLeft": [
+        145,
+        1680,
+        790,
+        100
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        50,
+        34,
+        50,
+        34
+      ],
+      "originalBorderLeftBottomRightTop": [
+        50,
+        34,
+        50,
+        34
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        120,
+        34,
+        120,
+        34
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          120,
+          120
+        ],
+        "endUniformScale": 0.704225352112676,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 120.0,
+        "originalTextAndInteractionRectUnchanged": true
+      },
+      "interactableSuggested": true
+    }
+  ],
+  "texts": [
+    {
+      "text": "暂歇再战",
+      "rectTopLeft": [
+        250,
+        65,
+        580,
+        90
+      ],
+      "fontPixels": 58,
+      "fontRole": "heading",
+      "color": "#fff0d0",
+      "align": "center",
+      "strokePixels": 1,
+      "strokeColor": "#173f35",
+      "dynamic": true
+    },
+    {
+      "text": "山门试炼",
+      "rectTopLeft": [
+        180,
+        755,
+        720,
+        65
+      ],
+      "fontPixels": 43,
+      "fontRole": "heading",
+      "color": "#173f35",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "本局铜钱",
+      "rectTopLeft": [
+        155,
+        920,
+        340,
+        55
+      ],
+      "fontPixels": 29,
+      "fontRole": "body",
+      "color": "#607364",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "80",
+      "rectTopLeft": [
+        155,
+        990,
+        340,
+        65
+      ],
+      "fontPixels": 43,
+      "fontRole": "heading",
+      "color": "#173f35",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "击败灵影",
+      "rectTopLeft": [
+        585,
+        920,
+        340,
+        55
+      ],
+      "fontPixels": 29,
+      "fontRole": "body",
+      "color": "#607364",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "96",
+      "rectTopLeft": [
+        585,
+        990,
+        340,
+        65
+      ],
+      "fontPixels": 43,
+      "fontRole": "heading",
+      "color": "#173f35",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "造成伤害",
+      "rectTopLeft": [
+        155,
+        1165,
+        340,
+        55
+      ],
+      "fontPixels": 29,
+      "fontRole": "body",
+      "color": "#607364",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "4,860",
+      "rectTopLeft": [
+        155,
+        1235,
+        340,
+        65
+      ],
+      "fontPixels": 43,
+      "fontRole": "heading",
+      "color": "#173f35",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "受到伤害",
+      "rectTopLeft": [
+        585,
+        1165,
+        340,
+        55
+      ],
+      "fontPixels": 29,
+      "fontRole": "body",
+      "color": "#607364",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "1,280",
+      "rectTopLeft": [
+        585,
+        1235,
+        340,
+        65
+      ],
+      "fontPixels": 43,
+      "fontRole": "heading",
+      "color": "#173f35",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "返回游历",
+      "rectTopLeft": [
+        165,
+        1535,
+        750,
+        90
+      ],
+      "fontPixels": 30,
+      "fontRole": "heading",
+      "color": "#173f35",
+      "align": "center",
+      "strokePixels": 0,
+      "strokeColor": null,
+      "dynamic": true
+    },
+    {
+      "text": "再次试炼",
+      "rectTopLeft": [
+        165,
+        1685,
+        750,
+        90
+      ],
+      "fontPixels": 30,
+      "fontRole": "heading",
+      "color": "#fff0d0",
+      "align": "center",
+      "strokePixels": 1,
+      "strokeColor": "#173f35",
+      "dynamic": true
+    }
+  ],
+  "primitives": [
+    {
+      "type": "theme-background-substitution",
+      "rectTopLeft": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "originalType": "solid-background",
+      "originalColor": "#aac1ac",
+      "asset": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\context\\bg_courtyard_portrait.png",
+      "replacedBeforeAllContent": true
+    }
+  ],
+  "sha256": "3acb05daea8b08192b2816561d9081f71f40951638aacd264d399f61de7e829a",
+  "content": {
+    "outcome": "loss",
+    "statistics": {
+      "本局铜钱": "80",
+      "击败灵影": "96",
+      "造成伤害": "4,860",
+      "受到伤害": "1,280"
+    },
+    "sourceStatistics": [
+      "coins",
+      "kills",
+      "damageDealt",
+      "damageTaken"
+    ],
+    "allValuesIllustrative": true
+  },
+  "operation": "Static composition of original hand-painted PNGs and independent Chinese text",
+  "unityVerified": false,
+  "springDecorations": [],
+  "springComponentDecorations": [
+    {
+      "logicalSource": "original-monsters-v1/assets/ui-kit/panel_main.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "componentSha256": "547d0901a952ecdcaba4ab4563522ff11f5e31238a13150f83cd13dd510048fa",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "decorationMaskSha256": "d4f5cd56bbe5a8f7e17e748a63f17d8b05b91fa5eafb0a0d9c68d649fe9b82d2",
+      "rectTopLeft": [
+        44,
+        80,
+        992,
+        1760
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        100,
+        100,
+        100,
+        100
+      ],
+      "springTreatment": "Spring Fu panel corner, leaving central content unchanged",
+      "placementsInNativeComponent": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            4,
+            4,
+            22,
+            30
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "original-monsters-v1/assets/ui-kit/title_plate.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "componentSha256": "c36cff001aed4edf7c99b44c93d191b757c50f67047527783f1c8530a327d7a2",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "decorationMaskSha256": "a22f18ea807fa452d0a35bc4a1d920af0ca3347217922f372ffe2f2bd117517e",
+      "rectTopLeft": [
+        262,
+        48,
+        555,
+        150
+      ],
+      "renderMode": "contain",
+      "borderLeftBottomRightTop": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "springTreatment": "left red lantern + right Fu corner outside centered title field",
+      "placementsInNativeComponent": [
+        {
+          "part": "lantern-left",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\lantern-left.png",
+          "inputSha256": "98e7f509e995f38af67bb0a127b8a17ea403cf3d9f5abec780adfb4955acb6f8",
+          "rectTopLeft": [
+            6,
+            4,
+            48,
+            87
+          ],
+          "opacity": 255
+        },
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            504,
+            4,
+            52,
+            70
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "original-monsters-v1/assets/ui-kit/panel_small.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "componentSha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "decorationMaskSha256": "378377a90e350071c583a52e36fe13e4fc732c7e9973d84e143a0e180f292470",
+      "rectTopLeft": [
+        130,
+        890,
+        390,
+        200
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "springTreatment": "Spring Fu panel corner, leaving central content unchanged",
+      "placementsInNativeComponent": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            4,
+            4,
+            10,
+            14
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "original-monsters-v1/assets/ui-kit/panel_small.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "componentSha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "decorationMaskSha256": "378377a90e350071c583a52e36fe13e4fc732c7e9973d84e143a0e180f292470",
+      "rectTopLeft": [
+        560,
+        890,
+        390,
+        200
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "springTreatment": "Spring Fu panel corner, leaving central content unchanged",
+      "placementsInNativeComponent": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            4,
+            4,
+            10,
+            14
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "original-monsters-v1/assets/ui-kit/panel_small.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "componentSha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "decorationMaskSha256": "378377a90e350071c583a52e36fe13e4fc732c7e9973d84e143a0e180f292470",
+      "rectTopLeft": [
+        130,
+        1135,
+        390,
+        200
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "springTreatment": "Spring Fu panel corner, leaving central content unchanged",
+      "placementsInNativeComponent": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            4,
+            4,
+            10,
+            14
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "original-monsters-v1/assets/ui-kit/panel_small.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "componentSha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "decorationMaskSha256": "378377a90e350071c583a52e36fe13e4fc732c7e9973d84e143a0e180f292470",
+      "rectTopLeft": [
+        560,
+        1135,
+        390,
+        200
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "springTreatment": "Spring Fu panel corner, leaving central content unchanged",
+      "placementsInNativeComponent": [
+        {
+          "part": "fu",
+          "inputFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "inputSha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "rectTopLeft": [
+            4,
+            4,
+            10,
+            14
+          ],
+          "opacity": 255
+        }
+      ],
+      "completeEndTransform": null,
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "original-monsters-v1/assets/ui-kit/button_secondary.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\button_secondary.png",
+      "componentSha256": "52fc60c63a5f97b04c3748614d970afbf9667f9b207c779fcf21f7620ebf3471",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\original-monsters-v1\\assets\\ui-kit\\button_secondary.png",
+      "decorationMaskSha256": "0287a7c553501023adea8b9f9511658c86c6c0fb38342b20921c895771e3fa53",
+      "rectTopLeft": [
+        145,
+        1530,
+        790,
+        100
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        120,
+        34,
+        120,
+        34
+      ],
+      "springTreatment": "referenced native Spring secondary normal; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "placementsInNativeComponent": [],
+      "completeEndTransform": {
+        "nativeEndWidths": [
+          120,
+          120
+        ],
+        "endUniformScale": 0.7092198581560284,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 120.0,
+        "originalTextAndInteractionRectUnchanged": true
+      },
+      "compactSourceSnapshot": null
+    },
+    {
+      "logicalSource": "original-monsters-v1/assets/ui-kit/button_primary.png",
+      "componentFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\button_primary.png",
+      "componentSha256": "ab0166d0708a1ebb3e849da83e9fddd557fd20b277cef6d8654cf9853569c9db",
+      "decorationMaskFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\spring-component-masks\\original-monsters-v1\\assets\\ui-kit\\button_primary.png",
+      "decorationMaskSha256": "b9c7ae91bc44fadfba3742872c7cece64ed9f3b5687d257d8bd5d64884b66e91",
+      "rectTopLeft": [
+        145,
+        1680,
+        790,
+        100
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        120,
+        34,
+        120,
+        34
+      ],
+      "springTreatment": "referenced native Spring primary normal; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "placementsInNativeComponent": [],
+      "completeEndTransform": {
+        "nativeEndWidths": [
+          120,
+          120
+        ],
+        "endUniformScale": 0.704225352112676,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 120.0,
+        "originalTextAndInteractionRectUnchanged": true
+      },
+      "compactSourceSnapshot": null
+    }
+  ],
+  "inheritedSourceScreens": [],
+  "textProtection": {
+    "method": "Actual ImageDraw.text glyph ink with same font, position, stroke, anchor and spacing; decoration-only alpha transformed with actual contain/nine-slice/opacity",
+    "actualTextDrawCount": 12,
+    "textInkPixels": 17898,
+    "springDecorationInkOverlapPixels": 0,
+    "springDecorationInkOverlapBounds": null,
+    "passed": true,
+    "sourceBusinessTextFitGuardsExecuted": true,
+    "manualLegibilityAccepted": false
+  },
+  "legacyFrozenLayout": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\designs\\functional\\portrait\\survival_results_loss.layout.json",
+  "legacyRecipeExecutedInShadow": true,
+  "notASeparateAIGeneration": true,
+  "orderedRenderEvents": [
+    {
+      "order": 0,
+      "kind": "begin-source-screen",
+      "group": "functional",
+      "screen": "survival_results_loss"
+    },
+    {
+      "order": 1,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\context\\bg_courtyard_portrait.png",
+      "readSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "actualInputSourceSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/context/bg_courtyard_portrait.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "recoverySha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 2,
+      "kind": "replace-default-solid-background",
+      "originalColor": "#aac1ac",
+      "actualInput": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\context\\bg_courtyard_portrait.png",
+      "beforeContent": true
+    },
+    {
+      "order": 3,
+      "kind": "sprite",
+      "args": [
+        "panel_main",
+        [
+          44,
+          80,
+          992,
+          1760
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 4,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "readSha256": "547d0901a952ecdcaba4ab4563522ff11f5e31238a13150f83cd13dd510048fa",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "actualInputSourceSha256": "547d0901a952ecdcaba4ab4563522ff11f5e31238a13150f83cd13dd510048fa",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/panel_main.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "recoverySha256": "547d0901a952ecdcaba4ab4563522ff11f5e31238a13150f83cd13dd510048fa",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 5,
+      "kind": "sprite",
+      "args": [
+        "title_plate",
+        [
+          180,
+          48,
+          720,
+          150
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 6,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "readSha256": "c36cff001aed4edf7c99b44c93d191b757c50f67047527783f1c8530a327d7a2",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "actualInputSourceSha256": "c36cff001aed4edf7c99b44c93d191b757c50f67047527783f1c8530a327d7a2",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/title_plate.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "recoverySha256": "c36cff001aed4edf7c99b44c93d191b757c50f67047527783f1c8530a327d7a2",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 7,
+      "kind": "text",
+      "args": [
+        "暂歇再战",
+        [
+          250,
+          65,
+          580,
+          90
+        ],
+        58,
+        "#fff0d0",
+        true
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 8,
+      "kind": "actual-text-ink",
+      "text": "暂歇再战",
+      "xy": [
+        424,
+        69
+      ],
+      "strokeWidth": 1
+    },
+    {
+      "order": 9,
+      "kind": "sprite",
+      "args": [
+        "hero_daotong",
+        [
+          345,
+          240,
+          390,
+          510
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 10,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\heroes\\hero_daotong.png",
+      "readSha256": "78ea2578b82a071d08ee5abe1090294553dbefe6894e7c07bf80bb45ba191773",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\selected-runtime-inputs\\original-monsters-v1\\assets\\heroes\\hero_daotong.png",
+      "actualInputSourceSha256": "78ea2578b82a071d08ee5abe1090294553dbefe6894e7c07bf80bb45ba191773",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/heroes/hero_daotong.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\selected-runtime-inputs\\original-monsters-v1\\assets\\heroes\\hero_daotong.png",
+      "recoverySha256": "78ea2578b82a071d08ee5abe1090294553dbefe6894e7c07bf80bb45ba191773",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 11,
+      "kind": "text",
+      "args": [
+        "山门试炼",
+        [
+          180,
+          755,
+          720,
+          65
+        ],
+        43
+      ],
+      "kwargs": {
+        "head": true
+      }
+    },
+    {
+      "order": 12,
+      "kind": "actual-text-ink",
+      "text": "山门试炼",
+      "xy": [
+        454,
+        757
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "sprite",
+      "args": [
+        "panel_small",
+        [
+          130,
+          890,
+          390,
+          200
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 14,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "readSha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "actualInputSourceSha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/panel_small.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "recoverySha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 15,
+      "kind": "text",
+      "args": [
+        "本局铜钱",
+        [
+          155,
+          920,
+          340,
+          55
+        ],
+        29,
+        "#607364"
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 16,
+      "kind": "actual-text-ink",
+      "text": "本局铜钱",
+      "xy": [
+        267,
+        927
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "text",
+      "args": [
+        "80",
+        [
+          155,
+          990,
+          340,
+          65
+        ],
+        43
+      ],
+      "kwargs": {
+        "head": true
+      }
+    },
+    {
+      "order": 18,
+      "kind": "actual-text-ink",
+      "text": "80",
+      "xy": [
+        305,
+        992
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "sprite",
+      "args": [
+        "panel_small",
+        [
+          560,
+          890,
+          390,
+          200
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 20,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "readSha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "actualInputSourceSha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/panel_small.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "recoverySha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 21,
+      "kind": "text",
+      "args": [
+        "击败灵影",
+        [
+          585,
+          920,
+          340,
+          55
+        ],
+        29,
+        "#607364"
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 22,
+      "kind": "actual-text-ink",
+      "text": "击败灵影",
+      "xy": [
+        697,
+        927
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "text",
+      "args": [
+        "96",
+        [
+          585,
+          990,
+          340,
+          65
+        ],
+        43
+      ],
+      "kwargs": {
+        "head": true
+      }
+    },
+    {
+      "order": 24,
+      "kind": "actual-text-ink",
+      "text": "96",
+      "xy": [
+        735,
+        992
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 25,
+      "kind": "sprite",
+      "args": [
+        "panel_small",
+        [
+          130,
+          1135,
+          390,
+          200
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 26,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "readSha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "actualInputSourceSha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/panel_small.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "recoverySha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 27,
+      "kind": "text",
+      "args": [
+        "造成伤害",
+        [
+          155,
+          1165,
+          340,
+          55
+        ],
+        29,
+        "#607364"
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 28,
+      "kind": "actual-text-ink",
+      "text": "造成伤害",
+      "xy": [
+        267,
+        1172
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 29,
+      "kind": "text",
+      "args": [
+        "4,860",
+        [
+          155,
+          1235,
+          340,
+          65
+        ],
+        43
+      ],
+      "kwargs": {
+        "head": true
+      }
+    },
+    {
+      "order": 30,
+      "kind": "actual-text-ink",
+      "text": "4,860",
+      "xy": [
+        280,
+        1237
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 31,
+      "kind": "sprite",
+      "args": [
+        "panel_small",
+        [
+          560,
+          1135,
+          390,
+          200
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 32,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "readSha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "actualInputSourceSha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/panel_small.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "recoverySha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 33,
+      "kind": "text",
+      "args": [
+        "受到伤害",
+        [
+          585,
+          1165,
+          340,
+          55
+        ],
+        29,
+        "#607364"
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 34,
+      "kind": "actual-text-ink",
+      "text": "受到伤害",
+      "xy": [
+        697,
+        1172
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 35,
+      "kind": "text",
+      "args": [
+        "1,280",
+        [
+          585,
+          1235,
+          340,
+          65
+        ],
+        43
+      ],
+      "kwargs": {
+        "head": true
+      }
+    },
+    {
+      "order": 36,
+      "kind": "actual-text-ink",
+      "text": "1,280",
+      "xy": [
+        710,
+        1237
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 37,
+      "kind": "sprite",
+      "args": [
+        "button_secondary",
+        [
+          145,
+          1530,
+          790,
+          100
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 38,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\button_secondary.png",
+      "readSha256": "52fc60c63a5f97b04c3748614d970afbf9667f9b207c779fcf21f7620ebf3471",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\button_secondary.png",
+      "actualInputSourceSha256": "52fc60c63a5f97b04c3748614d970afbf9667f9b207c779fcf21f7620ebf3471",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/button_secondary.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\button_secondary.png",
+      "recoverySha256": "52fc60c63a5f97b04c3748614d970afbf9667f9b207c779fcf21f7620ebf3471",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 39,
+      "kind": "spring-complete-end-or-compact-transform",
+      "asset": "assets/ui-kit/button_secondary.png",
+      "rectTopLeft": [
+        145,
+        1530,
+        790,
+        100
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        50,
+        34,
+        50,
+        34
+      ],
+      "originalBorderLeftBottomRightTop": [
+        50,
+        34,
+        50,
+        34
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        120,
+        34,
+        120,
+        34
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          120,
+          120
+        ],
+        "endUniformScale": 0.7092198581560284,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 120.0,
+        "originalTextAndInteractionRectUnchanged": true
+      }
+    },
+    {
+      "order": 40,
+      "kind": "spring-effective-render-border",
+      "asset": "assets/ui-kit/button_secondary.png",
+      "rectTopLeft": [
+        145,
+        1530,
+        790,
+        100
+      ],
+      "originalBorderLeftBottomRightTop": [
+        50,
+        34,
+        50,
+        34
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        120,
+        34,
+        120,
+        34
+      ],
+      "interactionRectUnchanged": true
+    },
+    {
+      "order": 41,
+      "kind": "text",
+      "args": [
+        "返回游历",
+        [
+          165,
+          1535,
+          750,
+          90
+        ],
+        30,
+        "#173f35",
+        true
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 42,
+      "kind": "actual-text-ink",
+      "text": "返回游历",
+      "xy": [
+        480,
+        1559
+      ],
+      "strokeWidth": 0
+    },
+    {
+      "order": 43,
+      "kind": "sprite",
+      "args": [
+        "button_primary",
+        [
+          145,
+          1680,
+          790,
+          100
+        ]
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 44,
+      "kind": "read-png",
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\button_primary.png",
+      "readSha256": "ab0166d0708a1ebb3e849da83e9fddd557fd20b277cef6d8654cf9853569c9db",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\button_primary.png",
+      "actualInputSourceSha256": "ab0166d0708a1ebb3e849da83e9fddd557fd20b277cef6d8654cf9853569c9db",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/button_primary.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\button_primary.png",
+      "recoverySha256": "ab0166d0708a1ebb3e849da83e9fddd557fd20b277cef6d8654cf9853569c9db",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "order": 45,
+      "kind": "spring-complete-end-or-compact-transform",
+      "asset": "assets/ui-kit/button_primary.png",
+      "rectTopLeft": [
+        145,
+        1680,
+        790,
+        100
+      ],
+      "renderMode": "sliced",
+      "borderLeftBottomRightTop": [
+        50,
+        34,
+        50,
+        34
+      ],
+      "originalBorderLeftBottomRightTop": [
+        50,
+        34,
+        50,
+        34
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        120,
+        34,
+        120,
+        34
+      ],
+      "alpha": 255,
+      "springCompleteEndTransform": {
+        "nativeEndWidths": [
+          120,
+          120
+        ],
+        "endUniformScale": 0.704225352112676,
+        "onlyBlankCenterResizedHorizontally": true,
+        "reservedOriginalLabelInkWidth": 120.0,
+        "originalTextAndInteractionRectUnchanged": true
+      }
+    },
+    {
+      "order": 46,
+      "kind": "spring-effective-render-border",
+      "asset": "assets/ui-kit/button_primary.png",
+      "rectTopLeft": [
+        145,
+        1680,
+        790,
+        100
+      ],
+      "originalBorderLeftBottomRightTop": [
+        50,
+        34,
+        50,
+        34
+      ],
+      "effectiveRenderBorderLeftBottomRightTop": [
+        120,
+        34,
+        120,
+        34
+      ],
+      "interactionRectUnchanged": true
+    },
+    {
+      "order": 47,
+      "kind": "text",
+      "args": [
+        "再次试炼",
+        [
+          165,
+          1685,
+          750,
+          90
+        ],
+        30,
+        "#fff0d0",
+        true
+      ],
+      "kwargs": {}
+    },
+    {
+      "order": 48,
+      "kind": "actual-text-ink",
+      "text": "再次试炼",
+      "xy": [
+        480,
+        1709
+      ],
+      "strokeWidth": 1
+    },
+    {
+      "order": 49,
+      "kind": "save-new-composition",
+      "args": [
+        "loss",
+        []
+      ],
+      "kwargs": {
+        "title": "暂歇再战",
+        "content": {
+          "outcome": "loss",
+          "statistics": {
+            "本局铜钱": "80",
+            "击败灵影": "96",
+            "造成伤害": "4,860",
+            "受到伤害": "1,280"
+          },
+          "sourceStatistics": [
+            "coins",
+            "kills",
+            "damageDealt",
+            "damageTaken"
+          ],
+          "allValuesIllustrative": true
+        }
+      }
+    }
+  ],
+  "originalBusinessTextSequencePreserved": true,
+  "phase": "spring",
+  "springThemeClaimed": true,
+  "technicalImageInputs": [
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\context\\bg_courtyard_portrait.png",
+      "readSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "actualInputSourceSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/context/bg_courtyard_portrait.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "recoverySha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "readSha256": "547d0901a952ecdcaba4ab4563522ff11f5e31238a13150f83cd13dd510048fa",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "actualInputSourceSha256": "547d0901a952ecdcaba4ab4563522ff11f5e31238a13150f83cd13dd510048fa",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/panel_main.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_main.png",
+      "recoverySha256": "547d0901a952ecdcaba4ab4563522ff11f5e31238a13150f83cd13dd510048fa",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "readSha256": "c36cff001aed4edf7c99b44c93d191b757c50f67047527783f1c8530a327d7a2",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "actualInputSourceSha256": "c36cff001aed4edf7c99b44c93d191b757c50f67047527783f1c8530a327d7a2",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/title_plate.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\title_plate.png",
+      "recoverySha256": "c36cff001aed4edf7c99b44c93d191b757c50f67047527783f1c8530a327d7a2",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\heroes\\hero_daotong.png",
+      "readSha256": "78ea2578b82a071d08ee5abe1090294553dbefe6894e7c07bf80bb45ba191773",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\selected-runtime-inputs\\original-monsters-v1\\assets\\heroes\\hero_daotong.png",
+      "actualInputSourceSha256": "78ea2578b82a071d08ee5abe1090294553dbefe6894e7c07bf80bb45ba191773",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/heroes/hero_daotong.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\selected-runtime-inputs\\original-monsters-v1\\assets\\heroes\\hero_daotong.png",
+      "recoverySha256": "78ea2578b82a071d08ee5abe1090294553dbefe6894e7c07bf80bb45ba191773",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "readSha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "actualInputSourceSha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/panel_small.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\panel_small.png",
+      "recoverySha256": "00be9232e410e497e956c64a5731ee7662476f6c9eeccc77ecf7f47c591e12a3",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\button_secondary.png",
+      "readSha256": "52fc60c63a5f97b04c3748614d970afbf9667f9b207c779fcf21f7620ebf3471",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\button_secondary.png",
+      "actualInputSourceSha256": "52fc60c63a5f97b04c3748614d970afbf9667f9b207c779fcf21f7620ebf3471",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/button_secondary.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\button_secondary.png",
+      "recoverySha256": "52fc60c63a5f97b04c3748614d970afbf9667f9b207c779fcf21f7620ebf3471",
+      "recoveryFileExistsAtRender": true
+    },
+    {
+      "readFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\assets\\ui-kit\\button_primary.png",
+      "readSha256": "ab0166d0708a1ebb3e849da83e9fddd557fd20b277cef6d8654cf9853569c9db",
+      "type": "copied-component",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\button_primary.png",
+      "actualInputSourceSha256": "ab0166d0708a1ebb3e849da83e9fddd557fd20b277cef6d8654cf9853569c9db",
+      "byteIdenticalToCopiedInput": true,
+      "themeInput": true,
+      "logicalProjectRelative": "original-monsters-v1/assets/ui-kit/button_primary.png",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\button_primary.png",
+      "recoverySha256": "ab0166d0708a1ebb3e849da83e9fddd557fd20b277cef6d8654cf9853569c9db",
+      "recoveryFileExistsAtRender": true
+    }
+  ]
+}

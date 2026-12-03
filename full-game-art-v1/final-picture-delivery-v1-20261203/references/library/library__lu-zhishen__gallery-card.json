@@ -1,0 +1,270 @@
+{
+  "outputFile": "images/library/lu-zhishen/gallery-card.png",
+  "outputSha256": "22093e06f7d4bc6c1ab3ea9269163d50930102d35c76438f27cd250478d14e86",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\lu-zhishen-card-768x1024.png",
+  "sourceSha256": "22093e06f7d4bc6c1ab3ea9269163d50930102d35c76438f27cd250478d14e86",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\lu-zhishen-card-768x1024.png",
+      "sha256": "22093e06f7d4bc6c1ab3ea9269163d50930102d35c76438f27cd250478d14e86",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+      "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+      "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+      "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+      "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+      "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+      "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "User-adopted literary-character picture library; inherited native inputs are not new AI calls for technical portraits/cards.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/b23e10090147aa5c0c6412bf3c193974d5f9ec5c91de3c732e3b8fcb9e717b9d.json",
+      "sha256": "b23e10090147aa5c0c6412bf3c193974d5f9ec5c91de3c732e3b8fcb9e717b9d",
+      "purpose": "该人物图片的技术来源与真实母图引用链；制作期待采用字段为历史快照",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\manifest.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "lu-zhishen",
+    "name": "鲁智深",
+    "novel": "水浒传",
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\lu-zhishen-card-768x1024.png",
+    "sha256": "22093e06f7d4bc6c1ab3ea9269163d50930102d35c76438f27cd250478d14e86",
+    "size": [
+      768,
+      1024
+    ],
+    "mode": "RGBA",
+    "technicalInputImages": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\inputs\\characters\\lu-zhishen.png",
+        "archivedFrom": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\lu-zhishen-candidate.png",
+        "sha256": "622d29dad6bd045e5bc65d1206105cf76da7610916c3ac8642f4e224957ee72e",
+        "purpose": "对应人物完整全身原画的实际像素输入，身份/头面/冠饰/角/持物保持一致"
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\inputs\\card_normal.png",
+        "archivedFrom": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\original-monsters-v1\\assets\\ui-kit\\card_normal.png",
+        "sha256": "c48adb92b1ec9c27bee7152b032811d15f6a768577f97be061505290f0fc33c1",
+        "purpose": "本项目本轮春节版同类青玉象牙暖金纸框；等比适配显示尺寸"
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\inputs\\title_ribbon_cloud.png",
+        "archivedFrom": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\title_ribbon_cloud.png",
+        "sha256": "d633540215dc5ac8109ba2b68cab6fc751ef98dfacd90a47cdf80007c3550c43",
+        "purpose": "本轮春节红绸中国结与如意云小型顶饰，保持人物和文字区开阔"
+      }
+    ],
+    "sourceFullBodyImage": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\lu-zhishen-candidate.png",
+    "sourceFullBodySha256": "622d29dad6bd045e5bc65d1206105cf76da7610916c3ac8642f4e224957ee72e",
+    "sourceVisibleBounds": [
+      111,
+      32,
+      660,
+      756
+    ],
+    "sourceCropBox": [
+      103,
+      24,
+      668,
+      764
+    ],
+    "allSourceNonzeroAlphaIncludedInCrop": true,
+    "bodyContainBox": [
+      95,
+      154,
+      578,
+      608
+    ],
+    "bodyResizedSize": [
+      464,
+      608
+    ],
+    "bodyPasteXY": [
+      152,
+      154
+    ],
+    "bodyScaleTarget": 0.8216216216216217,
+    "bodyActualScaleXY": [
+      0.8212389380530973,
+      0.8216216216216217
+    ],
+    "bodyVisibleBoundsOnCard": [
+      158,
+      160,
+      610,
+      756
+    ],
+    "bodyUpscaled": false,
+    "frameSourceCropBox": [
+      12,
+      0,
+      475,
+      704
+    ],
+    "excludedFrameCornerAlphaBounds": [
+      2,
+      2,
+      9,
+      11
+    ],
+    "frameRectangularCropPreservesCompleteFrameBody": true,
+    "frameContainSize": [
+      652,
+      992
+    ],
+    "framePasteXY": [
+      58,
+      16
+    ],
+    "frameDisplayUpscalingAddsNoNativeDetail": true,
+    "springTopDecorationSize": [
+      236,
+      128
+    ],
+    "springTopDecorationPasteXY": [
+      266,
+      12
+    ],
+    "texts": [
+      {
+        "text": "鲁智深",
+        "fontFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\inputs\\fonts\\NotoSansCJKsc-Regular.otf",
+        "fontPixels": 52,
+        "fontSha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+        "anchor": "mm",
+        "xy": [
+          384,
+          805
+        ],
+        "inkBounds": [
+          306,
+          783,
+          462,
+          833
+        ],
+        "fitBox": [
+          140,
+          774,
+          488,
+          70
+        ],
+        "fill": "#244e42",
+        "fits": true
+      },
+      {
+        "text": "水浒传",
+        "fontFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\inputs\\fonts\\NotoSansCJKsc-Regular.otf",
+        "fontPixels": 28,
+        "fontSha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+        "anchor": "mm",
+        "xy": [
+          384,
+          861
+        ],
+        "inkBounds": [
+          342,
+          848,
+          426,
+          876
+        ],
+        "fitBox": [
+          160,
+          840,
+          448,
+          43
+        ],
+        "fill": "#51674f",
+        "fits": true
+      }
+    ],
+    "bodyTextInkOverlapPixels": 0,
+    "bodyDecorationInkOverlapPixels": 0,
+    "decorationTextInkOverlapPixels": 0,
+    "alphaOneTailPixelsCleared": 15560,
+    "edgeAlphaMaximaTopBottomLeftRight": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "characterAncestry": {
+      "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\native.png",
+      "nativeSha256": "26e98e6d0004c67f9c3ba6f1e1b265179c06345d601a9393cb5fbea02ee569dc",
+      "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-expansion-20261130\\water-margin\\generation.json",
+      "generationRecordSha256": "8ab4e1c31e7544c2095637f7057cd531f7641f5e2ec92d74b6d403b2df172ab0",
+      "actualLastAICallReferenceImages": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+          "purpose": "已确认同类英雄的2.5头身、玉绿象牙暖金色材和手绘衣料；不沿用旧身份",
+          "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459"
+        }
+      ],
+      "firstCallStyleReferencesNotSimultaneousLastInputs": [],
+      "originalGenerationRecord": null,
+      "originalGenerationRecordSha256": null
+    },
+    "cardFrameAncestryRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\cards-v1\\records\\card-frame-ancestry.json",
+    "springDecorationAncestryRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+    "springDecorationMotherActualReferences": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+        "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+        "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+        "actuallyViewed": true,
+        "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+        "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+        "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+        "actuallyViewed": true,
+        "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+        "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+        "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+        "actuallyViewed": true,
+        "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入"
+      }
+    ],
+    "referenceMeaning": "本次实际技术输入为上述快照PNG；继承AI参考是过去母图真实调用输入，本次没有AI调用。",
+    "newAIGeneration": false,
+    "actualNewAICalls": 0,
+    "technicalChecksPassed": true,
+    "visualReviewPassed": true,
+    "userVisualAccepted": false,
+    "inExistingRuntime242": false,
+    "newCharacterPlayableOrAbilityBindingClaimed": false
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

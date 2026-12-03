@@ -1,0 +1,2785 @@
+{
+  "actualNewAICalls": 0,
+  "images": [
+    {
+      "id": "preserved-ui__bg_courtyard_landscape",
+      "file": "images/runtime/preserved-ui__bg_courtyard_landscape.png",
+      "referenceFile": "references/runtime/preserved-ui__bg_courtyard_landscape.json",
+      "referenceSha256": "0287cf75bc49d12171cd2fa5073d7abc196302bbe00ac0e4b281c4deae0289eb"
+    },
+    {
+      "id": "preserved-ui__bg_courtyard_portrait",
+      "file": "images/runtime/preserved-ui__bg_courtyard_portrait.png",
+      "referenceFile": "references/runtime/preserved-ui__bg_courtyard_portrait.json",
+      "referenceSha256": "7c75671d46440eb7e262226aa6b5e67e87af7a252c7af98947afda015fb8192e"
+    },
+    {
+      "id": "preserved-ui__hero_demo",
+      "file": "images/runtime/preserved-ui__hero_demo.png",
+      "referenceFile": "references/runtime/preserved-ui__hero_demo.json",
+      "referenceSha256": "290dfbc100b733dc1d58b86ef23a3ccfd1ffd11c582bc03a6de295608336ecf8"
+    },
+    {
+      "id": "preserved-ui__add_round",
+      "file": "images/runtime/preserved-ui__add_round.png",
+      "referenceFile": "references/runtime/preserved-ui__add_round.json",
+      "referenceSha256": "2c66ce88f3f6afd48a77cdf7bbc45b5a46e7e9eb8e2798e6520deca0a338703c"
+    },
+    {
+      "id": "preserved-ui__button_primary",
+      "file": "images/runtime/preserved-ui__button_primary.png",
+      "referenceFile": "references/runtime/preserved-ui__button_primary.json",
+      "referenceSha256": "ef1ee679d69be2cc52b3557d0940189de1da1e02d3a626ca01a228b0a1287211"
+    },
+    {
+      "id": "preserved-ui__button_primary_disabled",
+      "file": "images/runtime/preserved-ui__button_primary_disabled.png",
+      "referenceFile": "references/runtime/preserved-ui__button_primary_disabled.json",
+      "referenceSha256": "4d8bd79b8daec4f0a243b33c843068726c8d627ada6b122ee788b7cbf0e377ee"
+    },
+    {
+      "id": "preserved-ui__button_primary_pressed",
+      "file": "images/runtime/preserved-ui__button_primary_pressed.png",
+      "referenceFile": "references/runtime/preserved-ui__button_primary_pressed.json",
+      "referenceSha256": "ee1e8d93c35968cc3ae54c39393ecc83a45eb9270b8cbfc315697e074acdc1b4"
+    },
+    {
+      "id": "preserved-ui__button_scheme",
+      "file": "images/runtime/preserved-ui__button_scheme.png",
+      "referenceFile": "references/runtime/preserved-ui__button_scheme.json",
+      "referenceSha256": "baf79d59bae8027cb93efa8df7e6648b066cb8580d843ca338eba8feb1f59434"
+    },
+    {
+      "id": "preserved-ui__button_secondary",
+      "file": "images/runtime/preserved-ui__button_secondary.png",
+      "referenceFile": "references/runtime/preserved-ui__button_secondary.json",
+      "referenceSha256": "6fb2511061f48d8c3bc3ad752b63e1b569adcad451ef5f196e0cfdf19f422b0c"
+    },
+    {
+      "id": "preserved-ui__button_secondary_disabled",
+      "file": "images/runtime/preserved-ui__button_secondary_disabled.png",
+      "referenceFile": "references/runtime/preserved-ui__button_secondary_disabled.json",
+      "referenceSha256": "56c96816e37013ed68a0a23f0368669e86bb12186ffd63d5cd67cc46fc7f71d6"
+    },
+    {
+      "id": "preserved-ui__button_secondary_pressed",
+      "file": "images/runtime/preserved-ui__button_secondary_pressed.png",
+      "referenceFile": "references/runtime/preserved-ui__button_secondary_pressed.json",
+      "referenceSha256": "139464fc2f17cce472a732c3b2d88185a5ed8611d72d1843ddaf1b07072d8287"
+    },
+    {
+      "id": "preserved-ui__card_normal",
+      "file": "images/runtime/preserved-ui__card_normal.png",
+      "referenceFile": "references/runtime/preserved-ui__card_normal.json",
+      "referenceSha256": "af37054f58be780209e7a62602511082247dc0e14594d6e28667df4f9f07e918"
+    },
+    {
+      "id": "preserved-ui__card_paper",
+      "file": "images/runtime/preserved-ui__card_paper.png",
+      "referenceFile": "references/runtime/preserved-ui__card_paper.json",
+      "referenceSha256": "6df132b9f31a1cae3856f5249f0c2681c45a2d1997181b18137d2ea191d9fa6f"
+    },
+    {
+      "id": "preserved-ui__card_selected",
+      "file": "images/runtime/preserved-ui__card_selected.png",
+      "referenceFile": "references/runtime/preserved-ui__card_selected.json",
+      "referenceSha256": "fc6d1bbe2a95ef102c02e54b8307abbec0f460edd7889beb031f2836f742d7b0"
+    },
+    {
+      "id": "preserved-ui__checkbox_off",
+      "file": "images/runtime/preserved-ui__checkbox_off.png",
+      "referenceFile": "references/runtime/preserved-ui__checkbox_off.json",
+      "referenceSha256": "539fb5767f8e92aaf86a4f33c12533ca8164464658b764d0a6bca59814f3754f"
+    },
+    {
+      "id": "preserved-ui__checkbox_on",
+      "file": "images/runtime/preserved-ui__checkbox_on.png",
+      "referenceFile": "references/runtime/preserved-ui__checkbox_on.json",
+      "referenceSha256": "33000fab847268a8f5f2afe7df54a064e8f7ab8c2e5d0efe1ac7d4ee47b483d1"
+    },
+    {
+      "id": "preserved-ui__close",
+      "file": "images/runtime/preserved-ui__close.png",
+      "referenceFile": "references/runtime/preserved-ui__close.json",
+      "referenceSha256": "cda3e8fd4d874e9cf07efbdbdcb8c0acb45f966bb4b3f93ee5808fffff002d00"
+    },
+    {
+      "id": "preserved-ui__cooldown_mask",
+      "file": "images/runtime/preserved-ui__cooldown_mask.png",
+      "referenceFile": "references/runtime/preserved-ui__cooldown_mask.json",
+      "referenceSha256": "74b645da2b2ef7380f3be657182d91bc06182cd64d41a175ffc4a4faa478c632"
+    },
+    {
+      "id": "preserved-ui__divider",
+      "file": "images/runtime/preserved-ui__divider.png",
+      "referenceFile": "references/runtime/preserved-ui__divider.json",
+      "referenceSha256": "fa77715b87829456cd1c32217d045cf272786ac3259276adabde256b814646df"
+    },
+    {
+      "id": "preserved-ui__dropdown_arrow",
+      "file": "images/runtime/preserved-ui__dropdown_arrow.png",
+      "referenceFile": "references/runtime/preserved-ui__dropdown_arrow.json",
+      "referenceSha256": "dbe7fa582dbf863d86f2e45ce3d525bc2661d0e5e24bf72fd15b5d7dcbb134c7"
+    },
+    {
+      "id": "preserved-ui__item_slot_frame",
+      "file": "images/runtime/preserved-ui__item_slot_frame.png",
+      "referenceFile": "references/runtime/preserved-ui__item_slot_frame.json",
+      "referenceSha256": "eef6f8bc453c866430784a6e5540177ef927bfe4810577e9010e6b7843fed438"
+    },
+    {
+      "id": "preserved-ui__item_slot_tile",
+      "file": "images/runtime/preserved-ui__item_slot_tile.png",
+      "referenceFile": "references/runtime/preserved-ui__item_slot_tile.json",
+      "referenceSha256": "0a8de6b334058bb734f3e97a3d0c02b3e9a18542a8e07f1df99f39c35ce835ea"
+    },
+    {
+      "id": "preserved-ui__lantern",
+      "file": "images/runtime/preserved-ui__lantern.png",
+      "referenceFile": "references/runtime/preserved-ui__lantern.json",
+      "referenceSha256": "42d1f8a0ea132222f205e2540fbc4894a1f4bfca458b4d32e7e61b90b4088bf4"
+    },
+    {
+      "id": "preserved-ui__list_row",
+      "file": "images/runtime/preserved-ui__list_row.png",
+      "referenceFile": "references/runtime/preserved-ui__list_row.json",
+      "referenceSha256": "b02da921b33a24b104f44d01efc7598e9c7a9fb12e1f1df1283a11c3e7e6d237"
+    },
+    {
+      "id": "preserved-ui__notice_icon",
+      "file": "images/runtime/preserved-ui__notice_icon.png",
+      "referenceFile": "references/runtime/preserved-ui__notice_icon.json",
+      "referenceSha256": "76b9aacd5c007bd646813c85389818c3ec884e705f5be17469c5c5918ff2a187"
+    },
+    {
+      "id": "preserved-ui__overlay_dim",
+      "file": "images/runtime/preserved-ui__overlay_dim.png",
+      "referenceFile": "references/runtime/preserved-ui__overlay_dim.json",
+      "referenceSha256": "2b228da8e2eb966ada4e2ab500c2273ef4dc8074728a69ebc5fcdb492937616a"
+    },
+    {
+      "id": "preserved-ui__panel_main",
+      "file": "images/runtime/preserved-ui__panel_main.png",
+      "referenceFile": "references/runtime/preserved-ui__panel_main.json",
+      "referenceSha256": "a13efe4688509c05d9e5e83a20823f4b0ede4ec12ec3a5df4378aca445407164"
+    },
+    {
+      "id": "preserved-ui__paper_tile",
+      "file": "images/runtime/preserved-ui__paper_tile.png",
+      "referenceFile": "references/runtime/preserved-ui__paper_tile.json",
+      "referenceSha256": "242a63dc1bfafdf5c26b054a7bd0b6365e2cffd83dd7cccdef000f5d892badc1"
+    },
+    {
+      "id": "preserved-ui__portrait_ring",
+      "file": "images/runtime/preserved-ui__portrait_ring.png",
+      "referenceFile": "references/runtime/preserved-ui__portrait_ring.json",
+      "referenceSha256": "b62609f1f2a800bebd1b11a9fbc41033e3eda52a1bfc3dee2165d16d937e2897"
+    },
+    {
+      "id": "preserved-ui__section_header",
+      "file": "images/runtime/preserved-ui__section_header.png",
+      "referenceFile": "references/runtime/preserved-ui__section_header.json",
+      "referenceSha256": "f6980288db99a5c969fe1ffad5a6de60aae52932083320d9a95bdf452d5c2dee"
+    },
+    {
+      "id": "preserved-ui__section_plate",
+      "file": "images/runtime/preserved-ui__section_plate.png",
+      "referenceFile": "references/runtime/preserved-ui__section_plate.json",
+      "referenceSha256": "7cd6be9da3c9bc6ae9fd300d85773fd9bd04cc4c23d87424d07c744969fddec2"
+    },
+    {
+      "id": "preserved-ui__slider_fill",
+      "file": "images/runtime/preserved-ui__slider_fill.png",
+      "referenceFile": "references/runtime/preserved-ui__slider_fill.json",
+      "referenceSha256": "a0c10135bfb48398cc4f0871cf0e72cdd4eefd37f501f0782490ebccc8be083b"
+    },
+    {
+      "id": "preserved-ui__slider_thumb",
+      "file": "images/runtime/preserved-ui__slider_thumb.png",
+      "referenceFile": "references/runtime/preserved-ui__slider_thumb.json",
+      "referenceSha256": "4a2e76ba189a6b8520b4f614406642204736e7d700e84d790310fd4c6e27463f"
+    },
+    {
+      "id": "preserved-ui__slider_track",
+      "file": "images/runtime/preserved-ui__slider_track.png",
+      "referenceFile": "references/runtime/preserved-ui__slider_track.json",
+      "referenceSha256": "75f112604fb77c29baf7756868635b9aba6c911eeda655b5e7bdc7d41ea5d593"
+    },
+    {
+      "id": "preserved-ui__slot_selection",
+      "file": "images/runtime/preserved-ui__slot_selection.png",
+      "referenceFile": "references/runtime/preserved-ui__slot_selection.json",
+      "referenceSha256": "a8d8d23f02c531e2e2ba2ad7881f857ba5bb3b49ad469a88f82780e72532c40f"
+    },
+    {
+      "id": "preserved-ui__stat_field",
+      "file": "images/runtime/preserved-ui__stat_field.png",
+      "referenceFile": "references/runtime/preserved-ui__stat_field.json",
+      "referenceSha256": "30a0d97997b7187cb76180fbc82fab0cd355323189ccb57d102a73ddce03c6d8"
+    },
+    {
+      "id": "preserved-ui__status_offline",
+      "file": "images/runtime/preserved-ui__status_offline.png",
+      "referenceFile": "references/runtime/preserved-ui__status_offline.json",
+      "referenceSha256": "c752d8dbf5cf377133fcb1f9205a293a9eb52b28fc6eda11f990deeb26b2bd22"
+    },
+    {
+      "id": "preserved-ui__status_online",
+      "file": "images/runtime/preserved-ui__status_online.png",
+      "referenceFile": "references/runtime/preserved-ui__status_online.json",
+      "referenceSha256": "09884db5a6e97d10514e3a05c27fea824f405ffe2fa24b17add9267394cd152e"
+    },
+    {
+      "id": "preserved-ui__step_minus",
+      "file": "images/runtime/preserved-ui__step_minus.png",
+      "referenceFile": "references/runtime/preserved-ui__step_minus.json",
+      "referenceSha256": "188d3d7be80502eed48e190983f718c82d91a566a37989d623b023ac3ddff2db"
+    },
+    {
+      "id": "preserved-ui__step_plate",
+      "file": "images/runtime/preserved-ui__step_plate.png",
+      "referenceFile": "references/runtime/preserved-ui__step_plate.json",
+      "referenceSha256": "4e62050421ef38887f4dfadcfadd0a05f0c6b92b9e800c4437d40f5207c50458"
+    },
+    {
+      "id": "preserved-ui__step_plus",
+      "file": "images/runtime/preserved-ui__step_plus.png",
+      "referenceFile": "references/runtime/preserved-ui__step_plus.json",
+      "referenceSha256": "4a7de16bc7e7b64fdc771ebc664224eeef99e43efc7a34ea225c6959eb78c104"
+    },
+    {
+      "id": "preserved-ui__tab_horizontal",
+      "file": "images/runtime/preserved-ui__tab_horizontal.png",
+      "referenceFile": "references/runtime/preserved-ui__tab_horizontal.json",
+      "referenceSha256": "1e2392bbe2131f43412f7a95e2a37db6dfeaa435967464d7efaae109ad4daa78"
+    },
+    {
+      "id": "preserved-ui__tab_vertical_normal",
+      "file": "images/runtime/preserved-ui__tab_vertical_normal.png",
+      "referenceFile": "references/runtime/preserved-ui__tab_vertical_normal.json",
+      "referenceSha256": "61fef96b8291986899099e377a5b9bfa9a201ee1f2aaf4c0fbd32268620108c8"
+    },
+    {
+      "id": "preserved-ui__tab_vertical_selected",
+      "file": "images/runtime/preserved-ui__tab_vertical_selected.png",
+      "referenceFile": "references/runtime/preserved-ui__tab_vertical_selected.json",
+      "referenceSha256": "259336eca6dc6ef68cb8cfeff31b4e8447a4f46e83c6ffcb86fa1b52c9e8f6c7"
+    },
+    {
+      "id": "preserved-ui__tassel",
+      "file": "images/runtime/preserved-ui__tassel.png",
+      "referenceFile": "references/runtime/preserved-ui__tassel.json",
+      "referenceSha256": "7659a4389f00f40a2ee4939c52b0a38b5dd0a04fdfb1019bb3109de96c345027"
+    },
+    {
+      "id": "preserved-ui__title_plate",
+      "file": "images/runtime/preserved-ui__title_plate.png",
+      "referenceFile": "references/runtime/preserved-ui__title_plate.json",
+      "referenceSha256": "122d645de33eabce3a54c32d983bace4f784f5225bcc20e47e00b6896dcb250b"
+    },
+    {
+      "id": "preserved-ui__badge_compass",
+      "file": "images/runtime/preserved-ui__badge_compass.png",
+      "referenceFile": "references/runtime/preserved-ui__badge_compass.json",
+      "referenceSha256": "1d6d863dd2d557dabfbf9b2765d84ea27a9fb37727df49b924e62b3f348014e6"
+    },
+    {
+      "id": "preserved-ui__badge_lotus",
+      "file": "images/runtime/preserved-ui__badge_lotus.png",
+      "referenceFile": "references/runtime/preserved-ui__badge_lotus.json",
+      "referenceSha256": "91f6c8eb98e5474e37381c4cdcba38f505725cec2d68b6620a607723d8813468"
+    },
+    {
+      "id": "preserved-ui__badge_taiji",
+      "file": "images/runtime/preserved-ui__badge_taiji.png",
+      "referenceFile": "references/runtime/preserved-ui__badge_taiji.json",
+      "referenceSha256": "070aa005b613369ad26eaebe4ef875d1f728ffd338f3ad86e4ed1a48a543dbd9"
+    },
+    {
+      "id": "preserved-ui__icon_boots",
+      "file": "images/runtime/preserved-ui__icon_boots.png",
+      "referenceFile": "references/runtime/preserved-ui__icon_boots.json",
+      "referenceSha256": "e6bb415067005faacb7b689cb9b327a700bb8060081dc59bce749f9b6ae7f946"
+    },
+    {
+      "id": "preserved-ui__icon_gourd",
+      "file": "images/runtime/preserved-ui__icon_gourd.png",
+      "referenceFile": "references/runtime/preserved-ui__icon_gourd.json",
+      "referenceSha256": "d62a9f37dd82e0c902f75315f40f9e463f9f2e7bbd26237a84dde48734e3eeb7"
+    },
+    {
+      "id": "preserved-ui__icon_pavilion",
+      "file": "images/runtime/preserved-ui__icon_pavilion.png",
+      "referenceFile": "references/runtime/preserved-ui__icon_pavilion.json",
+      "referenceSha256": "82b5b0c0d4de9bcb307c5c292958241d3dd16197ca27c5edd37ca9f93a33b2b3"
+    },
+    {
+      "id": "preserved-ui__icon_scroll",
+      "file": "images/runtime/preserved-ui__icon_scroll.png",
+      "referenceFile": "references/runtime/preserved-ui__icon_scroll.json",
+      "referenceSha256": "55eab4027bff38125929738affe5561edd2728aaaea976393fd9f8aac0564e10"
+    },
+    {
+      "id": "preserved-ui__icon_sword",
+      "file": "images/runtime/preserved-ui__icon_sword.png",
+      "referenceFile": "references/runtime/preserved-ui__icon_sword.json",
+      "referenceSha256": "32484aa32e7165764394c9d8e0f8cc5677dd43c96505fc42a3cc8cb239987560"
+    },
+    {
+      "id": "preserved-ui__icon_talisman",
+      "file": "images/runtime/preserved-ui__icon_talisman.png",
+      "referenceFile": "references/runtime/preserved-ui__icon_talisman.json",
+      "referenceSha256": "e015bb2d7387a1910c714c005b1f905ea35d812e2ab4e55dc5b4686fb87cecce"
+    },
+    {
+      "id": "preserved-ui__reward_coin_tile",
+      "file": "images/runtime/preserved-ui__reward_coin_tile.png",
+      "referenceFile": "references/runtime/preserved-ui__reward_coin_tile.json",
+      "referenceSha256": "a2741dea48798b4e6148bb0b1421e23fce188cebfbd8e99b6d49789e5186ab03"
+    },
+    {
+      "id": "preserved-ui__reward_crystal_tile",
+      "file": "images/runtime/preserved-ui__reward_crystal_tile.png",
+      "referenceFile": "references/runtime/preserved-ui__reward_crystal_tile.json",
+      "referenceSha256": "bb02e9cd4643b1d8357962d62cd41be6c93a48787b493b80eaca2b438e49853d"
+    },
+    {
+      "id": "preserved-ui__reward_gourd_tile",
+      "file": "images/runtime/preserved-ui__reward_gourd_tile.png",
+      "referenceFile": "references/runtime/preserved-ui__reward_gourd_tile.json",
+      "referenceSha256": "9cbe4d537bb20c334c55f76dd1814d731e85244331e6150dbc40b3419c4acaab"
+    },
+    {
+      "id": "preserved-ui__reward_mooncake_tile",
+      "file": "images/runtime/preserved-ui__reward_mooncake_tile.png",
+      "referenceFile": "references/runtime/preserved-ui__reward_mooncake_tile.json",
+      "referenceSha256": "83ef96f09ec6602d124f9d62e40e379ea89bc232e111c7b69c24d0be0cd536cd"
+    },
+    {
+      "id": "preserved-ui__boss01_E",
+      "file": "images/runtime/preserved-ui__boss01_E.png",
+      "referenceFile": "references/runtime/preserved-ui__boss01_E.json",
+      "referenceSha256": "b094e8dad2d6e167634170691892e728ea0df92c4374ad90526b8e8ac52cb71a"
+    },
+    {
+      "id": "preserved-ui__boss01_target",
+      "file": "images/runtime/preserved-ui__boss01_target.png",
+      "referenceFile": "references/runtime/preserved-ui__boss01_target.json",
+      "referenceSha256": "ba6ffd81b26ec1fa964ea955ca915d7592b5b80080fbc5d1ea4e734f01cc5ad6"
+    },
+    {
+      "id": "preserved-ui__elite01_E",
+      "file": "images/runtime/preserved-ui__elite01_E.png",
+      "referenceFile": "references/runtime/preserved-ui__elite01_E.json",
+      "referenceSha256": "c4eb43dfe712b899f586570612bbff345f0b759ecea1e8a5aaf08b486e3602ad"
+    },
+    {
+      "id": "preserved-ui__elite01_target",
+      "file": "images/runtime/preserved-ui__elite01_target.png",
+      "referenceFile": "references/runtime/preserved-ui__elite01_target.json",
+      "referenceSha256": "06552fa9df67a80ea061719b6137eba5d24a8be665609ac9e3be357b42809590"
+    },
+    {
+      "id": "preserved-ui__mob01_E",
+      "file": "images/runtime/preserved-ui__mob01_E.png",
+      "referenceFile": "references/runtime/preserved-ui__mob01_E.json",
+      "referenceSha256": "c6d1ac205007aac09bb4a6c733b1c30862f050b3e9893be814e30500d8f1c0a3"
+    },
+    {
+      "id": "preserved-ui__mob01_portrait",
+      "file": "images/runtime/preserved-ui__mob01_portrait.png",
+      "referenceFile": "references/runtime/preserved-ui__mob01_portrait.json",
+      "referenceSha256": "86739927b5dd5b91fce559f3e987746b83409cbcbe1d7d9bac82a352c229be3f"
+    },
+    {
+      "id": "preserved-ui__mob01_target",
+      "file": "images/runtime/preserved-ui__mob01_target.png",
+      "referenceFile": "references/runtime/preserved-ui__mob01_target.json",
+      "referenceSha256": "a1f8c860269bc01eaf4ace2bc7ccc4c2cea74e8d16da75f4c6d238a1d6da3893"
+    },
+    {
+      "id": "preserved-ui__mob02_E",
+      "file": "images/runtime/preserved-ui__mob02_E.png",
+      "referenceFile": "references/runtime/preserved-ui__mob02_E.json",
+      "referenceSha256": "f84d709ee2048bf7280d0929a8034b2b80070070042b71e3888253e220d701b9"
+    },
+    {
+      "id": "preserved-ui__mob02_target",
+      "file": "images/runtime/preserved-ui__mob02_target.png",
+      "referenceFile": "references/runtime/preserved-ui__mob02_target.json",
+      "referenceSha256": "d27221f13ce6034cff5a541fa6f2a565b885695c4b02e3a51c5be187d6ea48f9"
+    },
+    {
+      "id": "preserved-ui__mob03_E",
+      "file": "images/runtime/preserved-ui__mob03_E.png",
+      "referenceFile": "references/runtime/preserved-ui__mob03_E.json",
+      "referenceSha256": "6d57919e0139a3d7167dd85c501daaf8f985f72c11e8b090ad1485226a2288c0"
+    },
+    {
+      "id": "preserved-ui__mob03_target",
+      "file": "images/runtime/preserved-ui__mob03_target.png",
+      "referenceFile": "references/runtime/preserved-ui__mob03_target.json",
+      "referenceSha256": "3add715fa28149624a41b8e0cbd060b8e5487e33768d258aa0423494678a0249"
+    },
+    {
+      "id": "preserved-ui__mob04_E",
+      "file": "images/runtime/preserved-ui__mob04_E.png",
+      "referenceFile": "references/runtime/preserved-ui__mob04_E.json",
+      "referenceSha256": "7d0dc874d03bbe26e776f4e21075875d97742c9bc7b350bddc87fcbeae0c89de"
+    },
+    {
+      "id": "preserved-ui__mob04_target",
+      "file": "images/runtime/preserved-ui__mob04_target.png",
+      "referenceFile": "references/runtime/preserved-ui__mob04_target.json",
+      "referenceSha256": "122560fd74a46f0ec9d90e120102b5647ffa0be3286f0fab7a09c566ae2946ad"
+    },
+    {
+      "id": "original-base__orig_mob01_runtime_E",
+      "file": "images/runtime/original-base__orig_mob01_runtime_E.png",
+      "referenceFile": "references/runtime/original-base__orig_mob01_runtime_E.json",
+      "referenceSha256": "77b84d1f1c20e9ae39bf1848cfe56d81b4f657aafdd2a8a29f08aed6650d95c1"
+    },
+    {
+      "id": "original-base__orig_mob01_portrait",
+      "file": "images/runtime/original-base__orig_mob01_portrait.png",
+      "referenceFile": "references/runtime/original-base__orig_mob01_portrait.json",
+      "referenceSha256": "71bb2ea8fda9dc1c875dcfb5a5def827287b3821c6b9857231d553c50be00188"
+    },
+    {
+      "id": "original-base__orig_mob01_target",
+      "file": "images/runtime/original-base__orig_mob01_target.png",
+      "referenceFile": "references/runtime/original-base__orig_mob01_target.json",
+      "referenceSha256": "fd9afb1354f50adad9f1b35527be57ae099dbfe824c128a3eb061b0c856f72c3"
+    },
+    {
+      "id": "original-base__orig_mob02_runtime_E",
+      "file": "images/runtime/original-base__orig_mob02_runtime_E.png",
+      "referenceFile": "references/runtime/original-base__orig_mob02_runtime_E.json",
+      "referenceSha256": "ffbbe6561f161e192a129a2e272dbd13143eb6237e55492717e5138470ca7d73"
+    },
+    {
+      "id": "original-base__orig_mob02_portrait",
+      "file": "images/runtime/original-base__orig_mob02_portrait.png",
+      "referenceFile": "references/runtime/original-base__orig_mob02_portrait.json",
+      "referenceSha256": "27baa71c02e5a637ac54549f6b0021be58c606131a8d71e197210a1f8c1db25b"
+    },
+    {
+      "id": "original-base__orig_mob02_target",
+      "file": "images/runtime/original-base__orig_mob02_target.png",
+      "referenceFile": "references/runtime/original-base__orig_mob02_target.json",
+      "referenceSha256": "4169222ece431fd4825cd7785177f80d839799eb0a990e97f8c9304cae9a7c25"
+    },
+    {
+      "id": "original-base__orig_mob03_runtime_E",
+      "file": "images/runtime/original-base__orig_mob03_runtime_E.png",
+      "referenceFile": "references/runtime/original-base__orig_mob03_runtime_E.json",
+      "referenceSha256": "7c82a7ae682db2238da897d13cda096539f1818557d38e0ee3e8701e3d361b19"
+    },
+    {
+      "id": "original-base__orig_mob03_portrait",
+      "file": "images/runtime/original-base__orig_mob03_portrait.png",
+      "referenceFile": "references/runtime/original-base__orig_mob03_portrait.json",
+      "referenceSha256": "b916a3a0b3b8adbe71b34859be39e71cfcd463d79c85d98f57c8655712476a2b"
+    },
+    {
+      "id": "original-base__orig_mob03_target",
+      "file": "images/runtime/original-base__orig_mob03_target.png",
+      "referenceFile": "references/runtime/original-base__orig_mob03_target.json",
+      "referenceSha256": "34f8001a72f10e529bb52ca68a907005fe2d2d326b7fc5eaaac986dfe3279602"
+    },
+    {
+      "id": "original-base__orig_mob04_runtime_E",
+      "file": "images/runtime/original-base__orig_mob04_runtime_E.png",
+      "referenceFile": "references/runtime/original-base__orig_mob04_runtime_E.json",
+      "referenceSha256": "8cc36622e45e7618f47220ae2de52a8d13cdbe11d9eefd2805a1b20d9a66df4f"
+    },
+    {
+      "id": "original-base__orig_mob04_portrait",
+      "file": "images/runtime/original-base__orig_mob04_portrait.png",
+      "referenceFile": "references/runtime/original-base__orig_mob04_portrait.json",
+      "referenceSha256": "bf30ba49102a0a1fb7f4ad27dc48c6e15c8386ed862e869b4fd388d581e9928e"
+    },
+    {
+      "id": "original-base__orig_mob04_target",
+      "file": "images/runtime/original-base__orig_mob04_target.png",
+      "referenceFile": "references/runtime/original-base__orig_mob04_target.json",
+      "referenceSha256": "d65753c485f0b469c6e23a475a7f49fbfad2de621d3c9d8999ac26f88c747ac7"
+    },
+    {
+      "id": "original-base__orig_boss_minor_runtime_E",
+      "file": "images/runtime/original-base__orig_boss_minor_runtime_E.png",
+      "referenceFile": "references/runtime/original-base__orig_boss_minor_runtime_E.json",
+      "referenceSha256": "79dddd29d8c8f86316f8ca3e7295be461abe65d009b06979910f8dbe883014ee"
+    },
+    {
+      "id": "original-base__orig_boss_minor_portrait",
+      "file": "images/runtime/original-base__orig_boss_minor_portrait.png",
+      "referenceFile": "references/runtime/original-base__orig_boss_minor_portrait.json",
+      "referenceSha256": "96abd7227bbc415d25e3fcf07731771176efd0621fd046c01c2f3574f13990f7"
+    },
+    {
+      "id": "original-base__orig_boss_minor_target",
+      "file": "images/runtime/original-base__orig_boss_minor_target.png",
+      "referenceFile": "references/runtime/original-base__orig_boss_minor_target.json",
+      "referenceSha256": "47cb9d8df22da6ebc6ea91fe11f2a1ab6c811f4357ba844b14f5c1fff0ecb438"
+    },
+    {
+      "id": "original-base__orig_boss01_runtime_E",
+      "file": "images/runtime/original-base__orig_boss01_runtime_E.png",
+      "referenceFile": "references/runtime/original-base__orig_boss01_runtime_E.json",
+      "referenceSha256": "de42b4170a38b31b46cef7849ca9439a8454d7a4d37fd98203ec1383e9a25a96"
+    },
+    {
+      "id": "original-base__orig_boss01_portrait",
+      "file": "images/runtime/original-base__orig_boss01_portrait.png",
+      "referenceFile": "references/runtime/original-base__orig_boss01_portrait.json",
+      "referenceSha256": "6fb41376d163fe39b1e4b4d7b60698d48402de8134529b25b6a875b9446b0bdc"
+    },
+    {
+      "id": "original-base__orig_boss01_target",
+      "file": "images/runtime/original-base__orig_boss01_target.png",
+      "referenceFile": "references/runtime/original-base__orig_boss01_target.json",
+      "referenceSha256": "269c7bb88a258787394fad466dd0544236205a292beb6aa3f48ed29dc9125419"
+    },
+    {
+      "id": "original-base__panel_main",
+      "file": "images/runtime/original-base__panel_main.png",
+      "referenceFile": "references/runtime/original-base__panel_main.json",
+      "referenceSha256": "b5844cd46fc23f09d8438f7aef29546b9883c9685053e5e4d28f47ae661a0565"
+    },
+    {
+      "id": "original-base__card_normal",
+      "file": "images/runtime/original-base__card_normal.png",
+      "referenceFile": "references/runtime/original-base__card_normal.json",
+      "referenceSha256": "fcf63507821a6c6797bac57aa5fdcc97cd746e4eb16f62a1fc95e82f5a004f94"
+    },
+    {
+      "id": "original-base__card_selected",
+      "file": "images/runtime/original-base__card_selected.png",
+      "referenceFile": "references/runtime/original-base__card_selected.json",
+      "referenceSha256": "4b9383609f07fcff8a16ddc235b892ef9d86600d94d1f1816da9a6c5fff0d6a9"
+    },
+    {
+      "id": "original-base__title_plate",
+      "file": "images/runtime/original-base__title_plate.png",
+      "referenceFile": "references/runtime/original-base__title_plate.json",
+      "referenceSha256": "1065bf4661c01cf3cedac6a6a0b00fc3887c8a25c50f0b26634471a5bbd75c49"
+    },
+    {
+      "id": "original-base__button_primary",
+      "file": "images/runtime/original-base__button_primary.png",
+      "referenceFile": "references/runtime/original-base__button_primary.json",
+      "referenceSha256": "a83b3a03330ece3752bc1aa53d032aac9f61365459288b02236505d233da2600"
+    },
+    {
+      "id": "original-base__button_secondary",
+      "file": "images/runtime/original-base__button_secondary.png",
+      "referenceFile": "references/runtime/original-base__button_secondary.json",
+      "referenceSha256": "783ff4223be8f8222842a9c535e994ccc33d92f9deed0793cbf52d3ee25680a4"
+    },
+    {
+      "id": "original-base__icon_sword",
+      "file": "images/runtime/original-base__icon_sword.png",
+      "referenceFile": "references/runtime/original-base__icon_sword.json",
+      "referenceSha256": "066a220cf4d336ef8f1756eb6452d568ccc366c9ca18b45f8b17f4a83bd29c93"
+    },
+    {
+      "id": "original-base__icon_protection",
+      "file": "images/runtime/original-base__icon_protection.png",
+      "referenceFile": "references/runtime/original-base__icon_protection.json",
+      "referenceSha256": "09fb17b6f637be0aa692e24c2df7f84015f3e41a346e09c3a346b33d3c50928a"
+    },
+    {
+      "id": "original-base__icon_gourd",
+      "file": "images/runtime/original-base__icon_gourd.png",
+      "referenceFile": "references/runtime/original-base__icon_gourd.json",
+      "referenceSha256": "27af539ced0428b2419d8c6e2bcbc6965cd8d7977a695132b92fd03363136a76"
+    },
+    {
+      "id": "original-base__icon_thunder",
+      "file": "images/runtime/original-base__icon_thunder.png",
+      "referenceFile": "references/runtime/original-base__icon_thunder.json",
+      "referenceSha256": "719d59d8551c16e47e642bb1064fe62515709754be4d7e80d2c8042a4c9be795"
+    },
+    {
+      "id": "original-base__hero_daotong",
+      "file": "images/runtime/original-base__hero_daotong.png",
+      "referenceFile": "references/runtime/original-base__hero_daotong.json",
+      "referenceSha256": "c0c7b8d465ab62738c93192b4775bb75fdc437853c1fb4f1ff5d2b9e9e6622eb"
+    },
+    {
+      "id": "original-base__hero_lingyi",
+      "file": "images/runtime/original-base__hero_lingyi.png",
+      "referenceFile": "references/runtime/original-base__hero_lingyi.json",
+      "referenceSha256": "a8ec84cf22cef740a94dca19555c98385ddb6872907288adaa44b0f3f506c999"
+    },
+    {
+      "id": "original-base__hero_leixiu",
+      "file": "images/runtime/original-base__hero_leixiu.png",
+      "referenceFile": "references/runtime/original-base__hero_leixiu.json",
+      "referenceSha256": "9ffe9aa5525527e530af7e2e636ad7680923288233c7facdfb4955ed69a39531"
+    },
+    {
+      "id": "original-base__item_bomb",
+      "file": "images/runtime/original-base__item_bomb.png",
+      "referenceFile": "references/runtime/original-base__item_bomb.json",
+      "referenceSha256": "fa13034e63ae8a87400952296be5632ccd59dfc8c343739a9eaf44137de8e28a"
+    },
+    {
+      "id": "original-base__item_magnet",
+      "file": "images/runtime/original-base__item_magnet.png",
+      "referenceFile": "references/runtime/original-base__item_magnet.json",
+      "referenceSha256": "8f983b99dc28b1ca1a28fc0d41e81c003c8926f88efcb8b9b8a49ba2e5a5eed2"
+    },
+    {
+      "id": "original-base__item_heal",
+      "file": "images/runtime/original-base__item_heal.png",
+      "referenceFile": "references/runtime/original-base__item_heal.json",
+      "referenceSha256": "4a03e9207f826993226ec26a2cd81ef2a2baf5ee4d5b977275cdb748b73a50d0"
+    },
+    {
+      "id": "original-base__item_regen",
+      "file": "images/runtime/original-base__item_regen.png",
+      "referenceFile": "references/runtime/original-base__item_regen.json",
+      "referenceSha256": "0451706d0ea0eda7e1044f0c0fec1dfafc29a8b6a5a497040303aaed572ed80c"
+    },
+    {
+      "id": "original-base__chest_closed",
+      "file": "images/runtime/original-base__chest_closed.png",
+      "referenceFile": "references/runtime/original-base__chest_closed.json",
+      "referenceSha256": "7804ddda5e5c85a2519c954e3b1fc96d3f032cf33da8690cd99ea27015e6eb4a"
+    },
+    {
+      "id": "original-base__chest_opening",
+      "file": "images/runtime/original-base__chest_opening.png",
+      "referenceFile": "references/runtime/original-base__chest_opening.json",
+      "referenceSha256": "0cb3d77c7b679c77f6f5e91b53f6445939ec5bc8b79d994f3afaa4c7aa4266c6"
+    },
+    {
+      "id": "original-base__chest_open",
+      "file": "images/runtime/original-base__chest_open.png",
+      "referenceFile": "references/runtime/original-base__chest_open.json",
+      "referenceSha256": "e45ddaf3f2aa1f2749ca00900b9af6d25c972c56ff6a3a4c0ac4b41f903c0a78"
+    },
+    {
+      "id": "original-base__bg_courtyard_landscape",
+      "file": "images/runtime/original-base__bg_courtyard_landscape.png",
+      "referenceFile": "references/runtime/original-base__bg_courtyard_landscape.json",
+      "referenceSha256": "77d0b06d003f015024619bc441f1b9f3296dda44473916e6d26036e2c5491dc4"
+    },
+    {
+      "id": "original-base__bg_courtyard_portrait",
+      "file": "images/runtime/original-base__bg_courtyard_portrait.png",
+      "referenceFile": "references/runtime/original-base__bg_courtyard_portrait.json",
+      "referenceSha256": "02ee0bcdfef5dd0d83afe6ae388aeb61105cc57e954a8681a82c1fdba0b6abfc"
+    },
+    {
+      "id": "original-base__panel_surface",
+      "file": "images/runtime/original-base__panel_surface.png",
+      "referenceFile": "references/runtime/original-base__panel_surface.json",
+      "referenceSha256": "0bf6f90754fff681a368780ce9a6c8dbb9931f812a1ae9925bfe4491b527631e"
+    },
+    {
+      "id": "original-base__panel_small",
+      "file": "images/runtime/original-base__panel_small.png",
+      "referenceFile": "references/runtime/original-base__panel_small.json",
+      "referenceSha256": "b9bbc5763e558e20c061cf1db8b98901c53498d154cbe41db8f23a9f34ddc271"
+    },
+    {
+      "id": "abilities__ability_lightsaber",
+      "file": "images/runtime/abilities__ability_lightsaber.png",
+      "referenceFile": "references/runtime/abilities__ability_lightsaber.json",
+      "referenceSha256": "7376a65ffbb13076143beaf65e495935547f87e8946990e21cb62c606345b005"
+    },
+    {
+      "id": "abilities__ability_machete",
+      "file": "images/runtime/abilities__ability_machete.png",
+      "referenceFile": "references/runtime/abilities__ability_machete.json",
+      "referenceSha256": "a8036d074675381a831f8af80d4fc8f0d0a3fb6288fbab7283871745c425cb09"
+    },
+    {
+      "id": "abilities__ability_lifesteal",
+      "file": "images/runtime/abilities__ability_lifesteal.png",
+      "referenceFile": "references/runtime/abilities__ability_lifesteal.json",
+      "referenceSha256": "97c1ba88ac93e22f0747e2db75b08e4d537c57b8bd42203721916798c10ea099"
+    },
+    {
+      "id": "abilities__icon_gourd",
+      "file": "images/runtime/abilities__icon_gourd.png",
+      "referenceFile": "references/runtime/abilities__icon_gourd.json",
+      "referenceSha256": "42977286c6d46d01b5f27bd90086e398165de1f24fe5aa7fb3e2c15bd2304690"
+    },
+    {
+      "id": "abilities__ability_bat",
+      "file": "images/runtime/abilities__ability_bat.png",
+      "referenceFile": "references/runtime/abilities__ability_bat.json",
+      "referenceSha256": "fead2eaeea9eed3b5e979f5b2bc0a9e1b86adfddc54031ddbcd7d41f80eb00d8"
+    },
+    {
+      "id": "abilities__ability_dagger",
+      "file": "images/runtime/abilities__ability_dagger.png",
+      "referenceFile": "references/runtime/abilities__ability_dagger.json",
+      "referenceSha256": "baa1425cbcb9bc62b4c3bd6e68006fdd6bba1d7026d16510a4bcf82b9785b2a1"
+    },
+    {
+      "id": "abilities__icon_sword",
+      "file": "images/runtime/abilities__icon_sword.png",
+      "referenceFile": "references/runtime/abilities__icon_sword.json",
+      "referenceSha256": "10a3788da91c6d40444675e4603bc9b07929f55bce111fbdf9c9ba59d8dc057b"
+    },
+    {
+      "id": "abilities__icon_thunder",
+      "file": "images/runtime/abilities__icon_thunder.png",
+      "referenceFile": "references/runtime/abilities__icon_thunder.json",
+      "referenceSha256": "9ffc9a69a669ddde20979be073785ae243760839e724c450dd0f9ff389a27ea0"
+    },
+    {
+      "id": "abilities__ability_machine_gun",
+      "file": "images/runtime/abilities__ability_machine_gun.png",
+      "referenceFile": "references/runtime/abilities__ability_machine_gun.json",
+      "referenceSha256": "056e4beefe2f391515b474d7bbf0e5a3819360046a2aed1f6c1e048fae23a8e3"
+    },
+    {
+      "id": "abilities__ability_shuriken",
+      "file": "images/runtime/abilities__ability_shuriken.png",
+      "referenceFile": "references/runtime/abilities__ability_shuriken.json",
+      "referenceSha256": "4496a588bcb49c2ad2f5f735a9d080c2a3090c03121fab0469b9208b261f3703"
+    },
+    {
+      "id": "abilities__ability_book",
+      "file": "images/runtime/abilities__ability_book.png",
+      "referenceFile": "references/runtime/abilities__ability_book.json",
+      "referenceSha256": "e0cd237dc6d8f74514dbca4b531e92baae644dd21555e8c22ca48fcbdb7ff5b2"
+    },
+    {
+      "id": "abilities__ability_grenade",
+      "file": "images/runtime/abilities__ability_grenade.png",
+      "referenceFile": "references/runtime/abilities__ability_grenade.json",
+      "referenceSha256": "3d6e83c08aa71e81feb0c08b65371c3ac4cdf4318b94a41601ea5e8df11da023"
+    },
+    {
+      "id": "abilities__ability_molotov",
+      "file": "images/runtime/abilities__ability_molotov.png",
+      "referenceFile": "references/runtime/abilities__ability_molotov.json",
+      "referenceSha256": "da3f08ba4b52b5ffe3c017ef2dc3e80a4d80ee7656eab187116b79e0a30d123e"
+    },
+    {
+      "id": "abilities__ability_aoe_upgrade",
+      "file": "images/runtime/abilities__ability_aoe_upgrade.png",
+      "referenceFile": "references/runtime/abilities__ability_aoe_upgrade.json",
+      "referenceSha256": "6291cb968d8edfa1afd8b0d90d4fb0402659891700f15e6ec28f02634f80209e"
+    },
+    {
+      "id": "abilities__icon_protection",
+      "file": "images/runtime/abilities__icon_protection.png",
+      "referenceFile": "references/runtime/abilities__icon_protection.json",
+      "referenceSha256": "9f8628061b928b0f6c065c4796067930b6ac384d49c17312d320d34673c8e741"
+    },
+    {
+      "id": "abilities__ability_cooldown_upgrade",
+      "file": "images/runtime/abilities__ability_cooldown_upgrade.png",
+      "referenceFile": "references/runtime/abilities__ability_cooldown_upgrade.json",
+      "referenceSha256": "98b754c27e9ec38e0e41ef5f2ebdec00db31d4d08cfb70a3cbab71e073655f41"
+    },
+    {
+      "id": "abilities__ability_damage_upgrade",
+      "file": "images/runtime/abilities__ability_damage_upgrade.png",
+      "referenceFile": "references/runtime/abilities__ability_damage_upgrade.json",
+      "referenceSha256": "dd369d4fa5e1cd8f09462172639becc6fa5be4acd5d453d284f28a9e7f0af40a"
+    },
+    {
+      "id": "abilities__ability_ice_skate",
+      "file": "images/runtime/abilities__ability_ice_skate.png",
+      "referenceFile": "references/runtime/abilities__ability_ice_skate.json",
+      "referenceSha256": "ac941a0d314e3119c7078112967a8ab776445ecf988c454e469f3ac31c692275"
+    },
+    {
+      "id": "abilities__ability_knockback_upgrade",
+      "file": "images/runtime/abilities__ability_knockback_upgrade.png",
+      "referenceFile": "references/runtime/abilities__ability_knockback_upgrade.json",
+      "referenceSha256": "32649435b8b1bf1c3d96dc2d55d4b379944fe14a05c26c652596fb14f48702ae"
+    },
+    {
+      "id": "abilities__ability_projectile_count_upgrade",
+      "file": "images/runtime/abilities__ability_projectile_count_upgrade.png",
+      "referenceFile": "references/runtime/abilities__ability_projectile_count_upgrade.json",
+      "referenceSha256": "fdacf8b5680431d6e1e307ec2323cdf2ee7da6a5382cac142f247a591c490688"
+    },
+    {
+      "id": "abilities__ability_projectile_speed_upgrade",
+      "file": "images/runtime/abilities__ability_projectile_speed_upgrade.png",
+      "referenceFile": "references/runtime/abilities__ability_projectile_speed_upgrade.json",
+      "referenceSha256": "a8c118f9a3f95aa196df7d998b705afdc18354e775ee01961c72caaf12708cc5"
+    },
+    {
+      "id": "combat__proj_wind_blade",
+      "file": "images/runtime/combat__proj_wind_blade.png",
+      "referenceFile": "references/runtime/combat__proj_wind_blade.json",
+      "referenceSha256": "dc91f6f7cc7394dd0c0b009ad0e54cc40265ecc77b8ba127ba01e13f3451ce23"
+    },
+    {
+      "id": "combat__proj_jade_bolt",
+      "file": "images/runtime/combat__proj_jade_bolt.png",
+      "referenceFile": "references/runtime/combat__proj_jade_bolt.json",
+      "referenceSha256": "3d3db90006f44af8f03a4bf92a34f75ea6f74e1ed6ebb3042cc290f533968046"
+    },
+    {
+      "id": "combat__proj_thunder_dart",
+      "file": "images/runtime/combat__proj_thunder_dart.png",
+      "referenceFile": "references/runtime/combat__proj_thunder_dart.json",
+      "referenceSha256": "a5dfa8c22fdf35121520de3861352c91fb1fb1a2cfb8a51c72a7be6fe2ca55f7"
+    },
+    {
+      "id": "combat__throw_grenade",
+      "file": "images/runtime/combat__throw_grenade.png",
+      "referenceFile": "references/runtime/combat__throw_grenade.json",
+      "referenceSha256": "a769454cb25ea1f513cb3dfd7eee1150bdafb9b561595e9fa3256c5a0f73c351"
+    },
+    {
+      "id": "combat__proj_jade_fragment",
+      "file": "images/runtime/combat__proj_jade_fragment.png",
+      "referenceFile": "references/runtime/combat__proj_jade_fragment.json",
+      "referenceSha256": "c554fa27c782594b82a2f48965f571707f0216a1223662fc2c1e0d6cc5aaafee"
+    },
+    {
+      "id": "combat__throw_fire_flask",
+      "file": "images/runtime/combat__throw_fire_flask.png",
+      "referenceFile": "references/runtime/combat__throw_fire_flask.json",
+      "referenceSha256": "d2bb02b5f54db1ea01b3f3851cb49ea3a4b658466ffe926cb4173c02d61a32dc"
+    },
+    {
+      "id": "combat__boom_jade_ring",
+      "file": "images/runtime/combat__boom_jade_ring.png",
+      "referenceFile": "references/runtime/combat__boom_jade_ring.json",
+      "referenceSha256": "f5b02c14ebd871677ecf2fb01d4583b0267111a29383b636da78cd5f06fcfa3a"
+    },
+    {
+      "id": "combat__boom_flying_knife",
+      "file": "images/runtime/combat__boom_flying_knife.png",
+      "referenceFile": "references/runtime/combat__boom_flying_knife.json",
+      "referenceSha256": "3cc60ebd80a71402e67d2d7c85d5c29a47c81ac89196f15a9c38666a2157f564"
+    },
+    {
+      "id": "combat__orbit_dao_book",
+      "file": "images/runtime/combat__orbit_dao_book.png",
+      "referenceFile": "references/runtime/combat__orbit_dao_book.json",
+      "referenceSha256": "5104e3506f1e3e8f04068a52fdda25a7041284c6075dc74b75bba00340a2bf58"
+    },
+    {
+      "id": "combat__enemy_paper_dart",
+      "file": "images/runtime/combat__enemy_paper_dart.png",
+      "referenceFile": "references/runtime/combat__enemy_paper_dart.json",
+      "referenceSha256": "9a845177bf33b0a750d8002aaae01f3fb395ec66b6c8dd23bf3826716ff24e99"
+    },
+    {
+      "id": "combat__enemy_return_disc",
+      "file": "images/runtime/combat__enemy_return_disc.png",
+      "referenceFile": "references/runtime/combat__enemy_return_disc.json",
+      "referenceSha256": "b466da18bf54becf0301f1781305abb4f3439c757ba898d089aa0f8311b3433e"
+    },
+    {
+      "id": "combat__enemy_lob_orb_pending",
+      "file": "images/runtime/combat__enemy_lob_orb_pending.png",
+      "referenceFile": "references/runtime/combat__enemy_lob_orb_pending.json",
+      "referenceSha256": "3ae46ec2557489eeaf3dbfc4499440455de8db14cd6cbaa9830f56a5f1ca291c"
+    },
+    {
+      "id": "combat__xp_white_1",
+      "file": "images/runtime/combat__xp_white_1.png",
+      "referenceFile": "references/runtime/combat__xp_white_1.json",
+      "referenceSha256": "7b2d1b52f6a2d96a12a64e9921915749bc10ae64b891e1cb6a720a79aaf49597"
+    },
+    {
+      "id": "combat__xp_blue_2",
+      "file": "images/runtime/combat__xp_blue_2.png",
+      "referenceFile": "references/runtime/combat__xp_blue_2.json",
+      "referenceSha256": "2ac0474afaaebf565163f77e0858b93ec5b5f68758efa597414246041d2f0003"
+    },
+    {
+      "id": "combat__xp_green_10",
+      "file": "images/runtime/combat__xp_green_10.png",
+      "referenceFile": "references/runtime/combat__xp_green_10.json",
+      "referenceSha256": "d2e1fb789f9b061c82dba0406b32a238d75ff46d008463e7e719b1216ecba88e"
+    },
+    {
+      "id": "combat__xp_red_50",
+      "file": "images/runtime/combat__xp_red_50.png",
+      "referenceFile": "references/runtime/combat__xp_red_50.json",
+      "referenceSha256": "27e1f88d402ece2d92befb9fad7118593447bff13638a0a4af14a14c18c4b375"
+    },
+    {
+      "id": "combat__money_bronze_1",
+      "file": "images/runtime/combat__money_bronze_1.png",
+      "referenceFile": "references/runtime/combat__money_bronze_1.json",
+      "referenceSha256": "bb0fbd9b188a705b62419fcdc94dc126d6ef786ccc99725fd5ae3e6f3f4e0f3e"
+    },
+    {
+      "id": "combat__money_silver_2",
+      "file": "images/runtime/combat__money_silver_2.png",
+      "referenceFile": "references/runtime/combat__money_silver_2.json",
+      "referenceSha256": "a20c12dc445e06f93425ccbd50dd65ab5f2c9534ccd00e1af9ed3c6c72791648"
+    },
+    {
+      "id": "combat__money_gold_5",
+      "file": "images/runtime/combat__money_gold_5.png",
+      "referenceFile": "references/runtime/combat__money_gold_5.json",
+      "referenceSha256": "a963efa75b3b5d4a2250af3e93ebc6bad7823e0bfb288e9ad010e19fe7f97e43"
+    },
+    {
+      "id": "combat__money_pouch_30",
+      "file": "images/runtime/combat__money_pouch_30.png",
+      "referenceFile": "references/runtime/combat__money_pouch_30.json",
+      "referenceSha256": "63d31a67586bfdfe51ddd5346afae3162f6833715952438fff4b3deee0047f67"
+    },
+    {
+      "id": "combat__money_bag_50",
+      "file": "images/runtime/combat__money_bag_50.png",
+      "referenceFile": "references/runtime/combat__money_bag_50.json",
+      "referenceSha256": "515a62879f2f76c556182762fc9197a583ff49baa9c6dab4dd04b38fda49da57"
+    },
+    {
+      "id": "combat__particle_ivory_cloud",
+      "file": "images/runtime/combat__particle_ivory_cloud.png",
+      "referenceFile": "references/runtime/combat__particle_ivory_cloud.json",
+      "referenceSha256": "2f6b14ed9092ffbeb13f86a459c05bb2bddef034c0cbf95da62874330dcd8c34"
+    },
+    {
+      "id": "combat__particle_gold_spark",
+      "file": "images/runtime/combat__particle_gold_spark.png",
+      "referenceFile": "references/runtime/combat__particle_gold_spark.json",
+      "referenceSha256": "01e4d401c2280e057f35e35bb457735ea282062b0fda43a1d4cad2df0fc4f471"
+    },
+    {
+      "id": "combat__particle_jade_leaf",
+      "file": "images/runtime/combat__particle_jade_leaf.png",
+      "referenceFile": "references/runtime/combat__particle_jade_leaf.json",
+      "referenceSha256": "eba1debf2578cd72f1ed8833d491c181d5008dbd02603e663c2c8c455d14396c"
+    },
+    {
+      "id": "combat__particle_cinnabar_flame",
+      "file": "images/runtime/combat__particle_cinnabar_flame.png",
+      "referenceFile": "references/runtime/combat__particle_cinnabar_flame.json",
+      "referenceSha256": "f4da947fcc46a56e8cb192b63ccc2854bc1ac3e2d0dd7a4e838d2ed85bd918c4"
+    },
+    {
+      "id": "combat__particle_jade_glow",
+      "file": "images/runtime/combat__particle_jade_glow.png",
+      "referenceFile": "references/runtime/combat__particle_jade_glow.json",
+      "referenceSha256": "86cfd0e1f97a9e4cdfc4a9b3b22d66cec07ee2d9cf7286cc738ab94419fa86de"
+    },
+    {
+      "id": "combat__charge_warning_brush",
+      "file": "images/runtime/combat__charge_warning_brush.png",
+      "referenceFile": "references/runtime/combat__charge_warning_brush.json",
+      "referenceSha256": "38f5a195a83544b4eaf5fbfbe1f42078a922a770b24fe96a2d03c10a259495f4"
+    },
+    {
+      "id": "combat__weapon_sword",
+      "file": "images/runtime/combat__weapon_sword.png",
+      "referenceFile": "references/runtime/combat__weapon_sword.json",
+      "referenceSha256": "ef784b6a1ec9962107c61ba2c53327ee3cad8a0e92a2131f37dc1e37c0ea5c98"
+    },
+    {
+      "id": "combat__weapon_mace",
+      "file": "images/runtime/combat__weapon_mace.png",
+      "referenceFile": "references/runtime/combat__weapon_mace.json",
+      "referenceSha256": "dff224017b63df32299ea159b182185309aa8b5fa1efa4073bacbdefa28113f2"
+    },
+    {
+      "id": "combat__weapon_dagger",
+      "file": "images/runtime/combat__weapon_dagger.png",
+      "referenceFile": "references/runtime/combat__weapon_dagger.json",
+      "referenceSha256": "66d4185af3cad759d07d6b3e89f8c74b31b266150150a2c00f3e93a538dd2bb1"
+    },
+    {
+      "id": "combat__emitter_talisman_case",
+      "file": "images/runtime/combat__emitter_talisman_case.png",
+      "referenceFile": "references/runtime/combat__emitter_talisman_case.json",
+      "referenceSha256": "8eab4ad240cb6de1529294b600c4dca47336f01be87971b489ad60e3999bca30"
+    },
+    {
+      "id": "combat__emitter_thunder_launcher",
+      "file": "images/runtime/combat__emitter_thunder_launcher.png",
+      "referenceFile": "references/runtime/combat__emitter_thunder_launcher.json",
+      "referenceSha256": "83f57ab4c18319f6fc20c9635be0c29f4ca1bb3385d7e61683989c6370c2641d"
+    },
+    {
+      "id": "combat__fx_explosion_00",
+      "file": "images/runtime/combat__fx_explosion_00.png",
+      "referenceFile": "references/runtime/combat__fx_explosion_00.json",
+      "referenceSha256": "b21ca87ca3e6877482e21a9f62cb8a49ac8ca27edfb8f00035c773e5ba17da97"
+    },
+    {
+      "id": "combat__fx_explosion_01",
+      "file": "images/runtime/combat__fx_explosion_01.png",
+      "referenceFile": "references/runtime/combat__fx_explosion_01.json",
+      "referenceSha256": "a412f735128ceddf6b21fff3c869c59bd3022daa47cd9856e497bed927cbc028"
+    },
+    {
+      "id": "combat__fx_explosion_02",
+      "file": "images/runtime/combat__fx_explosion_02.png",
+      "referenceFile": "references/runtime/combat__fx_explosion_02.json",
+      "referenceSha256": "a7eb71889b065a51033271d1ba1edbd1d8c50e95b3ddfc624b65c55c2fafb8e4"
+    },
+    {
+      "id": "combat__fx_explosion_03",
+      "file": "images/runtime/combat__fx_explosion_03.png",
+      "referenceFile": "references/runtime/combat__fx_explosion_03.json",
+      "referenceSha256": "ec439af3c2694c13dd0dffe8a709c605e77964b55faf537e0ad6b9abe8662872"
+    },
+    {
+      "id": "combat__fx_explosion_04",
+      "file": "images/runtime/combat__fx_explosion_04.png",
+      "referenceFile": "references/runtime/combat__fx_explosion_04.json",
+      "referenceSha256": "23142576d42d9b3570af8afbe2000131fcec9c8abb94ae8e3de97d8ffb70327a"
+    },
+    {
+      "id": "combat__fx_explosion_05",
+      "file": "images/runtime/combat__fx_explosion_05.png",
+      "referenceFile": "references/runtime/combat__fx_explosion_05.json",
+      "referenceSha256": "39da4d8833a863b233b3b2ce5c5dafa87091d65e669ae993b09150c359769848"
+    },
+    {
+      "id": "combat__fx_firefield_00",
+      "file": "images/runtime/combat__fx_firefield_00.png",
+      "referenceFile": "references/runtime/combat__fx_firefield_00.json",
+      "referenceSha256": "e68df9218f1b58085ad447a0de1fba07ffecd75a49f058438ebdea33acc3f050"
+    },
+    {
+      "id": "combat__fx_firefield_01",
+      "file": "images/runtime/combat__fx_firefield_01.png",
+      "referenceFile": "references/runtime/combat__fx_firefield_01.json",
+      "referenceSha256": "27bcbb217310d89bd53e0c7ffdf18be7b6b7b2d54e48c1019727e89e53e9f292"
+    },
+    {
+      "id": "combat__fx_firefield_02",
+      "file": "images/runtime/combat__fx_firefield_02.png",
+      "referenceFile": "references/runtime/combat__fx_firefield_02.json",
+      "referenceSha256": "835af7002b345ce296b5e1724aefe3b519dfe1fcd02802e2e06ac05c753b627e"
+    },
+    {
+      "id": "combat__fx_firefield_03",
+      "file": "images/runtime/combat__fx_firefield_03.png",
+      "referenceFile": "references/runtime/combat__fx_firefield_03.json",
+      "referenceSha256": "085c62b36bb6e15991bd0d56fd6d2cbbc536ff104f7d7b96ed908811278829f0"
+    },
+    {
+      "id": "combat__fx_firefield_04",
+      "file": "images/runtime/combat__fx_firefield_04.png",
+      "referenceFile": "references/runtime/combat__fx_firefield_04.json",
+      "referenceSha256": "47a3240a9ddfa924ff1c627337c8327c7f9ffae29792f3393fae2b69f2996264"
+    },
+    {
+      "id": "combat__fx_firefield_05",
+      "file": "images/runtime/combat__fx_firefield_05.png",
+      "referenceFile": "references/runtime/combat__fx_firefield_05.json",
+      "referenceSha256": "ba984623b239e4b12446d67f82a1818b706c80e7eb0f4b758f07a5b79593a0b3"
+    },
+    {
+      "id": "orig_mob05_runtime",
+      "file": "images/runtime/orig_mob05_runtime.png",
+      "referenceFile": "references/runtime/orig_mob05_runtime.json",
+      "referenceSha256": "111d5b1691bcb137d0557e8951af142899da5d22b02ca10170e769dc0adce237"
+    },
+    {
+      "id": "orig_mob05_portrait",
+      "file": "images/runtime/orig_mob05_portrait.png",
+      "referenceFile": "references/runtime/orig_mob05_portrait.json",
+      "referenceSha256": "63cabce40b19b1bf28b5a77e851c691c4e857f3f2dbfee957512ea266ff003a2"
+    },
+    {
+      "id": "orig_mob05_target",
+      "file": "images/runtime/orig_mob05_target.png",
+      "referenceFile": "references/runtime/orig_mob05_target.json",
+      "referenceSha256": "7743ae33c0a2c3a9d17e547d7e7974f5d2a4e90c7230d5cad0c46bd07efb5674"
+    },
+    {
+      "id": "orig_mob06_runtime",
+      "file": "images/runtime/orig_mob06_runtime.png",
+      "referenceFile": "references/runtime/orig_mob06_runtime.json",
+      "referenceSha256": "84bde8d78229ed68247c7a7bbc8eaa31fc5165729e5419093cafb35fb18a13ab"
+    },
+    {
+      "id": "orig_mob06_portrait",
+      "file": "images/runtime/orig_mob06_portrait.png",
+      "referenceFile": "references/runtime/orig_mob06_portrait.json",
+      "referenceSha256": "4e04ee14a4f2bac2dfe5f9e86b61d6e8dbc4e1939f79b17d44288d5d0f6d8233"
+    },
+    {
+      "id": "orig_mob06_target",
+      "file": "images/runtime/orig_mob06_target.png",
+      "referenceFile": "references/runtime/orig_mob06_target.json",
+      "referenceSha256": "94e9d065090e3b1b25c578878240344b59f7bac3aa9c4cbe16fc71761a75d0fe"
+    },
+    {
+      "id": "fx_gravity_well",
+      "file": "images/runtime/fx_gravity_well.png",
+      "referenceFile": "references/runtime/fx_gravity_well.json",
+      "referenceSha256": "6a122415310c141b910c85932eb6a7dd4881a86d5d046505683cd3580ad2d3c4"
+    },
+    {
+      "id": "look_indicator",
+      "file": "images/runtime/look_indicator.png",
+      "referenceFile": "references/runtime/look_indicator.json",
+      "referenceSha256": "933600dbd391221ae5742c73d8ad6ddb9cf29114c2b8fb81a66cf41ace116a5a"
+    },
+    {
+      "id": "soft_shadow",
+      "file": "images/runtime/soft_shadow.png",
+      "referenceFile": "references/runtime/soft_shadow.json",
+      "referenceSha256": "3b3d7c939090f21df14c06561b53e8d05b12e3ecf63d170decafbcb132f24073"
+    },
+    {
+      "id": "env_repeat_noise",
+      "file": "images/runtime/env_repeat_noise.png",
+      "referenceFile": "references/runtime/env_repeat_noise.json",
+      "referenceSha256": "270782bc724dbaded3591e546eafaf8233be076032cfdbb97b0ea82131103ec3"
+    },
+    {
+      "id": "flash_white",
+      "file": "images/runtime/flash_white.png",
+      "referenceFile": "references/runtime/flash_white.json",
+      "referenceSha256": "699b250577063cf97acb7156e5d7e0574b6defad11862ce7c7026f617bfae6eb"
+    },
+    {
+      "id": "env_battle_ground_01",
+      "file": "images/runtime/env_battle_ground_01.png",
+      "referenceFile": "references/runtime/env_battle_ground_01.json",
+      "referenceSha256": "95d1a3b97957c82ec2590c97ef0eec5e89ac0792faf2986b3f42d4be0c2d3425"
+    },
+    {
+      "id": "hero_daotong_walk_00",
+      "file": "images/runtime/hero_daotong_walk_00.png",
+      "referenceFile": "references/runtime/hero_daotong_walk_00.json",
+      "referenceSha256": "137a6f451e2d11fafbb0e3e12d9c5fa21767cb0a72d9de776ff725bc38ddbb8b"
+    },
+    {
+      "id": "hero_daotong_walk_01",
+      "file": "images/runtime/hero_daotong_walk_01.png",
+      "referenceFile": "references/runtime/hero_daotong_walk_01.json",
+      "referenceSha256": "f56d8f6a2fb444c1637b9b493f198930129bda44566bf2d9d7d52d18c0ad0c26"
+    },
+    {
+      "id": "hero_daotong_walk_02",
+      "file": "images/runtime/hero_daotong_walk_02.png",
+      "referenceFile": "references/runtime/hero_daotong_walk_02.json",
+      "referenceSha256": "04c9566c0c196702f3d4db9693e5a5763640eaae4c80e075e687b59f4aa9bc57"
+    },
+    {
+      "id": "hero_daotong_walk_03",
+      "file": "images/runtime/hero_daotong_walk_03.png",
+      "referenceFile": "references/runtime/hero_daotong_walk_03.json",
+      "referenceSha256": "f1ad3e47bc9d6fa054d37a1b920fdff9e3e12e906e9eda251c74958420d4fb30"
+    },
+    {
+      "id": "hero_lingyi_walk_00",
+      "file": "images/runtime/hero_lingyi_walk_00.png",
+      "referenceFile": "references/runtime/hero_lingyi_walk_00.json",
+      "referenceSha256": "b98f90a19491f18764b9a36c626bdb04b19e9364cf4cc6898e2b21af08fb16b3"
+    },
+    {
+      "id": "hero_lingyi_walk_01",
+      "file": "images/runtime/hero_lingyi_walk_01.png",
+      "referenceFile": "references/runtime/hero_lingyi_walk_01.json",
+      "referenceSha256": "c99f5e8d9410595d42491826de4577b8c22ea21f46ffe8196eb3753f938b8edc"
+    },
+    {
+      "id": "hero_lingyi_walk_02",
+      "file": "images/runtime/hero_lingyi_walk_02.png",
+      "referenceFile": "references/runtime/hero_lingyi_walk_02.json",
+      "referenceSha256": "399dd082e62625f4ca26bb54af7a108e6c752f4d0d203e51d38e869808dd7d95"
+    },
+    {
+      "id": "hero_lingyi_walk_03",
+      "file": "images/runtime/hero_lingyi_walk_03.png",
+      "referenceFile": "references/runtime/hero_lingyi_walk_03.json",
+      "referenceSha256": "cd6193266b294ceac160409a0e621463ab02c82ea7df3b7e9a2fd0372a9b3351"
+    },
+    {
+      "id": "hero_leixiu_walk_00",
+      "file": "images/runtime/hero_leixiu_walk_00.png",
+      "referenceFile": "references/runtime/hero_leixiu_walk_00.json",
+      "referenceSha256": "b6ad9ee0297402726ae5698fabc4bc3e47344bab9a768461acea7ca8d63e04b3"
+    },
+    {
+      "id": "hero_leixiu_walk_01",
+      "file": "images/runtime/hero_leixiu_walk_01.png",
+      "referenceFile": "references/runtime/hero_leixiu_walk_01.json",
+      "referenceSha256": "34fcbec5b66218fc6777331037e821ea3fe2a9e71238d90b22a0bb1884ff209a"
+    },
+    {
+      "id": "hero_leixiu_walk_02",
+      "file": "images/runtime/hero_leixiu_walk_02.png",
+      "referenceFile": "references/runtime/hero_leixiu_walk_02.json",
+      "referenceSha256": "18627757074afe43329dc8990e65f087043c5aa3a15c6f0ddf0ec72d6cdeb3a3"
+    },
+    {
+      "id": "hero_leixiu_walk_03",
+      "file": "images/runtime/hero_leixiu_walk_03.png",
+      "referenceFile": "references/runtime/hero_leixiu_walk_03.json",
+      "referenceSha256": "34b3d9ce9f204f326c0de1af6ebef4dfcdddd2cb0623e24904952cfb22aab590"
+    },
+    {
+      "id": "orig_mob01_walk_00",
+      "file": "images/runtime/orig_mob01_walk_00.png",
+      "referenceFile": "references/runtime/orig_mob01_walk_00.json",
+      "referenceSha256": "d9240b17a0408258ba39a61d197993237fedadb848739299fc1846a562d86b66"
+    },
+    {
+      "id": "orig_mob01_walk_01",
+      "file": "images/runtime/orig_mob01_walk_01.png",
+      "referenceFile": "references/runtime/orig_mob01_walk_01.json",
+      "referenceSha256": "2ebff9e952f6bb8c0c04c1096ac87c42945cc0ec2cf280768ab8446e9bcb49a3"
+    },
+    {
+      "id": "orig_mob01_walk_02",
+      "file": "images/runtime/orig_mob01_walk_02.png",
+      "referenceFile": "references/runtime/orig_mob01_walk_02.json",
+      "referenceSha256": "4e42fc2f25e029f58ead2170a8bb30887309a07eea3af0de6ffd7ebca2b6667c"
+    },
+    {
+      "id": "orig_mob01_walk_03",
+      "file": "images/runtime/orig_mob01_walk_03.png",
+      "referenceFile": "references/runtime/orig_mob01_walk_03.json",
+      "referenceSha256": "e66c1127fe44a4c011cf32447a8e4ad86102e3c1909dd7977613367fc405905f"
+    },
+    {
+      "id": "orig_mob02_walk_00",
+      "file": "images/runtime/orig_mob02_walk_00.png",
+      "referenceFile": "references/runtime/orig_mob02_walk_00.json",
+      "referenceSha256": "5b538baa6cfe2243732a778aae61c6bcec661c149cd1e6547934620cf2883fce"
+    },
+    {
+      "id": "orig_mob02_walk_01",
+      "file": "images/runtime/orig_mob02_walk_01.png",
+      "referenceFile": "references/runtime/orig_mob02_walk_01.json",
+      "referenceSha256": "f7c950471bb20d1dc0b3816892fe29177d00abd4ef2ea1ca1410c0795193c322"
+    },
+    {
+      "id": "orig_mob02_walk_02",
+      "file": "images/runtime/orig_mob02_walk_02.png",
+      "referenceFile": "references/runtime/orig_mob02_walk_02.json",
+      "referenceSha256": "1015593fb5ccf555ce3922e73d122449c0a7dbbe799a66ee994c755db1cccee3"
+    },
+    {
+      "id": "orig_mob02_walk_03",
+      "file": "images/runtime/orig_mob02_walk_03.png",
+      "referenceFile": "references/runtime/orig_mob02_walk_03.json",
+      "referenceSha256": "12d12e5ea4de27ec67ddfe70aa3b900a3610849d9ecce5659082747743b0dd9a"
+    },
+    {
+      "id": "orig_mob03_walk_00",
+      "file": "images/runtime/orig_mob03_walk_00.png",
+      "referenceFile": "references/runtime/orig_mob03_walk_00.json",
+      "referenceSha256": "5426ad4baa3db3883405e7c040f2e6ef4e0d35360a324dd05fa3f0bfb5e177fb"
+    },
+    {
+      "id": "orig_mob03_walk_01",
+      "file": "images/runtime/orig_mob03_walk_01.png",
+      "referenceFile": "references/runtime/orig_mob03_walk_01.json",
+      "referenceSha256": "5da12743f8d46946e6235f5ce01975cd389a440729013538e5bd88d43fcb1b69"
+    },
+    {
+      "id": "orig_mob03_walk_02",
+      "file": "images/runtime/orig_mob03_walk_02.png",
+      "referenceFile": "references/runtime/orig_mob03_walk_02.json",
+      "referenceSha256": "7a44b09628df4b2938717e998d0d5d1cf9b467e6c714d94854c9fa721b28225a"
+    },
+    {
+      "id": "orig_mob03_walk_03",
+      "file": "images/runtime/orig_mob03_walk_03.png",
+      "referenceFile": "references/runtime/orig_mob03_walk_03.json",
+      "referenceSha256": "22609d5c798d8e4795167e340be31086f354a697a16b0106663840ca54c57bfc"
+    },
+    {
+      "id": "orig_mob04_walk_00",
+      "file": "images/runtime/orig_mob04_walk_00.png",
+      "referenceFile": "references/runtime/orig_mob04_walk_00.json",
+      "referenceSha256": "a3a7ef959d6113432239c2a061ebc6073efea54e15a5a4ed838216c6c0178d70"
+    },
+    {
+      "id": "orig_mob04_walk_01",
+      "file": "images/runtime/orig_mob04_walk_01.png",
+      "referenceFile": "references/runtime/orig_mob04_walk_01.json",
+      "referenceSha256": "6883dc71c44b407459bd713e512f2f96d65d6631d799024d6bb28e0abd43846f"
+    },
+    {
+      "id": "orig_mob04_walk_02",
+      "file": "images/runtime/orig_mob04_walk_02.png",
+      "referenceFile": "references/runtime/orig_mob04_walk_02.json",
+      "referenceSha256": "716603a63a42cbf0fe40bea3ff38f74fa81d350b153d122046c16c639fad0c05"
+    },
+    {
+      "id": "orig_mob04_walk_03",
+      "file": "images/runtime/orig_mob04_walk_03.png",
+      "referenceFile": "references/runtime/orig_mob04_walk_03.json",
+      "referenceSha256": "eb05387f1039e569e0f0dcd6514cb4e1c58a3fc158849d5555bbec2bda82d2f5"
+    },
+    {
+      "id": "orig_mob05_walk_00",
+      "file": "images/runtime/orig_mob05_walk_00.png",
+      "referenceFile": "references/runtime/orig_mob05_walk_00.json",
+      "referenceSha256": "354b9c3efc37310f5d02c358dda547fbe1c84657cfb2898deac74ad6ac578acd"
+    },
+    {
+      "id": "orig_mob05_walk_01",
+      "file": "images/runtime/orig_mob05_walk_01.png",
+      "referenceFile": "references/runtime/orig_mob05_walk_01.json",
+      "referenceSha256": "93dce06e30078e72790f2e7a68e7773b058e5ceb146e94d59611a6cb4f005a6c"
+    },
+    {
+      "id": "orig_mob05_walk_02",
+      "file": "images/runtime/orig_mob05_walk_02.png",
+      "referenceFile": "references/runtime/orig_mob05_walk_02.json",
+      "referenceSha256": "ddc09fc79b07e167610fc069400e38fe7beeda25cfd1442d2f0a4a33d2dbbfbd"
+    },
+    {
+      "id": "orig_mob05_walk_03",
+      "file": "images/runtime/orig_mob05_walk_03.png",
+      "referenceFile": "references/runtime/orig_mob05_walk_03.json",
+      "referenceSha256": "57d2f997f2373b5629554c41e8501266de1d59b4a4c07f0867124b3eb5e37d4a"
+    },
+    {
+      "id": "orig_mob06_walk_00",
+      "file": "images/runtime/orig_mob06_walk_00.png",
+      "referenceFile": "references/runtime/orig_mob06_walk_00.json",
+      "referenceSha256": "fb81a30f167c07418c3aac3d7b1725da292168c5f9a38fb194b6981c41038a64"
+    },
+    {
+      "id": "orig_mob06_walk_01",
+      "file": "images/runtime/orig_mob06_walk_01.png",
+      "referenceFile": "references/runtime/orig_mob06_walk_01.json",
+      "referenceSha256": "4c2489fc9465b0caebb1ff910ade6714fee9415810e09f7ec88a889977f53a74"
+    },
+    {
+      "id": "orig_mob06_walk_02",
+      "file": "images/runtime/orig_mob06_walk_02.png",
+      "referenceFile": "references/runtime/orig_mob06_walk_02.json",
+      "referenceSha256": "040d21b5ad31b7e7816eb144c224f5f5a503191e67f4c63f1659978988f4e089"
+    },
+    {
+      "id": "orig_mob06_walk_03",
+      "file": "images/runtime/orig_mob06_walk_03.png",
+      "referenceFile": "references/runtime/orig_mob06_walk_03.json",
+      "referenceSha256": "0f5234acd2ca5ef4864062c7d739868357193a60c51441fdd2b4ce2f7b9f4fdd"
+    },
+    {
+      "id": "orig_boss_minor_walk_00",
+      "file": "images/runtime/orig_boss_minor_walk_00.png",
+      "referenceFile": "references/runtime/orig_boss_minor_walk_00.json",
+      "referenceSha256": "e5b3b55f4913da4f296de37df8701c82f636f9c8a3e99740b787ef4a5a67743d"
+    },
+    {
+      "id": "orig_boss_minor_walk_01",
+      "file": "images/runtime/orig_boss_minor_walk_01.png",
+      "referenceFile": "references/runtime/orig_boss_minor_walk_01.json",
+      "referenceSha256": "b9a62b8427c8e1f0c824f7e64d1091259647e7f0269b6d177a527896ac3c8a12"
+    },
+    {
+      "id": "orig_boss_minor_walk_02",
+      "file": "images/runtime/orig_boss_minor_walk_02.png",
+      "referenceFile": "references/runtime/orig_boss_minor_walk_02.json",
+      "referenceSha256": "8f4c933179f893f675d6c9922c74ef44fb50bbef6a6a7504ed426f01534d9e71"
+    },
+    {
+      "id": "orig_boss_minor_walk_03",
+      "file": "images/runtime/orig_boss_minor_walk_03.png",
+      "referenceFile": "references/runtime/orig_boss_minor_walk_03.json",
+      "referenceSha256": "bf8c32302140994654203954b43cb559cf20dd425fa5414281c6465fa7013c29"
+    },
+    {
+      "id": "orig_boss01_walk_00",
+      "file": "images/runtime/orig_boss01_walk_00.png",
+      "referenceFile": "references/runtime/orig_boss01_walk_00.json",
+      "referenceSha256": "bf9d1be6a76df34773d9ff1799e50a772fb34df9d18e85a9edd5d12668204392"
+    },
+    {
+      "id": "orig_boss01_walk_01",
+      "file": "images/runtime/orig_boss01_walk_01.png",
+      "referenceFile": "references/runtime/orig_boss01_walk_01.json",
+      "referenceSha256": "9e6ca221ded98096ab4e16d058960ce4bf8b5de068ff7fe2d605576918789ae8"
+    },
+    {
+      "id": "orig_boss01_walk_02",
+      "file": "images/runtime/orig_boss01_walk_02.png",
+      "referenceFile": "references/runtime/orig_boss01_walk_02.json",
+      "referenceSha256": "b55d70dd1498c7bbca8d87d1723f42b09d046f7426e3709fdc015994ca89ab24"
+    },
+    {
+      "id": "orig_boss01_walk_03",
+      "file": "images/runtime/orig_boss01_walk_03.png",
+      "referenceFile": "references/runtime/orig_boss01_walk_03.json",
+      "referenceSha256": "1cdd907ada82898805fb53238c6242cb04959198772044ac304b8fc9995d8088"
+    },
+    {
+      "id": "branding__yifu-zhen-wanyao-logo-primary",
+      "file": "images/runtime/branding__yifu-zhen-wanyao-logo-primary.png",
+      "referenceFile": "references/runtime/branding__yifu-zhen-wanyao-logo-primary.json",
+      "referenceSha256": "a6187085534b36a5ad8a5445e25c0c216a924e134d5080e04a1f8c1ff916b66b"
+    },
+    {
+      "id": "branding__yifu-zhen-wanyao-logo-primary-1200w",
+      "file": "images/runtime/branding__yifu-zhen-wanyao-logo-primary-1200w.png",
+      "referenceFile": "references/runtime/branding__yifu-zhen-wanyao-logo-primary-1200w.json",
+      "referenceSha256": "1301398c162915d0bef209a671656824bf80aa0c14d3d94b010ca1f36aeb922e"
+    },
+    {
+      "id": "branding__yifu-zhen-wanyao-logo-primary-768w",
+      "file": "images/runtime/branding__yifu-zhen-wanyao-logo-primary-768w.png",
+      "referenceFile": "references/runtime/branding__yifu-zhen-wanyao-logo-primary-768w.json",
+      "referenceSha256": "ba486a534d00f4998b46890ba760b54582c5eb07d008dfe60aedd98dc332ac3c"
+    },
+    {
+      "id": "branding__yifu-zhen-wanyao-brand-emblem",
+      "file": "images/runtime/branding__yifu-zhen-wanyao-brand-emblem.png",
+      "referenceFile": "references/runtime/branding__yifu-zhen-wanyao-brand-emblem.json",
+      "referenceSha256": "dc0c004c34c959cda3f8ecd5ce808f9e851b6d58f42ccf6c075428c14373b071"
+    },
+    {
+      "id": "branding__yifu-zhen-wanyao-brand-emblem-512w",
+      "file": "images/runtime/branding__yifu-zhen-wanyao-brand-emblem-512w.png",
+      "referenceFile": "references/runtime/branding__yifu-zhen-wanyao-brand-emblem-512w.json",
+      "referenceSha256": "61e64153c5f393441165b87161c0c7433e939829bda3fa1826c646a89b1b9973"
+    },
+    {
+      "id": "branding__yifu-zhen-wanyao-brand-emblem-256w",
+      "file": "images/runtime/branding__yifu-zhen-wanyao-brand-emblem-256w.png",
+      "referenceFile": "references/runtime/branding__yifu-zhen-wanyao-brand-emblem-256w.json",
+      "referenceSha256": "b639daab8f658a9edb704d71144ac6241199faf66e2a0a0ad99a6a5091c0edef"
+    },
+    {
+      "id": "branding__yifu-zhen-wanyao-brand-emblem-128w",
+      "file": "images/runtime/branding__yifu-zhen-wanyao-brand-emblem-128w.png",
+      "referenceFile": "references/runtime/branding__yifu-zhen-wanyao-brand-emblem-128w.json",
+      "referenceSha256": "c8430b548e4ea6f287d985130205f8392f604f5b06e93e090557ffa874e1e9ce"
+    },
+    {
+      "id": "ui__preserved__landscape__01-main",
+      "file": "images/ui/preserved/landscape/01-main.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__01-main.json",
+      "referenceSha256": "ff2959ce5c051d818179bdbb68ca3011ed2195253ef63730dd6bb56b86e60963"
+    },
+    {
+      "id": "ui__preserved__landscape__02-settings",
+      "file": "images/ui/preserved/landscape/02-settings.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__02-settings.json",
+      "referenceSha256": "22d670adbe398ea9b71556089e45e19b928c14d650c5fdb21fdf634ff752d585"
+    },
+    {
+      "id": "ui__preserved__landscape__02-settings-display",
+      "file": "images/ui/preserved/landscape/02-settings-display.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__02-settings-display.json",
+      "referenceSha256": "f95882677911c165dcf33a5db741f10ad600fa48d0a9111d2d9403f516918cb2"
+    },
+    {
+      "id": "ui__preserved__landscape__02-settings-controls",
+      "file": "images/ui/preserved/landscape/02-settings-controls.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__02-settings-controls.json",
+      "referenceSha256": "66764d7416047ef6ee24318ef9d5b26d1ae1f708635614f4e97c48fac7464d04"
+    },
+    {
+      "id": "ui__preserved__landscape__03-character",
+      "file": "images/ui/preserved/landscape/03-character.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__03-character.json",
+      "referenceSha256": "e6859e3a57b3126cce2141c539525eff5e300d0e79a08a0db7f9a7f32db17adb"
+    },
+    {
+      "id": "ui__preserved__landscape__03-character-equipment",
+      "file": "images/ui/preserved/landscape/03-character-equipment.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__03-character-equipment.json",
+      "referenceSha256": "eeb5c1087788f3bfc154f26c85a3b34b603e6d6077ad965ad8df0e7b3b91c971"
+    },
+    {
+      "id": "ui__preserved__landscape__03-character-skills",
+      "file": "images/ui/preserved/landscape/03-character-skills.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__03-character-skills.json",
+      "referenceSha256": "45863b1f251eddfb1873ea7ee4811ef17ae7dca6ec0cb27bcc8a42fc8028c34c"
+    },
+    {
+      "id": "ui__preserved__landscape__03-character-appearance",
+      "file": "images/ui/preserved/landscape/03-character-appearance.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__03-character-appearance.json",
+      "referenceSha256": "4996d379769a1fa8fee05fede7ef18bb5d4f9fd249cd79d9dd2730421367967c"
+    },
+    {
+      "id": "ui__preserved__landscape__04-inventory",
+      "file": "images/ui/preserved/landscape/04-inventory.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__04-inventory.json",
+      "referenceSha256": "53d0a5db686042c2e6f30823204ca145628da7aec8deaa214147ede79b3f7298"
+    },
+    {
+      "id": "ui__preserved__landscape__04-inventory-empty",
+      "file": "images/ui/preserved/landscape/04-inventory-empty.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__04-inventory-empty.json",
+      "referenceSha256": "517cf0b0c1eb9d2eb20e346d0e8f5cfb5fd65c7f94b8668ff142ffdba46418d1"
+    },
+    {
+      "id": "ui__preserved__landscape__04-inventory-equipment",
+      "file": "images/ui/preserved/landscape/04-inventory-equipment.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__04-inventory-equipment.json",
+      "referenceSha256": "610615f7e9a0cc980a2c3b4106da2390600344cbe011e2be9be3418d5e39dc2d"
+    },
+    {
+      "id": "ui__preserved__landscape__04-inventory-consumables",
+      "file": "images/ui/preserved/landscape/04-inventory-consumables.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__04-inventory-consumables.json",
+      "referenceSha256": "7999ccb760031b85df1448887e80676d2b08fcb78be1e9f3733c5699f15132d1"
+    },
+    {
+      "id": "ui__preserved__landscape__04-inventory-materials",
+      "file": "images/ui/preserved/landscape/04-inventory-materials.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__04-inventory-materials.json",
+      "referenceSha256": "983c628f9768846fcccaefb7017986880915e58e65663d61b200e62d061eea06"
+    },
+    {
+      "id": "ui__preserved__landscape__05-battle",
+      "file": "images/ui/preserved/landscape/05-battle.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__05-battle.json",
+      "referenceSha256": "57f9f190f7b4e2f40ab8e12ef3ac32cacb3015c791967d489ae131ea50a8c84a"
+    },
+    {
+      "id": "ui__preserved__landscape__05-battle-critical",
+      "file": "images/ui/preserved/landscape/05-battle-critical.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__05-battle-critical.json",
+      "referenceSha256": "31921a66ee83ff0c5b7b1934d5f542f9994d84d68c6b95f49defb3e783867ab6"
+    },
+    {
+      "id": "ui__preserved__landscape__06-pause",
+      "file": "images/ui/preserved/landscape/06-pause.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__06-pause.json",
+      "referenceSha256": "fca39169633cf42ce7ff3b55e79fa78cfd3b451eb510e9ddcbfbce31a039e706"
+    },
+    {
+      "id": "ui__preserved__landscape__07-results",
+      "file": "images/ui/preserved/landscape/07-results.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__07-results.json",
+      "referenceSha256": "786b98898a174440b71379825dfc8d0049f4b98199a509f90f1bba5299789297"
+    },
+    {
+      "id": "ui__preserved__landscape__07-results-failed",
+      "file": "images/ui/preserved/landscape/07-results-failed.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__07-results-failed.json",
+      "referenceSha256": "cea90b0fee2a616c160ec40cc7473c03c25b3310c5742bec83198cf1c48bb35f"
+    },
+    {
+      "id": "ui__preserved__landscape__08-dialog-exit",
+      "file": "images/ui/preserved/landscape/08-dialog-exit.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__08-dialog-exit.json",
+      "referenceSha256": "10721452160299c6239d4febee46a22e2734b7468f6100fc31c23fc4c73e0db5"
+    },
+    {
+      "id": "ui__preserved__landscape__08-dialog-discard",
+      "file": "images/ui/preserved/landscape/08-dialog-discard.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__08-dialog-discard.json",
+      "referenceSha256": "0c081f3778b0b88aabbec3e46392c006f06c8aac71712106c29c940ccda309fb"
+    },
+    {
+      "id": "ui__preserved__landscape__08-dialog-restore",
+      "file": "images/ui/preserved/landscape/08-dialog-restore.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__08-dialog-restore.json",
+      "referenceSha256": "e1b8ce1587094c9e2c5a3e850f37d1d8a662f4a216ed619c63cabdcd72c83b4a"
+    },
+    {
+      "id": "ui__preserved__landscape__08-feedback-settings-saved",
+      "file": "images/ui/preserved/landscape/08-feedback-settings-saved.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__08-feedback-settings-saved.json",
+      "referenceSha256": "9b8ed67517e859b29c68dcbec3a012870d9698c9045e1db814d14c20c68e98ce"
+    },
+    {
+      "id": "ui__preserved__landscape__08-feedback-item-used",
+      "file": "images/ui/preserved/landscape/08-feedback-item-used.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__08-feedback-item-used.json",
+      "referenceSha256": "b68353a1ca5922ecf8711c5270da2834fd85ce150c6572c441fe620464a97f07"
+    },
+    {
+      "id": "ui__preserved__portrait__01-main",
+      "file": "images/ui/preserved/portrait/01-main.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__01-main.json",
+      "referenceSha256": "4d8d518b89fdd40a8e5fd4e0b98341b364ed6dc10af9db3aa09ab180ffba3c8b"
+    },
+    {
+      "id": "ui__preserved__portrait__02-settings",
+      "file": "images/ui/preserved/portrait/02-settings.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__02-settings.json",
+      "referenceSha256": "64b44588b5edeb9de5b9cbd9c87449e513bc3c72dd54f95d33ad06fb29d49d09"
+    },
+    {
+      "id": "ui__preserved__portrait__02-settings-display",
+      "file": "images/ui/preserved/portrait/02-settings-display.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__02-settings-display.json",
+      "referenceSha256": "f0b895d30e8989859480de90e986442f86435911f04d9e11e2878a2ce5d25f07"
+    },
+    {
+      "id": "ui__preserved__portrait__02-settings-controls",
+      "file": "images/ui/preserved/portrait/02-settings-controls.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__02-settings-controls.json",
+      "referenceSha256": "7c8a5f74c39d1d42b637999cf6cb5f0a7967521d0398bd604d59fc58700e843d"
+    },
+    {
+      "id": "ui__preserved__portrait__03-character",
+      "file": "images/ui/preserved/portrait/03-character.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__03-character.json",
+      "referenceSha256": "c3fac47a77309338f1148bbefc00927b534c2e52db497c3398494e86fa0cf476"
+    },
+    {
+      "id": "ui__preserved__portrait__03-character-equipment",
+      "file": "images/ui/preserved/portrait/03-character-equipment.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__03-character-equipment.json",
+      "referenceSha256": "d801d1b879da39b8465a02d2b257f30ff9840322e626faac32f78b0cfd08f4eb"
+    },
+    {
+      "id": "ui__preserved__portrait__03-character-skills",
+      "file": "images/ui/preserved/portrait/03-character-skills.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__03-character-skills.json",
+      "referenceSha256": "f7a2da04e9e9a5663863d83497f80697db3e93c59dd96a30b00990f2b2541b47"
+    },
+    {
+      "id": "ui__preserved__portrait__03-character-appearance",
+      "file": "images/ui/preserved/portrait/03-character-appearance.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__03-character-appearance.json",
+      "referenceSha256": "accc6d78e768fefbbf9c63fa20dbca9fcdbcda2695a2f53702160a788859c359"
+    },
+    {
+      "id": "ui__preserved__portrait__04-inventory",
+      "file": "images/ui/preserved/portrait/04-inventory.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__04-inventory.json",
+      "referenceSha256": "301279ac66a1f0e090b39e5ed3015585daebb4922dee3627f849b78bc8226246"
+    },
+    {
+      "id": "ui__preserved__portrait__04-inventory-empty",
+      "file": "images/ui/preserved/portrait/04-inventory-empty.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__04-inventory-empty.json",
+      "referenceSha256": "087cbfe7e8f355fe0b1f5b18706ba0313a4b1e948a47da31a00d16db5f4ac187"
+    },
+    {
+      "id": "ui__preserved__portrait__04-inventory-equipment",
+      "file": "images/ui/preserved/portrait/04-inventory-equipment.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__04-inventory-equipment.json",
+      "referenceSha256": "59b5def35c2cb6a1073e8e5447d34904f0d9a415f72de960d8581c50eb62c055"
+    },
+    {
+      "id": "ui__preserved__portrait__04-inventory-consumables",
+      "file": "images/ui/preserved/portrait/04-inventory-consumables.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__04-inventory-consumables.json",
+      "referenceSha256": "146249c09758bb4a61e9971963b078c40594d1fc6d0dc8c49326fa1244935ae0"
+    },
+    {
+      "id": "ui__preserved__portrait__04-inventory-materials",
+      "file": "images/ui/preserved/portrait/04-inventory-materials.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__04-inventory-materials.json",
+      "referenceSha256": "1cee2712431f5178085e8dd1c265c10f3ec7b351c0643e3db42950e2e8c5852b"
+    },
+    {
+      "id": "ui__preserved__portrait__04-inventory-page2",
+      "file": "images/ui/preserved/portrait/04-inventory-page2.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__04-inventory-page2.json",
+      "referenceSha256": "e84169dbed5e93f8feb97fbe7e2d2ed059fd021cc52430d043d1c0bdb2eb3ba1"
+    },
+    {
+      "id": "ui__preserved__portrait__05-battle",
+      "file": "images/ui/preserved/portrait/05-battle.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__05-battle.json",
+      "referenceSha256": "546857fa9cff7a63d6d672b03b4d6cbd903eff3327dbdf81b388b8aacbef55df"
+    },
+    {
+      "id": "ui__preserved__portrait__05-battle-critical",
+      "file": "images/ui/preserved/portrait/05-battle-critical.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__05-battle-critical.json",
+      "referenceSha256": "a9504a12c70f72e756c594d964d5493a2d1715f051d7f4a98a92b12c5e5965b3"
+    },
+    {
+      "id": "ui__preserved__portrait__06-pause",
+      "file": "images/ui/preserved/portrait/06-pause.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__06-pause.json",
+      "referenceSha256": "aab480a7fbc5df9a0c22e635dac682a3b2c653f3f6584eb4bdbd0d9f72d37a90"
+    },
+    {
+      "id": "ui__preserved__portrait__07-results",
+      "file": "images/ui/preserved/portrait/07-results.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__07-results.json",
+      "referenceSha256": "e0bf18aaff46bd6c330510e12d509f0f87055fbab8881735e378d3229cece394"
+    },
+    {
+      "id": "ui__preserved__portrait__07-results-failed",
+      "file": "images/ui/preserved/portrait/07-results-failed.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__07-results-failed.json",
+      "referenceSha256": "426b722f48d4b52f2472505ab99c8294c65d21340adcd33004d2e9bc0a3c65f7"
+    },
+    {
+      "id": "ui__preserved__portrait__08-dialog-exit",
+      "file": "images/ui/preserved/portrait/08-dialog-exit.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__08-dialog-exit.json",
+      "referenceSha256": "c9f79dd954725e9a6b5a0660d5d44e7721bf8ab6bac8420ba91276d073e1a7ea"
+    },
+    {
+      "id": "ui__preserved__portrait__08-dialog-discard",
+      "file": "images/ui/preserved/portrait/08-dialog-discard.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__08-dialog-discard.json",
+      "referenceSha256": "487b60d58dc9bac89e3426d36a105aa4b38ccf61a766dc9d499e916d82ee85bb"
+    },
+    {
+      "id": "ui__preserved__portrait__08-dialog-restore",
+      "file": "images/ui/preserved/portrait/08-dialog-restore.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__08-dialog-restore.json",
+      "referenceSha256": "8a36f8dd677b560b88347f92e126bfbb7993e1e47b6be08501f94b6d89cd1bd8"
+    },
+    {
+      "id": "ui__preserved__portrait__08-feedback-settings-saved",
+      "file": "images/ui/preserved/portrait/08-feedback-settings-saved.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__08-feedback-settings-saved.json",
+      "referenceSha256": "5a07a0269dcd6a179668cf90d365cc276db87c2486ad893eb77210c3677d8dba"
+    },
+    {
+      "id": "ui__preserved__portrait__08-feedback-item-used",
+      "file": "images/ui/preserved/portrait/08-feedback-item-used.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__08-feedback-item-used.json",
+      "referenceSha256": "e48d1dda430361f4221b4c8bbf2d13f89d14bc443a1c748926b192db452e27f2"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_detail_main01",
+      "file": "images/ui/preserved/landscape/quest_detail_main01.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_detail_main01.json",
+      "referenceSha256": "5c04d17cc10eb3db2e45144e2e9aef7e821cca0bc3a5ac8a13286d81fcf8ca3d"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_detail_main02",
+      "file": "images/ui/preserved/landscape/quest_detail_main02.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_detail_main02.json",
+      "referenceSha256": "08d953f0b50db2e4cbeca48530237d4309bcfcaae049600886461c3fe5fad0b9"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_detail_main03",
+      "file": "images/ui/preserved/landscape/quest_detail_main03.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_detail_main03.json",
+      "referenceSha256": "be39187e296fe6bfa7f87062cb1d4edb78dd35d74e09a1f1ff0227ecc461c9f2"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_detail_main04",
+      "file": "images/ui/preserved/landscape/quest_detail_main04.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_detail_main04.json",
+      "referenceSha256": "0b6e6dafab7c55ae234b576dcf6b6e99d4cc43af12703d103e9517adc7227050"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_detail_side01",
+      "file": "images/ui/preserved/landscape/quest_detail_side01.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_detail_side01.json",
+      "referenceSha256": "38744fd3282bdfd7f89411c3f5fd1ce58296d25b57bbe7dbde8c8608e7030ab8"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_detail_side02",
+      "file": "images/ui/preserved/landscape/quest_detail_side02.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_detail_side02.json",
+      "referenceSha256": "1695239f6384152bf5fb5547023d13ab60bb2c1bc68e7b5aaf9ce301c08a520d"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_detail_side03",
+      "file": "images/ui/preserved/landscape/quest_detail_side03.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_detail_side03.json",
+      "referenceSha256": "67fe9a3214e81c9d071d5f1c93cbf2f8731a622475703fcf266316231c90ea82"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_detail_daily01",
+      "file": "images/ui/preserved/landscape/quest_detail_daily01.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_detail_daily01.json",
+      "referenceSha256": "549206575a2cb3c1889b93c1fac54dc065d8e60c67abb4f15d9557b9ff539273"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_detail_daily02",
+      "file": "images/ui/preserved/landscape/quest_detail_daily02.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_detail_daily02.json",
+      "referenceSha256": "a8eabf6f843cb692ae8e8bc8146a354dd1ca344a6729e6b84067b9e0310f8254"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_detail_daily03",
+      "file": "images/ui/preserved/landscape/quest_detail_daily03.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_detail_daily03.json",
+      "referenceSha256": "ed42f821df2843bd85c5f537e23d382f7656e87f91fbe99e9518a389492af098"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_state_available",
+      "file": "images/ui/preserved/landscape/quest_state_available.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_state_available.json",
+      "referenceSha256": "77d301c2652a848ecff6b78b7d5699a2e35567bfc4d9e5cb5750c1092ca1beab"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_state_ready",
+      "file": "images/ui/preserved/landscape/quest_state_ready.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_state_ready.json",
+      "referenceSha256": "6934ee35303934f670686ad14aa1b7b005c9ab42f61761d108d73899dda846cc"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_state_claimed",
+      "file": "images/ui/preserved/landscape/quest_state_claimed.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_state_claimed.json",
+      "referenceSha256": "b4ed6f38c0f2fed2517df3bfa61f86c303115fd9a79b6174ebeecbc8228cb7bc"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_state_locked",
+      "file": "images/ui/preserved/landscape/quest_state_locked.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_state_locked.json",
+      "referenceSha256": "2c5c8708251114eaf3b221a443cca09af768a2275d852eda7db845201fe23805"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_state_empty",
+      "file": "images/ui/preserved/landscape/quest_state_empty.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_state_empty.json",
+      "referenceSha256": "8b0c293b92e9eb59e144ad5bbd28e5d17dccc0bc44c400f3c60d48b5b50cc8db"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_tracker_expanded",
+      "file": "images/ui/preserved/landscape/quest_tracker_expanded.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_tracker_expanded.json",
+      "referenceSha256": "07d362a30d569006a53f9b8a4e314fe8543f26fa4dd4e65273662f68c3f2b4b4"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_tracker_collapsed",
+      "file": "images/ui/preserved/landscape/quest_tracker_collapsed.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_tracker_collapsed.json",
+      "referenceSha256": "091f839f33a9b70e3a979f7c4db9af87ecc928e935bd3f811f3d83422268c053"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_reward_success",
+      "file": "images/ui/preserved/landscape/quest_reward_success.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_reward_success.json",
+      "referenceSha256": "d838061b804e078641a69debd26088c5894f488e786a761c827a282f21edc829"
+    },
+    {
+      "id": "ui__preserved__landscape__quest_reward_failure",
+      "file": "images/ui/preserved/landscape/quest_reward_failure.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__quest_reward_failure.json",
+      "referenceSha256": "24dc2b4dedc85550392da8c2306431ae26ff61e0ae1882116d809f5c5e155693"
+    },
+    {
+      "id": "ui__preserved__landscape__10-bestiary-overview",
+      "file": "images/ui/preserved/landscape/10-bestiary-overview.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__10-bestiary-overview.json",
+      "referenceSha256": "3789d0d1fc9cfc1e11be8d5b538e7fede2cdaa5e893547dc1f6f0fbe10954635"
+    },
+    {
+      "id": "ui__preserved__landscape__10-bestiary-ordinary",
+      "file": "images/ui/preserved/landscape/10-bestiary-ordinary.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__10-bestiary-ordinary.json",
+      "referenceSha256": "363b542e27c354288ec7e20197194c756f977a4581dffda003d47a009299c8cb"
+    },
+    {
+      "id": "ui__preserved__landscape__10-bestiary-elite",
+      "file": "images/ui/preserved/landscape/10-bestiary-elite.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__10-bestiary-elite.json",
+      "referenceSha256": "5cca099cf319ada887cfa279c7af1ac637bdf7b3388cdb2e814a72c731b11659"
+    },
+    {
+      "id": "ui__preserved__landscape__10-bestiary-boss",
+      "file": "images/ui/preserved/landscape/10-bestiary-boss.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__10-bestiary-boss.json",
+      "referenceSha256": "4b4b34921f9fe7b081b61c57a8bbfc9c73c3c76b5aa8176dd594a13f3d757e76"
+    },
+    {
+      "id": "ui__preserved__landscape__10-bestiary-detail-mob01",
+      "file": "images/ui/preserved/landscape/10-bestiary-detail-mob01.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__10-bestiary-detail-mob01.json",
+      "referenceSha256": "d25f1f8c31fad7cfdd9b4df9d14cf4171939a631da27106ed7e10e02779ee1a4"
+    },
+    {
+      "id": "ui__preserved__landscape__10-bestiary-detail-mob02",
+      "file": "images/ui/preserved/landscape/10-bestiary-detail-mob02.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__10-bestiary-detail-mob02.json",
+      "referenceSha256": "1cf6a37bd7a32404e4988c3c400a556cde78e4d00cdc0d3ad7461b1d06e69c2d"
+    },
+    {
+      "id": "ui__preserved__landscape__10-bestiary-detail-mob03",
+      "file": "images/ui/preserved/landscape/10-bestiary-detail-mob03.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__10-bestiary-detail-mob03.json",
+      "referenceSha256": "0f3bac9a35e48ac8d4bfd379a97451a21eae2c5fb5e088c9856e7b8cc21caae6"
+    },
+    {
+      "id": "ui__preserved__landscape__10-bestiary-detail-mob04",
+      "file": "images/ui/preserved/landscape/10-bestiary-detail-mob04.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__10-bestiary-detail-mob04.json",
+      "referenceSha256": "c7c4422a4c38b8216b29eab4ccf9077983862391114bb3ebb3b2d3262024014c"
+    },
+    {
+      "id": "ui__preserved__landscape__10-bestiary-detail-elite01",
+      "file": "images/ui/preserved/landscape/10-bestiary-detail-elite01.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__10-bestiary-detail-elite01.json",
+      "referenceSha256": "17a845c269ac163edc860111673ba1758c6340910e408b6c8cc17b895e113f39"
+    },
+    {
+      "id": "ui__preserved__landscape__10-bestiary-detail-boss01",
+      "file": "images/ui/preserved/landscape/10-bestiary-detail-boss01.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__10-bestiary-detail-boss01.json",
+      "referenceSha256": "71af5606f684d755101575ee299579b8c2a6e131eaedae0a8278554559b74cbd"
+    },
+    {
+      "id": "ui__preserved__landscape__11-encounter-ordinary",
+      "file": "images/ui/preserved/landscape/11-encounter-ordinary.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__11-encounter-ordinary.json",
+      "referenceSha256": "c9f27241ba3f774170637209c0d027ad37bbbcb29e5a3cbc91273c391fcefbef"
+    },
+    {
+      "id": "ui__preserved__landscape__11-encounter-boss",
+      "file": "images/ui/preserved/landscape/11-encounter-boss.png",
+      "referenceFile": "references/ui/ui__preserved__landscape__11-encounter-boss.json",
+      "referenceSha256": "e4d83a1e2953a58f004114707c5e22b89a76887cc86347f5c7388b64eb6c8c75"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_detail_main01",
+      "file": "images/ui/preserved/portrait/quest_detail_main01.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_detail_main01.json",
+      "referenceSha256": "94bf9625227f215981a082642b64897f185655b612188aba96d487384cbc7627"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_detail_main02",
+      "file": "images/ui/preserved/portrait/quest_detail_main02.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_detail_main02.json",
+      "referenceSha256": "ad354578cbdaeed08cbdad5f71a1064e5ef5f334024c2d3f3d1399c19166bb5d"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_detail_main03",
+      "file": "images/ui/preserved/portrait/quest_detail_main03.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_detail_main03.json",
+      "referenceSha256": "fe209eb9846937779cb756e592965236e77eaa21cb3a7ee4fcbcb7da8f33eb37"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_detail_main04",
+      "file": "images/ui/preserved/portrait/quest_detail_main04.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_detail_main04.json",
+      "referenceSha256": "25f866fc54a7722fb5fdbdc6d2165b6ddffcf5a0126027b94167073aa83eee46"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_detail_side01",
+      "file": "images/ui/preserved/portrait/quest_detail_side01.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_detail_side01.json",
+      "referenceSha256": "9a186c9504d13b530b0f90ac1facfacab9e3ef8b2661b65757be5798cbee01af"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_detail_side02",
+      "file": "images/ui/preserved/portrait/quest_detail_side02.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_detail_side02.json",
+      "referenceSha256": "692c7a5563bde19e964b1afbb2c7bd5ae6c2d4948f9b3d6e8cc5313fd84b296e"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_detail_side03",
+      "file": "images/ui/preserved/portrait/quest_detail_side03.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_detail_side03.json",
+      "referenceSha256": "0a23df9a35f5184235320af917172d7f38c549d60dcdad097dbe7866ff324e18"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_detail_daily01",
+      "file": "images/ui/preserved/portrait/quest_detail_daily01.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_detail_daily01.json",
+      "referenceSha256": "488aed22617446aa677063d0f6b5123429542980961bcf2117265d1c164b61ea"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_detail_daily02",
+      "file": "images/ui/preserved/portrait/quest_detail_daily02.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_detail_daily02.json",
+      "referenceSha256": "1c27d388c7ec829f99008f25f1b0d979d35551d4eebc6afaf0ed7152c6f51297"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_detail_daily03",
+      "file": "images/ui/preserved/portrait/quest_detail_daily03.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_detail_daily03.json",
+      "referenceSha256": "a4d96dc9b0535613268919c8a292e23ec81f0a022bd00ebcc0b2d2da6e588438"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_state_available",
+      "file": "images/ui/preserved/portrait/quest_state_available.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_state_available.json",
+      "referenceSha256": "9962fbabde6c010eca5ca215535b1e9177ea4e5cad74ae63214a31279a3f4a74"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_state_ready",
+      "file": "images/ui/preserved/portrait/quest_state_ready.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_state_ready.json",
+      "referenceSha256": "9cfef8f6a05262d14fdcba3323b64f34c212242ce5386a7ce968ee325c51c13f"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_state_claimed",
+      "file": "images/ui/preserved/portrait/quest_state_claimed.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_state_claimed.json",
+      "referenceSha256": "ff7818d462620fc001aa25bbeb733f8f7f38458d8fae1969fb8bf2cda8f0794c"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_state_locked",
+      "file": "images/ui/preserved/portrait/quest_state_locked.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_state_locked.json",
+      "referenceSha256": "bfc18777fc7394a1be242e33fc6657de8a18828659fe83c5268fcbe781534776"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_state_empty",
+      "file": "images/ui/preserved/portrait/quest_state_empty.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_state_empty.json",
+      "referenceSha256": "77c795916c544cc6c5138faf5adcf985b4cdaa984115cd29b280a848b140883d"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_tracker_expanded",
+      "file": "images/ui/preserved/portrait/quest_tracker_expanded.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_tracker_expanded.json",
+      "referenceSha256": "61380081d30946b3a12c862db2f3cbb89d09dc58cdb495e34b96702c606c323d"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_tracker_collapsed",
+      "file": "images/ui/preserved/portrait/quest_tracker_collapsed.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_tracker_collapsed.json",
+      "referenceSha256": "08221176567070b209115e910aa0a673c3f44f812c3b262dcc5a463adb7eb8e3"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_reward_success",
+      "file": "images/ui/preserved/portrait/quest_reward_success.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_reward_success.json",
+      "referenceSha256": "27acd6e23a47915ba147be53635cdd5e30ce28a15d8465e3f6cd9733b11567e7"
+    },
+    {
+      "id": "ui__preserved__portrait__quest_reward_failure",
+      "file": "images/ui/preserved/portrait/quest_reward_failure.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__quest_reward_failure.json",
+      "referenceSha256": "c43c5b2e63579b6b8c13598345bdcf8beb088cc504b830271a32007cbff8cc7d"
+    },
+    {
+      "id": "ui__preserved__portrait__10-bestiary-overview",
+      "file": "images/ui/preserved/portrait/10-bestiary-overview.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__10-bestiary-overview.json",
+      "referenceSha256": "0d9bfae7f309b87c31b100562f2eb3178b6bca4f5b9c85af3a284613c8884819"
+    },
+    {
+      "id": "ui__preserved__portrait__10-bestiary-ordinary",
+      "file": "images/ui/preserved/portrait/10-bestiary-ordinary.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__10-bestiary-ordinary.json",
+      "referenceSha256": "e9962434679f783144e37c13bf82f18929da98796c58cb45909e21088896b225"
+    },
+    {
+      "id": "ui__preserved__portrait__10-bestiary-elite",
+      "file": "images/ui/preserved/portrait/10-bestiary-elite.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__10-bestiary-elite.json",
+      "referenceSha256": "f49bdda241680ecfab292f417c89940fe68750dd597e4f898d94aa7c37d89f1b"
+    },
+    {
+      "id": "ui__preserved__portrait__10-bestiary-boss",
+      "file": "images/ui/preserved/portrait/10-bestiary-boss.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__10-bestiary-boss.json",
+      "referenceSha256": "8db83736f9894a62a99c02927ace326882b3545a9241690af5c90e3bef4617bb"
+    },
+    {
+      "id": "ui__preserved__portrait__10-bestiary-detail-mob01",
+      "file": "images/ui/preserved/portrait/10-bestiary-detail-mob01.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__10-bestiary-detail-mob01.json",
+      "referenceSha256": "b63cf0839a8209f87ad72c4d511647cc150429dff04e354a1c77ac35c943e26a"
+    },
+    {
+      "id": "ui__preserved__portrait__10-bestiary-detail-mob02",
+      "file": "images/ui/preserved/portrait/10-bestiary-detail-mob02.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__10-bestiary-detail-mob02.json",
+      "referenceSha256": "26db5899fb420893dff4e1eb6dc0a9b01d62cd4d2529aa671c2fcaf54dc27b21"
+    },
+    {
+      "id": "ui__preserved__portrait__10-bestiary-detail-mob03",
+      "file": "images/ui/preserved/portrait/10-bestiary-detail-mob03.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__10-bestiary-detail-mob03.json",
+      "referenceSha256": "ff39274a7d885dbf4bf427f18358bde6a2cf336f46d74ebafabde85d119dbde2"
+    },
+    {
+      "id": "ui__preserved__portrait__10-bestiary-detail-mob04",
+      "file": "images/ui/preserved/portrait/10-bestiary-detail-mob04.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__10-bestiary-detail-mob04.json",
+      "referenceSha256": "9f5654be849c83242aa5dbcfce8be810012596fccc05c45653ef8c7705ee7589"
+    },
+    {
+      "id": "ui__preserved__portrait__10-bestiary-detail-elite01",
+      "file": "images/ui/preserved/portrait/10-bestiary-detail-elite01.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__10-bestiary-detail-elite01.json",
+      "referenceSha256": "cca8d2a8ee97514840cdafac429e9945ceb6d321611cd57aa1115149ecfab195"
+    },
+    {
+      "id": "ui__preserved__portrait__10-bestiary-detail-boss01",
+      "file": "images/ui/preserved/portrait/10-bestiary-detail-boss01.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__10-bestiary-detail-boss01.json",
+      "referenceSha256": "910f5ef205adfa24f47219d36c9d1a0f065303b7270cc4c18401409569e3b332"
+    },
+    {
+      "id": "ui__preserved__portrait__11-encounter-ordinary",
+      "file": "images/ui/preserved/portrait/11-encounter-ordinary.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__11-encounter-ordinary.json",
+      "referenceSha256": "5db06586df2fa97c3cbf5ec5d36f147965e79a99e9ac755c020d3fc3395fc575"
+    },
+    {
+      "id": "ui__preserved__portrait__11-encounter-boss",
+      "file": "images/ui/preserved/portrait/11-encounter-boss.png",
+      "referenceFile": "references/ui/ui__preserved__portrait__11-encounter-boss.json",
+      "referenceSha256": "4e20e01f7258904eb86783a03725d1e821c20eeb8760da90d91a41c69d55b560"
+    },
+    {
+      "id": "ui__functional__landscape__character_select_buyable",
+      "file": "images/ui/functional/landscape/character_select_buyable.png",
+      "referenceFile": "references/ui/ui__functional__landscape__character_select_buyable.json",
+      "referenceSha256": "1e0dba9daf4826cb9df1b8d45b1f5696aad9a39e15323e18366c0496e160cb16"
+    },
+    {
+      "id": "ui__functional__landscape__character_select_insufficient",
+      "file": "images/ui/functional/landscape/character_select_insufficient.png",
+      "referenceFile": "references/ui/ui__functional__landscape__character_select_insufficient.json",
+      "referenceSha256": "dcd93560f2650f2977b55e6381ce50f43429c743d70b6212a57e28e19fa32b28"
+    },
+    {
+      "id": "ui__functional__landscape__character_select_owned",
+      "file": "images/ui/functional/landscape/character_select_owned.png",
+      "referenceFile": "references/ui/ui__functional__landscape__character_select_owned.json",
+      "referenceSha256": "452cc38f1cc2b4272072c558fa6b9a233b465e0fbec2dffa7a44aa20e0cfef0e"
+    },
+    {
+      "id": "ui__functional__landscape__levelup_four",
+      "file": "images/ui/functional/landscape/levelup_four.png",
+      "referenceFile": "references/ui/ui__functional__landscape__levelup_four.json",
+      "referenceSha256": "953c33d651204cb097bdfccd7688a5f834ef6b346ec11ab83254d2b7c39d3f91"
+    },
+    {
+      "id": "ui__functional__landscape__levelup_one",
+      "file": "images/ui/functional/landscape/levelup_one.png",
+      "referenceFile": "references/ui/ui__functional__landscape__levelup_one.json",
+      "referenceSha256": "ce03bd725c5f19517da1ceb5baf734affd2e7928934f5dc3a05243f060cbd87c"
+    },
+    {
+      "id": "ui__functional__landscape__levelup_three",
+      "file": "images/ui/functional/landscape/levelup_three.png",
+      "referenceFile": "references/ui/ui__functional__landscape__levelup_three.json",
+      "referenceSha256": "c852cd9d08ae133b3f055e389239c9ac608634098b31fb55e0508ff0832d562a"
+    },
+    {
+      "id": "ui__functional__landscape__locale_dropdown_open",
+      "file": "images/ui/functional/landscape/locale_dropdown_open.png",
+      "referenceFile": "references/ui/ui__functional__landscape__locale_dropdown_open.json",
+      "referenceSha256": "fc3c3bd382cf593778523c4ba7d9792a1097d5c3cbf6073164ee797b42b90254"
+    },
+    {
+      "id": "ui__functional__landscape__survival_hud_empty",
+      "file": "images/ui/functional/landscape/survival_hud_empty.png",
+      "referenceFile": "references/ui/ui__functional__landscape__survival_hud_empty.json",
+      "referenceSha256": "aaf7c45df8aa4882af4702268c4a10f65d997c1b75210afaa1b9752fbf8cca3f"
+    },
+    {
+      "id": "ui__functional__landscape__survival_hud_normal",
+      "file": "images/ui/functional/landscape/survival_hud_normal.png",
+      "referenceFile": "references/ui/ui__functional__landscape__survival_hud_normal.json",
+      "referenceSha256": "b1ce10a30695a38bcefe36fca3732cf0f8ac8952eddde408a44effa8a00876e3"
+    },
+    {
+      "id": "ui__functional__landscape__survival_results_loss",
+      "file": "images/ui/functional/landscape/survival_results_loss.png",
+      "referenceFile": "references/ui/ui__functional__landscape__survival_results_loss.json",
+      "referenceSha256": "a028593cfc6a220cc693ebb162c9044258d4c358f855d80a61776361f71ab7b7"
+    },
+    {
+      "id": "ui__functional__landscape__survival_results_win",
+      "file": "images/ui/functional/landscape/survival_results_win.png",
+      "referenceFile": "references/ui/ui__functional__landscape__survival_results_win.json",
+      "referenceSha256": "5516676b609fc69a05280c78134a49574383dc68050d84068c68c64cf9bbcc6d"
+    },
+    {
+      "id": "ui__functional__portrait__character_select_buyable",
+      "file": "images/ui/functional/portrait/character_select_buyable.png",
+      "referenceFile": "references/ui/ui__functional__portrait__character_select_buyable.json",
+      "referenceSha256": "f1e545aabc64713ba656be16256aab789b776e739bd82881135c4ddc0b12950a"
+    },
+    {
+      "id": "ui__functional__portrait__character_select_insufficient",
+      "file": "images/ui/functional/portrait/character_select_insufficient.png",
+      "referenceFile": "references/ui/ui__functional__portrait__character_select_insufficient.json",
+      "referenceSha256": "a4a431f854051b9fa5e5a6fbe8b01e0f29e42a9345c35dda7040a7df52215532"
+    },
+    {
+      "id": "ui__functional__portrait__character_select_owned",
+      "file": "images/ui/functional/portrait/character_select_owned.png",
+      "referenceFile": "references/ui/ui__functional__portrait__character_select_owned.json",
+      "referenceSha256": "58275713436e8a8f62464c15b3ce33f87a5946db7299ee35e361d630c2d923e2"
+    },
+    {
+      "id": "ui__functional__portrait__levelup_four",
+      "file": "images/ui/functional/portrait/levelup_four.png",
+      "referenceFile": "references/ui/ui__functional__portrait__levelup_four.json",
+      "referenceSha256": "1a696ee05e73a63c330e07c487bbb08b7f276f34013d4bea4c32669db1b5495b"
+    },
+    {
+      "id": "ui__functional__portrait__levelup_one",
+      "file": "images/ui/functional/portrait/levelup_one.png",
+      "referenceFile": "references/ui/ui__functional__portrait__levelup_one.json",
+      "referenceSha256": "cd4bc4e47375dc569a6a0856697595d71b15f2ff7cc11c438460337c7893e1c1"
+    },
+    {
+      "id": "ui__functional__portrait__levelup_three",
+      "file": "images/ui/functional/portrait/levelup_three.png",
+      "referenceFile": "references/ui/ui__functional__portrait__levelup_three.json",
+      "referenceSha256": "c141b01a75894e18f83e18a6b40690fc4d7733cd79faf1f649c0c50485cae908"
+    },
+    {
+      "id": "ui__functional__portrait__locale_dropdown_open",
+      "file": "images/ui/functional/portrait/locale_dropdown_open.png",
+      "referenceFile": "references/ui/ui__functional__portrait__locale_dropdown_open.json",
+      "referenceSha256": "ace1d4478c4ff609e5793203bc32d9427b2152570355d70b50e5f091cf74b509"
+    },
+    {
+      "id": "ui__functional__portrait__survival_hud_empty",
+      "file": "images/ui/functional/portrait/survival_hud_empty.png",
+      "referenceFile": "references/ui/ui__functional__portrait__survival_hud_empty.json",
+      "referenceSha256": "6030fb4316340e79cdea3094a57a74adbf377a9404bd92cb5cc87193d67d06ef"
+    },
+    {
+      "id": "ui__functional__portrait__survival_hud_normal",
+      "file": "images/ui/functional/portrait/survival_hud_normal.png",
+      "referenceFile": "references/ui/ui__functional__portrait__survival_hud_normal.json",
+      "referenceSha256": "a4f511a2ccecfe1a0c3b66ba54229045c19b639c062e0aa8d09b675d8ba91fe2"
+    },
+    {
+      "id": "ui__functional__portrait__survival_results_loss",
+      "file": "images/ui/functional/portrait/survival_results_loss.png",
+      "referenceFile": "references/ui/ui__functional__portrait__survival_results_loss.json",
+      "referenceSha256": "7c0b07124f3f236621a6638f3a1d4c7c3187ac30fe5e00bad07b5d8ba229b2cb"
+    },
+    {
+      "id": "ui__functional__portrait__survival_results_win",
+      "file": "images/ui/functional/portrait/survival_results_win.png",
+      "referenceFile": "references/ui/ui__functional__portrait__survival_results_win.json",
+      "referenceSha256": "3471ba0f6ae4931e85cba81ba202b5572eb810330e198217d0f431ae1b745b8d"
+    },
+    {
+      "id": "library__liu-bei__fullbody",
+      "file": "images/library/liu-bei/fullbody.png",
+      "referenceFile": "references/library/library__liu-bei__fullbody.json",
+      "referenceSha256": "414b08bebc42e0425ed9b66c9d0de268fa5596a2298e91982a0786649826e9c5"
+    },
+    {
+      "id": "library__liu-bei__portrait",
+      "file": "images/library/liu-bei/portrait.png",
+      "referenceFile": "references/library/library__liu-bei__portrait.json",
+      "referenceSha256": "6c0c7ee7535200eb6fcc68bb037f63aa14bf1d105a3591b62403e774bb2b9fdb"
+    },
+    {
+      "id": "library__liu-bei__gallery-card",
+      "file": "images/library/liu-bei/gallery-card.png",
+      "referenceFile": "references/library/library__liu-bei__gallery-card.json",
+      "referenceSha256": "4b99284b6534a63ea4345fe01fd734a776c47bff96c424191e6b1285e1ca68a4"
+    },
+    {
+      "id": "library__guan-yu__fullbody",
+      "file": "images/library/guan-yu/fullbody.png",
+      "referenceFile": "references/library/library__guan-yu__fullbody.json",
+      "referenceSha256": "0a44cd2e640e2d1cc9260aa9781c1746153d686c5bd9a5253e630bbf99f2df76"
+    },
+    {
+      "id": "library__guan-yu__portrait",
+      "file": "images/library/guan-yu/portrait.png",
+      "referenceFile": "references/library/library__guan-yu__portrait.json",
+      "referenceSha256": "3edfb2edb0cd72bfd5d77515cc5a447b8c9e7acb5c5c63350259c3ec57476e88"
+    },
+    {
+      "id": "library__guan-yu__gallery-card",
+      "file": "images/library/guan-yu/gallery-card.png",
+      "referenceFile": "references/library/library__guan-yu__gallery-card.json",
+      "referenceSha256": "6e252a95c848718d1954d102a74d01764f212ef8bbd66cbba3f33cfaa821bdbc"
+    },
+    {
+      "id": "library__zhang-fei__fullbody",
+      "file": "images/library/zhang-fei/fullbody.png",
+      "referenceFile": "references/library/library__zhang-fei__fullbody.json",
+      "referenceSha256": "b2a4dc5aec4ddd023395f5cd64b920667e62b7677c6d71e6d4952d215748adbc"
+    },
+    {
+      "id": "library__zhang-fei__portrait",
+      "file": "images/library/zhang-fei/portrait.png",
+      "referenceFile": "references/library/library__zhang-fei__portrait.json",
+      "referenceSha256": "017200d69193bb45f3c60c44c2795dd732bfe2ff5a0556fc132c85054e6a934e"
+    },
+    {
+      "id": "library__zhang-fei__gallery-card",
+      "file": "images/library/zhang-fei/gallery-card.png",
+      "referenceFile": "references/library/library__zhang-fei__gallery-card.json",
+      "referenceSha256": "7d01fc2e56ac9ec29802b0ead47b0336179a41069ded1893124092a897262fbc"
+    },
+    {
+      "id": "library__zhao-yun__fullbody",
+      "file": "images/library/zhao-yun/fullbody.png",
+      "referenceFile": "references/library/library__zhao-yun__fullbody.json",
+      "referenceSha256": "03d0d97974825e2419b937442702a156efaf3ab8913e225b7997479153d412fa"
+    },
+    {
+      "id": "library__zhao-yun__portrait",
+      "file": "images/library/zhao-yun/portrait.png",
+      "referenceFile": "references/library/library__zhao-yun__portrait.json",
+      "referenceSha256": "beb2aa08b114f706a2af618898b929cbca9d924de66a0710377aed106a10aefc"
+    },
+    {
+      "id": "library__zhao-yun__gallery-card",
+      "file": "images/library/zhao-yun/gallery-card.png",
+      "referenceFile": "references/library/library__zhao-yun__gallery-card.json",
+      "referenceSha256": "d463222a72d77932ce5c6ad9b0a622e8069d72f17695932ce4260f08e8b31cb4"
+    },
+    {
+      "id": "library__zhuge-liang__fullbody",
+      "file": "images/library/zhuge-liang/fullbody.png",
+      "referenceFile": "references/library/library__zhuge-liang__fullbody.json",
+      "referenceSha256": "3d3a542f63a510f5bcb34068bee338a1d1f5336f9fa604128c491a237481ed5f"
+    },
+    {
+      "id": "library__zhuge-liang__portrait",
+      "file": "images/library/zhuge-liang/portrait.png",
+      "referenceFile": "references/library/library__zhuge-liang__portrait.json",
+      "referenceSha256": "a4d1cdba566f907062726d0ca3ddde9d9f21de9108ac45f2f32ec310cb553913"
+    },
+    {
+      "id": "library__zhuge-liang__gallery-card",
+      "file": "images/library/zhuge-liang/gallery-card.png",
+      "referenceFile": "references/library/library__zhuge-liang__gallery-card.json",
+      "referenceSha256": "356b659a3c0f4094b2ecbe4664b15117d48445013f3505eb0d51cdfbd10102a0"
+    },
+    {
+      "id": "library__cao-cao__fullbody",
+      "file": "images/library/cao-cao/fullbody.png",
+      "referenceFile": "references/library/library__cao-cao__fullbody.json",
+      "referenceSha256": "4cc3558bce19dc02002f9b0e49624fbe4ee09a327e1408c797cbb009cb49e2d5"
+    },
+    {
+      "id": "library__cao-cao__portrait",
+      "file": "images/library/cao-cao/portrait.png",
+      "referenceFile": "references/library/library__cao-cao__portrait.json",
+      "referenceSha256": "376e78b11ffcd4fdd15e0e9fe690d8c2d75e50647d7b1c81e49e5897573da29f"
+    },
+    {
+      "id": "library__cao-cao__gallery-card",
+      "file": "images/library/cao-cao/gallery-card.png",
+      "referenceFile": "references/library/library__cao-cao__gallery-card.json",
+      "referenceSha256": "b46b55b6247781eca92c58c717283b5bdb520b66f150ae140c9b434a9c1cd9ee"
+    },
+    {
+      "id": "library__sun-quan__fullbody",
+      "file": "images/library/sun-quan/fullbody.png",
+      "referenceFile": "references/library/library__sun-quan__fullbody.json",
+      "referenceSha256": "9d2a9a7858ed740281cc790957a03697192c315a5b5a51f6b1e81c0b467899e0"
+    },
+    {
+      "id": "library__sun-quan__portrait",
+      "file": "images/library/sun-quan/portrait.png",
+      "referenceFile": "references/library/library__sun-quan__portrait.json",
+      "referenceSha256": "833ec753caec45d223909b296c8299f5ea69cf0752fd671fa08d626fc2614168"
+    },
+    {
+      "id": "library__sun-quan__gallery-card",
+      "file": "images/library/sun-quan/gallery-card.png",
+      "referenceFile": "references/library/library__sun-quan__gallery-card.json",
+      "referenceSha256": "6e54b5cc7a026cf751fc9345ff518856dc548544e135ac302e5bbdf2af216377"
+    },
+    {
+      "id": "library__lu-bu__fullbody",
+      "file": "images/library/lu-bu/fullbody.png",
+      "referenceFile": "references/library/library__lu-bu__fullbody.json",
+      "referenceSha256": "835387ee58de5819d7e9c80e0ce58ccce6e3b62d5d075a667936e692fab5bb14"
+    },
+    {
+      "id": "library__lu-bu__portrait",
+      "file": "images/library/lu-bu/portrait.png",
+      "referenceFile": "references/library/library__lu-bu__portrait.json",
+      "referenceSha256": "72e7404e0506bbc5e46d1eec1d0832608cf39d5d8f93ba69f87267b9c13d1a61"
+    },
+    {
+      "id": "library__lu-bu__gallery-card",
+      "file": "images/library/lu-bu/gallery-card.png",
+      "referenceFile": "references/library/library__lu-bu__gallery-card.json",
+      "referenceSha256": "1a92e6d81acf540b8843d86876cdecba9c7e7db6a891d905baa1a6aa0458539e"
+    },
+    {
+      "id": "library__zhou-yu__fullbody",
+      "file": "images/library/zhou-yu/fullbody.png",
+      "referenceFile": "references/library/library__zhou-yu__fullbody.json",
+      "referenceSha256": "7fdb8dae60ee245d6fb8a839a0aea4ea89dd1b528aa77cf9230aed0ff3c285f5"
+    },
+    {
+      "id": "library__zhou-yu__portrait",
+      "file": "images/library/zhou-yu/portrait.png",
+      "referenceFile": "references/library/library__zhou-yu__portrait.json",
+      "referenceSha256": "bc6f481c2fd82630f11455f3581d1678035c93c53f4e92283b5919fa8ad58749"
+    },
+    {
+      "id": "library__zhou-yu__gallery-card",
+      "file": "images/library/zhou-yu/gallery-card.png",
+      "referenceFile": "references/library/library__zhou-yu__gallery-card.json",
+      "referenceSha256": "00978da289990214f36c832944dbced1d7cc9e55f1a14ce73c6775af2725793b"
+    },
+    {
+      "id": "library__diao-chan__fullbody",
+      "file": "images/library/diao-chan/fullbody.png",
+      "referenceFile": "references/library/library__diao-chan__fullbody.json",
+      "referenceSha256": "4348758f9b30b1402cdaaa6bb53fb6bf2d0663d1fbd2be32163cf98f6934efa0"
+    },
+    {
+      "id": "library__diao-chan__portrait",
+      "file": "images/library/diao-chan/portrait.png",
+      "referenceFile": "references/library/library__diao-chan__portrait.json",
+      "referenceSha256": "e2135a8e3642996b133aa9f291e5de2a813d42370dd0d96480e9e80646915eac"
+    },
+    {
+      "id": "library__diao-chan__gallery-card",
+      "file": "images/library/diao-chan/gallery-card.png",
+      "referenceFile": "references/library/library__diao-chan__gallery-card.json",
+      "referenceSha256": "e8e4095d81574ed7da7cedb5e306e5fa719bd1406ab6362a1f871a7bbca53c11"
+    },
+    {
+      "id": "library__song-jiang__fullbody",
+      "file": "images/library/song-jiang/fullbody.png",
+      "referenceFile": "references/library/library__song-jiang__fullbody.json",
+      "referenceSha256": "9792a333d761f688367b4566ff9a7f4fcf32b2dce9c8f75b1ff4583f6c7b5dfd"
+    },
+    {
+      "id": "library__song-jiang__portrait",
+      "file": "images/library/song-jiang/portrait.png",
+      "referenceFile": "references/library/library__song-jiang__portrait.json",
+      "referenceSha256": "a03baa6112bc853502812df933707858d07eaf129787446c4f3b8ea25ee995f6"
+    },
+    {
+      "id": "library__song-jiang__gallery-card",
+      "file": "images/library/song-jiang/gallery-card.png",
+      "referenceFile": "references/library/library__song-jiang__gallery-card.json",
+      "referenceSha256": "ddec1ea70355ec8edf02d84dff23fa5e95f532ecf189a97fa039b372f27eb75a"
+    },
+    {
+      "id": "library__wu-yong__fullbody",
+      "file": "images/library/wu-yong/fullbody.png",
+      "referenceFile": "references/library/library__wu-yong__fullbody.json",
+      "referenceSha256": "c1fe3b052872d7b460a96cc148a7c61ce1c0235f9a9176c389aac0f46fdaf4fd"
+    },
+    {
+      "id": "library__wu-yong__portrait",
+      "file": "images/library/wu-yong/portrait.png",
+      "referenceFile": "references/library/library__wu-yong__portrait.json",
+      "referenceSha256": "e124f956f7b9d69325cf0170a6fd36b611d8ce7dad7f46945fed90b456cad2eb"
+    },
+    {
+      "id": "library__wu-yong__gallery-card",
+      "file": "images/library/wu-yong/gallery-card.png",
+      "referenceFile": "references/library/library__wu-yong__gallery-card.json",
+      "referenceSha256": "6c7298051b504ac834ac9c3cd3fcb9e5bc51e142af4790f364cc80aafd67e072"
+    },
+    {
+      "id": "library__chao-gai__fullbody",
+      "file": "images/library/chao-gai/fullbody.png",
+      "referenceFile": "references/library/library__chao-gai__fullbody.json",
+      "referenceSha256": "83594aaabcc9fe22c395698db2ff24c365c6054a5ab94e83545cd9bdc0f42403"
+    },
+    {
+      "id": "library__chao-gai__portrait",
+      "file": "images/library/chao-gai/portrait.png",
+      "referenceFile": "references/library/library__chao-gai__portrait.json",
+      "referenceSha256": "c3dd8cffd29ea308b5a5cc949e900ff0a51d33788e9566d63da99e85420ec47e"
+    },
+    {
+      "id": "library__chao-gai__gallery-card",
+      "file": "images/library/chao-gai/gallery-card.png",
+      "referenceFile": "references/library/library__chao-gai__gallery-card.json",
+      "referenceSha256": "7dda7a44b5f23ffab370ec0654d215439f523dce7977c9ca4b4e0016e09db6bb"
+    },
+    {
+      "id": "library__li-kui__fullbody",
+      "file": "images/library/li-kui/fullbody.png",
+      "referenceFile": "references/library/library__li-kui__fullbody.json",
+      "referenceSha256": "e82e147162d67d9d47e952ec262ec118797fd9169cf0071d6769f8e0a532bdfd"
+    },
+    {
+      "id": "library__li-kui__portrait",
+      "file": "images/library/li-kui/portrait.png",
+      "referenceFile": "references/library/library__li-kui__portrait.json",
+      "referenceSha256": "53db3399c79254d630fcd56abab2563fa6d4dd1157eb71adcb913bb95ee4b30f"
+    },
+    {
+      "id": "library__li-kui__gallery-card",
+      "file": "images/library/li-kui/gallery-card.png",
+      "referenceFile": "references/library/library__li-kui__gallery-card.json",
+      "referenceSha256": "4fd20f105c2e79653d42c91d1d38809d55c3927e00d5ed66c84de9754ed6a5bc"
+    },
+    {
+      "id": "library__wu-song__fullbody",
+      "file": "images/library/wu-song/fullbody.png",
+      "referenceFile": "references/library/library__wu-song__fullbody.json",
+      "referenceSha256": "0c5a8b9ccef888d6e6ca70e5245351db4fc4e6751d4af999de0c7dc41051bbd9"
+    },
+    {
+      "id": "library__wu-song__portrait",
+      "file": "images/library/wu-song/portrait.png",
+      "referenceFile": "references/library/library__wu-song__portrait.json",
+      "referenceSha256": "5e53e8000a01e1da81f7c6fac7579f3ffe69a6fc946951213beb08d3a38d57f9"
+    },
+    {
+      "id": "library__wu-song__gallery-card",
+      "file": "images/library/wu-song/gallery-card.png",
+      "referenceFile": "references/library/library__wu-song__gallery-card.json",
+      "referenceSha256": "8acb3333f3665e757e531ce4a364463c04db130b91602a8ef635d650da1c041c"
+    },
+    {
+      "id": "library__lin-chong__fullbody",
+      "file": "images/library/lin-chong/fullbody.png",
+      "referenceFile": "references/library/library__lin-chong__fullbody.json",
+      "referenceSha256": "f131f7ca64ae840d49f474745a7c883c3615f7d2cb938cab7e0e6fe426711f5b"
+    },
+    {
+      "id": "library__lin-chong__portrait",
+      "file": "images/library/lin-chong/portrait.png",
+      "referenceFile": "references/library/library__lin-chong__portrait.json",
+      "referenceSha256": "6cba0ecf765a4c0c460627ac998614e2ddd177d2908940652968c064b40c3ee0"
+    },
+    {
+      "id": "library__lin-chong__gallery-card",
+      "file": "images/library/lin-chong/gallery-card.png",
+      "referenceFile": "references/library/library__lin-chong__gallery-card.json",
+      "referenceSha256": "56d47cbeffa99aab98c703ec2496729d48b000a23a136d9271605814d4a17708"
+    },
+    {
+      "id": "library__lu-zhishen__fullbody",
+      "file": "images/library/lu-zhishen/fullbody.png",
+      "referenceFile": "references/library/library__lu-zhishen__fullbody.json",
+      "referenceSha256": "b2fc1dc8a9c7e77478c5030f8c5f18f9622e728f6171d91ee5b739ed3c55370d"
+    },
+    {
+      "id": "library__lu-zhishen__portrait",
+      "file": "images/library/lu-zhishen/portrait.png",
+      "referenceFile": "references/library/library__lu-zhishen__portrait.json",
+      "referenceSha256": "25ee54ea778d61b87ea98ee11f2400a8ac207ca0cb4db658cdb7349ff4d45e8f"
+    },
+    {
+      "id": "library__lu-zhishen__gallery-card",
+      "file": "images/library/lu-zhishen/gallery-card.png",
+      "referenceFile": "references/library/library__lu-zhishen__gallery-card.json",
+      "referenceSha256": "3912b57066b6ca91816689df42d88c1dfc4f4dfbde36587bb6d29ee349451ea5"
+    },
+    {
+      "id": "library__yan-qing__fullbody",
+      "file": "images/library/yan-qing/fullbody.png",
+      "referenceFile": "references/library/library__yan-qing__fullbody.json",
+      "referenceSha256": "b80a4a1da2ed45e9d6a990a837631ecdf7e849135c2096e7147cd5ae6666c95b"
+    },
+    {
+      "id": "library__yan-qing__portrait",
+      "file": "images/library/yan-qing/portrait.png",
+      "referenceFile": "references/library/library__yan-qing__portrait.json",
+      "referenceSha256": "e1dba75a1fdaef728ebbcc8ee902c5eaf0eaa2b2c05155fd9c72ee18fd160985"
+    },
+    {
+      "id": "library__yan-qing__gallery-card",
+      "file": "images/library/yan-qing/gallery-card.png",
+      "referenceFile": "references/library/library__yan-qing__gallery-card.json",
+      "referenceSha256": "41e5ecf77be4005dc45b698e81cd8204f23b976d0300de18034685146765946a"
+    },
+    {
+      "id": "library__gong-sun-sheng__fullbody",
+      "file": "images/library/gong-sun-sheng/fullbody.png",
+      "referenceFile": "references/library/library__gong-sun-sheng__fullbody.json",
+      "referenceSha256": "fd5f2978e3a875c4321c279d97498d019a90422ba60281d041412db02f60e1fb"
+    },
+    {
+      "id": "library__gong-sun-sheng__portrait",
+      "file": "images/library/gong-sun-sheng/portrait.png",
+      "referenceFile": "references/library/library__gong-sun-sheng__portrait.json",
+      "referenceSha256": "7c318bed128353bbe4dbac1a6d95d4e9bd45a13f1e3737789221c66f22054fef"
+    },
+    {
+      "id": "library__gong-sun-sheng__gallery-card",
+      "file": "images/library/gong-sun-sheng/gallery-card.png",
+      "referenceFile": "references/library/library__gong-sun-sheng__gallery-card.json",
+      "referenceSha256": "28ad286739973791c9f3f8070d51745a3e74f174b4b1af6cffcdbc4d272b324f"
+    },
+    {
+      "id": "library__hu-sanniang__fullbody",
+      "file": "images/library/hu-sanniang/fullbody.png",
+      "referenceFile": "references/library/library__hu-sanniang__fullbody.json",
+      "referenceSha256": "fdeedabef6708c99c569479e3efc12447a88b69a6f2d3cd4d17d539e9d5b3b8e"
+    },
+    {
+      "id": "library__hu-sanniang__portrait",
+      "file": "images/library/hu-sanniang/portrait.png",
+      "referenceFile": "references/library/library__hu-sanniang__portrait.json",
+      "referenceSha256": "578008f4b282f8c42bf4cc39af08fda25ec4b4b1a058160c835379f6f38be0f0"
+    },
+    {
+      "id": "library__hu-sanniang__gallery-card",
+      "file": "images/library/hu-sanniang/gallery-card.png",
+      "referenceFile": "references/library/library__hu-sanniang__gallery-card.json",
+      "referenceSha256": "b56f241c685782d0c1f9dfc2a37452bad5421eafbc59420126c1c957f5aae4ab"
+    },
+    {
+      "id": "library__sun-wukong__fullbody",
+      "file": "images/library/sun-wukong/fullbody.png",
+      "referenceFile": "references/library/library__sun-wukong__fullbody.json",
+      "referenceSha256": "a517a55abb9b383d0721afd7bbf95f8dc387ad73dc737e0e45d43b01ed2086fd"
+    },
+    {
+      "id": "library__sun-wukong__portrait",
+      "file": "images/library/sun-wukong/portrait.png",
+      "referenceFile": "references/library/library__sun-wukong__portrait.json",
+      "referenceSha256": "1a7f010e35756572ab4bc18e89b52c6155f93affcf6f883ac15fc25f97133940"
+    },
+    {
+      "id": "library__sun-wukong__gallery-card",
+      "file": "images/library/sun-wukong/gallery-card.png",
+      "referenceFile": "references/library/library__sun-wukong__gallery-card.json",
+      "referenceSha256": "eaf9b27f42aa263b8a8f99a41c85872a4a790ed4454f599cec581166880f6377"
+    },
+    {
+      "id": "library__tang-sanzang__fullbody",
+      "file": "images/library/tang-sanzang/fullbody.png",
+      "referenceFile": "references/library/library__tang-sanzang__fullbody.json",
+      "referenceSha256": "ab326eb3def058ecff82a8810d420a163f74b5e45f343a5b2b5671bffb5c3774"
+    },
+    {
+      "id": "library__tang-sanzang__portrait",
+      "file": "images/library/tang-sanzang/portrait.png",
+      "referenceFile": "references/library/library__tang-sanzang__portrait.json",
+      "referenceSha256": "a061dcca7b5c8f359648b847215868343d314f7c9e3c276d29ff426dd2082be0"
+    },
+    {
+      "id": "library__tang-sanzang__gallery-card",
+      "file": "images/library/tang-sanzang/gallery-card.png",
+      "referenceFile": "references/library/library__tang-sanzang__gallery-card.json",
+      "referenceSha256": "1edc3313e47244b6efe9afe6de649a2d74f913ac4b7864c7f5850afd4d0e3334"
+    },
+    {
+      "id": "library__zhu-bajie__fullbody",
+      "file": "images/library/zhu-bajie/fullbody.png",
+      "referenceFile": "references/library/library__zhu-bajie__fullbody.json",
+      "referenceSha256": "aa65c96ec315e74ae98925692b37f8cf12cad88b2b143db8cc3a996b4297f796"
+    },
+    {
+      "id": "library__zhu-bajie__portrait",
+      "file": "images/library/zhu-bajie/portrait.png",
+      "referenceFile": "references/library/library__zhu-bajie__portrait.json",
+      "referenceSha256": "f28e4b7fc1eb2f05477fd9b818477d5a6e9512c2cf7084e2a3d3b3ce99c90440"
+    },
+    {
+      "id": "library__zhu-bajie__gallery-card",
+      "file": "images/library/zhu-bajie/gallery-card.png",
+      "referenceFile": "references/library/library__zhu-bajie__gallery-card.json",
+      "referenceSha256": "71591eca4aa1967359d37107bd4ee0c38f963347187f99a17877ca236f2601be"
+    },
+    {
+      "id": "library__sha-wujing__fullbody",
+      "file": "images/library/sha-wujing/fullbody.png",
+      "referenceFile": "references/library/library__sha-wujing__fullbody.json",
+      "referenceSha256": "ece6ac40f61fd0d19884f0216d758837ad77809774e48614dcc66f4049dd06e0"
+    },
+    {
+      "id": "library__sha-wujing__portrait",
+      "file": "images/library/sha-wujing/portrait.png",
+      "referenceFile": "references/library/library__sha-wujing__portrait.json",
+      "referenceSha256": "48f652186ff063d0610774961d665998628d38f4b024e2e1901973902df60dc7"
+    },
+    {
+      "id": "library__sha-wujing__gallery-card",
+      "file": "images/library/sha-wujing/gallery-card.png",
+      "referenceFile": "references/library/library__sha-wujing__gallery-card.json",
+      "referenceSha256": "905b2c4e796d77dcaf02e39ed975b2cc1c28959d461b70ae9b48139d2f65c467"
+    },
+    {
+      "id": "library__xiao-bai-long__fullbody",
+      "file": "images/library/xiao-bai-long/fullbody.png",
+      "referenceFile": "references/library/library__xiao-bai-long__fullbody.json",
+      "referenceSha256": "b2fd453af6be8855ef6f7db1cd13efa0ae874d697bb550edbfaaa279efb1a50f"
+    },
+    {
+      "id": "library__xiao-bai-long__portrait",
+      "file": "images/library/xiao-bai-long/portrait.png",
+      "referenceFile": "references/library/library__xiao-bai-long__portrait.json",
+      "referenceSha256": "1542d4ee7b7f7ee954c51c17b5eff1d565ff2f823dba9fae1422d3bfdd8de9a3"
+    },
+    {
+      "id": "library__xiao-bai-long__gallery-card",
+      "file": "images/library/xiao-bai-long/gallery-card.png",
+      "referenceFile": "references/library/library__xiao-bai-long__gallery-card.json",
+      "referenceSha256": "3913e668e343b9a987e3ce78862b357db7160fed6df79db9c33fde872f0ca147"
+    },
+    {
+      "id": "library__guan-yin__fullbody",
+      "file": "images/library/guan-yin/fullbody.png",
+      "referenceFile": "references/library/library__guan-yin__fullbody.json",
+      "referenceSha256": "f3176bb16ec56c41e8600887826263a80f81f488133099496f4285eafb4db791"
+    },
+    {
+      "id": "library__guan-yin__portrait",
+      "file": "images/library/guan-yin/portrait.png",
+      "referenceFile": "references/library/library__guan-yin__portrait.json",
+      "referenceSha256": "fd11f6b07c25bbb66fac22d935c6b6d9217a19b244980ad0fe7dfc6127cf2c16"
+    },
+    {
+      "id": "library__guan-yin__gallery-card",
+      "file": "images/library/guan-yin/gallery-card.png",
+      "referenceFile": "references/library/library__guan-yin__gallery-card.json",
+      "referenceSha256": "3da1f9e65c23d66d34d98c59785d29b229c925a06067cb0a91af076082b1a413"
+    },
+    {
+      "id": "library__niu-mo-wang__fullbody",
+      "file": "images/library/niu-mo-wang/fullbody.png",
+      "referenceFile": "references/library/library__niu-mo-wang__fullbody.json",
+      "referenceSha256": "cbba8ba0f1c2eafc87905c164e13443d292e66ea3df0cde4b409bc872b646035"
+    },
+    {
+      "id": "library__niu-mo-wang__portrait",
+      "file": "images/library/niu-mo-wang/portrait.png",
+      "referenceFile": "references/library/library__niu-mo-wang__portrait.json",
+      "referenceSha256": "30cfe75d8069f05aa4db77e2503bbd55018d8c0ac7a8a2fb5ce0b7787e2b1cc5"
+    },
+    {
+      "id": "library__niu-mo-wang__gallery-card",
+      "file": "images/library/niu-mo-wang/gallery-card.png",
+      "referenceFile": "references/library/library__niu-mo-wang__gallery-card.json",
+      "referenceSha256": "4b590a7a2923968eb97c3feaa6a6a6c661fb1107de3d363c083bd282bc162440"
+    },
+    {
+      "id": "library__tie-shan-gong-zhu__fullbody",
+      "file": "images/library/tie-shan-gong-zhu/fullbody.png",
+      "referenceFile": "references/library/library__tie-shan-gong-zhu__fullbody.json",
+      "referenceSha256": "27adcf5a6f3a807a22596b65ca5999312c5d234994cdf996f13cd7d7938b63b6"
+    },
+    {
+      "id": "library__tie-shan-gong-zhu__portrait",
+      "file": "images/library/tie-shan-gong-zhu/portrait.png",
+      "referenceFile": "references/library/library__tie-shan-gong-zhu__portrait.json",
+      "referenceSha256": "09f1988b48eb7961c83a5b07090f539cf3850a9761dc891b336d12962cade250"
+    },
+    {
+      "id": "library__tie-shan-gong-zhu__gallery-card",
+      "file": "images/library/tie-shan-gong-zhu/gallery-card.png",
+      "referenceFile": "references/library/library__tie-shan-gong-zhu__gallery-card.json",
+      "referenceSha256": "463b308f2d6c18d19c474afd7787ca4b03cae040da307471ad5fdb2d02ff892a"
+    },
+    {
+      "id": "library__hong-hai-er__fullbody",
+      "file": "images/library/hong-hai-er/fullbody.png",
+      "referenceFile": "references/library/library__hong-hai-er__fullbody.json",
+      "referenceSha256": "aeb0ec8d19599acf9ef39f2ca5b28303289f2c7b0f0d22f790431df2eb7a4e77"
+    },
+    {
+      "id": "library__hong-hai-er__portrait",
+      "file": "images/library/hong-hai-er/portrait.png",
+      "referenceFile": "references/library/library__hong-hai-er__portrait.json",
+      "referenceSha256": "4f8aa3b9047d1fa2b4f8a9a1341ecf6442db089dfeea178f4aa64b2b47840fd4"
+    },
+    {
+      "id": "library__hong-hai-er__gallery-card",
+      "file": "images/library/hong-hai-er/gallery-card.png",
+      "referenceFile": "references/library/library__hong-hai-er__gallery-card.json",
+      "referenceSha256": "1f40561e59d98a51ac9cc9db74ab23b5d9c9ecc9b8e45e45d649b651880ff60c"
+    },
+    {
+      "id": "library__bai-gu-jing__fullbody",
+      "file": "images/library/bai-gu-jing/fullbody.png",
+      "referenceFile": "references/library/library__bai-gu-jing__fullbody.json",
+      "referenceSha256": "d57b4e6bb7edca2f7e6501d21be001a8955ab53cacd89c98d56e8beea7220f1f"
+    },
+    {
+      "id": "library__bai-gu-jing__portrait",
+      "file": "images/library/bai-gu-jing/portrait.png",
+      "referenceFile": "references/library/library__bai-gu-jing__portrait.json",
+      "referenceSha256": "3f2ff39d9bc32d19a13bae63f087b4e3aacb22140f03c21e6798022b660dc6fc"
+    },
+    {
+      "id": "library__bai-gu-jing__gallery-card",
+      "file": "images/library/bai-gu-jing/gallery-card.png",
+      "referenceFile": "references/library/library__bai-gu-jing__gallery-card.json",
+      "referenceSha256": "4c2340ba09cb8f23d4d3f2d2c40a82b95dba4fdb6ef85cb1f7ada287d6b1f31e"
+    }
+  ],
+  "evidenceIndexFile": "evidence-index.json",
+  "scope": "每张成图的实际技术像素输入、继承母图参考、用途、SHA及历史证据原样保留；引用的外部绝对路径为历史事实，不是运行依赖。"
+}

@@ -1,0 +1,51 @@
+{
+  "outputFile": "images/ui/preserved/portrait/01-main.png",
+  "outputSha256": "6500e627d6cb9f9ca8b423874c6d83bb356d83c8dfb3b9bcbedb5e9c189fa3ac",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\01-main.png",
+  "sourceSha256": "6500e627d6cb9f9ca8b423874c6d83bb356d83c8dfb3b9bcbedb5e9c189fa3ac",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\01-main.png",
+      "sha256": "6500e627d6cb9f9ca8b423874c6d83bb356d83c8dfb3b9bcbedb5e9c189fa3ac",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [],
+  "nativeReferenceEvidenceStatus": "Deterministic UI composition; exact real image dependencies and inherited native references in local evidence.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/0051fd9d45049fa60cb02c25817f38dc3eba8375a0893a0f8a3053f02bf00aa5.json",
+      "sha256": "0051fd9d45049fa60cb02c25817f38dc3eba8375a0893a0f8a3053f02bf00aa5",
+      "purpose": "该春节界面的逐图实际输入、母图参考、拼图原图及历史证据状态",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\01-main.references.json"
+    },
+    {
+      "file": "evidence/c8042271d8d2dadb381cf10735a81fdfa943a13d2d78a8835c522d8655c2d8d8.json",
+      "sha256": "c8042271d8d2dadb381cf10735a81fdfa943a13d2d78a8835c522d8655c2d8d8",
+      "purpose": "界面原始文字、状态、尺寸、绘制次序和实际ink保护检查",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\01-main.layout.json"
+    }
+  ],
+  "sourceMetadata": {
+    "screen": "01-main",
+    "group": "preserved",
+    "state": "normal",
+    "canvas": [
+      1080,
+      1920
+    ],
+    "layoutEvidenceFile": "evidence/c8042271d8d2dadb381cf10735a81fdfa943a13d2d78a8835c522d8655c2d8d8.json",
+    "originalUiReferenceEvidenceFile": "evidence/0051fd9d45049fa60cb02c25817f38dc3eba8375a0893a0f8a3053f02bf00aa5.json"
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

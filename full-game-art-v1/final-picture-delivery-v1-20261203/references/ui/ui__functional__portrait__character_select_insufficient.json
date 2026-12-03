@@ -1,0 +1,51 @@
+{
+  "outputFile": "images/ui/functional/portrait/character_select_insufficient.png",
+  "outputSha256": "5d460fbcaa62e6776abb00d50e98c827d583c69bbb85eca91c6ffb959acdf359",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\character_select_insufficient.png",
+  "sourceSha256": "5d460fbcaa62e6776abb00d50e98c827d583c69bbb85eca91c6ffb959acdf359",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\character_select_insufficient.png",
+      "sha256": "5d460fbcaa62e6776abb00d50e98c827d583c69bbb85eca91c6ffb959acdf359",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [],
+  "nativeReferenceEvidenceStatus": "Deterministic UI composition; exact real image dependencies and inherited native references in local evidence.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/621ec715ec9effb332afdf463ae3cad9d40e49d15947a8ae6905d3cfc5d35dc2.json",
+      "sha256": "621ec715ec9effb332afdf463ae3cad9d40e49d15947a8ae6905d3cfc5d35dc2",
+      "purpose": "该春节界面的逐图实际输入、母图参考、拼图原图及历史证据状态",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\character_select_insufficient.references.json"
+    },
+    {
+      "file": "evidence/8ea02a09a7c9d931bacc0c2bebf4e15addc0ccfaf96e1c6e2cc71d7df1be821f.json",
+      "sha256": "8ea02a09a7c9d931bacc0c2bebf4e15addc0ccfaf96e1c6e2cc71d7df1be821f",
+      "purpose": "界面原始文字、状态、尺寸、绘制次序和实际ink保护检查",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\functional\\portrait\\character_select_insufficient.layout.json"
+    }
+  ],
+  "sourceMetadata": {
+    "screen": "character_select_insufficient",
+    "group": "functional",
+    "state": "insufficient",
+    "canvas": [
+      1080,
+      1920
+    ],
+    "layoutEvidenceFile": "evidence/8ea02a09a7c9d931bacc0c2bebf4e15addc0ccfaf96e1c6e2cc71d7df1be821f.json",
+    "originalUiReferenceEvidenceFile": "evidence/621ec715ec9effb332afdf463ae3cad9d40e49d15947a8ae6905d3cfc5d35dc2.json"
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

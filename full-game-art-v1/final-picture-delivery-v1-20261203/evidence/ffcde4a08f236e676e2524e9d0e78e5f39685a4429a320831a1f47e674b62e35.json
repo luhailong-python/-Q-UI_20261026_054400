@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "group": 7,
+  "id": "pickups",
+  "status": "candidate-awaiting-user-visual-review",
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\combat\\pickups-candidate.png",
+  "sha256": "6af3368b420556e8cffe957011d780109b5d27d0a3b6ce349dee735ba5067d8f",
+  "sourceGroup": "combat",
+  "oldSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+  "oldSourceSha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0",
+  "historicalSourceInputKind": "text-only-no-attached-image",
+  "historicalRecordsModified": false,
+  "formalDerivedAssets": [
+    {
+      "id": "combat__xp_white_1",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\xp_white_1.png",
+      "sha256": "a5f6ac88a7e68fe956e70a2a4df9ef8519ff9efc6aacb47455a74339a19f4755",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\xp_white_1.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__xp_blue_2",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\xp_blue_2.png",
+      "sha256": "a68b01c6bbbccde0f413b0ea7efc62eeb30bce0d2bf0a9b21a569c0cb7e6717c",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\xp_blue_2.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__xp_green_10",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\xp_green_10.png",
+      "sha256": "961c72deaee3e7d2c622e7c001ad9c9123451e77962e81d41d9aadd215d164b6",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\xp_green_10.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__xp_red_50",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\xp_red_50.png",
+      "sha256": "e0e2bab3241146df0e54ad16685d5bbf61ea74508efd77f08e3f604da9c943f5",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\xp_red_50.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__money_bronze_1",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\money_bronze_1.png",
+      "sha256": "42fa946344561529cb0b7319d19d9a0f8bf2bb8ffb02213f2c51d559a54e3a6a",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\money_bronze_1.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__money_silver_2",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\money_silver_2.png",
+      "sha256": "2ba5bf6d0df6c2c16fceb3ab5a08179b525e96a9fadecb5f86ea594d960f28dc",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\money_silver_2.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__money_gold_5",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\money_gold_5.png",
+      "sha256": "07143095f7d02acfddbbbe073ea2d63aceababf4e26a58dfd23d17c740a4cef3",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\money_gold_5.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__money_pouch_30",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\money_pouch_30.png",
+      "sha256": "dc47ddbee80c0d247a30043b33e2ad68ce517cc9a68413089f4e103c8c3a1f9c",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\money_pouch_30.png.derived.json"
+      ]
+    },
+    {
+      "id": "combat__money_bag_50",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\combat\\pickups\\money_bag_50.png",
+      "sha256": "e3a0e5dd65282c29eb8546395dccae439ecc4c90f1cf33a05dfd66a566c5ed1b",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\combat\\pickups\\money_bag_50.png.derived.json"
+      ]
+    }
+  ],
+  "generation": {
+    "tool": "image_gen.imagegen",
+    "route": "builtin",
+    "operation": "image-reference-guided-edit",
+    "requestedConfig": {
+      "model": "gpt-image-2.5-sunburst",
+      "quality": "max"
+    },
+    "actualModel": null,
+    "actualQuality": null,
+    "unverifiedReason": "Builtin exposes no model/quality selector or metadata.",
+    "actualSubmittedToolArguments": {
+      "prompt": "Use case: style-transfer. Repaint an exactly nine-object loot pickup sprite atlas for Daoist chibi action game 一符镇万妖. Image 1 is existing atlas and identity/layout authority. Image 2 is approved hero; use its soft illustrated jade/ivory/warm-gold material style only; no character in output. Square canvas, exactly 3 columns x 3 rows, nine equal cells, isolated items centered with 15% completely transparent padding. Row-major order MUST BE: row1 (1) one ivory-white faceted XP shard, (2) one sky-blue faceted XP shard, (3) three small jade-green faceted XP crystal cluster; row2 (4) larger cinnabar-red XP crystal cluster, (5) round copper coin with square transparent center hole, (6) round silver coin with square transparent center hole; row3 (7) round warm-gold coin with square transparent center hole, (8) small CLOSED ivory cloth coin pouch tied with jade-green cord and two jade beads, (9) larger OPEN ivory cloth coin bag tied with jade-green cord with gold coins visible inside. Keep coin types/materials distinctly bronze/silver/gold; XP colors distinguish value. Chubby rounded compact friendly shapes, storybook gouache, coherent upper-left soft lighting, clean edges. All items completely inside their cells without touching neighboring cells, useful at small game scale. Genuine transparent alpha background, no oval cast shadow, no scenery, labels, texts, grid lines, frame, duplicate coin piles, extra objects, watermark or background fill. Nine new reference-guided objects, not a pasted preview.",
+      "referenced_image_paths": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+      ],
+      "transparent_background": true
+    },
+    "startedAtUtc": "2026-11-28T13:46:55.049Z",
+    "completedAtUtc": "2026-11-28T13:48:50.363Z",
+    "generatedOriginal": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-c330-7743-9ae1-6b6e3c9a2501\\exec-01f2a359-e681-4be9-83c8-117fb097c429.png",
+    "originalOutputByteIdentical": true
+  },
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\combat\\assets\\native\\pickups.png",
+      "sha256": "00ce7fadccf0b0f5cceaff8ae70effc78b8babf44667f71de97d2167e69fccf0",
+      "purpose": "本项目已采用同类原母图，锁定身份、格子、数量、顺序、朝向、语义色和美术连续性。",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "view_image tool image actually opened before corresponding builtin call",
+      "viewRecordedAfterAtUtc": "2026-11-28T13:46:55.049Z",
+      "actuallyAttached": true
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "purpose": "已采用道童的玉绿/象牙/暖金、手绘材质和柔和轮廓；不把人物画入道具图。",
+      "actuallyViewedBeforeCall": true,
+      "viewEvidence": "view_image tool image actually opened before corresponding builtin call",
+      "viewRecordedAfterAtUtc": "2026-11-28T13:46:55.049Z",
+      "actuallyAttached": true
+    }
+  ],
+  "technicalReview": {
+    "nativeSize": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "fullyTransparentPixelPercent": 63.7402,
+    "outerEdgeAlphaMax": 1,
+    "outerEdgePixelsAlphaAbove16": 0,
+    "nativeGrid": [
+      3,
+      3
+    ],
+    "cells": [
+      {
+        "index": 0,
+        "expectedOccupied": true,
+        "rect": [
+          0,
+          0,
+          418,
+          418
+        ],
+        "alpha16BoundsWithinCell": [
+          130,
+          103,
+          311,
+          375
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 32875
+      },
+      {
+        "index": 1,
+        "expectedOccupied": true,
+        "rect": [
+          418,
+          0,
+          836,
+          418
+        ],
+        "alpha16BoundsWithinCell": [
+          109,
+          105,
+          287,
+          376
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 32376
+      },
+      {
+        "index": 2,
+        "expectedOccupied": true,
+        "rect": [
+          836,
+          0,
+          1254,
+          418
+        ],
+        "alpha16BoundsWithinCell": [
+          45,
+          100,
+          337,
+          378
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 50220
+      },
+      {
+        "index": 3,
+        "expectedOccupied": true,
+        "rect": [
+          0,
+          418,
+          418,
+          836
+        ],
+        "alpha16BoundsWithinCell": [
+          87,
+          66,
+          380,
+          357
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 57157
+      },
+      {
+        "index": 4,
+        "expectedOccupied": true,
+        "rect": [
+          418,
+          418,
+          836,
+          836
+        ],
+        "alpha16BoundsWithinCell": [
+          62,
+          74,
+          339,
+          357
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 57718
+      },
+      {
+        "index": 5,
+        "expectedOccupied": true,
+        "rect": [
+          836,
+          418,
+          1254,
+          836
+        ],
+        "alpha16BoundsWithinCell": [
+          44,
+          74,
+          324,
+          418
+        ],
+        "edgeAlphaMax": 247,
+        "edgePixelsAlphaAbove16": 27,
+        "solidPixelsAlphaAtLeast128": 58317
+      },
+      {
+        "index": 6,
+        "expectedOccupied": true,
+        "rect": [
+          0,
+          836,
+          418,
+          1254
+        ],
+        "alpha16BoundsWithinCell": [
+          77,
+          38,
+          365,
+          330
+        ],
+        "edgeAlphaMax": 1,
+        "edgePixelsAlphaAbove16": 0,
+        "solidPixelsAlphaAtLeast128": 62003
+      },
+      {
+        "index": 7,
+        "expectedOccupied": true,
+        "rect": [
+          418,
+          836,
+          836,
+          1254
+        ],
+        "alpha16BoundsWithinCell": [
+          60,
+          38,
+          418,
+          329
+        ],
+        "edgeAlphaMax": 252,
+        "edgePixelsAlphaAbove16": 74,
+        "solidPixelsAlphaAtLeast128": 56528
+      },
+      {
+        "index": 8,
+        "expectedOccupied": true,
+        "rect": [
+          836,
+          836,
+          1254,
+          1254
+        ],
+        "alpha16BoundsWithinCell": [
+          0,
+          0,
+          360,
+          351
+        ],
+        "edgeAlphaMax": 254,
+        "edgePixelsAlphaAbove16": 134,
+        "solidPixelsAlphaAtLeast128": 95452
+      }
+    ],
+    "trueAlpha": true,
+    "cellBoundaryAlphaAbove16": 235,
+    "interpretation": "Numerical evidence only; does not prove pivots, playback or game approval."
+  },
+  "visualReview": {
+    "reviewed": true,
+    "method": "actual generated image display, all nine cells checked",
+    "finding": "Nine expected semantics and white/blue/green/red XP, bronze/silver/gold coin values retained. Small alpha-edge speckling visible around some items; needs normalized slice review before adoption. Pouch mouth loosely gathered rather than fully tied shut, compare user preference."
+  },
+  "userVisualApproval": false,
+  "formalReplacement": false,
+  "unityImported": false,
+  "pivotRegistered": false,
+  "animationPlaybackVerified": false,
+  "candidateSameBytesAsOld": false,
+  "sameNativeSizeAsOld": true,
+  "changedPixelPercentFromOld": 37.8001
+}

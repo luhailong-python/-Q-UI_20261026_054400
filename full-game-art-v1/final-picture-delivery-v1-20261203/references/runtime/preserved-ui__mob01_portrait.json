@@ -1,0 +1,164 @@
+{
+  "outputFile": "images/runtime/preserved-ui__mob01_portrait.png",
+  "outputSha256": "319df0bbbc134a2c8b82f71f7e1c8ce2fd47687ec1db808cee85a318c20b5546",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\monsters\\mob01\\mob01_portrait.png",
+  "sourceSha256": "319df0bbbc134a2c8b82f71f7e1c8ce2fd47687ec1db808cee85a318c20b5546",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\monsters\\mob01\\mob01_portrait.png",
+      "sha256": "319df0bbbc134a2c8b82f71f7e1c8ce2fd47687ec1db808cee85a318c20b5546",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "path": "E:/work/image/designs/team-ui-v2/team-ui-v2.png",
+      "role": "approved project art style",
+      "channel": "in-memory JPEG conversation",
+      "recordedPath": "E:/work/image/designs/team-ui-v2/team-ui-v2.png",
+      "currentInputBytesChecked": false,
+      "inputBytesLimit": "Historical external path or conversation thumbnail; not read outside this project."
+    },
+    {
+      "path": "E:/work/image/designs/pets-xianling-20260924/references/ethereal-finish.jpg",
+      "role": "user explicit ethereal finish only; not identity or screenshot text",
+      "channel": "in-memory JPEG conversation",
+      "recordedPath": "E:/work/image/designs/pets-xianling-20260924/references/ethereal-finish.jpg",
+      "currentInputBytesChecked": false,
+      "inputBytesLimit": "Historical external path or conversation thumbnail; not read outside this project."
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "recorded-conversation-image-call-with-identities",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21.json",
+      "sha256": "2f0d422f6982c744145fd4a832648f1a6f2036dd1c12535dcb133792c63d6d21",
+      "purpose": "沿用运行ID、尺寸、Pivot、动作及特效规格；不改写已绑定Unity的旧清单",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\runtime-art-manifest-v3.json"
+    },
+    {
+      "file": "evidence/072e412d31e0a0907bdac19232809d9e4bab7dfa105a122d7e7a6b0e29fe8ee2.json",
+      "sha256": "072e412d31e0a0907bdac19232809d9e4bab7dfa105a122d7e7a6b0e29fe8ee2",
+      "purpose": "历史原调用证据原样保存，不补记参考",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\records\\monsters\\mob01\\static\\source\\01-zhuling-E.png.generation.json"
+    },
+    {
+      "file": "evidence/845169e68bf5975a0bbd77a7cf15085c7e15c3a229bdc77c6bb2507d988580d2.json",
+      "sha256": "845169e68bf5975a0bbd77a7cf15085c7e15c3a229bdc77c6bb2507d988580d2",
+      "purpose": "历史原调用证据原样保存，不补记参考",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\records\\monsters\\mob01\\static\\records\\01-zhuling-E.receipt.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "preserved-ui__mob01_portrait",
+    "name": "mob01_portrait",
+    "file": "assets/final/preserved-ui/monsters/mob01/mob01_portrait.png",
+    "kind": "preserved-ui",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "borderLeftBottomRightTop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "imageType": "Simple",
+    "sha256": "319df0bbbc134a2c8b82f71f7e1c8ce2fd47687ec1db808cee85a318c20b5546",
+    "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\monsters\\mob01\\mob01_portrait.png",
+    "sourceSha256": "319df0bbbc134a2c8b82f71f7e1c8ce2fd47687ec1db808cee85a318c20b5546",
+    "operation": "Byte-identical copy; no art/pixel changes",
+    "unityVerified": false,
+    "status": "preserved-user-approved-ui",
+    "state": "normal",
+    "monsterId": "mob01",
+    "durationMs": null,
+    "deliveryGroup": "core-game-art",
+    "sourceLayer": "preserved-baseline",
+    "historicalInputEvidence": {
+      "id": "preserved-ui__mob01_portrait",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\monsters\\mob01\\mob01_portrait.png",
+      "expectedSha256": "319df0bbbc134a2c8b82f71f7e1c8ce2fd47687ec1db808cee85a318c20b5546",
+      "currentSha256": "319df0bbbc134a2c8b82f71f7e1c8ce2fd47687ec1db808cee85a318c20b5546",
+      "currentBytesMatch": true,
+      "previousStatus": "preserved-source-per-call-image-input-unverified",
+      "generationEvidence": [
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\records\\monsters\\mob01\\static\\source\\01-zhuling-E.png.generation.json",
+          "exists": true,
+          "sha256": "072e412d31e0a0907bdac19232809d9e4bab7dfa105a122d7e7a6b0e29fe8ee2"
+        },
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\records\\monsters\\mob01\\static\\records\\01-zhuling-E.receipt.json",
+          "exists": true,
+          "sha256": "845169e68bf5975a0bbd77a7cf15085c7e15c3a229bdc77c6bb2507d988580d2"
+        }
+      ],
+      "derivationEvidence": [
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\records\\monster-assets.json",
+          "exists": true,
+          "sha256": "584ecb5181df87dfb0c2fc7b234469048b66cc29aba732efb9574b6895ea269b"
+        },
+        {
+          "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\records\\monsters\\mob01\\static\\ui\\01-zhuling\\portrait_512.png.derived.json",
+          "exists": true,
+          "sha256": "fd9ccb15c45c1a229f47570e32dcd215636fa814391401dfd7bb3fcb812a9f5b"
+        }
+      ],
+      "actualInputParameters": {
+        "model": null,
+        "quality": null,
+        "num_last_images_to_include": 2,
+        "promptFile": "prompts/01-zhuling-E.txt"
+      },
+      "recordedReferenceIdentities": [
+        {
+          "path": "E:/work/image/designs/team-ui-v2/team-ui-v2.png",
+          "role": "approved project art style",
+          "channel": "in-memory JPEG conversation",
+          "recordedPath": "E:/work/image/designs/team-ui-v2/team-ui-v2.png",
+          "currentInputBytesChecked": false,
+          "inputBytesLimit": "Historical external path or conversation thumbnail; not read outside this project."
+        },
+        {
+          "path": "E:/work/image/designs/pets-xianling-20260924/references/ethereal-finish.jpg",
+          "role": "user explicit ethereal finish only; not identity or screenshot text",
+          "channel": "in-memory JPEG conversation",
+          "recordedPath": "E:/work/image/designs/pets-xianling-20260924/references/ethereal-finish.jpg",
+          "currentInputBytesChecked": false,
+          "inputBytesLimit": "Historical external path or conversation thumbnail; not read outside this project."
+        }
+      ],
+      "allAncestralCallsConfirmed": false,
+      "originalHistoricalRecordsChanged": false,
+      "status": "recorded-conversation-image-call-with-identities",
+      "sourceGroup": "records\\monsters\\mob01\\static\\source\\01-zhuling-E.png.generation.json",
+      "motherShaBoundInDerivation": true,
+      "sourceOperation": "byte-identical-copy",
+      "rawMotherBytesPresentInThisProject": false,
+      "conversationImageLimit": "Original receipt identifies paths/roles and count, not byte hash of the JPEG transport; no byte identity is invented."
+    }
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

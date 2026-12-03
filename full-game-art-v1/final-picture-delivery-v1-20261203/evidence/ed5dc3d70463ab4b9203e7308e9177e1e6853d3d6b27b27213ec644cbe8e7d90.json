@@ -1,0 +1,604 @@
+{
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\designs\\spring\\preserved\\portrait\\quest_detail_daily02.png",
+  "sha256": "28f573dbdce082c95a3feb390b0cbf005e1558be57e4a135b618a069c38b6f7a",
+  "operation": "Deterministic technical composition by copied production functions; not a new AI generation.",
+  "actualPixelInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "sha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "assets/backgrounds/bg_courtyard_portrait.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\backgrounds\\bg_courtyard_portrait.png",
+      "actualReadSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "actualInputSourceSha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\bg_courtyard_portrait-spring-native.png",
+      "recoverySha256": "c9bf587c67754c57e0bdab83da556d912eaac48261404c4beb05700a3388f501",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "nativeGenerationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\portrait-generation.json"
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\overlay_dim.png",
+      "sha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "purpose": "已验同类旧道家Q版资源的精确快照；本次直接合成输入。",
+      "logicalSource": "assets/common/overlay_dim.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\overlay_dim.png",
+      "actualReadSha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\overlay_dim.png",
+      "actualInputSourceSha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\common\\overlay_dim.png",
+      "recoverySha256": "5deffa96b780e002ed9e903588f9e2f85d9dfefac1deb4e2523556b9571675c3",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": false,
+      "notASeparateAIGeneration": true,
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\panel_main.png",
+      "sha256": "e1b72a857fc2a1f3e0169b3acd73280b13247bd21d5ee781183817b653858b00",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "assets/common/panel_main.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\panel_main.png",
+      "actualReadSha256": "e1b72a857fc2a1f3e0169b3acd73280b13247bd21d5ee781183817b653858b00",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\panel_main.png",
+      "actualInputSourceSha256": "e1b72a857fc2a1f3e0169b3acd73280b13247bd21d5ee781183817b653858b00",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\panel_main.png",
+      "recoverySha256": "e1b72a857fc2a1f3e0169b3acd73280b13247bd21d5ee781183817b653858b00",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "componentManifestFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\components-manifest.json",
+      "componentTechnicalInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\panel_main.png",
+          "sha256": "7aba0f0d6834a5f70eeb29c4308d57f171594e3e9894921569fdd6a602720663",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "springTreatment": "Spring Fu panel corner, leaving central content unchanged",
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\title_plate.png",
+      "sha256": "751c0a41f684e8b5da39065724cefde17ad28cbf6574b9be1d5bd6070b0d12ea",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "assets/common/title_plate.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\title_plate.png",
+      "actualReadSha256": "751c0a41f684e8b5da39065724cefde17ad28cbf6574b9be1d5bd6070b0d12ea",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\title_plate.png",
+      "actualInputSourceSha256": "751c0a41f684e8b5da39065724cefde17ad28cbf6574b9be1d5bd6070b0d12ea",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\title_plate.png",
+      "recoverySha256": "751c0a41f684e8b5da39065724cefde17ad28cbf6574b9be1d5bd6070b0d12ea",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "componentManifestFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\components-manifest.json",
+      "componentTechnicalInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\title_plate.png",
+          "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\lantern-left.png",
+          "sha256": "98e7f509e995f38af67bb0a127b8a17ea403cf3d9f5abec780adfb4955acb6f8",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "springTreatment": "left red lantern + right Fu corner outside centered title field",
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\close.png",
+      "sha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "assets/common/close.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\close.png",
+      "actualReadSha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\close.png",
+      "actualInputSourceSha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\close.png",
+      "recoverySha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "componentManifestFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\components-manifest.json",
+      "componentTechnicalInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\close.png",
+          "sha256": "26b3ccd040e44df84573174ab22bbfe72bceacc35dd96f5538c879ccfb8df3cc",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        }
+      ],
+      "springTreatment": "inherited approved jade/ivory/gold micro-control; preserve recognition without decorative clutter",
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "sha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "assets/common/button_secondary.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\button_secondary.png",
+      "actualReadSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "actualInputSourceSha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+      "recoverySha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "componentManifestFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\components-manifest.json",
+      "componentTechnicalInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\assets\\common\\button_secondary.png",
+          "sha256": "5790f5d38b95ab3c0c8794f02ba434e6529eb2410a124625ed11b12afb953b53",
+          "purpose": "本轮实际附参考春节按钮母图的真实切片/三段适配成图；按字节作为界面控件输入"
+        }
+      ],
+      "springTreatment": "referenced native Spring secondary normal; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+      "sha256": "db0ece14ae25bb6ed4fba8e62b3874689e058b38d0b00d1444a9f2dbd120e2db",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "assets/common/button_primary.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\button_primary.png",
+      "actualReadSha256": "db0ece14ae25bb6ed4fba8e62b3874689e058b38d0b00d1444a9f2dbd120e2db",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+      "actualInputSourceSha256": "db0ece14ae25bb6ed4fba8e62b3874689e058b38d0b00d1444a9f2dbd120e2db",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+      "recoverySha256": "db0ece14ae25bb6ed4fba8e62b3874689e058b38d0b00d1444a9f2dbd120e2db",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "componentManifestFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\components-manifest.json",
+      "componentTechnicalInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\assets\\common\\button_primary.png",
+          "sha256": "db0ece14ae25bb6ed4fba8e62b3874689e058b38d0b00d1444a9f2dbd120e2db",
+          "purpose": "本轮实际附参考春节按钮母图的真实切片/三段适配成图；按字节作为界面控件输入"
+        }
+      ],
+      "springTreatment": "referenced native Spring primary normal; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_normal.png",
+      "sha256": "da1f414fe8c99259e6209d0bdcafba21e0f9bbcd9ad37b1920237129c67ca93b",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "assets/common/card_normal.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_normal.png",
+      "actualReadSha256": "da1f414fe8c99259e6209d0bdcafba21e0f9bbcd9ad37b1920237129c67ca93b",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_normal.png",
+      "actualInputSourceSha256": "da1f414fe8c99259e6209d0bdcafba21e0f9bbcd9ad37b1920237129c67ca93b",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_normal.png",
+      "recoverySha256": "da1f414fe8c99259e6209d0bdcafba21e0f9bbcd9ad37b1920237129c67ca93b",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "componentManifestFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\components-manifest.json",
+      "componentTechnicalInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\card_normal.png",
+          "sha256": "ad58f542cacdea60ef0e9bbae2d40819c7fa39a8a4ebedc1fc46d8d675ee27fa",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_selected.png",
+      "sha256": "824905793358dfab98da5ad566132e7928daafbd777baffaa17214559b5fb0ab",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "assets/common/card_selected.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_selected.png",
+      "actualReadSha256": "824905793358dfab98da5ad566132e7928daafbd777baffaa17214559b5fb0ab",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_selected.png",
+      "actualInputSourceSha256": "824905793358dfab98da5ad566132e7928daafbd777baffaa17214559b5fb0ab",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_selected.png",
+      "recoverySha256": "824905793358dfab98da5ad566132e7928daafbd777baffaa17214559b5fb0ab",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "componentManifestFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\components-manifest.json",
+      "componentTechnicalInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\card_selected.png",
+          "sha256": "f8ad6f7d944af4f7c5b5c8daeb2d62ec45f977e579656fee7759d99f7b793260",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "sha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "assets/common/card_paper.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\card_paper.png",
+      "actualReadSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "actualInputSourceSha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\card_paper.png",
+      "recoverySha256": "0ae2b381d8fdb9b17ea61309703c47c4eaeb733dd3c93df5ec09025abc1e12df",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "componentManifestFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\components-manifest.json",
+      "componentTechnicalInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\assets\\common\\card_paper.png",
+          "sha256": "3296c51cee62208be6f4af16d5009999384edb2dacaa6ef88f52eda2192e6d2e",
+          "purpose": "已验同类控件原框、材质、状态与九宫格边界"
+        },
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\ingredient-crops\\fu.png",
+          "sha256": "6ae4a8077ca269ae95710c3baa9d6bef0faeb85ca972a27f63413520240b3974",
+          "purpose": "真实附参考生成的春节红金装饰，作为UI组合输入"
+        }
+      ],
+      "springTreatment": "restrained red-gold corner accent inside existing frame contract",
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\mob04\\mob04_target.png",
+      "sha256": "bc8e48453cd99dced67955a423fae45bf74d1556b6457aa8ffd351e81e954bae",
+      "purpose": "已验同类旧道家Q版资源的精确快照；本次直接合成输入。",
+      "logicalSource": "assets/monsters/mob04/mob04_target.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\monsters\\mob04\\mob04_target.png",
+      "actualReadSha256": "bc8e48453cd99dced67955a423fae45bf74d1556b6457aa8ffd351e81e954bae",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\mob04\\mob04_target.png",
+      "actualInputSourceSha256": "bc8e48453cd99dced67955a423fae45bf74d1556b6457aa8ffd351e81e954bae",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\monsters\\mob04\\mob04_target.png",
+      "recoverySha256": "bc8e48453cd99dced67955a423fae45bf74d1556b6457aa8ffd351e81e954bae",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": false,
+      "notASeparateAIGeneration": true,
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\reward_coin_tile.png",
+      "sha256": "a01e72ecfb786f61d116f2960fd97d7386a083a9d97335ca9140598522f8c4d1",
+      "purpose": "已验同类旧道家Q版资源的精确快照；本次直接合成输入。",
+      "logicalSource": "assets/icons/reward_coin_tile.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\reward_coin_tile.png",
+      "actualReadSha256": "a01e72ecfb786f61d116f2960fd97d7386a083a9d97335ca9140598522f8c4d1",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\reward_coin_tile.png",
+      "actualInputSourceSha256": "a01e72ecfb786f61d116f2960fd97d7386a083a9d97335ca9140598522f8c4d1",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\reward_coin_tile.png",
+      "recoverySha256": "a01e72ecfb786f61d116f2960fd97d7386a083a9d97335ca9140598522f8c4d1",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": false,
+      "notASeparateAIGeneration": true,
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_taiji.png",
+      "sha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "purpose": "已验同类旧道家Q版资源的精确快照；本次直接合成输入。",
+      "logicalSource": "assets/icons/badge_taiji.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\badge_taiji.png",
+      "actualReadSha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_taiji.png",
+      "actualInputSourceSha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\badge_taiji.png",
+      "recoverySha256": "c652c5f8377541bed5c8d6c3d23ef32fe1677b9a406f80f6805e44f70846feac",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": false,
+      "notASeparateAIGeneration": true,
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_scroll.png",
+      "sha256": "dac54bf8263f566c4f35d837fd02b5d08eb3deb7db7aecb87df31ad337da6232",
+      "purpose": "已验同类旧道家Q版资源的精确快照；本次直接合成输入。",
+      "logicalSource": "assets/icons/icon_scroll.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\icons\\icon_scroll.png",
+      "actualReadSha256": "dac54bf8263f566c4f35d837fd02b5d08eb3deb7db7aecb87df31ad337da6232",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_scroll.png",
+      "actualInputSourceSha256": "dac54bf8263f566c4f35d837fd02b5d08eb3deb7db7aecb87df31ad337da6232",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source-inputs\\assets\\icons\\icon_scroll.png",
+      "recoverySha256": "dac54bf8263f566c4f35d837fd02b5d08eb3deb7db7aecb87df31ad337da6232",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": false,
+      "notASeparateAIGeneration": true,
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+      "sha256": "306da34f24a9f3c1ab72f7682f92d4d2d0ee55bfa0a2ed20ded13b79dc8486da",
+      "purpose": "该界面的实际像素输入；源函数按原绘制顺序读取。",
+      "logicalSource": "assets/common/button_primary_disabled.png",
+      "actualReadFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\assets\\common\\button_primary_disabled.png",
+      "actualReadSha256": "306da34f24a9f3c1ab72f7682f92d4d2d0ee55bfa0a2ed20ded13b79dc8486da",
+      "actualInputSourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+      "actualInputSourceSha256": "306da34f24a9f3c1ab72f7682f92d4d2d0ee55bfa0a2ed20ded13b79dc8486da",
+      "recoveryFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+      "recoverySha256": "306da34f24a9f3c1ab72f7682f92d4d2d0ee55bfa0a2ed20ded13b79dc8486da",
+      "recoverySha256Verified": true,
+      "inputType": "copied-component",
+      "themeInput": true,
+      "notASeparateAIGeneration": true,
+      "componentManifestFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\components-manifest.json",
+      "componentTechnicalInputs": [
+        {
+          "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\adapted\\assets\\common\\button_primary_disabled.png",
+          "sha256": "306da34f24a9f3c1ab72f7682f92d4d2d0ee55bfa0a2ed20ded13b79dc8486da",
+          "purpose": "本轮实际附参考春节按钮母图的真实切片/三段适配成图；按字节作为界面控件输入"
+        }
+      ],
+      "springTreatment": "referenced native Spring primary disabled; proportional decorated ends + horizontally adapted blank center; original canvas/target nine-slice values retained, original pixels not retained",
+      "historicalBaseAIInputEvidenceNotRetroactivelyAsserted": true
+    }
+  ],
+  "inheritedActualAIReferenceImages": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\backgrounds\\bg_courtyard_portrait.png",
+      "purpose": "本项目已验同类庭院：精确镜头/建筑道路位置、道家Q版环境画法和青玉象牙暖金材质；仅新增春节物件并压制不合新口径的过亮灯笼",
+      "sha256": "7270768f412aef435fc2e7799bfd8ac527a2ca8d89f0312709eb6f33663256dd",
+      "actuallyViewed": true,
+      "inheritedVia": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\portrait-generation.json",
+      "directAICallForThisUIScreen": false,
+      "currentInputFileSha256Verified": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\title_plate.png",
+      "purpose": "本项目已验标题牌：青玉、象牙暖纸、暖金云纹的材质和细线；本次只延续饰边，不复制大底板",
+      "sha256": "b9a01536ef28813328ea538341925106c0b7fe84fe910af49e9b93abef8c96a8",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入",
+      "inheritedVia": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "directAICallForThisUIScreen": false,
+      "currentInputFileSha256Verified": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\lantern.png",
+      "purpose": "本项目已验灯笼：Q版圆润形制、金属边和短流苏；本次红纸哑光，不复制其高亮发光",
+      "sha256": "0ed0f5b0e7c18a683f44d3598f665cc6b00daea5f4368269f1ec464650af2224",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入",
+      "inheritedVia": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "directAICallForThisUIScreen": false,
+      "currentInputFileSha256Verified": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\preserved-ui\\common\\divider.png",
+      "purpose": "本项目已验分隔饰：细暖金线、如意云纹和青玉小节点；本次短横向节庆化",
+      "sha256": "628ddbfc48a51b5c7e0375ad4fd25d734e559c051c5b69b41963fc9c3a40bbe3",
+      "actuallyViewed": true,
+      "viewEvidence": "本轮调用前逐张tools.view_image实际显示原图，无拼图输入",
+      "inheritedVia": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "directAICallForThisUIScreen": false,
+      "currentInputFileSha256Verified": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-states.jpg",
+      "sha256": "174c1a037497c50da91699836e0dad2bce8e7bec96fcfeb2cb843b87e23550e0",
+      "purpose": "本项目同类按钮框型/材质/三状态拼图；本次实际输入为该拼图",
+      "actuallyViewed": true,
+      "inspectionPreview": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\controls-v0-inspection.jpg",
+      "includedOriginalImages": [
+        {
+          "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary.png",
+          "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary.png",
+          "sha256": "7dba28ed4f98d53eee1ca7bdfb64fc039982181c5f2fd5096ed6a1eb984a1fe8",
+          "purpose": "primary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传",
+          "recoverableVerifiedFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary.png",
+          "recoverableSha256Verified": true
+        },
+        {
+          "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_pressed.png",
+          "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_pressed.png",
+          "sha256": "d1e63aaa2b386b7ff846a18ebc44f387df86c480bf616ba557a9f7251248030e",
+          "purpose": "primary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传",
+          "recoverableVerifiedFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_pressed.png",
+          "recoverableSha256Verified": true
+        },
+        {
+          "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_primary_disabled.png",
+          "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_disabled.png",
+          "sha256": "513e7b3938f64bb0fecab2f249257a03b161899bbbed4a98b6c2dd7a2d6e8ebf",
+          "purpose": "primary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传",
+          "recoverableVerifiedFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_primary_disabled.png",
+          "recoverableSha256Verified": true
+        },
+        {
+          "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary.png",
+          "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary.png",
+          "sha256": "f7cdde49b3e54b64c767ae72cf97cf9a3d443eaabc2f89caa64cb2a24a47bf1e",
+          "purpose": "secondary normal 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传",
+          "recoverableVerifiedFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary.png",
+          "recoverableSha256Verified": true
+        },
+        {
+          "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_pressed.png",
+          "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_pressed.png",
+          "sha256": "c98058405cdef95dd9ed8d1614160de1d24c7e632f09dd0e6874bfdf1a618e0c",
+          "purpose": "secondary pressed 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传",
+          "recoverableVerifiedFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_pressed.png",
+          "recoverableSha256Verified": true
+        },
+        {
+          "originalFileAtCompositeCreation": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\components\\assets\\common\\button_secondary_disabled.png",
+          "archivedByteIdenticalCopy": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_disabled.png",
+          "sha256": "eca47b4ad306b0fde3edc2a4ab1b2c830bed0bca2d096f079e5d149d879a65d0",
+          "purpose": "secondary disabled 同类框型、色材、状态参考；实际传入的是总拼图，不是逐张同时上传",
+          "recoverableVerifiedFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\reference\\included-originals\\button_secondary_disabled.png",
+          "recoverableSha256Verified": true
+        }
+      ],
+      "inheritedVia": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\secondary\\generation.json",
+      "directAICallForThisUIScreen": false,
+      "currentInputFileSha256Verified": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\native.png",
+      "sha256": "1f4f5159fe35a7bf45aab499b18327a2c677025e3da75ca808c90ac3a43163d3",
+      "purpose": "本轮实际附图春节母图的哑红绸/灯笼/元宝钱串/福斗方/金云；仅取节庆元素与色材，不取透明底RGB光晕",
+      "actuallyViewed": true,
+      "inheritedVia": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\secondary\\generation.json",
+      "directAICallForThisUIScreen": false,
+      "currentInputFileSha256Verified": true
+    }
+  ],
+  "inheritedNativeGenerationRecords": [
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\portrait-generation.json",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\primary\\generation.json",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\secondary\\generation.json",
+    "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json"
+  ],
+  "inheritedNativeGenerationEvidence": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\backgrounds\\portrait-generation.json",
+      "sha256": "b3b6d3f4dbf125e327e8338b8a8823463a76784095332af76b48678ecda4d153",
+      "fileExistsAndSha256Recorded": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\primary\\generation.json",
+      "sha256": "86ebeb0a4d3da343cf4d49d122725ec97d8953d651525071cf040e9a098820e6",
+      "fileExistsAndSha256Recorded": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\buttons\\secondary\\generation.json",
+      "sha256": "6bc1b8dbc7204ed2fa7b3fc727f77efe126af7d1258c6252dd103e1c9dd9d37a",
+      "fileExistsAndSha256Recorded": true
+    },
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\spring-ui-v1-20261130\\decorations\\generation.json",
+      "sha256": "d03a6a824a5f6a297af1e67f31bc88773aa1f7b1d76bc777d5f8cc53c42ec796",
+      "fileExistsAndSha256Recorded": true
+    }
+  ],
+  "executedWorkerFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\replay_worker.executed-b1bb32be3a69c6d0.py",
+  "executedWorkerSha256": "b1bb32be3a69c6d0677880ea7f5488c3cfd2e5baf48d3693e8e2f063d065f5e4",
+  "sourceFunctionSnapshots": [
+    {
+      "logicalProjectRelative": "source/compose_ui.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\source\\compose_ui.py",
+      "sourceSha256": "a983e3890c5e4c2c82e243a8cc02069ed861a44c66f69fa8e900d72795f238d5",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\source\\compose_ui.py",
+      "category": "legacy-python",
+      "selectedSha256": "a983e3890c5e4c2c82e243a8cc02069ed861a44c66f69fa8e900d72795f238d5"
+    },
+    {
+      "logicalProjectRelative": "source/complete_ui.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\source\\complete_ui.py",
+      "sourceSha256": "a5d23fdca8dc5f1bb1b5480c53c07d6feeb7736b6be697346b743a3f8189d219",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\source\\complete_ui.py",
+      "category": "legacy-python",
+      "selectedSha256": "a5d23fdca8dc5f1bb1b5480c53c07d6feeb7736b6be697346b743a3f8189d219"
+    },
+    {
+      "logicalProjectRelative": "source/complete_all_art.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\source\\complete_all_art.py",
+      "sourceSha256": "24e2e61f3f3016d172f1a357338c2c502f92575757119934a7b1003efe7a06a7",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\source\\complete_all_art.py",
+      "category": "legacy-python",
+      "selectedSha256": "24e2e61f3f3016d172f1a357338c2c502f92575757119934a7b1003efe7a06a7"
+    },
+    {
+      "logicalProjectRelative": "source/ui_character_extension.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\source\\ui_character_extension.py",
+      "sourceSha256": "b8e5bbaa1c2331dc4f413306df41984ee39351129f2450a9534faa36439a3241",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\source\\ui_character_extension.py",
+      "category": "legacy-python",
+      "selectedSha256": "b8e5bbaa1c2331dc4f413306df41984ee39351129f2450a9534faa36439a3241"
+    },
+    {
+      "logicalProjectRelative": "source/ui_inventory_extension.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\source\\ui_inventory_extension.py",
+      "sourceSha256": "45aa6b8db0f5f718f2be2a72bbdf374c47ba8629dafc39dc10d8053cf92e5745",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\source\\ui_inventory_extension.py",
+      "category": "legacy-python",
+      "selectedSha256": "45aa6b8db0f5f718f2be2a72bbdf374c47ba8629dafc39dc10d8053cf92e5745"
+    },
+    {
+      "logicalProjectRelative": "source/ui_quests_extension.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\source\\ui_quests_extension.py",
+      "sourceSha256": "593225957b44fa6c1991d1014d8ae49e7dada24b679a4ebc03e3219009f929a6",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\source\\ui_quests_extension.py",
+      "category": "legacy-python",
+      "selectedSha256": "593225957b44fa6c1991d1014d8ae49e7dada24b679a4ebc03e3219009f929a6"
+    },
+    {
+      "logicalProjectRelative": "source/ui_bestiary_extension.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\source\\ui_bestiary_extension.py",
+      "sourceSha256": "a072b5322133b2ab42d504cd56b57a2671dbee4215c79238400834d426fac6d7",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\source\\ui_bestiary_extension.py",
+      "category": "legacy-python",
+      "selectedSha256": "a072b5322133b2ab42d504cd56b57a2671dbee4215c79238400834d426fac6d7"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/source/compose_levelup.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\original-monsters-v1\\source\\compose_levelup.py",
+      "sourceSha256": "3dfcb0d0398edb0c9dd01e5d33d5d833ff6cf08e2c7cd75d315be6031462fb25",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\source\\compose_levelup.py",
+      "category": "legacy-python",
+      "selectedSha256": "3dfcb0d0398edb0c9dd01e5d33d5d833ff6cf08e2c7cd75d315be6031462fb25"
+    },
+    {
+      "logicalProjectRelative": "original-monsters-v1/source/compose_functional_ui.py",
+      "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\source\\legacy-source\\original-monsters-v1\\source\\compose_functional_ui.py",
+      "sourceSha256": "3519456946f2f91942235c3b59dca52aa3714307ce4cf920797a3bcfd9e6013f",
+      "shadowFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\spring-ui-v1-20261130\\shadow\\spring\\project\\original-monsters-v1\\source\\compose_functional_ui.py",
+      "category": "legacy-python",
+      "selectedSha256": "3519456946f2f91942235c3b59dca52aa3714307ce4cf920797a3bcfd9e6013f"
+    }
+  ],
+  "referenceCompositeCaveat": "如实际AI输入为拼图，所含原图保留在该条includedOriginalImages中；不能把原图误记成与拼图同时直接上传。",
+  "historicalAIInputMissingEvidenceRetained": true,
+  "newAICallsForThisImage": 0,
+  "userVisualAccepted": false,
+  "unityVerified": false,
+  "textProtection": {
+    "method": "Actual ImageDraw.text glyph ink with same font, position, stroke, anchor and spacing; decoration-only alpha transformed with actual contain/nine-slice/opacity",
+    "actualTextDrawCount": 28,
+    "textInkPixels": 36728,
+    "springDecorationInkOverlapPixels": 0,
+    "springDecorationInkOverlapBounds": null,
+    "passed": true,
+    "sourceBusinessTextFitGuardsExecuted": true,
+    "manualLegibilityAccepted": false
+  },
+  "originalAssetRectsModesAndTextDefinitionsPreserved": true,
+  "inheritedSourceScreens": []
+}

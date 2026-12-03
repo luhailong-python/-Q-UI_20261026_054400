@@ -1,0 +1,11 @@
+{
+  "checkedAtUtc": "2026-12-03T09:00:06.878878+00:00",
+  "passed": true,
+  "method": "Independent HTML/CSS local link and gallery-data identity comparison against extracted manifest/animation/fonts, then recursive explicit per-image reference/evidence dependencies. Historical sourceMetadata absolute paths are evidence facts and were not followed.",
+  "checkedLocalLinksIncludingRepeatedReferences": 2818,
+  "uniqueLocalTargets": 1311,
+  "galleryDataIdenticalToPackageManifests": true,
+  "httpOrExternalRuntimeLinks": 0,
+  "originalRepositoryPathsRequiredForRendering": false,
+  "allGalleryImagesReferencesAnimationFramesAndFontsPackageLocal": true
+}

@@ -1,0 +1,120 @@
+{
+  "outputFile": "images/library/bai-gu-jing/fullbody.png",
+  "outputSha256": "d521851660233e9372919042830c95488a48602967648fd88239412deaa2faa2",
+  "operation": "Byte-identical copy of user-approved pixels; no crop, resize, recolor or AI edit.",
+  "actualNewAICalls": 0,
+  "sourceFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\bai-gu-jing-candidate.png",
+  "sourceSha256": "d521851660233e9372919042830c95488a48602967648fd88239412deaa2faa2",
+  "actualTechnicalInputs": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\bai-gu-jing-candidate.png",
+      "sha256": "d521851660233e9372919042830c95488a48602967648fd88239412deaa2faa2",
+      "purpose": "本交付图片的唯一像素输入；按字节复制已采用成图"
+    }
+  ],
+  "recordedNativeReferences": [
+    {
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png",
+      "purpose": "精确保持本轮铁扇公主/红孩儿/白骨精身份、服装、持物；仅去外围白色柔晕并增加透明留白",
+      "sha256": "cb4339d7ff49ab41de05cb7403d9a41356bf3b8c763cc5faf55396763ee02dc3"
+    }
+  ],
+  "nativeReferenceEvidenceStatus": "User-adopted literary-character picture library; inherited native inputs are not new AI calls for technical portraits/cards.",
+  "localEvidenceFiles": [
+    {
+      "file": "evidence/df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49.json",
+      "sha256": "df6ebac3043c5e00142ae6712bc6570a0e43a449a8bf586cf44813bac9b85d49",
+      "purpose": "用户已确认的v4正式图片选择；本包逐图按其SHA装配",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\picture-art-selection-v4-20261130.json"
+    },
+    {
+      "file": "evidence/edbcf4d70ad5d38667d874f2628a782659b8b9ff64e1aaa28660ac5da923f77e.json",
+      "sha256": "edbcf4d70ad5d38667d874f2628a782659b8b9ff64e1aaa28660ac5da923f77e",
+      "purpose": "该人物图片的技术来源与真实母图引用链；制作期待采用字段为历史快照",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\main-cast-manifest.json"
+    },
+    {
+      "file": "evidence/40e5c49ca9a02857eed57e96673a92f344bb1756b6c5598d026b89320651a999.json",
+      "sha256": "40e5c49ca9a02857eed57e96673a92f344bb1756b6c5598d026b89320651a999",
+      "purpose": "人物实际附参考母图／修复调用原记录",
+      "originalFile": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-generation.json"
+    }
+  ],
+  "sourceMetadata": {
+    "id": "bai-gu-jing",
+    "name": "白骨精",
+    "group": "journey-west",
+    "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\bai-gu-jing-candidate.png",
+    "sha256": "d521851660233e9372919042830c95488a48602967648fd88239412deaa2faa2",
+    "size": [
+      788,
+      788
+    ],
+    "mode": "RGBA",
+    "alphaRange": [
+      0,
+      255
+    ],
+    "visibleBounds": [
+      119,
+      47,
+      615,
+      756
+    ],
+    "nativeSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-native.png",
+    "nativeSha256": "d768cbd88eb83cf84c5dfaad81d3b54e0cc35e614ccc5f70e145456783937ce3",
+    "generationRecord": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-edge-repair-generation.json",
+    "generationRecordSha256": "40e5c49ca9a02857eed57e96673a92f344bb1756b6c5598d026b89320651a999",
+    "actualReferenceImages": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png",
+        "purpose": "精确保持本轮铁扇公主/红孩儿/白骨精身份、服装、持物；仅去外围白色柔晕并增加透明留白",
+        "sha256": "cb4339d7ff49ab41de05cb7403d9a41356bf3b8c763cc5faf55396763ee02dc3"
+      }
+    ],
+    "normalization": {
+      "operation": "Native pixel rectangular crop;32px transparent padding;onlyalpha<=1 numerical tails cleared",
+      "cropBox": [
+        1448,
+        0,
+        2172,
+        724
+      ],
+      "padding": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "alphaOneTailPixelsCleared": 86670,
+      "resampling": false,
+      "semanticBackgroundRemovalByCode": false,
+      "sourceStrongEdgeClippingDetected": false
+    },
+    "technicalChecksPassed": true,
+    "userVisualAccepted": false,
+    "inExistingRuntime242": false,
+    "ancestralReferenceImages": [
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\ui-environment\\21-hero-roster.png",
+        "purpose": "本项目已确认同类人物：2.5头身大头短肢、玉绿象牙暖金衣料与精细手绘材质",
+        "sha256": "06130e978829cd3ed7f121794d30c9a66825662f403821c31493d690e0f4c459",
+        "actuallyViewed": true
+      },
+      {
+        "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-heroes-v1-20261129\\sun-wukong-candidate.png",
+        "purpose": "本项目原创神怪人物的可爱脸型、毛发、冠饰和完整竖持器物处理，不复制孙悟空身份",
+        "sha256": "1e33f674a493ffc0f996d24bd4d9d266e5ab378a7dd410505027171d72cf1bd7",
+        "actuallyViewed": true
+      }
+    ],
+    "previousNativeNotSelected": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\classic-main-cast-30-v1-20261130\\journey-west\\atlas-b-native.png",
+    "novelGroup": "journey-west",
+    "novel": "西游记",
+    "relativeFile": "journey-west/bai-gu-jing-candidate.png",
+    "newInThisBatch": true
+  },
+  "userVisualAdopted": true,
+  "approvalEvidenceFile": "evidence/804ab76221a220d0135978b7bca9f6fa46be58a4433cf0ab2ce837ac62fc5e04.json",
+  "referenceMeaning": "Native references are inherited historical generation/edit inputs, not fresh calls for this copy. Absolute historical paths are provenance text, not package runtime dependencies."
+}

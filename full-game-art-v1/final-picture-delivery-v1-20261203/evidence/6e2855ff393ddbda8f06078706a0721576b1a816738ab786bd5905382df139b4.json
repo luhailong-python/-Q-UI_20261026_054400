@@ -1,0 +1,115 @@
+{
+  "key": "orig_mob02",
+  "historicalGroup": 14,
+  "args": {
+    "prompt": "Use case: identity-preserve. Repaint one new full-body master candidate for the Daoist chibi 2D game 一符镇万妖 using these actual references. Image 1 locks the mossy stone sprite identity: enormous rounded ivory stone head, one curved pale-jade horn on viewer-left, three jade leaves sprouting from the crown, turquoise eyes beneath jade cloud eyebrows, tiny stern mouth, short stone arms with clenched fists, pale-jade and gold cuff on viewer-left, ivory wrap tunic and gold-edged sash with a tiny bell, short chunky stone feet with jade toe caps, soft green moss in the cracks and carved cloud accents. Image 2 is the approved same-character walk pose for identity and three-quarter facing-right continuity. Image 3 sets only the hand-painted contour and jade/ivory/warm gold color harmony. Preserve the single horn and three leaves, no added weapon, shield, halo or human costume. Keep large head, very short stout limbs and readable cute guardian expression. Neutral ready stance of image 1 with both fists and feet visible. Polished painted 2D sprite with clean edges, moderate surface texture and soft upper-left lighting; no photorealism, no plastic toy look. Square canvas, single complete creature centered, minimum 8% truly transparent margin, no scene, ground, shadow puddle, caption, labels, frame or watermark. Candidate must visually retain the existing character's identity for comparison with its four painted walk frames.",
+    "referenced_image_paths": [
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob02\\orig_mob02_master_E.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob02\\walk\\orig_mob02_walk_00.png",
+      "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png"
+    ],
+    "transparent_background": true
+  },
+  "viewedBeforeCallUtc": "2026-11-28 13:51:47 UTC",
+  "referencePurposes": [
+    "苔石小魁旧母图：单角、三叶、石体、玉云眉及衣饰身份",
+    "已采用同角色行走首帧：核对原动画装备及方向连续性",
+    "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材"
+  ],
+  "schemaVersion": 1,
+  "phase": "generated-candidate-pending-review",
+  "route": "builtin-image_gen",
+  "historicalSource": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob02\\orig_mob02_master_E.png",
+  "historicalSourceSha256": "e3ea7f1df28c1defd80065f12a591dc65c341f50d7029aa60d33a7abb36b72d7",
+  "oldHistoricalInputRecordUnmodified": true,
+  "existingFormalDerivatives": [
+    {
+      "id": "original-base__orig_mob02_runtime_E",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\runtime\\orig_mob02_runtime_E.png",
+      "sha256": "67f5b9b97235f3e9f4429db74846340314569dfcc485a4e15948a3308318fd06",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\runtime\\orig_mob02_runtime_E.png.derived.json"
+      ]
+    },
+    {
+      "id": "original-base__orig_mob02_portrait",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\portraits\\orig_mob02_portrait.png",
+      "sha256": "8927098c8dc7bce6c043a33158da2ce81c4f13af862959833451711d14b1e893",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\portraits\\orig_mob02_portrait.png.derived.json"
+      ]
+    },
+    {
+      "id": "original-base__orig_mob02_target",
+      "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\targets\\orig_mob02_target.png",
+      "sha256": "cdd4f9acd4c738e8cd332899cd606e71b09161b53fd89f4657fac9f7d5dd0266",
+      "status": "art-reviewed",
+      "provenanceChain": [
+        "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\records\\provenance\\original-base\\targets\\orig_mob02_target.png.derived.json"
+      ]
+    }
+  ],
+  "modelAndQualitySelectorsExposed": false,
+  "actualSubmittedModel": null,
+  "actualSubmittedQuality": null,
+  "actualReturnedModel": null,
+  "actualReturnedQuality": null,
+  "references": [
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\sources\\original-base\\assets\\orig_mob02\\orig_mob02_master_E.png",
+      "sha256": "e3ea7f1df28c1defd80065f12a591dc65c341f50d7029aa60d33a7abb36b72d7",
+      "purpose": "苔石小魁旧母图：单角、三叶、石体、玉云眉及衣饰身份",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 13:51:47 UTC"
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\motion\\orig_mob02\\walk\\orig_mob02_walk_00.png",
+      "sha256": "57de05a1a9ef06c20b3d471e96ae58fedcd7c067680ca01c118930d529a20df6",
+      "purpose": "已采用同角色行走首帧：核对原动画装备及方向连续性",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 13:51:47 UTC"
+    },
+    {
+      "path": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\assets\\final\\original-base\\heroes\\hero_daotong.png",
+      "sha256": "f9f45f52c6ce6d91124cdf34bda716702ec8e12eb35ffc7b3b61d3e4d4074e62",
+      "purpose": "本项目道童：道家Q版手绘边缘和玉绿/象牙/暖金色材",
+      "actuallyViewedBeforeCall": true,
+      "viewedBeforeCallUtc": "2026-11-28 13:51:47 UTC"
+    }
+  ],
+  "formalReplacement": false,
+  "userVisualApproval": false,
+  "animationCompatibilityVerified": false,
+  "generatedAtUtc": "2026-11-28T13:55:15.484089+00:00",
+  "rawGeneratedFile": "C:\\Users\\luyua\\.codex\\generated_images\\01a2225f-9512-7901-8ee3-6d16c658dd07\\exec-996ec9cd-8ee3-4475-a3d9-50057b403870.png",
+  "file": "E:\\work\\image\\道家Q版UI_20261026_054400\\full-game-art-v1\\candidates\\reference-refresh-all-20261128\\characters\\orig_mob02-candidate.png",
+  "sha256": "7e46d625954551535e4c05c96f602146274dc244ae7c57b173c4ac94dabea0f4",
+  "rawCopyByteIdentical": true,
+  "size": [
+    1254,
+    1254
+  ],
+  "mode": "RGBA",
+  "alphaRange": [
+    0,
+    255
+  ],
+  "visibleBBoxAlpha16": [
+    180,
+    43,
+    1071,
+    1203
+  ],
+  "visibleMarginsLTRB": [
+    180,
+    43,
+    183,
+    51
+  ],
+  "trueTransparency": true,
+  "technicalNormalizationDone": false,
+  "engineImported": false,
+  "currentReview": "已实际查看成图：单玉角、三嫩叶、玉云眉、苔石体、单侧玉护腕和白金衣带保留，大头短身Q版一致。新图石裂纹与拳脚姿态有变化，尺寸/根节点尚未注册，不能直接替换既有四帧行走。"
+}
